@@ -1,115 +1,115 @@
 {
  "ep1-04fd0e55d2": {
   "text": "Wenn ihr je was zustoßen sollte, würde ich mir das nie verzeihen!",
-  "status": "draft",
+  "status": "reviewed",
   "src": "04fd0e55",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-074eaa6322": {
-  "text": "G-gib’s auf! Hier kommst du nicht vorbei!!",
-  "status": "draft",
+  "text": "V-vergiss es! Hier kommst du nicht vorbei!!",
+  "status": "reviewed",
   "src": "074eaa63",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-0921fc1755": {
   "text": "He, du da! Rette sofort mein geliebtes Kätzchen!",
-  "status": "draft",
+  "status": "reviewed",
   "src": "0921fc17",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-0fe2de12ad": {
-  "text": "He! Du hast doch mein geliebtes Kätzchen gerettet?!",
-  "status": "draft",
+  "text": "He! Du hast mein geliebtes Kätzchen gerettet?!",
+  "status": "reviewed",
   "src": "0fe2de12",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-1069f54f09": {
-  "text": "Ach, hast du mich erschreckt!",
-  "status": "draft",
+  "text": "Huch, hast du mich erschreckt!",
+  "status": "reviewed",
   "src": "1069f54f",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-34ff7b1570": {
   "text": "Verstanden? Das ist ein Befehl!",
-  "status": "draft",
+  "status": "reviewed",
   "src": "34ff7b15",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-5bc07695fa": {
-  "text": "Ich lass doch meine Liebste nicht im Stich!",
-  "status": "draft",
+  "text": "Ich flieh doch nicht ohne meine Liebste!",
+  "status": "reviewed",
   "src": "5bc07695",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-5dd9671480": {
   "text": "Ob’s Tom gut geht? Ich will zurück zur Dockkolonie.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "5dd96714",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-6adc25111a": {
   "text": "So nicht. Erst musst du an mir vorbei.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "6adc2511",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-842bff9ce8": {
   "text": "Jawohl, Madam!",
-  "status": "draft",
+  "status": "reviewed",
   "src": "842bff9c",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-943ed40934": {
   "text": "Ich will Tom sehen.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "943ed409",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-a1632bfb47": {
-  "text": "O weh, was mach ich bloß?! Mein armes, liebes Kätzchen!",
-  "status": "draft",
+  "text": "O weh, was mach ich bloß?! Mein liebes Kätzchen!",
+  "status": "reviewed",
   "src": "a1632bfb",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-a1b5ba9c67": {
   "text": "Was machst du da?! Nichts wie raus hier!",
-  "status": "draft",
+  "status": "reviewed",
   "src": "a1b5ba9c",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-b7613bb940": {
   "text": "Johnny?!",
-  "status": "draft",
+  "status": "reviewed",
   "src": "b7613bb9",
   "note": "Nur Eigenname und Satzzeichen; im Deutschen absichtlich unverändert.",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-bb8fe16024": {
-  "text": "Ich bin beeindruckt!",
-  "status": "draft",
+  "text": "Alle Achtung!",
+  "status": "reviewed",
   "src": "bb8fe160",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-cce0e7b179": {
   "text": "Johnny hat mich einfach hier reingeschubst.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "cce0e7b1",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  }
 }

@@ -1,30 +1,30 @@
 {
  "ep1-1b3977f0fa": {
   "text": "Ohne Schlüsselkarte geht die Tür wohl nicht auf.\n",
-  "status": "draft",
+  "status": "reviewed",
   "src": "1b3977f0",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-67ff906413": {
-  "text": "Außer mit einer /[color(0x329bbe)]U-TIC-Karte/[color(0x808080)] im Leser …",
-  "status": "draft",
+  "text": "Oder man zieht die /[color(0x329bbe)]U-TIC-Karte/[color(0x808080)] durch den Kartenleser …",
+  "status": "reviewed",
   "src": "67ff9064",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-70636f4815": {
   "text": "/[color(0x329bbe)]U-TIC-Karte/[color(0x808080)] benutzen?\n",
-  "status": "draft",
+  "status": "reviewed",
   "src": "70636f48",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-d80014b8a1": {
   "text": "Ein Schlitz für eine Schlüsselkarte.\n",
-  "status": "draft",
+  "status": "reviewed",
   "src": "d80014b8",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  }
 }

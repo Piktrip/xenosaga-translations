@@ -1,51 +1,51 @@
 {
  "ep1-14b7376960": {
   "text": "Das ist das Katapult.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "14b73769",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-3bc6cf8089": {
-  "text": "Das Katapult ging sperrangelweit auf, und schon schoss der Greifarm raus und rettete uns gerade noch! ",
-  "status": "draft",
+  "text": "Das Katapult ging sperrangelweit auf. Da schoss der Greifarm raus und hat uns gerade noch gerettet! ",
+  "status": "reviewed",
   "src": "3bc6cf80",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-6e9b5cfb1c": {
-  "text": "Hm, so wie ich den Kapitän kenne, trau ich ihm zu, dass er da was ausgeheckt hat.",
-  "status": "draft",
+  "text": "Hm, so wie ich den Kapitän kenne, trau ich ihm zu, dass er da was im Schilde führt.",
+  "status": "reviewed",
   "src": "6e9b5cfb",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-715b87897a": {
-  "text": "Andere Sachen? Was gibt’s denn außer dem Arm?",
-  "status": "draft",
+  "text": "Andere Zwecke? Was gibt’s denn außer dem Arm?",
+  "status": "reviewed",
   "src": "715b8789",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-887375cc75": {
-  "text": "Shion, wie du den Arm gesteuert hast, war toll.",
-  "status": "draft",
+  "text": "Shion, du hast den Greifarm so toll gesteuert!",
+  "status": "reviewed",
   "src": "887375cc",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-9ab6893e00": {
   "text": "Schwer zu sagen, aber da sind wohl jede Menge Teile eingebaut, die gar nicht erlaubt sind.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "9ab6893e",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-f52099d2f5": {
-  "text": "Das Katapult sieht aber aus, als wäre es für andere Sachen ziemlich stark umgebaut worden.",
-  "status": "draft",
+  "text": "Aber das Katapult sieht aus, als hätte man es für andere Zwecke ganz schön umgebaut.",
+  "status": "reviewed",
   "src": "f52099d2",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  }
 }

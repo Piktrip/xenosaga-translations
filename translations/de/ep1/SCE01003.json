@@ -1,72 +1,72 @@
 {
  "ep1-043cf00117": {
-  "text": "Das dürfte den letzten Monat wettmachen.",
-  "status": "draft",
+  "text": "Damit machen wir den letzten Monat wieder wett.",
+  "status": "reviewed",
   "src": "043cf001",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-34e3e1c1a0": {
-  "text": "Statusprüfung.",
-  "status": "draft",
+  "text": "Status prüfen.",
+  "status": "reviewed",
   "src": "34e3e1c1",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-355eadeaa0": {
-  "text": "Vorgang 431 läuft an.",
-  "status": "draft",
+  "text": "Vorgang 431 beginnt.",
+  "status": "reviewed",
   "src": "355eadea",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-59298e6ccb": {
   "text": "Mir fällt nichts Ungewöhnliches auf.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "59298e6c",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-85aaa1c1c1": {
-  "text": "Starte Darstellung.",
-  "status": "draft",
+  "text": "Starte die Darstellung.",
+  "status": "reviewed",
   "src": "85aaa1c1",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-bdf5e13882": {
-  "text": "Ersetze Ziele durch Typ-G-Drohnen.",
-  "status": "draft",
+  "text": "Ersetze die Ziele durch Typ-G-Drohnen.",
+  "status": "reviewed",
   "src": "bdf5e138",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-cdc9080e7b": {
   "text": "Alle Systeme sind stabil.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "cdc9080e",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-d30405b6b3": {
   "text": "KOS-MOS ist am Kontrollpunkt.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "d30405b6",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-dba0bc0ef6": {
-  "text": "… Hoffentlich.",
-  "status": "draft",
+  "text": "… Das will ich hoffen.",
+  "status": "reviewed",
   "src": "dba0bc0e",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-f5e1e5d80c": {
   "text": "Sieht gut aus.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "f5e1e5d8",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  }
 }

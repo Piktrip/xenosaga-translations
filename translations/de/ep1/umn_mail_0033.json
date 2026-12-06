@@ -1,16 +1,16 @@
 {
  "ep1-u0b06cb6448": {
-  "text": "{0D02}Verdacht fällt auf Frachtschiff",
-  "status": "draft",
+  "text": "{0D02}Frachtschiff unter Verdacht",
+  "status": "reviewed",
   "src": "9d4b2a48",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-ua0ebcca8f8": {
-  "text": "  Nachdem das {0C782A2A}Frachtschiff {0C545448}angedockt hatte,\n  verband sich der Eindringling wohl über\n  den Lasersender auf Lutz mit dem U.M.N.\n  Der Sender steht in der Mine von Hamilton\n  Heavy Industries. Er verfolgt wohl Knoten\n  und hackt sich in die Zweite F&E-Abteilung.{0D00}{15020400}",
-  "status": "draft",
+  "text": "  Nach dem Andocken des {0C782A2A}Frachtschiffs {0C545448}\n  wählte sich der Eindringling wohl über den\n  Lasersender der Mine von Hamilton Heavy\n  Industries auf Lutz ins U.M.N. ein. Er\n  folgt wohl den Netzknoten und hackt sich\n  so in die Zweite F&E-Abteilung.{0D00}{15020400}",
+  "status": "reviewed",
   "src": "a315d6c3",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  }
 }

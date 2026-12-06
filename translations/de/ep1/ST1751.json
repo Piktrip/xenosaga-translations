@@ -1,100 +1,100 @@
 {
  "ep1-0a1f800376": {
   "text": "Schon gut. Ich habe mich zurückgehalten.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "0a1f8003",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-1e6999ab72": {
   "text": "Die muss hier irgendwo sein!!",
-  "status": "draft",
+  "status": "reviewed",
   "src": "1e6999ab",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-3bf4b78379": {
   "text": "Wo steckt unsere Ausrüstung bloß?",
-  "status": "draft",
+  "status": "reviewed",
   "src": "3bf4b783",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-4096566824": {
   "text": "Wir sollten wohl zuerst unsere Waffen suchen.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "40965668",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-507615ca31": {
-  "text": "Bis zur Station im Dockbereich sind’s zwei Blocks oder mehr. Unbewaffnet ist das zu gefährlich!",
-  "status": "draft",
+  "text": "Mindestens zwei Blocks bis zur Station im Dockbereich. Ohne Waffen ist das zu gefährlich!",
+  "status": "reviewed",
   "src": "507615ca",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-527960fe4e": {
   "text": "Verdammt! Wo ist die Ausrüstung?",
-  "status": "draft",
+  "status": "reviewed",
   "src": "527960fe",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-6d3fb265af": {
   "text": "Moment mal! Draußen wimmelt’s von Soldaten der Föderation!",
-  "status": "draft",
+  "status": "reviewed",
   "src": "6d3fb265",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-77d027b57f": {
-  "text": "Schnell, wir brauchen unsere Ausrüstung zurück!!",
-  "status": "draft",
+  "text": "Wir müssen schnell unsere Ausrüstung zurückholen!!",
+  "status": "reviewed",
   "src": "77d027b5",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-aed7f147b3": {
-  "text": "Gut, zurück zur Elsa! Wir müssen die Daten vom Kampf der Woglinde gegen die Gnosis kopieren!!",
-  "status": "draft",
+  "text": "Gut, zurück zur Elsa! Wir kopieren die Aufzeichnungen vom Kampf zwischen Woglinde und Gnosis!!",
+  "status": "reviewed",
   "src": "aed7f147",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-b63760e27b": {
-  "text": "Die Ausrüstung muss hier irgendwo sein.",
-  "status": "draft",
+  "text": "Die Ausrüstung müsste hier irgendwo sein.",
+  "status": "reviewed",
   "src": "b63760e2",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-c0ee929ccf": {
   "text": "Zuerst holen wir unsere Ausrüstung zurück!!",
-  "status": "draft",
+  "status": "reviewed",
   "src": "c0ee929c",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-cb62843199": {
   "text": "Meinst du, Lapis geht’s gut?",
-  "status": "draft",
+  "status": "reviewed",
   "src": "cb628431",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-d6c7dcd1d3": {
   "text": "Stimmt. Das wäre am klügsten.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "d6c7dcd1",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-f6c8aff675": {
-  "text": "So, jetzt suchen wir die Ausrüstung!!",
-  "status": "draft",
+  "text": "So, suchen wir nach der Ausrüstung!!",
+  "status": "reviewed",
   "src": "f6c8aff6",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  }
 }

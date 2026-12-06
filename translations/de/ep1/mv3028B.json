@@ -1,72 +1,72 @@
 {
  "ep1-m3aab956aef": {
   "text": "Guten Morgen, Shion.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "a7c48141",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-m5d9a4efec3": {
   "text": "Chefin!",
-  "status": "draft",
+  "status": "reviewed",
   "src": "9d8d99af",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-m6b58b0f891": {
   "text": "A-Allen …?",
-  "status": "draft",
+  "status": "reviewed",
   "src": "4722f069",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-m8f041a132f": {
-  "text": "Schutz der unterbewussten Domäne\nwird aufgehoben.",
-  "status": "draft",
+  "text": "Der Schutz der Domäne im\nUnterbewusstsein wird deaktiviert.",
+  "status": "reviewed",
   "src": "a9d56f81",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-ma6f9ed4698": {
   "text": "KOS-MOS …",
-  "status": "draft",
+  "status": "reviewed",
   "src": "e1add1e3",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-mb91635473e": {
-  "text": "Sieht aus, als wären wir\nalle wieder da.",
-  "status": "draft",
+  "text": "Sieht aus, als hätten wir’s\nalle zurückgeschafft.",
+  "status": "reviewed",
   "src": "86f71bab",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-md27789ff9e": {
   "text": "Ihr werdet sein wie Gott …",
-  "status": "draft",
+  "status": "reviewed",
   "src": "8a99baf1",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-me4a066ff3c": {
   "text": "Das ist also dein …",
-  "status": "draft",
+  "status": "reviewed",
   "src": "e751b9f1",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-mec389eb726": {
   "text": "Morgen …",
-  "status": "draft",
+  "status": "reviewed",
   "src": "60223a7a",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-mf6ddb68888": {
   "text": "… Zum Glück geht’s dir gut!",
-  "status": "draft",
+  "status": "reviewed",
   "src": "c4b70d43",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  }
 }

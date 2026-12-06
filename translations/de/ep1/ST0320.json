@@ -1,16 +1,16 @@
 {
  "ep1-149a21d000": {
-  "text": "Hm … Das Schott geht wohl nicht auf. Ich suche besser einen anderen Weg.",
-  "status": "draft",
+  "text": "Hm … Das Schott geht wohl nicht auf. Dann suche ich lieber einen anderen Weg.",
+  "status": "reviewed",
   "src": "149a21d0",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-69b8183890": {
   "text": "Was ist denn hier los?!",
-  "status": "draft",
+  "status": "reviewed",
   "src": "69b81838",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  }
 }

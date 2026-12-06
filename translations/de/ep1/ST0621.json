@@ -1,65 +1,65 @@
 {
  "ep1-00155e731d": {
   "text": "Oh! Das ist doch dein A.G.W.S., oder?",
-  "status": "draft",
+  "status": "reviewed",
   "src": "00155e73",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-1ebbf6e20b": {
   "text": "Hm, verstehe. Was für eins würdest du gern steuern?",
-  "status": "draft",
+  "status": "reviewed",
   "src": "1ebbf6e2",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-43fc579e0f": {
-  "text": "Na, mal sehen.",
-  "status": "draft",
+  "text": "Hm, mal überlegen.",
+  "status": "reviewed",
   "src": "43fc579e",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-5510dfcaa9": {
   "text": "Was? Du willst auch ein /[font(A.G.W.S.)] steuern?",
-  "status": "draft",
+  "status": "reviewed",
   "src": "5510dfca",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-70421c7267": {
   "text": "Das ist Hangar 1. Von hier aus kommen die A.G.W.S. zum Startkatapult.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "70421c72",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-9876edfd78": {
-  "text": "Oh, wie toll! Das ist so cool!",
-  "status": "draft",
+  "text": "Toll! Das sieht richtig gut aus!",
+  "status": "reviewed",
   "src": "9876edfd",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-aef0036dff": {
   "text": "Ja! Ich möchte ein /[font(A.G.W.S.)] steuern und Ziggy helfen!",
-  "status": "draft",
+  "status": "reviewed",
   "src": "aef0036d",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-b9ec48cc2d": {
   "text": "Verstehe … eins … wie Ziggy …",
-  "status": "draft",
+  "status": "reviewed",
   "src": "b9ec48cc",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-e4adcbda80": {
-  "text": "Hihi … ich will ein /[font(A.G.W.S.)] wie Ziggy.",
-  "status": "draft",
+  "text": "Hihi … ich möchte ein /[font(A.G.W.S.)] wie Ziggy.",
+  "status": "reviewed",
   "src": "e4adcbda",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  }
 }

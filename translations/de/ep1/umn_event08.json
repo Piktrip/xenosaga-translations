@@ -1,38 +1,38 @@
 {
  "ep1-u1813aaef11": {
-  "text": "{0D02}Da müssen wir richtig reagieren.{1F}Denk dran, du musst den freigegebenen Technikangriff\n{0C804040}R-BOHRER{0C808080} erst einem Platz zuweisen, bevor du ihn\nbenutzen kannst.{0D00}{1F}",
-  "status": "draft",
+  "text": "{0D02}Darauf müssen wir vorbereitet sein.{1F}Denk dran: Der Technikangriff {0C804040}R-BOHRER{0C808080} ist zwar\nfreigegeben. Einsetzen kannst du ihn aber erst, wenn\ndu ihn einem Platz zuweist.{0D00}{1F}",
+  "status": "reviewed",
   "src": "16408962",
   "note": "„R-BOHRER“ ist ein Vorschlag. Die noch unübersetzte Angriffsbezeichnung im Kampfmenü und der Eintrag in Mail 0041 sollten dazu passen.",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-u3381630f5a": {
   "text": "{0D02}Ja, ich weiß.{0D00}{1F}",
-  "status": "draft",
+  "status": "reviewed",
   "src": "ac1e2051",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-ub74ef95afc": {
-  "text": "{0D02}Mit den stärkeren Gnosis, die jetzt auftauchen,\nwerden wir immer schwerer fertig.{0D00}{1F}",
-  "status": "draft",
+  "text": "{0D02}Die Gnosis, die jetzt auftauchen, sind stärker.\nMit denen werden wir immer schwerer fertig.{0D00}{1F}",
+  "status": "reviewed",
   "src": "0fd979e4",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-ude5c1e5b6d": {
-  "text": "{0D02}Laut Inferenzmaschine braucht KOS-MOS schon gegen\ndurchschnittliche Gnosis ihre ursprüngliche \nKampfkraft …{0D00}{1F}",
-  "status": "draft",
+  "text": "{0D02}Die Inferenzmaschine kommt zu dem Schluss, dass\nKOS-MOS schon gegen durchschnittliche Gnosis\nihre ursprüngliche Kampfkraft braucht …{0D00}{1F}",
+  "status": "reviewed",
   "src": "b777902b",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-ue658dadc82": {
-  "text": "{0D02}Stimmt. Die mächtigsten Gnosis haben das bestimmt \ngemerkt und sich was ausgedacht.{0D00}{1F}",
-  "status": "draft",
+  "text": "{0D02}Stimmt. Die mächtigsten Gnosis haben das bestimmt\nlängst gemerkt und etwas ausgeheckt.{0D00}{1F}",
+  "status": "reviewed",
   "src": "90eae3f6",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  }
 }

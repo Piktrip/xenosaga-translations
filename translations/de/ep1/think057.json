@@ -1,164 +1,164 @@
 {
  "ep1-t29ba71d9ed": {
   "text": "　Ätherabwehr wiederhergestellt　\n(Nach Aird vorübergehend gesenkt)",
-  "status": "draft",
+  "status": "reviewed",
   "src": "919a1b54",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-t3911414364": {
   "text": "　Schattenflügel　　S\n　　Stopp",
-  "status": "draft",
+  "status": "reviewed",
   "src": "817fb653",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-t4623df2702": {
   "text": "Albedo\n„Ob Sie wohl den nächsten\nAngriff überleben?“",
-  "status": "draft",
+  "status": "reviewed",
   "src": "4623df27",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-t552c5e4586": {
   "text": "　Flammenflügel　　S\n　　Anti-Flor",
-  "status": "draft",
+  "status": "reviewed",
   "src": "7a072ed6",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-t557f5c9e82": {
   "text": "　Schattenflügel　　S\n　　Motorstopp",
-  "status": "draft",
+  "status": "reviewed",
   "src": "5d8e7230",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-t566651f749": {
   "text": "　Geisterwelle　　Ｓ\n　　Ätherbombe",
-  "status": "draft",
+  "status": "reviewed",
   "src": "f8d26a2d",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-t62e880aeb1": {
   "text": "　Psychozwinge　　P\n",
-  "status": "draft",
+  "status": "reviewed",
   "src": "cff80a7b",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-t7a05239046": {
   "text": "　Beschleuniger　　S\n　　Tempo 25",
-  "status": "draft",
+  "status": "reviewed",
   "src": "8a36cf95",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-t888b2370f6": {
   "text": "　Durch „Verlust“ blockiert",
-  "status": "draft",
+  "status": "reviewed",
   "src": "56822f0d",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-tb114e2fb0c": {
   "text": "　Blitzstoß　　E\n",
-  "status": "draft",
+  "status": "reviewed",
   "src": "7a091816",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-tb6ad95d059": {
   "text": "　Psychozwinge　　P/S\n　　Bremse",
-  "status": "draft",
+  "status": "reviewed",
   "src": "c0185d62",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-tba9828f19a": {
   "text": "　Fesselkraft　　S\n　　Angriffssperre",
-  "status": "draft",
+  "status": "reviewed",
   "src": "a1383a6d",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-tbc689a4ba6": {
   "text": "　Aird　　E\n",
-  "status": "draft",
+  "status": "reviewed",
   "src": "6543970f",
   "note": "Der Eigenname Aird bleibt wie auf der gleichnamigen Karte unverändert.",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-tc6d88cf126": {
-  "text": "　Kraftzauber　　S\n　　Phys.-ANG steigt",
-  "status": "draft",
+  "text": "　Kraftzauber　　S\n　　Physischer Angriff steigt",
+  "status": "reviewed",
   "src": "2e0cb28c",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-tc74d7d1b7a": {
   "text": "　Ewiger Sturm　　E\n",
-  "status": "draft",
+  "status": "reviewed",
   "src": "51842a04",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-tdc1c231275": {
   "text": "Verwandlung",
-  "status": "draft",
+  "status": "reviewed",
   "src": "dc1c2312",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-te2741ff45d": {
   "text": "　Chaospfeil　E/S\n　　Konfusion",
-  "status": "draft",
+  "status": "reviewed",
   "src": "4bdbae0a",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-teaf0364ffd": {
   "text": "　Nocturne　　S\nPilotenschlaf",
-  "status": "draft",
+  "status": "reviewed",
   "src": "680db3eb",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-tf2fb732cb8": {
   "text": "　Schallfrost　　E/S\n　　Bremse",
-  "status": "draft",
+  "status": "reviewed",
   "src": "160b04d0",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-tf8c8ab53a9": {
   "text": "　Strahlsäbel　　P/B\n",
-  "status": "draft",
+  "status": "reviewed",
   "src": "3208449a",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-tfa2d48700a": {
-  "text": "Albedo\n„Schwach! Sie sind alle so schwach!“",
-  "status": "draft",
+  "text": "Albedo\n„Zerbrechlich! Sie sind alle so zerbrechlich!“",
+  "status": "reviewed",
   "src": "fa2d4870",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-tfbda40d38a": {
   "text": "Albedo\n„Na los …\n　Unterhalten Sie mich!“",
-  "status": "draft",
+  "status": "reviewed",
   "src": "09838738",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-tff0ad0d27e": {
   "text": "Statusabwehrschild ausgefallen\nStatusangriffe wirken",
-  "status": "draft",
+  "status": "reviewed",
   "src": "ff0ad0d2",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  }
 }

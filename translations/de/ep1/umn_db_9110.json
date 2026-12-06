@@ -1,23 +1,23 @@
 {
  "ep1-u03c82f55cb": {
   "text": "Kukai-Stiftung",
-  "status": "draft",
+  "status": "reviewed",
   "src": "03c82f55",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-u7b4fd2866b": {
-  "text": " Eine ungewöhnliche Stiftung, der sowohl Matthews\n als auch seine Besatzung angehören.",
-  "status": "draft",
+  "text": " Eine ungewöhnliche Stiftung, der Matthews und\n seine ganze Besatzung angehören.",
+  "status": "reviewed",
   "src": "af2059fd",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-ub79d520ed9": {
-  "text": " Ihr Hauptsitz liegt auf einer frei umlaufenden Raumkolonie.",
-  "status": "draft",
+  "text": " Ihr Sitz liegt auf einer Raumkolonie in freier Umlaufbahn.",
+  "status": "reviewed",
   "src": "8f0a23d3",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  }
 }

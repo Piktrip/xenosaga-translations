@@ -1,23 +1,23 @@
 {
  "ep1-u53d9d1794f": {
-  "text": " Die Regelung für Reparationen wurde am Ende des\n Miltianischen Konflikts festgelegt und belastete\n alle Beteiligten stark.",
-  "status": "draft",
+  "text": " Am Ende des Miltianischen Konflikts wurden\n Reparationen vereinbart, die die Mittel aller\n Beteiligten stark beanspruchten.",
+  "status": "reviewed",
   "src": "827c845d",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-u7d237c718a": {
-  "text": " Viele Sektoren in verschiedenen autonomen Staaten\n gingen bei den Reparationen jedoch leer aus. Auch\n nach 14 Jahren ist die Frage nicht restlos geklärt.",
-  "status": "draft",
+  "text": " Viele Sektoren in verschiedenen autonomen Staaten\n gingen dabei jedoch leer aus. Auch nach 14 Jahren\n ist die Frage noch nicht abschließend geklärt.",
+  "status": "reviewed",
   "src": "206d4947",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-ua8e4803481": {
-  "text": "Reparationen nach dem Krieg",
-  "status": "draft",
+  "text": "Kriegsreparationen",
+  "status": "reviewed",
   "src": "a8e48034",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  }
 }

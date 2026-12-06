@@ -1,16 +1,16 @@
 {
  "ep1-ubc44f4b0c9": {
   "text": " Gemeint ist ein auf Papier gedrucktes Buch,\n zu dieser Zeit bereits eine Antiquität.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "d2f193b4",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-ue7e694c58c": {
   "text": "Buch",
-  "status": "draft",
+  "status": "reviewed",
   "src": "e7e694c5",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  }
 }

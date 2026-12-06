@@ -1,37 +1,37 @@
 {
  "ep1-c528ab4f8ef": {
   "text": "Beute: ",
-  "status": "draft",
+  "status": "reviewed",
   "src": "528ab4f8",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-c6f1a0e3f6a": {
   "text": "Erhalten: ",
-  "status": "draft",
+  "status": "reviewed",
   "src": "6f1a0e3f",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-ca7489395a3": {
-  "text": "Energieausfall: Bewegung gesperrt",
-  "status": "draft",
+  "text": "Energieausfall: kein Zug",
+  "status": "reviewed",
   "src": "a7489395",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-cb00e109b4e": {
   "text": "Diebstahl fehlgeschlagen!",
-  "status": "draft",
+  "status": "reviewed",
   "src": "b00e109b",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-cdc02b2668c": {
-  "text": "Wechsel zu ",
-  "status": "draft",
+  "text": "Wurde zu ",
+  "status": "reviewed",
   "src": "dc02b266",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  }
 }

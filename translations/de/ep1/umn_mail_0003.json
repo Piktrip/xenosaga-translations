@@ -1,31 +1,31 @@
 {
  "ep1-u0d030685ae": {
   "text": "{0D02}Deine geheime E-Mail hab ich gelesen",
-  "status": "draft",
+  "status": "reviewed",
   "src": "ec3b07ac",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-u79021e60b1": {
-  "text": "@*{15020407}{0C545448}  Dein Nebenprojekt (na ja, eigentlich\n  Boris’ Projekt) klingt riskant. Aber das\n  macht’s doch erst richtig spannend, oder?",
-  "status": "draft",
+  "text": "@*{15020407}{0C545448}  Dein Nebenprojekt (na ja, eigentlich\n  Boris’ Projekt) klingt riskant. Das macht\n  die Sache aber spannender, oder?",
+  "status": "reviewed",
   "src": "6c72c1e3",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-u874c744451": {
   "text": "Shion Uzuki",
-  "status": "draft",
+  "status": "reviewed",
   "src": "874c7444",
   "note": "Eigenname unverändert.",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-ub459703f60": {
-  "text": "  Wenn Boris mit der Waffe fertig ist, wird\n  KOS-MOS im Kampf noch stärker. Das ist\n  Grund genug, ihm zu helfen. {0C808080}Ich hab mich\n  entschieden: Ich mache mit.\n  {0C5D5D57}Schick mir bitte die Datei, die ich brauche.{0D00}{15020400}",
-  "status": "draft",
+  "text": "  Wenn Boris mit der Waffe fertig ist, wird\n  KOS-MOS im Kampf noch stärker. Für mich\n  ist das Grund genug zu helfen. {0C808080}Ich bin\n  also bei eurem Projekt dabei.\n  {0C5D5D57}Schick mir bitte die Datei, die ich brauche.{0D00}{15020400}",
+  "status": "reviewed",
   "src": "3987bd35",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  }
 }

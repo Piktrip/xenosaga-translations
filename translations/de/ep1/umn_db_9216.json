@@ -1,38 +1,38 @@
 {
  "ep1-u096a6e2dad": {
   "text": " Die Organisation ist von der Galaktischen Föderation\n unabhängig. Dennoch ist sie der Regierung und den\n Streitkräften der Föderation technisch wie militärisch\n weit überlegen.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "b37de343",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-u545aa17731": {
   "text": " Die Behörde ist eng mit dem Miltianischen Konflikt\n verbunden, auf den Episode I immer wieder Bezug nimmt.\n Sie geriet jahrzehntelang in Vergessenheit und tauchte\n 4767 T.C., zu Beginn dieser Geschichte, wieder auf.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "8092b1b5",
   "note": "#ad bezeichnet hier anhand des Kontexts die Episodenziffer I.",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-u7cb3b5395d": {
   "text": "U-TIC-Organisation",
-  "status": "draft",
+  "status": "reviewed",
   "src": "7cb3b539",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-u835bda2e30": {
   "text": " Ihre Wurzeln liegen im Mizrahi-Institut für\n Neurowissenschaften. Damit ist Joachim Mizrahi der\n Gründer der Behörde. In welcher Beziehung er zu\n Margulis steht, ist allerdings noch unbekannt.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "d1701fa9",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-ua4079c52a6": {
   "text": " Offizieller Name: Unknown Territory Intervention and\n Creation Agency, Behörde für Intervention und\n Aufbau in unbekannten Gebieten.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "b88b3f74",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  }
 }

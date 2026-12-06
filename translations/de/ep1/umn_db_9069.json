@@ -1,30 +1,30 @@
 {
  "ep1-u26f0a2a055": {
   "text": " Sie steht mit einem Vorfall aus Shions Kindheit\n und mit Nephilim in Verbindung.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "ebdd81d4",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-u4518cbd85f": {
   "text": " Die Realianerin in der Kirche im Encephalon.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "f046f793",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-u664a7fd9ae": {
-  "text": " Vielleicht hat sie auch mit Virgil zu tun. Darauf deutet\n seine Rückblende hin, direkt nach KOS-MOS’ Schuss.",
-  "status": "draft",
+  "text": " Virgils Rückblende direkt nach KOS-MOS’ Schuss lässt\n eine Verbindung zu Febronia vermuten.",
+  "status": "reviewed",
   "src": "ceea205d",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-u6a33c948e8": {
   "text": "Febronia",
-  "status": "draft",
+  "status": "reviewed",
   "src": "6a33c948",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  }
 }

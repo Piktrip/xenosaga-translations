@@ -1,23 +1,23 @@
 {
  "ep1-u14535c50b7": {
-  "text": "{0D02}{0C804040}F・SCYTHE{0C808080}. {0C808080}Speichere den Anhang und rüste\n{0C804040}KOS-MOS{0C808080} damit aus!{1F}Ach ja, du solltest noch auf Boris’ Bitte eingehen\nund bei KOS-MOS vorbeischauen.{0D00}{1F}",
-  "status": "draft",
+  "text": "{0D02}{0C804040}F・SCYTHE{0C808080}. {0C808080}Speichere den Anhang und rüste\n{0C804040}KOS-MOS{0C808080} damit aus!{1F}Ach ja, du musst noch auf Boris’ Bitte eingehen\nund bei KOS-MOS vorbeischauen.{0D00}{1F}",
+  "status": "reviewed",
   "src": "bd8c90c9",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-u36bad26f07": {
   "text": "{0D02}Endlich ist sie fertig!{0D00}{1F}",
-  "status": "draft",
+  "status": "reviewed",
   "src": "5f6a5f8d",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-ub26308c7b8": {
   "text": "{0D02}Stimmt.{1F}Mach ich, wenn ich dran denke.{0D00}{1F}",
-  "status": "draft",
+  "status": "reviewed",
   "src": "3b24c319",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  }
 }

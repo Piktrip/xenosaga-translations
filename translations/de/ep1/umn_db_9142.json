@@ -1,30 +1,30 @@
 {
  "ep1-u134dd31909": {
   "text": "Nanomaschine",
-  "status": "draft",
+  "status": "reviewed",
   "src": "134dd319",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-ucb171dabfa": {
-  "text": " Im Spiel sind damit atomgroße Maschinen gemeint.\n Sie reparieren etwa Körperzellen oder betreiben\n Terraforming. Je nach Zweck gibt es viele Bauarten.\n Ihre Bauteile reichen von komplexen Proteinen bis\n hin zu herkömmlichen mechanischen Teilen.",
-  "status": "draft",
+  "text": " Im Spiel sind das atomgroße Maschinen. Ihre\n Einsatzgebiete reichen von der Reparatur von\n Körperzellen bis zum Terraforming. Je nach Zweck\n gibt es verschiedene Bauarten, mit Komponenten von\n komplexen Proteinen bis hin zu mechanischen Teilen.",
+  "status": "reviewed",
   "src": "e51c3502",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-ue5a9459042": {
   "text": " „Nano“ kommt aus dem Griechischen und heißt „Zwerg“.\n Ein Nanometer ist ein Milliardstel Meter.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "e4399dae",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-ue8961548a9": {
-  "text": " Heilobjekte und manche Ätherfähigkeiten von\n Shion und den anderen nutzen Nanomaschinen.",
-  "status": "draft",
+  "text": " Nanomaschinen kommen in Heilobjekten und in manchen\n Ätherfähigkeiten von Shion und den anderen zum Einsatz.",
+  "status": "reviewed",
   "src": "e4dbb047",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  }
 }

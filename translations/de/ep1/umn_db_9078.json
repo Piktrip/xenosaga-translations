@@ -1,30 +1,30 @@
 {
  "ep1-u1bf707f800": {
   "text": " Auch „Warpeintritt“ genannt.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "c05c1f7a",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-u35abf7cb0c": {
   "text": " Eintritt in den Hyperraum.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "b2cace1f",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-u89092b075d": {
   "text": "Torsprung",
-  "status": "draft",
+  "status": "reviewed",
   "src": "89092b07",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-ud8d3a1408c": {
   "text": " Dabei wechselt man aus dem Normalraum in den\n Warpraum.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "e57c9392",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  }
 }

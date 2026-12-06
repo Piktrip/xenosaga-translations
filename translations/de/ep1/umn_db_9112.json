@@ -1,30 +1,30 @@
 {
  "ep1-u1674bf7a2e": {
   "text": " Es ist nicht bekannt, warum eine Anlage der\n U-TIC-Organisation diesen Namen trägt.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "e114d057",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-u52003a00ab": {
   "text": "Labyrinthos",
-  "status": "draft",
+  "status": "reviewed",
   "src": "52003a00",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-u55a2ad3511": {
-  "text": " Der Sage nach baute Dädalus in Knossos auf Kreta\n ein großes Labyrinth als Gefängnis für den Minotaurus,\n ein Wesen, halb Mensch, halb Tier.",
-  "status": "draft",
+  "text": " In Knossos auf Kreta soll Dädalus ein großes Labyrinth\n gebaut haben, um den Minotaurus einzusperren. Der war\n halb Mensch, halb Tier.",
+  "status": "reviewed",
   "src": "d1a9b744",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-u5809d82154": {
   "text": " Der Name leitet sich von {15020507}Labrys{15020500} ab, dem griechischen\n Wort für eine Doppelaxt.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "8ad6206c",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  }
 }

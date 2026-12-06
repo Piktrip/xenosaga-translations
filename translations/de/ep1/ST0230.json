@@ -1,86 +1,86 @@
 {
  "ep1-0eb45a3157": {
-  "text": "Ich möchte heute helfen, Shion. Ich bin bereit.\n",
-  "status": "draft",
+  "text": "Ich würde dir heute gern helfen, Shion. Ich bin bereit.\n",
+  "status": "reviewed",
   "src": "0eb45a31",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-127a350662": {
-  "text": "Hier gibt es viele Objekte, die du zerstören kannst. Sind sie in Reichweite, erscheint eine blaue Zielmarke. Schieß mit der □-Taste.",
-  "status": "draft",
+  "text": "Auf der Karte gibt es viele Objekte, die du zerstören kannst. Sind sie in Reichweite, erscheint eine blaue Zielmarke. Schieß mit der □-Taste.",
+  "status": "reviewed",
   "src": "1c5c7433",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-30d48343fb": {
-  "text": "Das hier ist ein Simulationsraum im Netzwerk. Er bildet Ruinen aus der Zeit kurz nach 2000 n. Chr. nach. Dein Auftrag ist, das Hauptziel in\ndem verfallenen Gebäude zu bekämpfen. Die rote Vector-Kiste markiert es.",
-  "status": "draft",
+  "text": "Das hier ist ein Simulationsraum im Netzwerk. Als Vorlage dienten Ruinen aus der Zeit kurz nach 2000 n. Chr. Bekämpfe das Hauptziel in\ndem verfallenen Gebäude. Du erkennst es an der roten Vector-Kiste.",
+  "status": "reviewed",
   "src": "30d48343",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-5600e3ad84": {
-  "text": "Manche Objekte kannst du sprengen. In der Nähe von Gegnern sind einige davon besonders wirksam. Nutze das aus.",
-  "status": "draft",
+  "text": "Einige Objekte kannst du sprengen. Bei manchen kannst du damit Gegner in der Nähe treffen. Nutze das aus.",
+  "status": "reviewed",
   "src": "5600e3ad",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-755131fdd9": {
-  "text": "Stehen mehrere zerstörbare Objekte beieinander, markiere das gewünschte Objekt mit L1/R1 blau und schieß darauf.",
-  "status": "draft",
+  "text": "Stehen mehrere zerstörbare Objekte beieinander, markiere mit L1/R1 das gewünschte Objekt blau und schieß drauf.",
+  "status": "reviewed",
   "src": "755131fd",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-839645b5fd": {
   "text": "Ja, verstanden\nZerstörbare Objekte erklären",
-  "status": "draft",
+  "status": "reviewed",
   "src": "839645b5",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-9365b39746": {
-  "text": "KOS-MOS, ich erkläre dir kurz, was das hier ist.\n",
-  "status": "draft",
+  "text": "KOS-MOS, ich erkläre dir kurz, worum es hier geht.\n",
+  "status": "reviewed",
   "src": "9365b397",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-a89c07268d": {
   "text": "Temporäre Meldung zur Fehlersuche.\n",
-  "status": "draft",
+  "status": "reviewed",
   "src": "a89c0726",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-b9d3d0f2d1": {
-  "text": "Na dann, los geht’s mit der Mission!\n",
-  "status": "draft",
+  "text": "Na dann, auf zur Mission!\n",
+  "status": "reviewed",
   "src": "b9d3d0f2",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-bf74be2ede": {
   "text": "Verstanden. Sobald Sie bereit sind.\n",
-  "status": "draft",
+  "status": "reviewed",
   "src": "bf74be2e",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-e36bb694ff": {
-  "text": "Ach ja: Sind mehrere Objekte in Reichweite, wählst du mit L1 und R1 eins aus und schießt darauf.",
-  "status": "draft",
+  "text": "Ach ja: Wenn du mehrere Objekte zur Auswahl hast, such dir mit L1 und R1 eins aus und schieß drauf.",
+  "status": "reviewed",
   "src": "e36bb694",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-e7b94939eb": {
   "text": "Dann beginnen wir mit der Mission.\n",
-  "status": "draft",
+  "status": "reviewed",
   "src": "e7b94939",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  }
 }

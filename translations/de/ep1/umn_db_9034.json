@@ -1,16 +1,16 @@
 {
  "ep1-u306e39769e": {
-  "text": " Die Kommunikationsleitungen sind durch zu hohen\n Datenverkehr ausgelastet.",
-  "status": "draft",
+  "text": " Überlastung von Kommunikationsleitungen durch\n zu hohen Datenverkehr.",
+  "status": "reviewed",
   "src": "f8d9a1eb",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-u7211a145b2": {
   "text": "Netzüberlastung",
-  "status": "draft",
+  "status": "reviewed",
   "src": "7211a145",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  }
 }

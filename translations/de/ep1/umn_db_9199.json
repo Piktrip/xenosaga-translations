@@ -1,31 +1,31 @@
 {
  "ep1-u60fcbac94b": {
-  "text": " Sonst ist er gutaussehend und charmant, doch im\n Pilotensitz ist er wie ausgewechselt. Allerdings ist er ein\n brillanter Pilot, der die Elsa schon aus zahllosen brenzligen\n Situationen gerettet hat.",
-  "status": "draft",
+  "text": " Sonst ist Tony ganz der gutaussehende Charmeur, doch\n im Cockpit ist er wie ausgewechselt. Fliegen kann er dafür\n wie kaum ein anderer. Er hat die Elsa schon aus\n zahllosen brenzligen Situationen gerettet.",
+  "status": "reviewed",
   "src": "1e2cd7c1",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-uc8fa8cb4f8": {
   "text": "Tony",
-  "status": "draft",
+  "status": "reviewed",
   "src": "c8fa8cb4",
   "note": "Eigenname gemäß Glossar unverändert.",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-ucd860b76dc": {
   "text": " Pilot des Passagierfrachters Elsa.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "37e6f2cb",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-uf33f0acf22": {
-  "text": " Ganz eindeutig ein Frauenheld.",
-  "status": "draft",
+  "text": " Ein Frauenheld, keine Frage.",
+  "status": "reviewed",
   "src": "91f23cc9",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  }
 }

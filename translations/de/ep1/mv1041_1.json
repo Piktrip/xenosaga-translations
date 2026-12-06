@@ -1,51 +1,51 @@
 {
  "ep1-m06f3c60d6a": {
-  "text": "Sie tragen keine Raumanzüge.",
-  "status": "draft",
+  "text": "Anscheinend trägt keiner von Ihnen\neinen Raumanzug.",
+  "status": "reviewed",
   "src": "417758e9",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-m433b81281a": {
-  "text": "So ein Mädel wie du\nmacht nicht mal ’ne Delle …",
-  "status": "draft",
+  "text": "So ein Mädel wie du haut da\nnicht mal ’ne Delle rein …",
+  "status": "reviewed",
   "src": "aba982ac",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-m5d05e1c8eb": {
-  "text": "Mein Vorschlag ist gut gemeint.",
-  "status": "draft",
+  "text": "Bedenken Sie, dass ich Ihnen\nmit diesem Vorschlag entgegenkomme.",
+  "status": "reviewed",
   "src": "6897082e",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-m6496911648": {
-  "text": "Die Frontscheibe der Elsa hält sogar\ndirekten Treffern bis 6 mm stand!",
-  "status": "draft",
+  "text": "Die Frontscheibe der Elsa steckt sogar\nTrümmerteile bis 6 mm direkt weg!",
+  "status": "reviewed",
   "src": "4dce22cc",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-m6803aa370d": {
   "text": "Na los, versuch’s doch!",
-  "status": "draft",
+  "status": "reviewed",
   "src": "bb30e309",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-m8ae884be66": {
-  "text": "Noch ein Schlag, die Scheibe bricht.",
-  "status": "draft",
+  "text": "Noch ein Schlag,\nund die Scheibe zersplittert.",
+  "status": "reviewed",
   "src": "ed887a66",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-m97932f6fd2": {
-  "text": "Ich könnte Sie auch ins All werfen\nund das Schiff übernehmen.",
-  "status": "draft",
+  "text": "Ich könnte Sie ebenso gut ins All werfen\nund das Schiff übernehmen.",
+  "status": "reviewed",
   "src": "4a353c26",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  }
 }

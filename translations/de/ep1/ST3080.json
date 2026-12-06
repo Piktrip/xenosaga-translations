@@ -1,79 +1,79 @@
 {
  "ep1-0e63982ff7": {
   "text": "Nein … nichts.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "0e63982f",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-17ce2d3ead": {
-  "text": "Es sind nur Datenreste da. Sieht nach was Ernsterem aus, vielleicht nach einer psychischen Erkrankung.",
-  "status": "draft",
+  "text": "Nur Datenfragmente. Sieht aber ernster aus, vielleicht nach einer psychischen Erkrankung.",
+  "status": "reviewed",
   "src": "17ce2d3e",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-306c621cb3": {
-  "text": "Das liest du alles aus den paar Resten raus? ",
-  "status": "draft",
+  "text": "Das liest du alles aus den paar Bruchstücken raus? ",
+  "status": "reviewed",
   "src": "306c621c",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-446fb819db": {
   "text": "Hab ich was Komisches gesagt?",
-  "status": "draft",
+  "status": "reviewed",
   "src": "446fb819",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-4a2ee5ab00": {
   "text": "Du bist wohl nicht umsonst Chefingenieurin bei Vector.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "4a2ee5ab",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-58d789b303": {
   "text": "Zur Behandlung nach Miltia verlegt. Wie die Realianer vorhin. Seltsamer Zufall.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "58d789b3",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-5abe0645dd": {
   "text": "Entriegelt.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "5abe0645",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-6d7c1a648f": {
-  "text": "Hier steht eine Liste kranker und verwundeter Soldaten. Wohl aus dem Miltianischen Konflikt.",
-  "status": "draft",
+  "text": "Eine Liste mit kranken und verwundeten Soldaten. Wohl aus dem Miltianischen Konflikt.",
+  "status": "reviewed",
   "src": "6d7c1a64",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-7b6fce1e12": {
-  "text": "Alle Medikamente hier werden zur Behandlung psychischer Störungen eingesetzt.",
-  "status": "draft",
+  "text": "Auf der Liste stehen nur Medikamente gegen psychische Störungen.",
+  "status": "reviewed",
   "src": "7b6fce1e",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-912eb0e6e3": {
-  "text": "Eine Liste kranker und verwundeter Soldaten, die aus Miltia verlegt wurden. Sie wurden offenbar wegen psychischer Störungen behandelt.",
-  "status": "draft",
+  "text": "Eine Liste kranker und verwundeter Soldaten, die von Miltia aus verlegt wurden. Sie wurden offenbar wegen psychischer Störungen behandelt.",
+  "status": "reviewed",
   "src": "912eb0e6",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-f5131d2a1d": {
   "text": "Das sieht nicht nach normalen Verletzungen aus.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "f5131d2a",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  }
 }

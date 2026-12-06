@@ -1,24 +1,24 @@
 {
  "ep1-u196f577939": {
-  "text": " Auf Pleroma dient sie Margulis als Adjutantin.",
-  "status": "draft",
+  "text": " Auf Pleroma ist sie Margulis’ Adjutantin.",
+  "status": "reviewed",
   "src": "f61e4ff4",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-uc9299948c2": {
   "text": " Eine Kommandeurin der U-TIC-Organisation.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "9eeec329",
   "note": "„Commander“ ist hier kleingeschriebene Funktionsbeschreibung, kein formeller Dienstgrad.",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-ud11b8259cf": {
   "text": "Pellegri",
-  "status": "draft",
+  "status": "reviewed",
   "src": "d11b8259",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  }
 }

@@ -1,51 +1,51 @@
 {
  "ep1-m1259e6dcc8": {
   "text": "Ich hab … Angst …",
-  "status": "draft",
+  "status": "reviewed",
   "src": "99645380",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-m289b57bb41": {
   "text": "Raus … raus aus … meinem Körper …",
-  "status": "draft",
+  "status": "reviewed",
   "src": "6013ceaa",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-m83e41a7d2b": {
-  "text": "… dem Schlüssel, der in dir schlummert.",
-  "status": "draft",
+  "text": "… nach dem Schlüssel, der in dir schlummert.",
+  "status": "reviewed",
   "src": "3ac8ee2f",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-m9d9c0bb626": {
   "text": "Die sind früher da als gedacht.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "6dd95fcf",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-mc54658c62e": {
   "text": "Jr. …\nZiggy …",
-  "status": "draft",
+  "status": "reviewed",
   "src": "1dda282c",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-mcbf3944deb": {
-  "text": "Dann sehe ich mal nach …",
-  "status": "draft",
+  "text": "Ich sehe mich mal um …",
+  "status": "reviewed",
   "src": "2f4038bc",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-mda894f3aee": {
   "text": "Neeein … Hör auf …",
-  "status": "draft",
+  "status": "reviewed",
   "src": "fba1dc1f",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  }
 }

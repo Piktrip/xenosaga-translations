@@ -1,424 +1,424 @@
 {
  "ep1-02306845c1": {
   "text": "Die Hologramme steuert man am Pult.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "02306845",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-02bd1ca71d": {
   "text": "/[label(Borddurchsage)]",
-  "status": "draft",
+  "status": "reviewed",
   "src": "02bd1ca7",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-0559f4d6ce": {
   "text": "„Los, drück mich schon.“\n",
-  "status": "draft",
+  "status": "reviewed",
   "src": "0559f4d6",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-0729e2c15d": {
   "text": "Da ist ein Schalter. Drücken?",
-  "status": "draft",
+  "status": "reviewed",
   "src": "0729e2c1",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-07cf83ea42": {
   "text": "Zur Brücke?",
-  "status": "draft",
+  "status": "reviewed",
   "src": "07cf83ea",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-0c6aae8008": {
-  "text": "Warum baut man Türen ein? Um sich gegen das Fremde abzuschotten? Oder um neugierig zu machen auf das Unbekannte dahinter?",
-  "status": "draft",
+  "text": "Warum baut man Türen ein? Will man damit das Fremde demonstrativ aussperren? Oder sollen sie neugierig machen auf das, was dahinterliegt?",
+  "status": "reviewed",
   "src": "0c6aae80",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-0ce6a6f5dc": {
   "text": "Ach, ein Aufzug.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "0ce6a6f5",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-1980135980": {
   "text": "Das füge ich später noch ein!",
-  "status": "draft",
+  "status": "reviewed",
   "src": "19801359",
   "note": "Interne Platzhalterzeile, bereits übersetzter vorangehender Satz endet mit einem Zeilenumbruch.",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-1f6413c8c2": {
   "text": "Du weißt doch, was auf Miltia passiert ist. Wer weiß, vielleicht drehen die hier an Bord auch durch!",
-  "status": "draft",
+  "status": "reviewed",
   "src": "1f6413c8",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-25c7427938": {
   "text": "Man merkt, der kommt nicht oft raus …",
-  "status": "draft",
+  "status": "reviewed",
   "src": "25c74279",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-28e9efeab2": {
-  "text": "Bitte holen Sie Ihr Paket umgehend im A.G.W.S.-Hangar ab.",
-  "status": "draft",
+  "text": "Bitte holen Sie Ihr Paket so bald wie möglich im A.G.W.S.-Hangar ab.",
+  "status": "reviewed",
   "src": "28e9efea",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-297eddc56e": {
   "text": "Verzeihung, haben Sie Leutnant Virgil gesehen?",
-  "status": "draft",
+  "status": "reviewed",
   "src": "297eddc5",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-29f93b53a2": {
   "text": "Was? Nerv mich nicht, ja? Da drin geht’s gerade zur Sache, also Ruhe!",
-  "status": "draft",
+  "status": "reviewed",
   "src": "29f93b53",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-2e317af31b": {
-  "text": "Warum muss ausgerechnet hier jemand reinkommen? Kann man nicht einfach vorbeigehen?",
-  "status": "draft",
+  "text": "Warum muss hier jemand extra reinplatzen, statt einfach vorbeizugehen?",
+  "status": "reviewed",
   "src": "2e317af3",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-34eb910834": {
   "text": "Geh doch an ein anderes Infoterminal!",
-  "status": "draft",
+  "status": "reviewed",
   "src": "34eb9108",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-409f47ccb2": {
   "text": "Als Segmentadresse Nr. 16 gekennzeichnet.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "409f47cc",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-43886608cd": {
   "text": "Die Hologramme hier sind erstklassig.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "43886608",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-43cd3080c6": {
   "text": "Äh, mal sehen. Wo hab ich das hingelegt? Hm … Ach ja, jetzt weiß ich’s wieder.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "43cd3080",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-4e4b211fb4": {
   "text": "Was soll an Realianern so toll sein?! Diesen Puppen kann man doch nicht trauen!",
-  "status": "draft",
+  "status": "reviewed",
   "src": "4e4b211f",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-4e4e95bd69": {
   "text": "Ja, eben auf der Realianerkrankenstation.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "4e4e95bd",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-52176bc795": {
   "text": "He, was soll das? Ich hab das grad geguckt.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "52176bc7",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-588f993b7e": {
   "text": "Selbst dieses hochmoderne Schiff hat keine Chance gegen sie.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "588f993b",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-5cdba5e8c1": {
-  "text": "Neulich lief ein Gnosis-Hologramm. Die ganze Besatzung geriet in Panik. Das reinste Chaos.",
-  "status": "draft",
+  "text": "Neulich gab’s ein Gnosis-Hologramm. Die ganze Besatzung geriet in Panik. Das reinste Chaos.",
+  "status": "reviewed",
   "src": "5cdba5e8",
   "note": "Gemeint ist das Substantiv Chaos, nicht der Eigenname chaos.",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-5e5d57b8d5": {
-  "text": "Äh, was? N-nein, ich mach gar nichts. Oh, ich meine, i-ich arbeite natürlich.",
-  "status": "draft",
+  "text": "Äh, was? N-nein, ich mach gar nichts. Also, i-ich arbeite natürlich.",
+  "status": "reviewed",
   "src": "5e5d57b8",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-5efb98416d": {
-  "text": "Und ich dachte, wir hätten endlich einen Ort, wo wir allein sind.",
-  "status": "draft",
+  "text": "Und ich dachte, wir hätten endlich ein Plätzchen für uns.",
+  "status": "reviewed",
   "src": "5efb9841",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-5f0d5e487f": {
-  "text": "„Na los, trau dich, drück mich!“",
-  "status": "draft",
+  "text": "„Na los, trau dich und drück mich!“",
+  "status": "reviewed",
   "src": "5f0d5e48",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-62ddaccb3b": {
   "text": "Ich fass nicht, wie locker die das nehmen.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "62ddaccb",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-6428b563c4": {
   "text": "„Drück mich.“\n",
-  "status": "draft",
+  "status": "reviewed",
   "src": "6428b563",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-67f85a1cd3": {
   "text": "Mann, es wurde gerade richtig heiß, und da musst du natürlich reinplatzen!",
-  "status": "draft",
+  "status": "reviewed",
   "src": "67f85a1c",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-6a846936f2": {
   "text": "Was? Auf der Realianerkrankenstation? Komisch. Was will er da? Ich dachte, er wäre DME-süchtig.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "6a846936",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-7064d83849": {
-  "text": "Da läuft immer wieder dasselbe. Aber wenn Sie umschalten, rastet der Marineinfanterist da drüben aus.",
-  "status": "draft",
+  "text": "Da läuft immer wieder dasselbe. Aber sobald Sie umschalten wollen, rastet der Marineinfanterist da drüben aus.",
+  "status": "reviewed",
   "src": "7064d838",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-70e543b49e": {
   "text": "Aber lassen Sie die Finger davon, sonst kürzen die Ihnen noch den Sold. So war’s bei mir.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "70e543b4",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-77e59951e7": {
   "text": "Wenn Sie auf die Brücke müssen, nehmen Sie bitte diesen zentralen Aufzug.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "77e59951",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-79dcfb7fab": {
   "text": "Schade, dass ich nicht aufs Konzert konnte.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "79dcfb7f",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-7d2c555b77": {
   "text": "Die „Seraphim Sisters“ haben echt tolle Stimmen! Nur an ihrer Choreo müssen sie noch arbeiten.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "7d2c555b",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-7d8c6724e8": {
   "text": "He, jetzt reicht’s aber. Gib ihnen nicht an allem die Schuld.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "7d8c6724",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-802dcc1c99": {
   "text": "Segmentadresse Nr. 16 entschlüsselt.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "802dcc1c",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-8509a729fc": {
   "text": "Mann, sieh dir die zwei an. Die knutschen da drin schon die ganze Zeit. Nehmt euch doch ein Zimmer!",
-  "status": "draft",
+  "status": "reviewed",
   "src": "8509a729",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-87e167e29f": {
   "text": "Hoppla, tut mir leid.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "87e167e2",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-954182bd73": {
   "text": "Der zentrale Aufzug fährt direkt zur Brücke.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "954182bd",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-971c237a3b": {
   "text": "Der Mann ist ein einziges Rätsel.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "971c237a",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-99f9634c1a": {
-  "text": "So vergeude ich meine ganze Pause.",
-  "status": "draft",
+  "text": "So geht meine ganze Pause drauf.",
+  "status": "reviewed",
   "src": "99f9634c",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-9d7956dabd": {
-  "text": "Angeblich hasst er Realianer wegen einer DME-Vergiftung … aber das erklärt noch lange nicht, warum er sie so sehr hasst.",
-  "status": "draft",
+  "text": "Angeblich kommt sein Hass auf Realianer von der DME-Vergiftung … aber das erklärt noch lange nicht, warum er sie so abgrundtief hasst.",
+  "status": "reviewed",
   "src": "9d7956da",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-9f34303c79": {
-  "text": "Woher willst du das so genau wissen? Das sind doch bloß Kampfwaffen!",
-  "status": "draft",
+  "text": "Woher willst du das so genau wissen? Das sind doch nichts als Waffen!",
+  "status": "reviewed",
   "src": "9f34303c",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-a974314b32": {
   "text": "Segmentadresse Nr. 16 entdeckt.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "a974314b",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-b128f4cc51": {
   "text": "Hören Sie das nicht auch?",
-  "status": "draft",
+  "status": "reviewed",
   "src": "b128f4cc",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-b2de474c1b": {
   "text": "Die Realianer an Bord sind nicht wie die alten Modelle, die auf Miltia im Einsatz waren. So was passiert nie wieder.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "b2de474c",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-b7bf334c31": {
   "text": "Ach, er ist also DME-süchtig.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "b7bf334c",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-bb4b4425ec": {
-  "text": "Wir könnten jederzeit angegriffen werden, aber die da haben keine Ahnung. Ich hab noch nie gegen Gnosis gekämpft, aber ich kann mir gut vorstellen,\nwie furchtbar die sind.",
-  "status": "draft",
+  "text": "Wir könnten jederzeit angegriffen werden, aber die da haben keine Ahnung. Ich hab noch nie gegen Gnosis gekämpft, aber ich kann mir gut vorstellen,\nwas für einen Schrecken die einem einjagen.",
+  "status": "reviewed",
   "src": "bb4b4425",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-bfaf5b6dc9": {
   "text": "Chefingenieurin Uzuki von Vector, richtig? Der Kapitän erwartet Sie. Bitte beeilen Sie sich.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "bfaf5b6d",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-c4bef42cc1": {
-  "text": "Halt den Mund! Ich hab dein Gerede satt: „Gleiche Rechte für Realianer“ und „Das ist unmenschlich“!",
-  "status": "draft",
+  "text": "Halt die Klappe! Dein Gefasel von „Gleiche Rechte für Realianer“ und „Das ist unmenschlich“ hab ich satt!",
+  "status": "reviewed",
   "src": "c4bef42c",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-c946edf5d7": {
-  "text": "Um diese Zeit ist das Terminal fürs Videoprogramm reserviert. Darauf freuen sich alle.",
-  "status": "draft",
+  "text": "Um die Zeit ist das Terminal fürs Videoprogramm reserviert. Da freuen sich alle drauf.",
+  "status": "reviewed",
   "src": "c946edf5",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-cdf6e2083f": {
-  "text": "Sobald ich den Schalter ansehe, höre ich eine Stimme …",
-  "status": "draft",
+  "text": "Schau ich den Schalter an, hör ich immer eine Stimme …",
+  "status": "reviewed",
   "src": "cdf6e208",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-d2341304b9": {
-  "text": "Genau weiß ich es nicht. Im Miltianischen Konflikt soll es einen Vorfall gegeben haben. Kurz darauf traten die Symptome auf.",
-  "status": "draft",
+  "text": "Genau weiß ich’s nicht. Angeblich traten die Symptome kurz nach einem Vorfall im Miltianischen Konflikt auf.",
+  "status": "reviewed",
   "src": "d2341304",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-db9231e318": {
-  "text": "Wird man nicht DME-süchtig, wenn man Körpergewebe von Realianern isst? Die Symptome sind doch wie bei einer Vergiftung, oder? Wie wurde der Leutnant abhängig?",
-  "status": "draft",
+  "text": "Entsteht DME-Sucht nicht, wenn man Körpergewebe von Realianern isst? Die Symptome sind doch wie bei einer Vergiftung, oder? Wie ist der Leutnant denn süchtig geworden?",
+  "status": "reviewed",
   "src": "db9231e3",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-de9f298c1e": {
-  "text": "Seine Familie wurde auf Miltia von Realianern ermordet. Seither hat er Vorurteile gegen sie.",
-  "status": "draft",
+  "text": "Seine Familie wurde auf Miltia von Realianern ermordet. Seitdem schert er alle Realianer über einen Kamm.",
+  "status": "reviewed",
   "src": "de9f298c",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-e7b10825f6": {
-  "text": "Tor gesperrt. Bitte nutzen Sie ein anderes.",
-  "status": "draft",
+  "text": "Tor derzeit gesperrt. Bitte nutzen Sie ein anderes.",
+  "status": "reviewed",
   "src": "e7b10825",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-f2b3075b2b": {
   "text": "Mann, das gibt’s doch nicht …",
-  "status": "draft",
+  "status": "reviewed",
   "src": "f2b3075b",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-f3a47e43a3": {
-  "text": "Verdammt, jetzt komm ich da nicht rein! Wie soll ich so meine Arbeit machen?",
-  "status": "draft",
+  "text": "Verdammt, jetzt kann ich da nicht rein! Wie soll ich so meine Arbeit machen?",
+  "status": "reviewed",
   "src": "f3a47e43",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-ff0e056888": {
-  "text": "Chefingenieurin Uzuki, Erste F&E-Abteilung von Vector. Ein Paket aus der Zentrale liegt für Sie bereit.",
-  "status": "draft",
+  "text": "Chefingenieurin Uzuki, Vector, Erste F&E-Abteilung. Ein Paket von der Vector-Zentrale liegt für Sie bereit.",
+  "status": "reviewed",
   "src": "ff0e0568",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  }
 }

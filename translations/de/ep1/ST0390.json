@@ -1,79 +1,79 @@
 {
  "ep1-069f2bd91f": {
-  "text": "Wähl mit R1/L1, welches Objekt du zuerst zerstörst!",
-  "status": "draft",
+  "text": "Wähl mit R1 oder L1, was du zuerst zerstörst!",
+  "status": "reviewed",
   "src": "069f2bd9",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-1b484e69f3": {
-  "text": "Bei mehreren zerstörbaren Objekten erscheint ein dunkelblauer Cursor.",
-  "status": "draft",
+  "text": "Kannst du mehrere Objekte zerstören, erscheint eine dunkelblaue Zielmarke.",
+  "status": "reviewed",
   "src": "1b484e69",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-29e0d7aa40": {
   "text": "[Verdampfer-Plug-in] fürs Connection Gear erhalten.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "29e0d7aa",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-32a6a273f2": {
-  "text": "Ein Fahrzeugwrack versperrt den Gang? Hier, nimm!",
-  "status": "draft",
+  "text": "Ein Wrack blockiert den Gang? Hier, nimm’s!",
+  "status": "reviewed",
   "src": "32a6a273",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-3aed9970a1": {
   "text": "Du läufst hier immer noch rum?!",
-  "status": "draft",
+  "status": "reviewed",
   "src": "3aed9970",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-6ea4749485": {
   "text": "Da vorne wimmelt’s auch von Gnosis!! Brauchst du Notvorräte?",
-  "status": "draft",
+  "status": "reviewed",
   "src": "6ea47494",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-7ab44f3f87": {
   "text": "Was? Das Verdampfer-Plug-in fürs Connection Gear?",
-  "status": "draft",
+  "status": "reviewed",
   "src": "7ab44f3f",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-86f8e9729d": {
-  "text": "Du weißt doch, wie man hier Objekte mit der □-Taste zerstört?! Sobald die blaue Zielmarke über einem Objekt erscheint, kannst du es kaputtmachen!",
-  "status": "draft",
+  "text": "Weißt du noch? Mit der □-Taste kannst du hier Objekte zerstören! Wenn eine blaue Zielmarke über einem Objekt auftaucht, kannst du es kaputtmachen!",
+  "status": "reviewed",
   "src": "3925f9a7",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-a5f73deaa6": {
   "text": "Kümmer dich nicht um mich! Schnell, raus hier!!",
-  "status": "draft",
+  "status": "reviewed",
   "src": "a5f73dea",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-af52778fa9": {
   "text": "Ähm … hab ich vergessen\nKlar weiß ich’s noch",
-  "status": "draft",
+  "status": "reviewed",
   "src": "af52778f",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-d5865bdb49": {
   "text": "Du weißt doch, wie man damit Hindernisse aus dem Weg räumt?!",
-  "status": "draft",
+  "status": "reviewed",
   "src": "d5865bdb",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  }
 }

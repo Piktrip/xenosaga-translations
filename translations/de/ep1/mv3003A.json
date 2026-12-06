@@ -1,79 +1,79 @@
 {
  "ep1-m023e38c8e0": {
-  "text": "Im Reiseführer der Elsa.",
-  "status": "draft",
+  "text": "Stand in einem Reiseführer auf der Elsa.",
+  "status": "reviewed",
   "src": "117507a3",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-m13b1efe6a6": {
   "text": "So schön …",
-  "status": "draft",
+  "status": "reviewed",
   "src": "029551cd",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-m21f7679dc8": {
   "text": "Das ist also die Kukai-Stiftung?",
-  "status": "draft",
+  "status": "reviewed",
   "src": "f0f9543c",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-m240f1c1f3b": {
   "text": "Oh, schau, wir docken an!",
-  "status": "draft",
+  "status": "reviewed",
   "src": "05b80fd6",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-m3fa89322c5": {
-  "text": "Wir docken … einfach so an?",
-  "status": "draft",
+  "text": "Wir … docken einfach so an?",
+  "status": "reviewed",
   "src": "022ecaf0",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-ma4d484dd59": {
-  "text": "Wie die Durandal zum Hochhaus wird,\nwill ich sehen …",
-  "status": "draft",
+  "text": "Ich bin gespannt, wie die Durandal\nzum Wolkenkratzer wird …",
+  "status": "reviewed",
   "src": "4ce9df5b",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-mb3ec9d7d2e": {
-  "text": "Die wissen, wohin mit ihrem Geld …",
-  "status": "draft",
+  "text": "Die lassen sich das echt was kosten …",
+  "status": "reviewed",
   "src": "4d11d0bc",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-mc6a4a4d8f0": {
   "text": "Ach was? Wusste ich gar nicht …",
-  "status": "draft",
+  "status": "reviewed",
   "src": "9eda0ce4",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-mca322df17d": {
   "text": "Das Schiff soll eins der bekanntesten\nWahrzeichen der Stiftung sein.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "fb6690c6",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-mccbdd3e9f1": {
   "text": "Was?",
-  "status": "draft",
+  "status": "reviewed",
   "src": "be65b9e3",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-meb2f31db9a": {
   "text": "Ich les selten Reiseführer …",
-  "status": "draft",
+  "status": "reviewed",
   "src": "d754c0ae",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  }
 }

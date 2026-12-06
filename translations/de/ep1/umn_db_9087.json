@@ -1,38 +1,38 @@
 {
  "ep1-u99ff4bd860": {
   "text": "VR-Headset",
-  "status": "draft",
+  "status": "reviewed",
   "src": "99ff4bd8",
   "note": "Nur für das in der Handlung gezeigte Gerät, nicht für die Ausrüstungskategorie Headgear.",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-ub472013c85": {
   "text": " Diesen Gegenstand warf Cherenkovs Frau nach ihm.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "16eb5499",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-uc91c291394": {
   "text": " Das Gerät koppelt die Sinne über das U.M.N. an eine\n virtuelle Realität, die man zu Hause erleben kann.\n Es ähnelt der Brille, mit der Shion und ihr Team\n KOS-MOS warten.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "6b6a8847",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-ucd7621dade": {
-  "text": " „Damit bekomme ich alle Liebe, die ich brauche!“\n Damit meint sie ihre „Affäre“ mit einem anderen Mann\n über das Headset. Auch hat sie beantragt, sich klonen\n zu lassen. Beides deutet darauf hin, dass sie jeden\n direkten Kontakt mit anderen Menschen meidet.",
-  "status": "draft",
+  "text": " „Hiermit kriege ich genug Liebe!“ Damit meint sie\n ihre „Affäre“ mit einem anderen Mann über das Headset.\n Außerdem hat sie beantragt, sich klonen zu lassen.\n Beides deutet darauf hin, dass sie keinerlei direkten\n Kontakt zu einem anderen Menschen sucht.",
+  "status": "reviewed",
   "src": "c00af192",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-udc7a2cf96e": {
   "text": " Unser Mitgefühl gilt jedenfalls dem armen Cherenkov,\n der nur ausgenutzt und schlecht behandelt wurde.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "8cdac98e",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  }
 }

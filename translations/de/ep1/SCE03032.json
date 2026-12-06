@@ -1,44 +1,44 @@
 {
  "ep1-00545230a7": {
   "text": "Machen Sie sich bereit …",
-  "status": "draft",
+  "status": "reviewed",
   "src": "00545230",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-248bb04972": {
   "text": "dieses herrliche Lied zu hören!",
-  "status": "draft",
+  "status": "reviewed",
   "src": "248bb049",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-281cb777fd": {
   "text": "Ich kann es kaum erwarten …",
-  "status": "draft",
+  "status": "reviewed",
   "src": "281cb777",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-3d1a3df304": {
   "text": "Das Ungeziefer ist der Falle entwischt …",
-  "status": "draft",
+  "status": "reviewed",
   "src": "3d1a3df3",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-5f1a1b50ea": {
-  "text": "Endlich werden wir es hören …",
-  "status": "draft",
+  "text": "Endlich bekommen wir es zu hören …",
+  "status": "reviewed",
   "src": "5f1a1b50",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-f77f7b9997": {
   "text": "Das Lied!",
-  "status": "draft",
+  "status": "reviewed",
   "src": "f77f7b99",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  }
 }

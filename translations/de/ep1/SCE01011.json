@@ -1,30 +1,30 @@
 {
  "ep1-48a12968c8": {
   "text": "Allen …?!",
-  "status": "draft",
+  "status": "reviewed",
   "src": "48a12968",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-84f2515730": {
   "text": "Was heißt hier „Allen?!“",
-  "status": "draft",
+  "status": "reviewed",
   "src": "84f25157",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-a714c3c850": {
   "text": "… Chefin!",
-  "status": "draft",
+  "status": "reviewed",
   "src": "a714c3c8",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-f520c3707b": {
   "text": "Chefin!!",
-  "status": "draft",
+  "status": "reviewed",
   "src": "f520c370",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  }
 }

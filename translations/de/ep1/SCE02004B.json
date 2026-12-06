@@ -1,79 +1,79 @@
 {
  "ep1-0add4e1cc3": {
   "text": "Der Unterausschuss für Kontaktfragen?\nMama?!",
-  "status": "draft",
+  "status": "reviewed",
   "src": "0add4e1c",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-145497454f": {
   "text": "Wer … sind Sie?",
-  "status": "draft",
+  "status": "reviewed",
   "src": "14549745",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-1c46880719": {
   "text": "Ich bin gleich zurück.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "1c468807",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-43d2ab2e0d": {
-  "text": "Tritt von der Tür zurück.",
-  "status": "draft",
+  "text": "Geh von der Tür weg.",
+  "status": "reviewed",
   "src": "43d2ab2e",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-9082cfe0e1": {
-  "text": "Warten Sie, das geht nicht.",
-  "status": "draft",
+  "text": "Warten Sie – das geht nicht.",
+  "status": "reviewed",
   "src": "9082cfe0",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-c9a7e1c565": {
-  "text": "Irgendwo in diesem Block\nmuss ein Generalschlüssel sein.",
-  "status": "draft",
+  "text": "Irgendwo in diesem Block\nmüsste ein Generalschlüssel sein.",
+  "status": "reviewed",
   "src": "c9a7e1c5",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-e2a1d6d70b": {
   "text": "Der Unterausschuss für Kontaktfragen\nhat mich geschickt, um dich zu befreien.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "e2a1d6d7",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-ede186c178": {
   "text": "Hm … Die Tür ist wohl nicht\nso harmlos, wie sie aussieht …",
-  "status": "draft",
+  "status": "reviewed",
   "src": "ede186c1",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-f625bd0b53": {
   "text": "Ich breche sie auf.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "f625bd0b",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-facb22a1c4": {
-  "text": "Sie haben gesagt, es gibt Alarm,\nwenn ich die Tür aufbreche.",
-  "status": "draft",
+  "text": "Die haben gesagt, schon der Versuch,\ndie Tür aufzubrechen, löst Alarm aus.",
+  "status": "reviewed",
   "src": "facb22a1",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-fedaf6540f": {
   "text": "Wenn Sie ihn finden …",
-  "status": "draft",
+  "status": "reviewed",
   "src": "fedaf654",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  }
 }

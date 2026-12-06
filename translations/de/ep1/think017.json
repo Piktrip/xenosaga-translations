@@ -1,23 +1,23 @@
 {
  "ep1-t1668ec115f": {
-  "text": "　Strahlkanone　　E/B/S\n　Äther-ANG-Malus",
-  "status": "draft",
+  "text": "　Strahlkanone　　E/B/S\n　　Ätherangriff sinkt",
+  "status": "reviewed",
   "src": "728c4277",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-t33d9ff6f9e": {
   "text": "　Kurzschluss im KI-Schaltkreis!",
-  "status": "draft",
+  "status": "reviewed",
   "src": "f6428318",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-tf0a5154986": {
   "text": "　Abwehr\n",
-  "status": "draft",
+  "status": "reviewed",
   "src": "d412c372",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  }
 }

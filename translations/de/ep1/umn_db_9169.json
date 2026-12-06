@@ -1,23 +1,23 @@
 {
  "ep1-u3e7db1037b": {
   "text": " Eine humanoide Maschine, die an Bord der Woglinde\n schwere Lasten befördert.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "97a70293",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-u85c93afbf5": {
   "text": "Lastenlader",
-  "status": "draft",
+  "status": "reviewed",
   "src": "85c93afb",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-u94046c871e": {
   "text": " Solche Arbeitsmaschinen gehören in der ganzen\n Föderation zur Standardausrüstung. Manche tragen\n am rechten Arm einen Flammenwerfer.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "9ceb7d44",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  }
 }

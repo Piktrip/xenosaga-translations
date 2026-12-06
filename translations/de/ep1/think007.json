@@ -1,72 +1,72 @@
 {
  "ep1-t1e7cd10061": {
   "text": "　 Streustrahl　　E/B\n",
-  "status": "draft",
+  "status": "reviewed",
   "src": "e4a90df4",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-t7b547f0bd1": {
   "text": "„Wir können die Gnosis nur besiegen,\n　    wenn wir sie in unsere Welt\n　  holen …“",
-  "status": "draft",
+  "status": "reviewed",
   "src": "fd0a0438",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-t83bf4f08a0": {
   "text": "　Kompressionsorgan beschädigt!",
-  "status": "draft",
+  "status": "reviewed",
   "src": "d1e9f393",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-ta36144d229": {
   "text": "　   Drohkanone　　P\n",
-  "status": "draft",
+  "status": "reviewed",
   "src": "5d7b7021",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-tba4bb3814a": {
   "text": "　Brandbombe　　E/F\n",
-  "status": "draft",
+  "status": "reviewed",
   "src": "3947fad5",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-tcda929b303": {
   "text": "　 Kraftwelle　　E/Sp\n",
-  "status": "draft",
+  "status": "reviewed",
   "src": "3fc61f3e",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-tce0ba37f9a": {
-  "text": "　Beobachtet\n",
-  "status": "draft",
+  "text": "　Beobachtung läuft\n",
+  "status": "reviewed",
   "src": "37595eb2",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-tdd742be863": {
   "text": "　Säureregen　　E/I\n",
-  "status": "draft",
+  "status": "reviewed",
   "src": "7a697df8",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-tec77483738": {
   "text": "　Kampfmodus wird aktiviert.\n",
-  "status": "draft",
+  "status": "reviewed",
   "src": "4db7981b",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-tfbea9e07eb": {
-  "text": "„So hat es keinen Sinn zu kämpfen.\n　Ich muss KOS-MOS und Allen\n　　　　　     finden!“",
-  "status": "draft",
+  "text": "„So hat es keinen Sinn, gegen sie\n　zu kämpfen. Ich muss KOS-MOS\n　und Allen finden!“",
+  "status": "reviewed",
   "src": "c9fc55b5",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  }
 }

@@ -1,23 +1,23 @@
 {
  "ep1-2ea8f946b6": {
   "text": "Segmentadresse Nr. 9 entschlüsselt.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "2ea8f946",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-5ee72df6d2": {
   "text": "Segmentadresse Nr. 9 entdeckt.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "5ee72df6",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-910f632a36": {
   "text": "Als Segmentadresse Nr. 9 gekennzeichnet.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "910f632a",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  }
 }

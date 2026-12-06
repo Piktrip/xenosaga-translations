@@ -1,30 +1,30 @@
 {
  "ep1-uc5567ea674": {
   "text": " GEBOREN: 4740 T.C.\n ALTER:   26 Jahre",
-  "status": "draft",
+  "status": "reviewed",
   "src": "2448a19c",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-ud3ed6d95a4": {
   "text": " Wie er zu Albedo und Gaignun Sr. steht, wird in\n späteren Episoden genauer erklärt.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "0c9a8a35",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-ud627019851": {
-  "text": " Überlebender U.R.T.V., eigens als Mensch „erschaffen“:\n Gegenstück zu U-DO, dem lebenden Bewusstsein, das\n einst die Galaktische Föderation bedrohte.",
-  "status": "draft",
+  "text": " Einer der überlebenden U.R.T.V.: ein Mensch, gezielt\n als Gegenstück zu U-DO „erschaffen“. Dieses lebende\n Bewusstsein bedrohte einst die Galaktische Föderation.",
+  "status": "reviewed",
   "src": "f03709c5",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-ue087fa33d1": {
   "text": "Jr. (2)",
-  "status": "draft",
+  "status": "reviewed",
   "src": "e087fa33",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  }
 }

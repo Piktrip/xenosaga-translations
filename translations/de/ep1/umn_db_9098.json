@@ -1,44 +1,44 @@
 {
  "ep1-u0570210d0a": {
-  "text": " Er ist ein Meister mit dem Schwert. Vielleicht.",
-  "status": "draft",
+  "text": " Er ist ein Meister der Schwertkunst – vielleicht.",
+  "status": "reviewed",
   "src": "23da1ff1",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-u1502057142": {
   "text": " GEBOREN: 4732 T.C.\n ALTER:   35 Jahre",
-  "status": "draft",
+  "status": "reviewed",
   "src": "36217d40",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-u416f00ba7e": {
   "text": "Jin",
-  "status": "draft",
+  "status": "reviewed",
   "src": "416f00ba",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-u5094688b5f": {
   "text": " Sein großer Auftritt kommt leider erst in der nächsten\n Episode. Verzeihen Sie, falls Sie es kaum erwarten\n können, ihn in Aktion zu sehen.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "e7c30a52",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-u5dccd1834a": {
-  "text": " Mit vollem Namen heißt er Jin Uzuki und ist Shions\n älterer leiblicher Bruder.",
-  "status": "draft",
+  "text": " Er heißt mit vollem Namen Jin Uzuki und ist Shions\n älterer leiblicher Bruder.",
+  "status": "reviewed",
   "src": "1abb683d",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-uef6c83800a": {
   "text": " Was für ein Mensch er ist, lässt sich an seinem\n Aussehen schwer ablesen. Doch hinter seinem albernen\n Gesichtsausdruck scheint er etwas zu verbergen.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "decde2d0",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  }
 }

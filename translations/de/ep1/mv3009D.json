@@ -1,37 +1,37 @@
 {
  "ep1-m692e46efe2": {
-  "text": "Photonentorpedo\nin unmittelbarer Nähe detoniert.",
-  "status": "draft",
+  "text": "Detonation eines Photonentorpedos\nin unmittelbarer Nähe bestätigt.",
+  "status": "reviewed",
   "src": "19424856",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-m822966c1c8": {
   "text": "Die versperren den Weg?!",
-  "status": "draft",
+  "status": "reviewed",
   "src": "20e17f60",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-mb504a4754a": {
-  "text": "Komischer Empfang.\nGeben die uns diesmal Geleitschutz?",
-  "status": "draft",
+  "text": "Komischer Empfang.\nBegleiten die uns diesmal rein?",
+  "status": "reviewed",
   "src": "f5ce925f",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-mc635b7e693": {
-  "text": "Das ist kein Empfang!",
-  "status": "draft",
+  "text": "Von wegen Empfang!",
+  "status": "reviewed",
   "src": "7f4564a6",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-mfb2d9ecd21": {
   "text": "Eine Flotte der Föderation\nkreist uns ein.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "8aa37730",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  }
 }

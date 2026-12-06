@@ -1,100 +1,100 @@
 {
  "ep1-156d1b15b5": {
   "text": "Ist dir aufgefallen, dass der Boden des Katapultdecks aus Induktionsplatten besteht?",
-  "status": "draft",
+  "status": "reviewed",
   "src": "156d1b15",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-33b8ba909d": {
-  "text": "Ähm … im Kampf hat er überall Kratzer abbekommen. Meinst du, das ist nicht schlimm?",
-  "status": "draft",
+  "text": "Ähm … der Hangar hat im Kampf überall Kratzer abbekommen. Meinst du, er hält das aus?",
+  "status": "reviewed",
   "src": "33b8ba90",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-3a42f64924": {
-  "text": "Fregattenkapitän Cherenkov ist verschwunden. Hilfst du mir, ihn zu suchen?",
-  "status": "draft",
+  "text": "Fregattenkapitän Cherenkov ist verschwunden. Hilfst du mir, ihn zu finden?",
+  "status": "reviewed",
   "src": "3a42f649",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-4ab259cb58": {
-  "text": "Hangars halten normalerweise einiges aus. Und ich hab das Gefühl, dass hier mehr dahintersteckt, als man auf den ersten Blick sieht.",
-  "status": "draft",
+  "text": "Hangars müssen einiges aushalten. Und ich glaub, in diesem hier steckt mehr, als man auf den ersten Blick sieht.",
+  "status": "reviewed",
   "src": "4ab259cb",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-666ad3823e": {
-  "text": "Dieser Raum liegt direkt daneben, oder? Er ist auch wie eine Art Beschleunigerkammer gebaut.",
-  "status": "draft",
+  "text": "Der Raum hier grenzt direkt daran, oder? Und er ist auch so gebaut wie eine Art Beschleunigerkammer.",
+  "status": "reviewed",
   "src": "666ad382",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-6a2032a899": {
-  "text": "Dem Fregattenkapitän geht es sicher gut. Du musst dir nicht so viele Sorgen machen.",
-  "status": "draft",
+  "text": "Dem Fregattenkapitän fehlt wahrscheinlich nichts. Ich glaube nicht, dass du dir solche Sorgen machen musst.",
+  "status": "reviewed",
   "src": "6a2032a8",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-774c910d38": {
   "text": "Gut.\n",
-  "status": "draft",
+  "status": "reviewed",
   "src": "774c910d",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-83c5a999b4": {
   "text": "Beschleunigerkammer?",
-  "status": "draft",
+  "status": "reviewed",
   "src": "83c5a999",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-8cc505458f": {
-  "text": "Es könnte aber doch was passiert sein. Ich würde mich sicherer fühlen, wenn du dabei wärst.",
-  "status": "draft",
+  "text": "Vielleicht ist ihm aber doch was passiert. Mir wär wohler, wenn du mitkommst.",
+  "status": "reviewed",
   "src": "8cc50545",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-9f63bb08c4": {
-  "text": "Am schnellsten wär's, den Kapitän zu fragen. Aber der sagt uns wohl nichts. Die Teile sehen aus, als wären sie vom Schwarzmarkt.",
-  "status": "draft",
+  "text": "Am schnellsten wär’s, den Kapitän zu fragen. Aber der sagt uns wohl nichts. Die Teile sehen aus, als wären sie vom Schwarzmarkt.",
+  "status": "reviewed",
   "src": "9f63bb08",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-c0ce14ad7f": {
   "text": "Was meinst du?",
-  "status": "draft",
+  "status": "reviewed",
   "src": "c0ce14ad",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-e7e7d3d2ae": {
   "text": "Mach dir keine Sorgen. Alles in Ordnung.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "e7e7d3d2",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-e88a142b03": {
-  "text": "Ich helfe dir, ihn zu suchen. Er darf unseren Abflug nicht verzögern.",
-  "status": "draft",
+  "text": "Ich helfe dir bei der Suche. Er darf unseren Abflug nicht verzögern.",
+  "status": "reviewed",
   "src": "e88a142b",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-fee7bf5cf0": {
   "text": "Das ist Hangar 2.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "fee7bf5c",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  }
 }

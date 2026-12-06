@@ -1,9 +1,9 @@
 {
  "ep1-4080a26511": {
-  "text": "Das Maskottchen lag doch im Park am Boden.",
-  "status": "draft",
+  "text": "Das ist doch das Maskottchen, das im Park am Boden lag.",
+  "status": "reviewed",
   "src": "4080a265",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  }
 }

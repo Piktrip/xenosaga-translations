@@ -1,9 +1,9 @@
 {
  "ep1-fdf7a121f1": {
   "text": "Tot …",
-  "status": "draft",
+  "status": "reviewed",
   "src": "fdf7a121",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  }
 }

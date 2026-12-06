@@ -1,135 +1,135 @@
 {
  "ep1-m20cdcf83ab": {
   "text": "Was ist das …?\nIch spüre …?!",
-  "status": "draft",
+  "status": "reviewed",
   "src": "4d40f5f5",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-m22ad4f9c3c": {
   "text": "Gnosis?!",
-  "status": "draft",
+  "status": "reviewed",
   "src": "a019e191",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-m29a2c286eb": {
-  "text": "He! Stimmen die Koordinaten?!",
-  "status": "draft",
+  "text": "He! Bist du sicher,\ndass die Koordinaten stimmen?!",
+  "status": "reviewed",
   "src": "b3a1ed0a",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-m395341fafe": {
-  "text": "Eine starke Kraft wirkt von außerhalb\ndes Hyperraums auf das Schiff.",
-  "status": "draft",
+  "text": "Von außerhalb des Hyperraums\nwirkt eine starke Kraft auf das Schiff.",
+  "status": "reviewed",
   "src": "90aae3be",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-m3f5c4123c1": {
   "text": "Was?!",
-  "status": "draft",
+  "status": "reviewed",
   "src": "96ba6e1d",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-m52666f68d4": {
   "text": "Was heißt das?!",
-  "status": "draft",
+  "status": "reviewed",
   "src": "ebc2a52c",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-m52e4ab406c": {
-  "text": "Selbst mit Verstärker reicht das System\nnur hundert Kilometer weit.",
-  "status": "draft",
+  "text": "Selbst mit Verstärker dürfte das System\nnur hundert Kilometer weit reichen.",
+  "status": "reviewed",
   "src": "ed08bdf8",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-m6d2abc7ff8": {
   "text": "Äh, na ja … die sind …",
-  "status": "draft",
+  "status": "reviewed",
   "src": "4adb5b79",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-m7c77408e20": {
   "text": "Bestätigt.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "35a93d90",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-m7e64ea4688": {
-  "text": "Gravitationsfeld verzerrt!\nEs zieht uns rein!",
-  "status": "draft",
+  "text": "Verzerrung im Gravitationsfeld!\nEs zieht uns rein!",
+  "status": "reviewed",
   "src": "921d5d76",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-m8ba85deb02": {
   "text": "Mann … So viele …",
-  "status": "draft",
+  "status": "reviewed",
   "src": "4cfc0c88",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-m91761d5446": {
   "text": "Hä?! Was …?!",
-  "status": "draft",
+  "status": "reviewed",
   "src": "e2b164d4",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-mc4b8dc7ec1": {
-  "text": "Etwas will ans Schiff ran.",
-  "status": "draft",
+  "text": "Etwas versucht, Kontakt\nmit dem Schiff aufzunehmen.",
+  "status": "reviewed",
   "src": "eb81d59d",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-mc4dad55b54": {
   "text": "W-was ist los?",
-  "status": "draft",
+  "status": "reviewed",
   "src": "b2e545b6",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-md622d9cac7": {
   "text": "KOS-MOS! Hilbert-Effekt\nmit extremer Reichweite!",
-  "status": "draft",
+  "status": "reviewed",
   "src": "b097cea6",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-me68ad48306": {
-  "text": "Das zieht uns gleich\naus dem Hyperraum.",
-  "status": "draft",
+  "text": "Wenn das so weitergeht,\nzieht es uns aus dem Hyperraum.",
+  "status": "reviewed",
   "src": "303a8ec7",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-me95b1e8d21": {
-  "text": "K-Kapitän! Keine Kontrolle!",
-  "status": "draft",
+  "text": "K-Käpt’n!\nIch kann sie nicht mehr steuern!",
+  "status": "reviewed",
   "src": "a19bacb7",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-mf16e53a0af": {
   "text": "Unglaublich …",
-  "status": "draft",
+  "status": "reviewed",
   "src": "ee1fe8a3",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-mf1d2c8d6ef": {
   "text": "Was zum Teufel?!",
-  "status": "draft",
+  "status": "reviewed",
   "src": "1d48a646",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  }
 }

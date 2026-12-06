@@ -1,51 +1,51 @@
 {
  "ep1-44b8157587": {
   "text": "/[label(Virgil)]",
-  "status": "draft",
+  "status": "reviewed",
   "src": "44b81575",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-4cf218d5f7": {
   "text": "Er ist tot.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "4cf218d5",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-68e9ceae86": {
-  "text": "Wenn Zivilisten wie du kopflos rumrennen, zieht ihr uns bloß mit in die Scheiße!",
-  "status": "draft",
+  "text": "Wenn ihr Zivilisten hier wie bescheuert rumrennt, zieht ihr uns mit in die Scheiße!",
+  "status": "reviewed",
   "src": "68e9ceae",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-79c782169b": {
   "text": "Die Tür ist abgeschlossen.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "79c78216",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-7bc43b244a": {
-  "text": "Du da! Trödel nicht und beweg deinen lahmen Arsch hier raus!",
-  "status": "draft",
+  "text": "Du da! Hör auf zu trödeln und schwing deinen verdammten Arsch hier raus!",
+  "status": "reviewed",
   "src": "7bc43b24",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-7f81a1da63": {
-  "text": "Da liegt der Schlüssel zu seinem Quartier. Möchtest du ihn mitnehmen?",
-  "status": "draft",
+  "text": "Da liegt der Schlüssel zu seinem Quartier. Mitnehmen?",
+  "status": "reviewed",
   "src": "7f81a1da",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-d234210edd": {
   "text": "Die Tür ist jetzt aufgeschlossen.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "d234210e",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  }
 }

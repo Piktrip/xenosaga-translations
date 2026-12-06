@@ -1,30 +1,30 @@
 {
  "ep1-u590f8fc71d": {
-  "text": " Dieses Gesetz sollte die Menschheit wieder zu Kräften\n bringen, nachdem sie durch die schädlichen Folgen des\n Lebensrecyclinggesetzes degeneriert war.",
-  "status": "draft",
+  "text": " Das Gesetz sollte die Menschheit nach dem Niedergang\n wieder aufrichten, den die schädlichen Folgen des\n Lebensrecyclinggesetzes verursacht hatten.",
+  "status": "reviewed",
   "src": "78f8b8c3",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-u662caf28d9": {
-  "text": " Es sollte eine „reine“ Menschheit erhalten und ihre\n Vermehrung fördern: ohne Gentechnik, Klonen oder\n künstliche Organverbesserungen. Außerdem sollte der\n ursprüngliche genetische Code wiederhergestellt werden,\n den das Lebensrecyclinggesetz verändert hatte.",
-  "status": "draft",
+  "text": " Ziel war es, eine von Gentechnik, Klonen und künstlichen\n Organverbesserungen unberührte, „reine“ menschliche\n Linie zu erhalten und ihre Vermehrung zu fördern. Auch\n sollte der ursprüngliche genetische Code wiederhergestellt\n werden, den das Lebensrecyclinggesetz verändert hatte.",
+  "status": "reviewed",
   "src": "edbd436b",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-uc99143a5c2": {
   "text": "Artenschutzgesetz",
-  "status": "draft",
+  "status": "reviewed",
   "src": "c99143a5",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-ue0f5a79225": {
-  "text": " Wie das Gesetz durchgesetzt wird, entscheiden die\n autonomen Staaten selbst. Dadurch mangelt es über die\n vielen Rechtsgebiete hinweg deutlich an Einheitlichkeit und\n Wirksamkeit.",
-  "status": "draft",
+  "text": " Die autonomen Staaten entscheiden selbst, wie sie das\n Gesetz durchsetzen. Dadurch wird es von Staat zu Staat\n sehr uneinheitlich und insgesamt wenig wirksam umgesetzt.",
+  "status": "reviewed",
   "src": "220fbc1d",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  }
 }

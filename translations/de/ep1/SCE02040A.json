@@ -1,93 +1,93 @@
 {
  "ep1-1b57b6540b": {
   "text": "Hast du draußen nachgesehen?",
-  "status": "draft",
+  "status": "reviewed",
   "src": "1b57b654",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-28c42810ab": {
   "text": "Ist es hier wirklich so gefährlich?",
-  "status": "draft",
+  "status": "reviewed",
   "src": "28c42810",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-3fcc011f00": {
   "text": "Na ja, für Zivilisten ist’s kein Problem …",
-  "status": "draft",
+  "status": "reviewed",
   "src": "3fcc011f",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-45f4abaf5a": {
   "text": "Die Regierung hat die Gegend aufgegeben.\nNach dem Krieg wurde hier nie\nrichtig wieder aufgebaut.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "45f4abaf",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-5afcb1148e": {
   "text": "Oh, das ist gar nicht gut …",
-  "status": "draft",
+  "status": "reviewed",
   "src": "5afcb114",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-5b3d8b50d0": {
-  "text": "Hier sollte besser kein Soldat\nallein herumlaufen.",
-  "status": "draft",
+  "text": "Hier sollte sich kein Soldat\nso einfach blicken lassen.",
+  "status": "reviewed",
   "src": "5b3d8b50",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-7169a9fe24": {
   "text": "Ja.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "7169a9fe",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-95b27b6389": {
-  "text": "Er wollte, glaub ich,\neinen Charterflug auftreiben.",
-  "status": "draft",
+  "text": "Er hat was davon gesagt,\ndass er einen Charterflug sucht.",
+  "status": "reviewed",
   "src": "95b27b63",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-a8be358829": {
   "text": "Moment mal …\nIn der Uniform?",
-  "status": "draft",
+  "status": "reviewed",
   "src": "a8be3588",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-b7955de6b2": {
-  "text": "Er war wieder nicht beim Abendessen.\nIch suche ihn schon eine Weile …",
-  "status": "draft",
+  "text": "Er war schon wieder nicht beim Abendessen.\nDarum suche ich ihn …",
+  "status": "reviewed",
   "src": "b7955de6",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-edd1261db6": {
   "text": "Oh? Ich dachte, Fregattenkapitän\nCherenkov wäre bei dir.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "edd1261d",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-f992c26ad0": {
   "text": "Was ist denn los?",
-  "status": "draft",
+  "status": "reviewed",
   "src": "f992c26a",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-fa1cb666a5": {
   "text": "Die Leute hier haben nicht vergessen,\nwie brutal das Militär damals war.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "fa1cb666",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  }
 }

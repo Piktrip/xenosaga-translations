@@ -1,408 +1,408 @@
 {
  "ep1-03068d8b85": {
   "text": "Was für eine schöne Kabine!",
-  "status": "draft",
+  "status": "reviewed",
   "src": "03068d8b",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-0392f04a5a": {
   "text": "MOMO, hast du Ziggy gesehen?",
-  "status": "draft",
+  "status": "reviewed",
   "src": "0392f04a",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-09744e6b01": {
-  "text": "Feinde?! Verdammt, ich hätte nicht gedacht, dass sie so weit vordringen. Wie ist die Lage?!",
-  "status": "draft",
+  "text": "Feinde?! Verdammt, ich hätte nicht gedacht, dass sie so weit kommen. Wie ist die Lage?!",
+  "status": "reviewed",
   "src": "09744e6b",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-12d8d59768": {
   "text": "Standort: Kabine 1“",
-  "status": "draft",
+  "status": "reviewed",
   "src": "12d8d597",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-13f9d85766": {
   "text": "Sag mal, was machst du hier?",
-  "status": "draft",
+  "status": "reviewed",
   "src": "13f9d857",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-22e667eb72": {
   "text": "Verstanden. Nichts Unüberlegtes.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "22e667eb",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-2ea1717dfb": {
   "text": "Na, genau das macht mir am meisten Sorgen.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "2ea1717d",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-310156d1c7": {
   "text": "Mein Körper … ich meine, mein Kopf … tut weh. Bitte … lassen Sie mich allein …",
-  "status": "draft",
+  "status": "reviewed",
   "src": "310156d1",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-3520517d8d": {
   "text": "Hier ist doch einer. chaos ist ein Mensch aus Fleisch und Blut, wie man’s auch dreht und wendet.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "3520517d",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-3526793687": {
   "text": "Chefin, halt dich bitte an den Dienstweg und melde dich bei der Zentrale. Keine Alleingänge mehr, ja?",
-  "status": "draft",
+  "status": "reviewed",
   "src": "35267936",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-371ee75a03": {
-  "text": "Dann putze ich eure Zimmer, bis ihr wieder da seid.",
-  "status": "draft",
+  "text": "Dann putze ich eure Zimmer, solange ihr weg seid.",
+  "status": "reviewed",
   "src": "371ee75a",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-3bed5d424c": {
-  "text": "Na ja, KOS-MOS hat uns gerade erst im Stich gelassen.",
-  "status": "draft",
+  "text": "Denk dran, KOS-MOS hat uns eben erst hängen lassen.",
+  "status": "reviewed",
   "src": "3bed5d42",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-4a5a414ae9": {
-  "text": "Gut! Ich geb mir Mühe!",
-  "status": "draft",
+  "text": "Gut! Ich geb mir richtig Mühe!",
+  "status": "reviewed",
   "src": "4a5a414a",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-4eca0ac1d2": {
   "text": "Das ist Kabine 1. Hier wohnt die Besatzung.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "4eca0ac1",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-5b792333f4": {
   "text": "W-was soll das heißen? Du bist doch diejenige, die’s nicht so genau nimmt.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "5b792333",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-5fb2866273": {
   "text": "Der Crew von diesem Schrotthaufen vertraue ich doch nicht mein Leben an. Die haben schließlich Verbindungen zur berüchtigten Kukai-Stiftung.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "5fb28662",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-652ff80dd5": {
   "text": "Klar, ich folge den Anweisungen der Zentrale.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "652ff80d",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-667eb1d5c6": {
-  "text": "Ach, Chefin?!\n",
-  "status": "draft",
+  "text": "Oh, Chefin?!\n",
+  "status": "reviewed",
   "src": "667eb1d5",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-724efd83b1": {
-  "text": "Ach, überhaupt nicht. MOMO, du machst bestimmt mal einen Mann sehr glücklich.",
-  "status": "draft",
+  "text": "Ach, überhaupt nicht. Der Mann, der mal mit dir zusammen ist, kann sich glücklich schätzen, MOMO.",
+  "status": "reviewed",
   "src": "724efd83",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-74302cb506": {
-  "text": "Ja, das ist wohl das Beste. Es bringt nichts, wenn Sie sich überanstrengen. Na dann, gute Nacht …",
-  "status": "draft",
+  "text": "Ja, das ist wohl das Beste. Sie haben nichts davon, wenn Sie sich überanstrengen. Na dann, gute Nacht …",
+  "status": "reviewed",
   "src": "74302cb5",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-750ecfa546": {
-  "text": "Sie sehen ganz erschöpft aus. Überanstrengen Sie sich nicht, das schadet Ihrer Gesundheit. Wollen Sie sich nicht etwas ausruhen?",
-  "status": "draft",
+  "text": "Sie sehen ganz erschöpft aus. Zu viel Anstrengung tut Ihnen jetzt nicht gut. Möchten Sie sich erst einmal richtig ausruhen?",
+  "status": "reviewed",
   "src": "750ecfa5",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-75d2e7eb34": {
-  "text": "Chefin, nehmen wir doch ’ne Rettungskapsel!",
-  "status": "draft",
+  "text": "Chefin, hauen wir mit ’ner Rettungskapsel ab!",
+  "status": "reviewed",
   "src": "75d2e7eb",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-76bf3c6223": {
-  "text": "Ich find die Idee immer noch nicht gut. Du hast den Kapitän doch gesehen, oder?",
-  "status": "draft",
+  "text": "Ich find die Idee immer noch nicht gut. Du hast doch das Gesicht vom Kapitän gesehen, oder?",
+  "status": "reviewed",
   "src": "76bf3c62",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-78910c38b5": {
   "text": "Chefin! Bring dich nicht dauernd so in Gefahr.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "78910c38",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-78ed7c9f8b": {
-  "text": "Oh, ähm, ich hab geputzt.",
-  "status": "draft",
+  "text": "Oh, ähm, ich war gerade am Putzen.",
+  "status": "reviewed",
   "src": "78ed7c9f",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-7b1d46ffc1": {
   "text": "Äh …",
-  "status": "draft",
+  "status": "reviewed",
   "src": "7b1d46ff",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-8199910212": {
-  "text": "Wenn sich alle freuen, freu ich mich auch!",
-  "status": "draft",
+  "text": "Wenn sich alle freuen, freu ich mich riesig!",
+  "status": "reviewed",
   "src": "81999102",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-85047bcfd2": {
   "text": "Ach, lass gut sein! Das wird schon! Vertrau mir!",
-  "status": "draft",
+  "status": "reviewed",
   "src": "85047bcf",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-8bd462ef1d": {
   "text": "Hier war’s so unordentlich. Da wollte ich aufräumen.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "8bd462ef",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-8cdda1d376": {
   "text": "Weißt du, besonders männlich ist es nicht, dauernd auf solchen Kleinigkeiten rumzureiten.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "8cdda1d3",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-90531bfd67": {
   "text": "Ziggy? Warte bitte kurz.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "90531bfd",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-913aa86554": {
   "text": "Ausruhen\nNicht ausruhen",
-  "status": "draft",
+  "status": "reviewed",
   "src": "913aa865",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-92ecec9397": {
-  "text": "Ja. Die Elsa war wohl mal ein Luxusraumkreuzer. Darum sieht hier alles so edel aus, innen wie außen,\nobwohl sie jetzt ein Passagierfrachter ist.",
-  "status": "draft",
+  "text": "Ja. Die Elsa soll mal ein Luxuskreuzer gewesen sein. Darum sieht sie innen wie außen so edel aus,\nobwohl sie jetzt ein Passagierfrachter ist.",
+  "status": "reviewed",
   "src": "92ecec93",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-96f80993aa": {
   "text": "Ich hab ihn! Er ist eben aus dem Aufzug ausgestiegen und geht unten den Gang entlang.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "96f80993",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-9a769b2558": {
   "text": "MOMO, was machst du da?",
-  "status": "draft",
+  "status": "reviewed",
   "src": "9a769b25",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-9c9aef118e": {
-  "text": "Oh, geht ihr alle raus?",
-  "status": "draft",
+  "text": "Oh, wollt ihr alle weg?",
+  "status": "reviewed",
   "src": "9c9aef11",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-a02e9ab21a": {
-  "text": "Mensch, Allen, du machst dir immer gleich Sorgen. Ich hab’s dir doch gerade erklärt, weißt du noch?",
-  "status": "draft",
+  "text": "Ach, Allen, du machst dir immer gleich einen Kopf. Ich hab’s dir doch gerade erklärt!",
+  "status": "reviewed",
   "src": "a02e9ab2",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-a4c21dc147": {
-  "text": "Mensch, warum geraten wir dauernd in solche Gefahren?! Wenn das so weitergeht, reichen uns auch neun Leben nicht.",
-  "status": "draft",
+  "text": "Mensch, wie schaffen wir’s bloß, uns ständig in solche Gefahr zu bringen?! Wenn das so weitergeht, reichen uns auch neun Leben nicht.",
+  "status": "reviewed",
   "src": "a4c21dc1",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-b044a191dd": {
-  "text": "Chefin, ich halte das immer noch für keine gute Idee.",
-  "status": "draft",
+  "text": "Chefin, ich finde das immer noch keine gute Idee.",
+  "status": "reviewed",
   "src": "b044a191",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-b0b23d046e": {
-  "text": "Verzeihung. Lassen Sie mich kurz allein.",
-  "status": "draft",
+  "text": "Verzeihung. Lassen Sie mich eine Weile allein.",
+  "status": "reviewed",
   "src": "b0b23d04",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-b6d9f6a1a7": {
   "text": "Auch Allen und Fregattenkapitän Cherenkov wohnen hier.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "b6d9f6a1",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-b8d95f4a69": {
   "text": "Nein, überhaupt nicht. Der Kapitän und die anderen freuen sich bestimmt.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "b8d95f4a",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-bcfa05368c": {
-  "text": "Findest du nicht, dass er gefährlich aussieht? Der Kapitän hat bestimmt schon Leute umgebracht.",
-  "status": "draft",
+  "text": "Findest du nicht, dass er gefährlich aussieht? Der Kapitän hat garantiert schon Leute umgebracht.",
+  "status": "reviewed",
   "src": "bcfa0536",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-be98e11113": {
-  "text": "Der Kapitän und die anderen halten die Brücke. Fregattenkapitän, bleiben Sie hier und feuern Sie zurück.",
-  "status": "draft",
+  "text": "Der Kapitän und die anderen halten noch die Brücke. Fregattenkapitän, bleiben Sie hier und feuern Sie zurück.",
+  "status": "reviewed",
   "src": "be98e111",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-c48ae3f10a": {
-  "text": "Siehst du, die sind seltsam! Hast du gesehen, was die für Kräfte haben? Ein Mensch kommt doch nie gegen eine Gnosis an!",
-  "status": "draft",
+  "text": "Siehst du? Die sind seltsam! Hast du gesehen, wie die ihre Kräfte eingesetzt haben? Ein Mensch kommt doch nie gegen eine Gnosis an!",
+  "status": "reviewed",
   "src": "c48ae3f1",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-c80607398d": {
   "text": "Wenn ich mir Mühe gebe und eine gute Ehefrau werde, freut sich Ziggy bestimmt auch, oder?!",
-  "status": "draft",
+  "status": "reviewed",
   "src": "c8060739",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-c9ba13bc44": {
   "text": "Genau das ist ja das Seltsame.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "c9ba13bc",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-c9ca7e90b1": {
   "text": "Hihi, vielen Dank!",
-  "status": "draft",
+  "status": "reviewed",
   "src": "c9ca7e90",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-ce295a1afb": {
   "text": "Wir kümmern uns um die Feinde unten.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "ce295a1a",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-d0186af59a": {
-  "text": "Einverstanden. Aber was werden Sie alle tun?",
-  "status": "draft",
+  "text": "Einverstanden. Und was haben Sie vor?",
+  "status": "reviewed",
   "src": "d0186af5",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-d797b601de": {
   "text": "Hihi! Das hoffe ich!",
-  "status": "draft",
+  "status": "reviewed",
   "src": "d797b601",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-d9fa716173": {
   "text": "Wow! Du bist wirklich unglaublich, MOMO.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "d9fa7161",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-da98406aaa": {
   "text": "Ach, du bist so verkrampft. Wenn du so nervst, kommst du bei den Mädchen nicht an!",
-  "status": "draft",
+  "status": "reviewed",
   "src": "da98406a",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-df7a92e549": {
   "text": "War das falsch?",
-  "status": "draft",
+  "status": "reviewed",
   "src": "df7a92e5",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-dfa5927f96": {
-  "text": "Das wird schon. Die Leute wirken doch ganz nett. Und wenn’s sein muss, haben wir KOS-MOS auf unserer Seite.",
-  "status": "draft",
+  "text": "Das wird schon. So übel wirken die doch gar nicht. Zur Not haben wir KOS-MOS auf unserer Seite.",
+  "status": "reviewed",
   "src": "dfa5927f",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-edf8c686f3": {
   "text": "Ach, MOMO! Hast du Ziggy gesehen?",
-  "status": "draft",
+  "status": "reviewed",
   "src": "edf8c686",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-f5b0e08b8a": {
-  "text": "Verstehe. Schade. Bitte überanstrengen Sie sich nicht.",
-  "status": "draft",
+  "text": "Verstehe. Schade. Aber schonen Sie sich, bitte.",
+  "status": "reviewed",
   "src": "f5b0e08b",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-fc30a0d36f": {
   "text": "Danke. Du bist wirklich unglaublich, MOMO.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "fc30a0d3",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  }
 }

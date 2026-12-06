@@ -1,16 +1,16 @@
 {
  "ep1-t58394280de": {
-  "text": "　Zermalmender Hieb　　P/S\n　　Phys.-ABW-Malus",
-  "status": "draft",
+  "text": "　Zermalmender Hieb　　P/S\n　　Physische Abwehr sinkt",
+  "status": "reviewed",
   "src": "0ade6647",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-t5a13c951f6": {
   "text": "　Rammstoß　　P/S\n　　Bremse",
-  "status": "draft",
+  "status": "reviewed",
   "src": "122f1f35",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  }
 }

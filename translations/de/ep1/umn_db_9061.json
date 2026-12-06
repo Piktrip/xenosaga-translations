@@ -1,44 +1,44 @@
 {
  "ep1-u1c0c191b02": {
   "text": " Darin liegt das Paradoxon: Nach der Quantenmechanik\n lässt sich eine Eigenschaft eines Teilchens erst\n durch eine tatsächliche Messung bestimmen.\n Könnte man den Spin des zweiten Teilchens über\n mehrere Lichtjahre hinweg ohne Messung bestimmen,\n müsste eine rätselhafte Kraft die Information über\n den Spin des ersten Teilchens schneller als Licht\n an das zweite übertragen. Eine solche Kraft lässt\n sich mit der Quantenmechanik nicht erklären.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "4e49591e",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-u9d5af1a352": {
-  "text": " Im selben Augenblick steht fest, dass der Spin des\n anderen Teilchens in die Gegenrichtung weist.\n Schließlich müssen sich beide Spins zu null\n addieren.",
-  "status": "draft",
+  "text": " Bei der Messung am ersten Teilchen steht sofort fest,\n dass der Spin des zweiten entgegengesetzt ist.\n Die Summe beider Spins muss nämlich null ergeben.",
+  "status": "reviewed",
   "src": "a850ae15",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-u9fc507f6a6": {
   "text": " Ein einfaches Gedankenexperiment veranschaulicht\n das Paradoxon: Ein Teilchen zerfällt in zwei\n gleichartige Teilchen. Da sein Eigendrehimpuls,\n der Spin, erhalten bleiben muss, haben die beiden\n entstehenden Teilchen entgegengesetzte Spins.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "dc801ba8",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-ub624133076": {
-  "text": " Beim Zerfall fliegen die Teilchen in entgegengesetzte\n Richtungen. Sobald sie weit genug voneinander\n entfernt sind, etwa mehrere Lichtjahre, misst man\n den Spin eines der beiden Teilchen.",
-  "status": "draft",
+  "text": " Beim Zerfall fliegen die Teilchen in entgegengesetzte\n Richtungen. Sind sie weit voneinander entfernt,\n etwa mehrere Lichtjahre, misst man den Spin\n eines der beiden Teilchen.",
+  "status": "reviewed",
   "src": "97b107d4",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-ucfc752ce28": {
   "text": "EPR (EPR-Paradoxon)",
-  "status": "draft",
+  "status": "reviewed",
   "src": "cfc752ce",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-ued090efaeb": {
   "text": " Albert Einstein, Boris Podolsky und Nathan Rosen\n stellten 1935 dieses Paradoxon vor. Damit wollten\n sie zeigen, dass die Quantenmechanik die Wirklichkeit\n noch nicht hinreichend erklärt.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "1bc64ba9",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  }
 }

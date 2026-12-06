@@ -1,44 +1,44 @@
 {
  "ep1-u2b0a810dfc": {
   "text": "{0D02}Dividende von Alkimia",
-  "status": "draft",
+  "status": "reviewed",
   "src": "8dc12696",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-u2f49f2f6a5": {
-  "text": "  {0C808080}Vector Industries und Hyams Heavy\n  Industries werden bereits mit dieser\n  Technologie beliefert.{0C545448}",
-  "status": "draft",
+  "text": "  {0C808080}Alkimia liefert diese Technologie bereits\n  an Vector Industries und Hyams Heavy\n  Industries.{0C545448}",
+  "status": "reviewed",
   "src": "8e5d020f",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-u3c247ae933": {
-  "text": "  Dank dieser Technologie rechnet man bei\n  Alkimia Industries mit 12 % mehr Umsatz.",
-  "status": "draft",
+  "text": "  Die Technologie dürfte den Umsatz von\n  Alkimia Industries um 12 % steigern.",
+  "status": "reviewed",
   "src": "b3d716a7",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-u5ad79dea02": {
   "text": "  Alkimia Industries hat sein bahnbrechendes\n  Verfahren zur Bündelung geladener Teilchen\n  fertig entwickelt.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "ad19c53a",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-u720cd6ce74": {
   "text": " ┃Dividende:{0C308080} 24000G {0C808080}                    ┃",
-  "status": "draft",
+  "status": "reviewed",
   "src": "5f21cbbb",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-u99c6536502": {
   "text": "  {0C808080}Dank der neuen Technologie erhalten\n  die Anleger eine Dividende.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "70d93b8f",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  }
 }

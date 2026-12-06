@@ -1,30 +1,30 @@
 {
  "ep1-t88fdfb4326": {
   "text": "　Energieverteilung\n",
-  "status": "draft",
+  "status": "reviewed",
   "src": "5107c811",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-t9aec0c236f": {
   "text": "　Saugarm　　E\n　　HP-Entzug",
-  "status": "draft",
+  "status": "reviewed",
   "src": "14bf1dae",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-t9dbeb28653": {
   "text": "　Giftblase　　E/S\n　　Gift",
-  "status": "draft",
+  "status": "reviewed",
   "src": "96fecb53",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-tb43bdd8fd2": {
-  "text": "　Giftblase\n　Von der Falle vereitelt!",
-  "status": "draft",
+  "text": "　Giftblase\n　Die Falle verhindert den Angriff!",
+  "status": "reviewed",
   "src": "1b9955cc",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  }
 }

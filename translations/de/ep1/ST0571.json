@@ -1,37 +1,37 @@
 {
  "ep1-05558ceee7": {
   "text": "Oh, ist das da ihr Bett?",
-  "status": "draft",
+  "status": "reviewed",
   "src": "05558cee",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-65cad25700": {
   "text": "Das ist also das Zimmer von KOS-MOS …",
-  "status": "draft",
+  "status": "reviewed",
   "src": "65cad257",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-780f733e38": {
   "text": "Hier ist das Wartungslabor für KOS-MOS.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "780f733e",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-aaedf975de": {
-  "text": "Hat sie’s gut! Ich will auch bald ein eigenes Zimmer!",
-  "status": "draft",
+  "text": "Hat sie’s gut! Krieg ich auch bald ein eigenes Zimmer?",
+  "status": "reviewed",
   "src": "aaedf975",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-d437f159f9": {
   "text": "Ja, so was in der Art.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "d437f159",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  }
 }

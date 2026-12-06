@@ -1,82 +1,82 @@
 {
  "ep1-u04fcefb7f3": {
-  "text": "       @*Die mächtige Mach Gun soll magische\n         Kräfte besitzen. Schalte damit\n         brutale Gegner aus. Die prächtigen\n         Schauplätze führen dich ins feudale\n         Japan zur Zeit der Streitenden Reiche.",
-  "status": "draft",
+  "text": "       @*Die mächtige Mach Gun soll magische\n         Kräfte haben. Mit ihr schaltest du\n         brutale Gegner aus. Die prächtigen\n         Schauplätze entführen dich ins\n         feudale Japan der Sengoku-Zeit.",
+  "status": "reviewed",
   "src": "893f080c",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-u0dcfe430f4": {
   "text": "             {0C808080}32 Minispielmissionen{0C545448}\n           sorgen für stundenlangen Spaß!",
-  "status": "draft",
+  "status": "reviewed",
   "src": "4b70a71f",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-u20270d4751": {
   "text": "                 Ninja Assault™",
-  "status": "draft",
+  "status": "reviewed",
   "src": "860e60e8",
   "note": "Offizieller Spieltitel samt Ausrichtung und Markenzeichen unverändert.",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-u2a2205a38e": {
   "text": "{0D02}Ninja Assault™",
-  "status": "draft",
+  "status": "reviewed",
   "src": "9f47afd2",
   "note": "Offizieller Spieltitel samt Markenzeichen unverändert.",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-u4af0af26d6": {
   "text": "                {0C808080}Guncon™2-kompatibel{0C545448}",
-  "status": "draft",
+  "status": "reviewed",
   "src": "5d34dec5",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-u56b76b6a03": {
-  "text": "         Eine völlig neue Figur tritt auf:{0C808080}\n                  Aoi Kunoichi.{0C545448}",
-  "status": "draft",
+  "text": "        Mit einer eigens entworfenen Figur:{0C808080}\n                  Aoi Kunoichi.{0C545448}",
+  "status": "reviewed",
   "src": "dc97fc39",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-u88531edc16": {
   "text": "           @*       {0C808040}━＊━ ━＊━{0C545448}",
-  "status": "draft",
+  "status": "reviewed",
   "src": "9fe6ea61",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-u9dbd65da90": {
   "text": "Namco",
-  "status": "draft",
+  "status": "reviewed",
   "src": "9dbd65da",
   "note": "Firmenname unverändert.",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-ubc80033fc4": {
-  "text": "             {0C808080}Neues Intro!\n     {0C545448}Erweiterte Story für die Heimversion.",
-  "status": "draft",
+  "text": "             {0C808080}Neues Intro!\n     {0C545448}Mehr Story in der Konsolenfassung.",
+  "status": "reviewed",
   "src": "38c451e1",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-uc590dcad6b": {
-  "text": "{15020407}{0C808080}          Namco bringt Shooter heraus{08880008}",
-  "status": "draft",
+  "text": "{15020407}{0C808080}          Namcos neuer Shooter ist da{08880008}",
+  "status": "reviewed",
   "src": "989586a7",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-ucf71084948": {
   "text": "          Komplette Umsetzung der\n                Arcadeversion.\n             {0C808080}Brandneue Levels.\n            Viel mehr Spielinhalte.{0C545448}",
-  "status": "draft",
+  "status": "reviewed",
   "src": "25c4a46c",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  }
 }

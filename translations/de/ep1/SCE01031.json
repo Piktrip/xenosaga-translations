@@ -1,191 +1,191 @@
 {
  "ep1-0986712797": {
-  "text": "Sonst war mein Tod umsonst.",
-  "status": "draft",
+  "text": "Sonst sterbe ich umsonst.",
+  "status": "reviewed",
   "src": "09867127",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-0aee7ec1bf": {
   "text": "In Ordnung.\nGute Arbeit.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "0aee7ec1",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-176732a162": {
-  "text": "Es zählt nur, dass das hier\nden Fregattenkapitän erreicht.",
-  "status": "draft",
+  "text": "Das hier muss zum Fregattenkapitän.\nNur das zählt.",
+  "status": "reviewed",
   "src": "176732a1",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-1e84f5a18d": {
   "text": "Wir haben keine Zeit.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "1e84f5a1",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-29c3e98b67": {
   "text": "Herr Fregattenkapitän!/[wait(28)]",
-  "status": "draft",
+  "status": "reviewed",
   "src": "29c3e98b",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-57ef04370e": {
-  "text": "Selbst mit der Kapsel\nhaben wir keine Chance!",
-  "status": "draft",
+  "text": "Selbst wenn wir das Schiff verlassen,\nhaben wir da draußen keine Chance!",
+  "status": "reviewed",
   "src": "57ef0437",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-6a7e040783": {
-  "text": "Wir erreichen die nächste Säulenzone\nin wenigen Minuten.",
-  "status": "draft",
+  "text": "In ein paar Minuten sind wir\nin der nächsten Säulenzone.",
+  "status": "reviewed",
   "src": "6a7e0407",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-74669978a7": {
   "text": "Wir sollten Sie begleiten …",
-  "status": "draft",
+  "status": "reviewed",
   "src": "74669978",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-79c463d690": {
   "text": "Herr Fregattenkapitän, ich habe Einwände.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "79c463d6",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-8ad813a555": {
-  "text": "Den ganzen Block abtrennen und dann\nein Torsprung? Das ist Selbstmord!",
-  "status": "draft",
+  "text": "Den ganzen Block abtrennen und dann den\nTorsprung wagen? Das ist Selbstmord!",
+  "status": "reviewed",
   "src": "8ad813a5",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-8d8de5ba3d": {
   "text": "Sie wissen genauso gut wie ich, was passiert,",
-  "status": "draft",
+  "status": "reviewed",
   "src": "8d8de5ba",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-95b97fcf58": {
-  "text": "Sobald die Rettungskapsel gestartet ist,\nspritzen Sie sich 8 mg DIG-β./[wait(120)]",
-  "status": "draft",
+  "text": "Spritzen Sie sich 8 mg DIG-β, sobald Sie\nmit der Rettungskapsel gestartet sind./[wait(120)]",
+  "status": "reviewed",
   "src": "fa425e56",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-95f1a52255": {
   "text": "Sie sind nichts gegen das,\nwas passiert, wenn ES erwacht!",
-  "status": "draft",
+  "status": "reviewed",
   "src": "95f1a522",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-96fb4726a3": {
   "text": "Bis dahin müssen Sie\nüberleben!",
-  "status": "draft",
+  "status": "reviewed",
   "src": "96fb4726",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-9754de0b5f": {
   "text": "Wie ist die Lage?",
-  "status": "draft",
+  "status": "reviewed",
   "src": "9754de0b",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-9b984c16cb": {
-  "text": "Der Hauptfeldgenerator ist mit dem\nHilfsreaktor dieses Blocks verbunden.",
-  "status": "draft",
+  "text": "Wir haben den Hauptfeldgenerator mit dem\nHilfsreaktor dieses Blocks verbunden.",
+  "status": "reviewed",
   "src": "9b984c16",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-a300078894": {
   "text": "wenn ein Mensch ungeschützt\nin den Hyperraum gelangt.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "a3000788",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-a7064e158c": {
-  "text": "Die Gnosis sind belanglos!/[wait(80)]",
-  "status": "draft",
+  "text": "Die Gnosis spielen keine Rolle!/[wait(80)]",
+  "status": "reviewed",
   "src": "a7064e15",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-bba38a1278": {
   "text": "Aber Herr Fregattenkapitän,\ndraußen wimmelt es von Gnosis!",
-  "status": "draft",
+  "status": "reviewed",
   "src": "bba38a12",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-c1d3575407": {
-  "text": "Steigen Sie in die Kapsel.\nBringen Sie sich mit den anderen in Sicherheit.",
-  "status": "draft",
+  "text": "Steigen Sie in die Rettungskapsel.\nVerlassen Sie mit den anderen das Schiff.",
+  "status": "reviewed",
   "src": "c1d35754",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-db48db7de0": {
   "text": "Das bringt Sie kurz an die Schwelle\ndes Todes. So werden die Gnosis\nSie nicht bemerken.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "db48db7d",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-ddd0163fd4": {
-  "text": "Gehen Sie, sofort!",
-  "status": "draft",
+  "text": "Gehen Sie! Sofort!",
+  "status": "reviewed",
   "src": "ddd0163f",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-e46295f617": {
   "text": "Sie können die Steuerung\nan diesem Terminal übernehmen.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "e46295f6",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-ea2122c984": {
   "text": "Die Kommandozentrale schickt Verstärkung.\nSie trifft in ein paar Stunden ein.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "ea2122c9",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-ec23315281": {
   "text": "Hören Sie zu!",
-  "status": "draft",
+  "status": "reviewed",
   "src": "ec233152",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-f38ca40f82": {
   "text": "Die Bypassverbindung zum\nLogikantrieb steht.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "f38ca40f",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-f75c102487": {
-  "text": "Das hält nur drei Minuten,\naber das Schiff hat wieder Antrieb.",
-  "status": "draft",
+  "text": "Das hält nur drei Minuten, aber so kommen\nwir mit dem Schiff aus eigener Kraft weiter.",
+  "status": "reviewed",
   "src": "f75c1024",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  }
 }

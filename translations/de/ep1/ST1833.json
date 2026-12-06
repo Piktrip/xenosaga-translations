@@ -1,9 +1,9 @@
 {
  "ep1-c630cb21a4": {
   "text": "Ach, Sie sind VIP?! Verzeihung!!",
-  "status": "draft",
+  "status": "reviewed",
   "src": "c630cb21",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  }
 }

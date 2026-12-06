@@ -1,37 +1,37 @@
 {
  "ep1-28aaece873": {
   "text": "Ja, du hast recht.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "28aaece8",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-62dfbf1e55": {
   "text": "Der sieht nicht aus, als wär er eine große Hilfe …",
-  "status": "draft",
+  "status": "reviewed",
   "src": "62dfbf1e",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-a2283b3818": {
   "text": "Gut, dann geh ich mit Allen.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "a2283b38",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-ba2d8c5594": {
   "text": "Dann suchen wir ihn lieber,\nbevor noch was passiert.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "ba2d8c55",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-e5b7a1ba18": {
   "text": "Ich hol Ziggy. Den können wir\njetzt sicher gut gebrauchen.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "e5b7a1ba",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  }
 }

@@ -1,38 +1,38 @@
 {
  "ep1-u404cf2d0fd": {
-  "text": " Stets an seiner Seite ist sein Berater und Gehilfe,\n ein Mann im scharlachroten Mantel. In seinem Büro\n erklingt unablässig Musik von Wagner.",
-  "status": "draft",
+  "text": " Sein Berater und Gehilfe, ein Mann im scharlachroten\n Mantel, weicht nicht von seiner Seite. In Wilhelms Büro\n erklingt unablässig Musik von Wagner.",
+  "status": "reviewed",
   "src": "390ee38e",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-u63023b361b": {
   "text": "Wilhelm",
-  "status": "draft",
+  "status": "reviewed",
   "src": "63023b36",
   "note": "Eigenname unverändert.",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-u92a11038e4": {
   "text": " Gründer und Vorstandsvorsitzender des interplanetaren\n Konzerns Vector Industries.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "53648268",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-ud316df02b6": {
   "text": " Bis vor zehn Jahren war er auch Vorsitzender des\n Exekutivausschusses der Galaktischen Föderation.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "96646d16",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-ud4e4a10be5": {
   "text": " Wie bei chaos liegen auch seine Herkunft und seine\n Vergangenheit im Dunkeln.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "4c652ea3",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  }
 }

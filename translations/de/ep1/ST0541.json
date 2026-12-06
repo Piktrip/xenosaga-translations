@@ -1,51 +1,51 @@
 {
  "ep1-05b5dc053c": {
   "text": "Wir haben keine Zeit zu verlieren. Schnell zum Wartungslabor!",
-  "status": "draft",
+  "status": "reviewed",
   "src": "05b5dc05",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-1ecdd516af": {
   "text": "Keine Zeit zu verlieren. Wir müssen KOS-MOS finden.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "1ecdd516",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-27f25e8a6b": {
   "text": "/[label(Jr.)]",
-  "status": "draft",
+  "status": "reviewed",
   "src": "27f25e8a",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-8dea786f94": {
-  "text": "Wir dürfen keine Zeit verlieren. Kommt, wir müssen zum Wartungslabor.",
-  "status": "draft",
+  "text": "Kommt, schnell zum Wartungslabor. Wir dürfen keine Zeit verlieren.",
+  "status": "reviewed",
   "src": "8dea786f",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-a00873c8ad": {
   "text": "Wir müssen schnell zu KOS-MOS. Ähm, das Wartungslabor ist …",
-  "status": "draft",
+  "status": "reviewed",
   "src": "a00873c8",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-babc29a189": {
   "text": "Das sind Auto-Techs der U-TIC-Organisation. Unbemannte Einheiten. Wir sind von ihrer Basis geflohen, und das sind die letzten Verfolger. Das Mutterschiff hat leider ein Transfersystem. Solange wir es nicht zerstören, kommen immer neue Kampfeinheiten nach.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "babc29a1",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-d57f76de46": {
-  "text": "Uns bleibt wenig Zeit. Wir müssen schnell ins Wartungslabor.",
-  "status": "draft",
+  "text": "Uns bleibt wenig Zeit. Schnell ins Wartungslabor.",
+  "status": "reviewed",
   "src": "d57f76de",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  }
 }

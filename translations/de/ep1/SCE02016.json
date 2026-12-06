@@ -1,37 +1,37 @@
 {
  "ep1-0d31719cee": {
   "text": "ich bin schwer beeindruckt.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "0d31719c",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-7cbb3259a0": {
   "text": "Ich übergebe dir die Geschützsteuerung.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "7cbb3259",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-8aeb9b67fd": {
   "text": "Ich muss sagen,",
-  "status": "draft",
+  "status": "reviewed",
   "src": "8aeb9b67",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-cbaa525366": {
   "text": "Kannst du bitte\ndas Feuer erwidern?",
-  "status": "draft",
+  "status": "reviewed",
   "src": "cbaa5253",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-dbd193e064": {
-  "text": "Sonst wäre ich kein besonders\nguter Leibwächter.",
-  "status": "draft",
+  "text": "Sonst wär ich ja\nein schlechter Leibwächter.",
+  "status": "reviewed",
   "src": "dbd193e0",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  }
 }

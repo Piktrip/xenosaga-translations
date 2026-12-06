@@ -1,30 +1,30 @@
 {
  "ep1-u14e33da9d4": {
   "text": " Auch „Tauchgang“ genannt.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "13e4e2ff",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-u1c9e9dc083": {
-  "text": " Bei diesem Verfahren wird der VR-2000 abgeschaltet,\n der die Wahrnehmung zweier Personen verbindet. Das\n eigene Bewusstsein wird direkt in das Encephalon der\n anderen Person übertragen.",
-  "status": "draft",
+  "text": " Der VR-2000 verbindet die Wahrnehmung zweier\n Personen. Beim Direkteinstieg wird diese Verbindung\n getrennt und das eigene Bewusstsein direkt in das\n Encephalon der anderen Person übertragen.",
+  "status": "reviewed",
   "src": "c6443399",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-u4fbde58c94": {
   "text": "Direkteinstieg",
-  "status": "draft",
+  "status": "reviewed",
   "src": "4fbde58c",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-uf50d5346f4": {
-  "text": " Wer so direkt in das Bewusstsein eines anderen\n Menschen eindringt, kann dabei ungewollt das Gespür\n für sein eigenes Ich verlieren.",
-  "status": "draft",
+  "text": " Wer so direkt in das Bewusstsein einer anderen\n Person eindringt, kann ungewollt das Gefühl für\n das eigene Ich verlieren.",
+  "status": "reviewed",
   "src": "c255aadf",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  }
 }

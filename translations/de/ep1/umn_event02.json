@@ -1,58 +1,58 @@
 {
  "ep1-u06a0c71107": {
   "text": "{0D02}Gut kombiniert.{0D00}{1F}",
-  "status": "draft",
+  "status": "reviewed",
   "src": "1751001f",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-u297b3727f8": {
   "text": "{0D02}Ach … verstehe.{0D00}{1F}",
-  "status": "draft",
+  "status": "reviewed",
   "src": "5ce49e11",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-u59713f2fdb": {
-  "text": "{0D02}Eben. Deshalb dachte ich, ich sammle am besten\nDaten über sie.{0D00}{1F}",
-  "status": "draft",
+  "text": "{0D02}Eben. Deshalb sammle ich lieber Daten über sie.{0D00}{1F}",
+  "status": "reviewed",
   "src": "8348e89f",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-u5c2855e011": {
   "text": "{0D02}Gnosis hab ich vorsichtshalber gewählt.{1F}Kann doch sein, dass ich in Zukunft gegen sie\nkämpfen muss, oder?{0D00}{1F}",
-  "status": "draft",
+  "status": "reviewed",
   "src": "2b2f0bfa",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-ub39ad53167": {
-  "text": "{0D02}Na klar!{1F}Ich hab Stichwörter gewählt, weil ich damit alle\nBegriffe, die in Gesprächen auftauchen, in einer\nDatenbank sammeln kann.{1F}{0D02}So kann ich später jederzeit die genaue Erklärung \nnachlesen.{1F}Die meisten Fachbegriffe kenne ich ja, aber ab und zu\nkommt doch einer vor, von dem ich nicht weiß,\nwas er bedeutet.{0D00}{1F}",
-  "status": "draft",
+  "text": "{0D02}Na klar!{1F}Unter Stichwörter kann ich alle Begriffe sammeln,\ndie mir in Gesprächen begegnen.{1F}{0D02}Dann kann ich später jederzeit genau nachlesen,\nwas sie bedeuten.{1F}Die meisten Fachbegriffe kenne ich ja. Aber ab und zu\nist doch mal einer dabei, mit dem ich nichts anfangen\nkann.{0D00}{1F}",
+  "status": "reviewed",
   "src": "ee94e6dd",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-ucec2ab0397": {
   "text": "{0D02}Sag mal, warum hast du {0C804040}Stichwörter {0C808080}und {0C804040}Gnosis{0C808080} als\nDatenbanken ausgesucht?{1F}Du hast dir doch was dabei gedacht, oder?{0D00}{1F}",
-  "status": "draft",
+  "status": "reviewed",
   "src": "10620197",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-ude5b70d258": {
-  "text": "{0D02}Wenn du eine E-Mail vom Omega Byte Store bekommen hast,\nkann das nur eins heißen …{1F}{0D02}Du kannst bald die {0C804040}Datenbank {0C808080}des U.M.N.\nbenutzen.{0D00}{1F}",
-  "status": "draft",
+  "text": "{0D02}Wenn du eine E-Mail vom Omega Byte Store bekommen hast,\nkann das nur eins heißen …{1F}{0D02}Du hast bald Zugriff auf die {0C804040}Datenbank{0C808080} des U.M.N.{0D00}{1F}",
+  "status": "reviewed",
   "src": "dfe0f8b2",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-ue61a724229": {
-  "text": "{0D02}Stimmt. Den Kämpfen mit den Gnosis wirst du wohl\nnicht immer aus dem Weg gehen können.{1F}Und es kann gut sein, dass du es mehr als einmal\nmit der gleichen Art von Gnosis\nzu tun bekommst.{0D00}{1F}",
-  "status": "draft",
+  "text": "{0D02}Stimmt. Den Kämpfen gegen die Gnosis wirst du wohl\nnicht immer aus dem Weg gehen können.{1F}Und vielleicht musst du auch mehr als einmal gegen\ndieselbe Art von Gnosis kämpfen.{0D00}{1F}",
+  "status": "reviewed",
   "src": "cc27b908",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  }
 }

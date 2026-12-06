@@ -1,39 +1,39 @@
 {
  "ep1-u15e20857e3": {
   "text": " GEBOREN: T.C. 4741\n ALTER:   26 Jahre",
-  "status": "draft",
+  "status": "reviewed",
   "src": "fb914fbf",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-u4a7c76e2ea": {
   "text": "Albedo",
-  "status": "draft",
+  "status": "reviewed",
   "src": "4a7c76e2",
   "note": "Eigenname unverändert.",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-u67b1ec366a": {
-  "text": " In {15020507}Psychologie und Alchemie{15020500} (1944) nennt C. G. Jung\n die Albedo („Weißung“) als eine Stufe menschlicher\n Individuation, dargestellt in alchemistischen Bildern.",
-  "status": "draft",
+  "text": " In {15020507}Psychologie und Alchemie{15020500} (1944) beschreibt C. G. Jung\n den Prozess der menschlichen Individuation anhand\n alchemistischer Bilder. Eine Stufe ist die Albedo („Weißung“).",
+  "status": "reviewed",
   "src": "c8b08235",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-u69be8c2d36": {
-  "text": " Spitzname der U.R.T.V.-Einheit Nr. 667, der auf ihr\n milchweißes Haar anspielt.",
-  "status": "draft",
+  "text": " Der Spitzname der U.R.T.V.-Einheit Nr. 667 spielt\n auf Albedos milchweißes Haar an.",
+  "status": "reviewed",
   "src": "ad14253f",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-ucbf8bec537": {
   "text": " Albedo Piasora",
-  "status": "draft",
+  "status": "reviewed",
   "src": "e7adbc4b",
   "note": "Eigenname unverändert.",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  }
 }

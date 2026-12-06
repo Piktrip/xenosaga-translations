@@ -1,30 +1,30 @@
 {
  "ep1-u77238722f2": {
-  "text": " Forschergremium, das die Föderationsregierung T.C. 4754\n zur Abwehr der Gnosis einberief.",
-  "status": "draft",
+  "text": " Forschergremium, das die Föderationsregierung T.C. 4754\n einberief, um dem Gnosis-Phänomen entgegenzutreten.",
+  "status": "reviewed",
   "src": "afd7645e",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-ud8ac719cb6": {
   "text": "S.O.C.E. (Unterausschuss für Kontaktfragen)",
-  "status": "draft",
+  "status": "reviewed",
   "src": "d8ac719c",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-ue084200496": {
-  "text": " Juli Mizrahi, MOMOs Schöpferin, ist eine der sieben.",
-  "status": "draft",
+  "text": " Juli Mizrahi, die Schöpferin von MOMO, gehört zu diesen\n sieben Mitgliedern.",
+  "status": "reviewed",
   "src": "4b2a4841",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-uf2b942ac3f": {
-  "text": " Obwohl es nur „Unterausschuss“ heißt, hat das Gremium\n über 2.000 Mitglieder. Sie vertreten Behörden,\n Unternehmen und verschiedene Wissenschaftsdisziplinen.\n Den operativen Kern bilden sieben Mitglieder, die alle hohe\n Posten in der Föderation bekleiden.",
-  "status": "draft",
+  "text": " Dem Namen nach nur ein Unterausschuss, zählt das\n Gremium über 2.000 Mitglieder. Sie vertreten Behörden,\n Unternehmen und verschiedene Wissenschaftsdisziplinen.\n Den operativen Kern bilden sieben Mitglieder, die alle hohe\n Ämter in der Föderation bekleiden.",
+  "status": "reviewed",
   "src": "d6c6e541",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  }
 }

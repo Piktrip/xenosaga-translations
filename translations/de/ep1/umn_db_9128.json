@@ -1,16 +1,16 @@
 {
  "ep1-u7e627c88c5": {
   "text": "Marienkind",
-  "status": "draft",
+  "status": "reviewed",
   "src": "7e627c88",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-ub8ab095b0f": {
-  "text": " Aus dem Grimm’schen Märchen {15020507}Marienkind{15020500}. Darin\n erhält ein Mädchen von der Jungfrau Maria die\n Schlüssel zu den 13 Türen im Himmel.",
-  "status": "draft",
+  "text": " Aus dem Märchen {15020507}Marienkind{15020500} der Brüder Grimm. Darin\n erhält ein Mädchen von der Jungfrau Maria die\n Schlüssel zu den 13 Türen im Himmel.",
+  "status": "reviewed",
   "src": "69c1f042",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  }
 }

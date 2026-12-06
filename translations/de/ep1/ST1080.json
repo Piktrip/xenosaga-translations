@@ -1,485 +1,485 @@
 {
  "ep1-0f3924e017": {
   "text": "Selbst wenn ich’s wüsste … ich würd’s euch nicht sagen.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "0f3924e0",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-131acabb7e": {
   "text": "Zum Schluss habe ich das Falsche gesagt. Jetzt macht er wohl ganz dicht. Wir sollten warten, bis er wieder zugänglicher ist.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "131acabb",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-13a82f3621": {
   "text": "Oh! Der will wohl reden. Weiter geht’s!",
-  "status": "draft",
+  "status": "reviewed",
   "src": "13a82f36",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-1a36505694": {
   "text": "Na toll, jetzt schmollt er. Mann … Der redet wohl erst wieder mit uns, wenn wir ihn ’ne Weile in Ruhe lassen.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "1a365056",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-1ea1054616": {
-  "text": "Mach nur so weiter, dann landet meine berühmte\n„Eiserne Faust“ einen kritischen Treffer!",
-  "status": "draft",
+  "text": "Mach nur so weiter, dann verpasst dir meine\nberühmte „Eiserne Faust“ einen kritischen Treffer!",
+  "status": "reviewed",
   "src": "1ea10546",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-2370cce451": {
   "text": "Ich sag euch gar nichts!",
-  "status": "draft",
+  "status": "reviewed",
   "src": "2370cce4",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-25b053bd61": {
   "text": "Was? Der Gefangene? Ich hab kurz weggesehen, und schon war er weg.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "25b053bd",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-26beec82b4": {
   "text": "Er nimmt mich nicht ernst. War ich zu höflich? Sollen wir etwas warten und es dann noch mal versuchen?",
-  "status": "draft",
+  "status": "reviewed",
   "src": "26beec82",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-2b33923366": {
-  "text": "War ich vielleicht zu hart? Wir lassen besser etwas Zeit verstreichen.",
-  "status": "draft",
+  "text": "War ich vielleicht zu hart? Wir warten besser noch ein wenig.",
+  "status": "reviewed",
   "src": "2b339233",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-2fe7f55205": {
-  "text": "Wir sind schon oft in einen Hinterhalt geraten. Bleib wachsam, Kleiner Meister.",
-  "status": "draft",
+  "text": "Wir sind schon oft auf Gegner gestoßen, wo wir keine erwartet haben. Bleib wachsam, Kleiner Meister.",
+  "status": "reviewed",
   "src": "2fe7f552",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-337ea4ee99": {
-  "text": "Sie sind ein guter Mensch. Das sehe ich Ihnen an. Wenn Sie an Ihre verwundeten Kameraden denken, verbietet Ihnen Ihr Gewissen, uns zu sagen, wo /[color(0x329bbe)]Karte Nr. 3/[color(0x808080)] ist, nicht wahr? Ich verstehe. Wir warten, bis Sie bereit sind, es uns zu sagen.",
-  "status": "draft",
+  "text": "Sie sind ein guter Mensch. Das sehe ich an Ihrem Blick. Wenn Sie an Ihre verwundeten Kameraden denken, verbietet Ihnen Ihr Gewissen, uns zu sagen, wo /[color(0x329bbe)]Karte Nr. 3/[color(0x808080)] ist, nicht wahr? Ich verstehe. Wir warten, bis Sie bereit sind, es uns zu sagen.",
+  "status": "reviewed",
   "src": "337ea4ee",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-38e9b8cfc0": {
   "text": "Ich glaub nicht, dass er noch Verstärkung gerufen hat. Der ist bestimmt einfach in eine Rettungskapsel gestiegen und abgehauen.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "38e9b8cf",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-39bb7536fd": {
   "text": "Er will vielleicht nicht reden, doch auch ein Verhör braucht Mitgefühl. Soll ich ihn höflich fragen?",
-  "status": "draft",
+  "status": "reviewed",
   "src": "39bb7536",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-3cd7cbb691": {
   "text": "Jetzt schmollt er. Die U-TIC-Soldaten sind echt jämmerlich. Der sagt so bald nichts mehr.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "3cd7cbb6",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-3d72fd7c37": {
   "text": "Nein, das kann ich euch nicht sagen.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "3d72fd7c",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-422c6d6906": {
   "text": "Ich melde Shelley gerade, dass der Kleine Meister auf dem Weg zur Brücke ist.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "422c6d69",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-45acc66866": {
   "text": "Ich dachte, ich wäre hartnäckig genug. Uns bleibt nur, geduldig dranzubleiben.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "45acc668",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-4a74b233f8": {
   "text": "Hallo, Kleiner Meister. Tut mir leid, ich hab gerade zu tun. Wie ich sehe, hast du die Schlüsselkarte. Gut, gut.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "4a74b233",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-4ab212dbe8": {
   "text": "Bist du zu nett, tanzt er dir auf der Nase rum. Dem muss klar sein, in welcher Lage er steckt.\nDarf ich ihn etwas härter rannehmen?",
-  "status": "draft",
+  "status": "reviewed",
   "src": "4ab212db",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-51624cd562": {
   "text": "Hab ich doch gesagt: Aus mir kriegt ihr gar nichts raus!",
-  "status": "draft",
+  "status": "reviewed",
   "src": "51624cd5",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-56f27f5039": {
   "text": "Mir reißt gleich der Geduldsfaden. Wo ist /[color(0x329bbe)]Karte Nr. 3/[color(0x808080)]? Na, was ist? Redest du oder nicht? Zeit für Klartext.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "56f27f50",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-58a2ed274d": {
   "text": "/[color(0x329bbe)]Karte Nr. 3/[color(0x808080)] ist in Fregattenkapitän Margulis’ Kabine.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "58a2ed27",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-5d523a8690": {
   "text": "/[label(Durandal-Crewmitglied 2)]",
-  "status": "draft",
+  "status": "reviewed",
   "src": "5d523a86",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-5f8043b0a1": {
-  "text": "Sie sehen müde aus. Sagen Sie uns, wo /[color(0x329bbe)]Karte Nr. 3/[color(0x808080)] ist, dann ist das Verhör vorbei. Wollen Sie immer noch nicht reden?",
-  "status": "draft",
+  "text": "Sie wirken langsam etwas müde. Sagen Sie uns, wo /[color(0x329bbe)]Karte Nr. 3/[color(0x808080)] ist, dann ist das Verhör vorbei. Möchten Sie immer noch nicht reden?",
+  "status": "reviewed",
   "src": "5f8043b0",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-73e40af495": {
   "text": "Er schweigt noch. Sollen wir mehr Druck machen?",
-  "status": "draft",
+  "status": "reviewed",
   "src": "73e40af4",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-7b1f0ee811": {
-  "text": "Wenn es möglich wäre … aber wirklich nur, wenn es geht: Würden Sie uns das verraten? Es tut mir leid, Ihnen solche Umstände zu machen.",
-  "status": "draft",
+  "text": "Wenn es Ihnen möglich ist … wirklich nur, wenn es geht, würden Sie uns das verraten? Es tut mir leid, Ihnen solche Umstände zu machen.",
+  "status": "reviewed",
   "src": "7b1f0ee8",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-7b46b6fac6": {
   "text": "Ich beantworte keine Fragen.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "7b46b6fa",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-7c075edb01": {
   "text": "Ich dachte, es liefe gut, aber … ich hätte entschlossener sein sollen. Wir setzen das Verhör wohl besser erst in einer Weile fort.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "7c075edb",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-826234cdc1": {
-  "text": "Soll ich noch mal so fragen, dass ihm die Antwort leichter fällt?",
-  "status": "draft",
+  "text": "Soll ich es noch einmal versuchen und es ihm leichter machen, zu antworten?",
+  "status": "reviewed",
   "src": "826234cd",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-869e71afef": {
-  "text": "Bist du taub? Rede endlich! Wo ist /[color(0x329bbe)]Karte Nr. 3/[color(0x808080)]? Sag’s, bevor dir was passiert!",
-  "status": "draft",
+  "text": "Bist du taub? Hab ich nicht gesagt, du sollst reden?! Wo ist /[color(0x329bbe)]Karte Nr. 3/[color(0x808080)]? Sag’s, bevor dir was passiert!",
+  "status": "reviewed",
   "src": "869e71af",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-887465c28d": {
   "text": "Er scheint bereit zu sein, mit uns zu sprechen. Sollen wir weitermachen?",
-  "status": "draft",
+  "status": "reviewed",
   "src": "887465c2",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-8bd5ccd206": {
-  "text": "Kaum war ich im Raum, griff mich einer an. Zum Glück war er nicht besonders stark. Seien Sie bitte vorsichtig, wenn Sie einen neuen Bereich betreten.",
-  "status": "draft",
+  "text": "Kaum war ich im Raum, hat mich einer angegriffen. Zum Glück war er nicht besonders stark. Aber … seien Sie bitte vorsichtig, wenn Sie einen neuen Bereich betreten.",
+  "status": "reviewed",
   "src": "8bd5ccd2",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-8cb10c585d": {
   "text": "Ich dachte, er redet, aber von wegen. Warten wir kurz, dann machen wir mehr Druck.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "8cb10c58",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-8d14b68fe4": {
-  "text": "Wir zählen auf Sie, Kleiner Meister. Überlassen Sie das uns und eilen Sie zur Brücke.",
-  "status": "draft",
+  "text": "Wir zählen auf Sie, Kleiner Meister. Überlassen Sie das uns und gehen Sie schnell zur Brücke.",
+  "status": "reviewed",
   "src": "8d14b68f",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-91f7b4d89f": {
   "text": "Mann, der Kerl macht mich fertig. Er weiß, wo die Schlüsselkarte ist, rückt aber nicht damit raus.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "91f7b4d8",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-950c633143": {
-  "text": "Wo ist /[color(0x329bbe)]Karte Nr. 3/[color(0x808080)] …? Auf eine ganz normale Frage sagt er nichts. Man muss schon mit dem Herzen dabei sein! Soll ich ihn höflich fragen, damit ihm die Antwort leichter fällt?",
-  "status": "draft",
+  "text": "Wo ist /[color(0x329bbe)]Karte Nr. 3/[color(0x808080)] …? Auf eine ganz normale Frage sagt er nichts. Bei so was muss man mit dem Herzen dabei sein! Soll ich ihn höflich fragen, damit er leichter antworten kann?",
+  "status": "reviewed",
   "src": "950c6331",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-97be50711c": {
-  "text": "Wenn du echt nicht reden willst, such’s dir aus: Ellenbogen oder Knie. Was willst du behalten?",
-  "status": "draft",
+  "text": "Wenn du echt nicht reden willst, such’s dir aus: Was willst du behalten, deine Ellenbogen oder deine Knie?",
+  "status": "reviewed",
   "src": "97be5071",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-9f46fd70d2": {
   "text": "Ha! Hab ich doch gesagt: Aus mir kriegt ihr gar nichts raus!",
-  "status": "draft",
+  "status": "reviewed",
   "src": "9f46fd70",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-a553803fe6": {
   "text": "So wird das nichts. Machen wir weiter, wenn er sich beruhigt hat?",
-  "status": "draft",
+  "status": "reviewed",
   "src": "a553803f",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-a5834f0d76": {
   "text": "Ich war wohl etwas voreilig. Wir sollten das Verhör später fortsetzen.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "a5834f0d",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-a7c53b139c": {
   "text": "Ähm, verzeihen Sie, wüssten Sie zufällig, wo /[color(0x329bbe)]Karte Nr. 3/[color(0x808080)] ist?",
-  "status": "draft",
+  "status": "reviewed",
   "src": "a7c53b13",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-a936a613c1": {
   "text": "Sollen wir eine Weile warten, bis er wieder reden kann?",
-  "status": "draft",
+  "status": "reviewed",
   "src": "a936a613",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-ab4b64369f": {
   "text": "Soll ich ihn noch einmal höflich fragen, ganz in Ruhe?",
-  "status": "draft",
+  "status": "reviewed",
   "src": "ab4b6436",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-b08cbc67f0": {
   "text": "Er hat mich gar nicht ernst genommen. Wir warten besser, bis er sich beruhigt hat.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "b08cbc67",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-b4d0d7ddb8": {
   "text": "/[label(Durandal-Crewmitglied 1)]",
-  "status": "draft",
+  "status": "reviewed",
   "src": "b4d0d7dd",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-b78fe876e2": {
   "text": "Klar nimmt er dich nicht ernst, so nett wie du bist! Der ist unser Gefangener. Da kannst du ruhig Druck machen. Jetzt lassen wir ihn wohl erst mal in Ruhe.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "b78fe876",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-baa3ffe9d6": {
   "text": "Sie sind zu hart zu ihm. Wenn Sie ihm den Mut nehmen, redet er erst recht nicht. Wir sollten ihm etwas Zeit geben.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "baa3ffe9",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-bb31e16c44": {
-  "text": "Mann, der Kerl schweigt bis zum bitteren Ende. Da müssen wir wohl dranbleiben.",
-  "status": "draft",
+  "text": "Mann, der Kerl will ums Verrecken nicht reden. Da müssen wir wohl dranbleiben.",
+  "status": "reviewed",
   "src": "bb31e16c",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-bdb2c5c8d0": {
-  "text": "Wenn du so weit bist, stürm rein und bring die Brücke unter deine Kontrolle. Wer weiß, wann noch eine feindliche Flotte hertransferiert wird.",
-  "status": "draft",
+  "text": "Wenn du so weit bist, rein da und schnell die Brücke sichern. Wer weiß, ob nicht noch mehr feindliche Flotten herüberspringen.",
+  "status": "reviewed",
   "src": "bdb2c5c8",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-c14b6fbe92": {
   "text": "Die Tür geht wohl nur mit /[color(0x329bbe)]Karte Nr. 3/[color(0x808080)] auf. Wo sie ist, weiß ich leider nicht …",
-  "status": "draft",
+  "status": "reviewed",
   "src": "c14b6fbe",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-c6407e37eb": {
   "text": "Mann, am Ende warst du zu nett. Hättest du Klartext geredet, hätte er ausgepackt. Jetzt heißt’s warten und dann noch mal fragen.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "c6407e37",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-c7b1a1beef": {
   "text": "Einmal ganz rum durch den fünften Gang. Hinter dem sechsten Gang ist seine Kabine.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "c7b1a1be",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-c9dd7c3605": {
   "text": "Du weißt, wo die Brücke ist, oder? Raus aus dem Raum, dann den fünften Gang nach Westen. Hinter Tür Nr. 3 müsste sie sein.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "c9dd7c36",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-cf7ebc5fe6": {
   "text": "Ich sag’s keinem weiter! Los, spuck’s aus, bevor dir was passiert!",
-  "status": "draft",
+  "status": "reviewed",
   "src": "cf7ebc5f",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-d163404d35": {
   "text": "Der muss reden. Uns läuft die Zeit davon. Darf ich ihn beim Verhör ein bisschen in die Mangel nehmen?",
-  "status": "draft",
+  "status": "reviewed",
   "src": "d163404d",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-d1d4699f5d": {
   "text": "/[color(0x329bbe)]Karte Nr. 3/[color(0x808080)] ist …",
-  "status": "draft",
+  "status": "reviewed",
   "src": "d1d4699f",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-d23dd3eb12": {
   "text": "/[color(0x329bbe)]Karte Nr. 3/[color(0x808080)]? W-wer weiß?",
-  "status": "draft",
+  "status": "reviewed",
   "src": "d23dd3eb",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-d6954a65fd": {
-  "text": "Na also! Wir wissen, wo die Brücke und die Schlüsselkarte sind. Den Rest machst du, Kleiner Meister!",
-  "status": "draft",
+  "text": "Na also! Wir wissen jetzt, wo Brücke und Schlüsselkarte sind. Der Rest liegt bei dir, Kleiner Meister!",
+  "status": "reviewed",
   "src": "d6954a65",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-d91665468d": {
   "text": "Ich hab Geduld. Aber wenn du nicht bald redest, ist Schluss mit nett.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "d9166546",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-d949e427bb": {
-  "text": "Wissen Sie zufällig, wo /[color(0x329bbe)]Karte Nr. 3/[color(0x808080)] ist? Wenn wir sie nicht finden, bekommen wir Ärger. Sagen Sie es uns bitte. Wir stellen damit nichts an.",
-  "status": "draft",
+  "text": "Wüssten Sie zufällig, wo /[color(0x329bbe)]Karte Nr. 3/[color(0x808080)] ist? Wenn wir sie nicht finden, kriegen wir ziemlichen Ärger. Würden Sie es uns bitte sagen? Wir stellen damit nichts an.",
+  "status": "reviewed",
   "src": "d949e427",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-da90f5ff4a": {
   "text": "Weiß nicht.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "da90f5ff",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-e809312028": {
-  "text": "Wenn er im Guten nicht reden will, bleibt uns wohl nur Gewalt. Aber vorher frag ich ihn noch mal,\nso, dass er’s versteht. Einverstanden?",
-  "status": "draft",
+  "text": "Wenn er im Guten nicht reden will, bleibt uns wohl nur Gewalt. Aber darf ich ihn vorher noch mal fragen,\nso, dass er’s versteht?",
+  "status": "reviewed",
   "src": "e8093120",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-ea2f7f0734": {
   "text": "Ich hab wohl keine Wahl …",
-  "status": "draft",
+  "status": "reviewed",
   "src": "ea2f7f07",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-eb6c385817": {
-  "text": "Keine Ahnung, ob die Soldaten auf dem U-TIC-Schiff gut vorbereitet sind oder einfach feige. Die verstecken sich und lauern uns auf.",
-  "status": "draft",
+  "text": "Keine Ahnung, ob die Soldaten auf dem U-TIC-Schiff gut vorbereitet sind oder einfach feige. Die verstecken sich hinter allem Möglichen und lauern uns auf.",
+  "status": "reviewed",
   "src": "eb6c3858",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-f150c2ad8e": {
-  "text": "Kaum werd ich etwas ruppig, guck dir den an. Den lassen wir lieber ’ne Weile in Ruhe.",
-  "status": "draft",
+  "text": "Ein bisschen Druck, und guck dir den jetzt an. Den lassen wir lieber ’ne Weile in Ruhe.",
+  "status": "reviewed",
   "src": "f150c2ad",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-f7e561a89f": {
   "text": "Tut mir leid, ich habe keine Zeit, mich umzudrehen.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "f7e561a8",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-f8e21b4adc": {
-  "text": "He, he, he!",
-  "status": "draft",
+  "text": "Hey! Hey! Hey!",
+  "status": "reviewed",
   "src": "f8e21b4a",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-fcf08aad34": {
   "text": "Der Kerl ist unverschämt. Du warst zu nett zu ihm.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "fcf08aad",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-fd6782fbfb": {
   "text": "Hinter Tür Nr. 3 liegt wohl die Brücke des U-TIC-Schiffs. Als wir reinstürmen wollten, haben sie die Tür verriegelt.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "fd6782fb",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  }
 }

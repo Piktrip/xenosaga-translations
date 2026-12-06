@@ -1,16 +1,16 @@
 {
  "ep1-u4468e5deab": {
   "text": "Generator",
-  "status": "draft",
+  "status": "reviewed",
   "src": "4468e5de",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-u4f671e4c80": {
   "text": " Im Spiel ist damit der Hauptantrieb der Elsa gemeint.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "e95a7cb5",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  }
 }

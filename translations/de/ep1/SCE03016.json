@@ -1,44 +1,44 @@
 {
  "ep1-028d196207": {
-  "text": "Allen, du hältst mir den Rücken frei,\nja?",
-  "status": "draft",
+  "text": "Allen, halt mir den Rücken frei,\nja?",
+  "status": "reviewed",
   "src": "028d1962",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-103ab857ec": {
   "text": "… Verstanden.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "103ab857",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-11e0f78faa": {
   "text": "Ach … reiß dich zusammen.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "11e0f78f",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-c1eb72435d": {
   "text": "Los geht’s.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "c1eb7243",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-cd7dff9e76": {
   "text": "Ich halte dir den Rücken frei,\negal, was passiert.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "cd7dff9e",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-f5d39870ac": {
   "text": "Verbindung wird aufgebaut.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "f5d39870",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  }
 }

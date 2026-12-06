@@ -1,135 +1,135 @@
 {
  "ep1-u12c04ed16d": {
-  "text": "  {0C808080}Vector Industries und Hyams führen\n  den Robotermarkt an. Beide setzen\n  in ihren Produkten die Steuerungen für\n  Mehrzweckroboter von Tesla Instruments ein.{0C545448}",
-  "status": "draft",
+  "text": "  {0C808080}Vector Industries und Hyams liegen beim\n  Roboterabsatz vorn. Beide setzen auf die\n  Steuerungen für Mehrzweckroboter von\n  Tesla Instruments.{0C545448}",
+  "status": "reviewed",
   "src": "79eb3e8f",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-u1f91b70cb4": {
   "text": "{0D02}Anlagehinweis – Basisindustrie",
-  "status": "draft",
+  "status": "reviewed",
   "src": "88d122d7",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-u2192b22843": {
   "text": "{0C545448}  Tesla Instruments hält bei Steuerchips\n  für Mehrzweckroboter den größten\n  Marktanteil. Bei Mehrzweckhalbleitern\n  liegt das Unternehmen auf Platz fünf.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "6e894918",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-u221335f47f": {
   "text": "   ┃Anlagebetrag        │{0C308080} 1.000G{0C808080} ┃",
-  "status": "draft",
+  "status": "reviewed",
   "src": "40c62f4e",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-u249538d14c": {
   "text": "┃{0C308080} 3. Chemical Union Distribution Center{0C808080}  ┃",
-  "status": "draft",
+  "status": "reviewed",
   "src": "900b0271",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-u339c45ddcf": {
   "text": "  Bitte lesen Sie die Artikel zu den\n  empfohlenen Aktien aufmerksam durch.\n  Antworten Sie dann so bald wie möglich\n  auf diese E-Mail {0C808080}und teilen Sie uns mit,\n  für welche Anlage Sie sich entscheiden.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "214dfb4c",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-u35e6ca2930": {
   "text": "┃{0C308080} 1. Venture Link{0C808080}                        ┃",
-  "status": "draft",
+  "status": "reviewed",
   "src": "06fb7a9d",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-u3dfc4c121a": {
-  "text": "{0C808080}■ Was bringt Ihnen die Anlage?{0C545448}\n   {0C308080}Unternehmen {0C808080}zahlen {0C308080}Dividenden{0C808080}, teils in\n   Form von {0C308080}Objekten {0C808080}aus eigener Produktion.\n   Außerdem können Sie mit vergünstigten\n   {0C308080}Verkaufspreisen{0C808080} rechnen.{0C545448}",
-  "status": "draft",
+  "text": "{0C808080}■ Was bringt Ihnen die Anlage?{0C545448}\n   {0C308080}Unternehmen {0C808080}zahlen {0C308080}Dividenden{0C808080}, teils in\n   Form von {0C308080}Objekten {0C808080}aus eigener Produktion.\n   Außerdem können Sie mit\n   {0C308080}Sonderpreisen{0C808080} rechnen.{0C545448}",
+  "status": "reviewed",
   "src": "e961bf91",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-u62eed75e17": {
-  "text": "{0C545448}  Das Chemical Union Distribution Center\n  (C.U.D.C.) wurde von mehreren Firmen der\n  Pharmabranche gemeinsam finanziert und\n  gegründet. Es soll für reibungslose\n  Vertriebswege sorgen und die Kosten\n  senken.",
-  "status": "draft",
+  "text": "{0C545448}  Mehrere Firmen der Pharmabranche haben\n  das Chemical Union Distribution Center\n  (C.U.D.C.) gemeinsam gegründet und\n  finanziert. Es soll den Vertrieb\n  vereinfachen und die Kosten senken.",
+  "status": "reviewed",
   "src": "14a65e20",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-u62f2f59c00": {
-  "text": "  @*{0C808080}Der Anlagebetrag bleibt gleich, egal,\n  für welches Unternehmen Sie sich entscheiden.{0C808080}",
-  "status": "draft",
+  "text": "  @*{0C808080}Der Anlagebetrag ist für jedes der\n  Unternehmen gleich.{0C808080}",
+  "status": "reviewed",
   "src": "e41f6ff3",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-u70a9050362": {
   "text": "  Derzeit werden Maßnahmen umgesetzt,\n  um das Vertriebszentrum effizienter\n  zu machen.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "07da1c67",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-u7f059db512": {
-  "text": "  Venture Link hat die Entwicklung des\n  Rigel-Teilchenbeschleunigers mit hohem\n  Nutzen bei geringen Kosten abgeschlossen.",
-  "status": "draft",
+  "text": "  Venture Link hat die Entwicklung des\n  Rigel-Teilchenbeschleunigers abgeschlossen.\n  Das Gerät ist besonders wirtschaftlich.",
+  "status": "reviewed",
   "src": "1e0d1052",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-u8011aa05bb": {
   "text": "{0C808080}■ Was ist der UM-Fonds?{0C545448}\n   Unsere Anlageberater empfehlen Ihnen\n   die aus ihrer Sicht besten Anlagen.\n   Als Kunde können Sie frei zwischen\n   zahlreichen Anlagemöglichkeiten\n   wählen. {0C808080}Pro Investition dürfen Sie\n   sich allerdings nur für ein einziges\n   Unternehmen entscheiden.{0C545448}",
-  "status": "draft",
+  "status": "reviewed",
   "src": "553d6a4d",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-u84aec59988": {
   "text": "  {0C808080}Zu den 17 beteiligten Unternehmen gehören\n  Vector-Tenan Pharmaceuticals, Dawson\n  Pharmaceuticals und Hasegawa Biochemical.{0C545448}",
-  "status": "draft",
+  "status": "reviewed",
   "src": "6e201250",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-u9f7e420d92": {
   "text": "  {0C782A2A}Bitte beachten Sie, dass wir E-Mails,\n  die nach Ablauf der Frist eingehen,\n  nicht berücksichtigen können.{0C808080}",
-  "status": "draft",
+  "status": "reviewed",
   "src": "73ae1eff",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-ub5deb4923c": {
-  "text": "  {0C545448}{15020401} Wir informieren Sie über den\n  Investmentfonds {0C808080}UM-Fonds{0C545448}, den Sie über\n  {0C308080}Sugiyama Securities{0C545448} zeichnen können.",
-  "status": "draft",
+  "text": "  {0C545448}{15020401} Wir stellen Ihnen den {0C808080}UM-Fonds{0C545448} vor.\n  In diesen Investmentfonds können Sie über\n  {0C308080}Sugiyama Securities{0C545448} investieren.",
+  "status": "reviewed",
   "src": "281be004",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-ue3f690a2a5": {
   "text": "{0C545448}  Venture Link bietet seinen\n  Teilchengenerator im ganzen Universum an.\n  Er nutzt Technik aus der Erforschung\n  von Rigel-Teilchen. Sein kompakter Kern\n  beschleunigt Teilchen hocheffizient\n  und energiesparend.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "6f647e99",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-uebf35b592e": {
   "text": "  Neuerdings {0C808080}wird darüber spekuliert, ob\n  der Rigel-Teilchenbeschleuniger auch in\n  der Strahlenwaffe zum Einsatz kommt,\n  die Vector Industries entwickelt.{0C545448}",
-  "status": "draft",
+  "status": "reviewed",
   "src": "b083f3c8",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-uf1525fa4e5": {
   "text": "┃{0C308080} 2. Tesla Instruments{0C808080}                   ┃",
-  "status": "draft",
+  "status": "reviewed",
   "src": "00743285",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  }
 }

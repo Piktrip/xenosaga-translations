@@ -1,16 +1,16 @@
 {
  "ep1-b32a0a3fa3": {
   "text": "Hinuntergehen?",
-  "status": "draft",
+  "status": "reviewed",
   "src": "b32a0a3f",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-fc39eac0a8": {
   "text": "Störung in der Raumzeit. Hineinspringen?",
-  "status": "draft",
+  "status": "reviewed",
   "src": "fc39eac0",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  }
 }

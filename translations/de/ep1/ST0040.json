@@ -1,17 +1,17 @@
 {
  "ep1-1443a77403": {
   "text": "Seufz … schon wieder versetzt. Dabei hab ich mich rausgeschlichen, ohne meinem Chef was zu sagen …",
-  "status": "draft",
+  "status": "reviewed",
   "src": "1443a774",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-14b4e12fa7": {
-  "text": "Ach, wenn ich das Schott geschlossen lasse, komm ich hier nicht durch.",
-  "status": "draft",
+  "text": "Ach, klar. Solange das Schott zu ist, komm ich hier nicht durch.",
+  "status": "reviewed",
   "src": "14b4e12f",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-182370b400": {
   "text": "...\n",
@@ -22,545 +22,545 @@
  },
  "ep1-1cd1a77218": {
   "text": "Auf dem Schlachtfeld muss man immer Ruhe bewahren.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "1cd1a772",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-1e4a159c5c": {
-  "text": "Auf Anweisung der C.R. tauschen wir versiegeltes Hochenergienanomaterial aus. Ohne Aktivierungssignal ist es harmlos. Wir arbeiten hier aber trotzdem mit Sprengstoff. Seien Sie bitte vorsichtig.",
-  "status": "draft",
+  "text": "Laut C.R.-Anweisung tauschen wir das versiegelte Hochenergienanomaterial aus. Ohne Aktivierungssignal ist es ungefährlich. Es ist aber trotzdem Sprengstoff. Seien Sie bitte vorsichtig.",
+  "status": "reviewed",
   "src": "1e4a159c",
   "note": "C.R. ist im Quellskript nicht ausgeschrieben und bleibt unverändert.",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-1edd95b145": {
   "text": "D-danke, dass Sie ihm zugehört haben.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "1edd95b1",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-20b8a8240a": {
   "text": "Danke, dass Sie sich mein Gemecker angehört haben. Machen Sie bei Gelegenheit die Container hier auf. Wenn Sie was finden, nehmen Sie’s ruhig mit.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "20b8a824",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-21e2caea44": {
   "text": "Warum",
-  "status": "draft",
+  "status": "reviewed",
   "src": "21e2caea",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-2a0ce9d692": {
   "text": "S-sag mal, warst du heute früh nicht da, als ich aus meinem Zimmer kam?",
-  "status": "draft",
+  "status": "reviewed",
   "src": "2a0ce9d6",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-2ff1c893fc": {
   "text": "Ups … dran vorbei. Was mach ich denn da?",
-  "status": "draft",
+  "status": "reviewed",
   "src": "2ff1c893",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-2ff212a834": {
   "text": "Damit fliegt so einiges in die Luft … Hihihi.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "2ff212a8",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-325194e360": {
   "text": "Verzeihung, halten Sie bitte Abstand vom Kran. Die verdammte alte Schrottkiste spinnt.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "325194e3",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-347f0ede81": {
   "text": "Sagen Sie Bescheid, wenn Sie fertig sind. Dann gehen wir zusammen einen Kaffee trinken.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "347f0ede",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-3736989900": {
   "text": "Ja, ich kenne die Gnosis ziemlich gut\nNicht wirklich",
-  "status": "draft",
+  "status": "reviewed",
   "src": "37369899",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-39049262de": {
-  "text": "Na ja. Vielleicht frag ich lieber Allen nach einem Date.",
-  "status": "draft",
+  "text": "Tja. Vielleicht frag ich lieber Allen, ob er mit mir ausgeht.",
+  "status": "reviewed",
   "src": "39049262",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-3ec533a500": {
   "text": "In letzter Zeit ist das immer so …",
-  "status": "draft",
+  "status": "reviewed",
   "src": "3ec533a5",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-3f3711b885": {
   "text": "Ich war geschockt. Ich hielt das alles für ein Märchen.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "3f3711b8",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-42b9326d4f": {
   "text": "Was mach ich denn da …?",
-  "status": "draft",
+  "status": "reviewed",
   "src": "42b9326d",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-457306e0e2": {
   "text": "Der Durchgang ist wieder offen, aber der Kran ist noch nicht ganz repariert.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "457306e0",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-4837753998": {
   "text": "/[label(Warnung)]",
-  "status": "draft",
+  "status": "reviewed",
   "src": "48377539",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-49ead8c8f8": {
-  "text": "Ich hab doch nicht in dein Zimmer geguckt! Und auch nix Anzügliches gedacht oder dich anbaggern wollen!",
-  "status": "draft",
+  "text": "Ich hab doch nicht in dein Zimmer geguckt, nix Anzügliches gedacht und dich nicht anbaggern wollen!",
+  "status": "reviewed",
   "src": "49ead8c8",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-49f22d2ff0": {
   "text": "Mich kann nichts überraschen!",
-  "status": "draft",
+  "status": "reviewed",
   "src": "49f22d2f",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-4a0c4f5f16": {
   "text": "Der verdammte alte Kran spinnt. Bis wir ihn wieder flott haben, darf hier keiner vorbei. Und fassen Sie bitte nichts an.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "4a0c4f5f",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-4b46175024": {
   "text": "Ach, danke. Etwas mehr Begeisterung beim Zuhören hätte aber nicht geschadet.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "4b461750",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-5657d7f843": {
-  "text": "Das ist quasi Futter für Nanomaschinen, die kleine Schäden am Schiff selbst beheben. Der Reparaturstabilisator ist das eine, aber der Treibstoff,\neine hochmolekulare Verbindung, ist instabil und gefährlich.",
-  "status": "draft",
+  "text": "Das ist praktisch Futter für die Nanomaschinen, die kleine Schäden am Schiff automatisch beheben. Der Reparaturstabilisator ist das eine.\nAber ihr Treibstoff ist eine hochmolekulare Verbindung, instabil und gefährlich.",
+  "status": "reviewed",
   "src": "5657d7f8",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-5917707919": {
   "text": "Als Segmentadresse Nr. 18 gekennzeichnet.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "59177079",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-592d1ae337": {
   "text": "Wussten Sie das?",
-  "status": "draft",
+  "status": "reviewed",
   "src": "592d1ae3",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-5b0d9c9d72": {
   "text": "Dieses Tor ist derzeit versiegelt. Bitte benutzen Sie ein anderes Tor.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "5b0d9c9d",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-5f9379d779": {
   "text": "N-nein, auf keinen Fall! Ich les doch bloß die Infotafel!",
-  "status": "draft",
+  "status": "reviewed",
   "src": "5f9379d7",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-61a7949e40": {
   "text": "Segmentadresse Nr. 18 entschlüsselt.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "61a7949e",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-61b2b7de11": {
   "text": "Ich? Ich hab Feierabend. So ein räudiger Marineinfanterist, wohl ein Kumpel vom Leutnant, schleicht bei uns herum. Der lenkt mich nur ab!",
-  "status": "draft",
+  "status": "reviewed",
   "src": "61b2b7de",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-6734d8ddf6": {
   "text": "richtig?!",
-  "status": "draft",
+  "status": "reviewed",
   "src": "6734d8dd",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-696af246b8": {
   "text": "Es tut mir leid, aber die Tür ist zurzeit gesperrt.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "696af246",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-698d2b63b4": {
-  "text": "Schon der Gedanke daran macht mir solche Angst, dass ich nicht schlafen kann. Seit ich an Bord bin, hab ich kaum geschlafen.",
-  "status": "draft",
+  "text": "Schon der Gedanke daran macht mir solche Angst, dass ich nicht schlafen kann. Seit ich an Bord bin, hab ich nicht mehr richtig geschlafen.",
+  "status": "reviewed",
   "src": "698d2b63",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-72ed273338": {
   "text": "Wussten Sie das? Die Gnosis können überall auftauchen, sogar im All oder mitten im Schiff.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "72ed2733",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-72f7f3e841": {
   "text": "Überhaupt nicht. Ich rede gern mit den Realianern!",
-  "status": "draft",
+  "status": "reviewed",
   "src": "72f7f3e8",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-73ca127cb2": {
   "text": "Aber wenn ich so auf ihn warte, ist es fast, als wär ich bei ihm, ",
-  "status": "draft",
+  "status": "reviewed",
   "src": "73ca127c",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-74bccd3b08": {
   "text": "Hört auf, mich zu ärgern! Ich kann nicht mehr! Mamaaa!",
-  "status": "draft",
+  "status": "reviewed",
   "src": "74bccd3b",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-78cb8ace7d": {
   "text": "Japp, genau. ",
-  "status": "draft",
+  "status": "reviewed",
   "src": "78cb8ace",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-78e7d06d10": {
   "text": "Verzeihung. Das musste raus. Hat gutgetan.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "78e7d06d",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-7ffdc4e341": {
-  "text": "Ah, Chefingenieurin Uzuki. Leutnant Caspase möchte mit Ihnen über die Wartung der Realianer sprechen.",
-  "status": "draft",
+  "text": "Ah, Chefingenieurin Uzuki! Leutnant Caspase möchte Sie wegen der Justierung der Realianer sprechen.",
+  "status": "reviewed",
   "src": "7ffdc4e3",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-83d248874a": {
-  "text": "Bei der Bergung kamen mehrere Arbeiter ums Leben. Ich hab’s gesehen. Kaum haben sie das Ding berührt, waren sie weg. Kann man so was Gefährliches wirklich\noffen herumtransportieren?",
-  "status": "draft",
+  "text": "Bei der Bergung kamen mehrere Arbeiter ums Leben. Ich hab’s gesehen. Sie haben das Ding berührt und waren im selben Moment weg. Können wir so was Gefährliches\nwirklich offen transportieren?",
+  "status": "reviewed",
   "src": "83d24887",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-849d237b68": {
   "text": "… Wirklich?",
-  "status": "draft",
+  "status": "reviewed",
   "src": "849d237b",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-888603d61a": {
-  "text": "Seit seiner Ernennung war der Leutnant wohl nur als Truppenarzt im Einsatz. Allein kriegt er nichts hin. Muss lästig sein, wenn man Sie ständig\nherbeiruft.",
-  "status": "draft",
+  "text": "Der Leutnant war seit seiner Ernennung wohl nur Truppenarzt. Allein kriegt er nichts hin. Ganz schön anstrengend, wenn man Sie ständig\nso herbestellt.",
+  "status": "reviewed",
   "src": "888603d6",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-976214dcef": {
   "text": "Bleiben Sie weg. Lassen Sie mich einfach in Ruhe, ja?",
-  "status": "draft",
+  "status": "reviewed",
   "src": "976214dc",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-9c6ca657cb": {
   "text": "Keine Ahnung, wann die Reparatur fertig ist. Tut mir wirklich leid.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "9c6ca657",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-9d24349495": {
-  "text": "Wir Soldaten lernen im Drill, in jeder Lage einen kühlen Kopf zu behalten.",
-  "status": "draft",
+  "text": "Uns Soldaten bringt man bei, in jeder Lage einen kühlen Kopf zu behalten.",
+  "status": "reviewed",
   "src": "9d243494",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-a23b85408f": {
-  "text": "Ich bin Maat Nobutake. Bitte entschuldigen Sie die Umstände durch die Arbeiten am Zugang zum Vector-Sektor. Haben Sie bitte Geduld.",
-  "status": "draft",
+  "text": "Ich bin Maat Nobutake. Entschuldigen Sie bitte die Umstände. Am Zugang zum Vector-Sektor wird gearbeitet. Ich bitte Sie um Geduld.",
+  "status": "reviewed",
   "src": "a23b8540",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-a6a3148015": {
   "text": "Der rote Schalter da öffnet und schließt das Schott. Lassen Sie ihn bitte in Ruhe.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "a6a31480",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-a94414a686": {
   "text": "Schottschalter betätigen?\n",
-  "status": "draft",
+  "status": "reviewed",
   "src": "a94414a6",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-af3619e7dc": {
   "text": "Ach, Chefingenieurin Uzuki! Sie arbeiten immer noch? Bei Vector hat man’s echt nicht leicht.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "af3619e7",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-afa6e978e9": {
   "text": "Über die Mission verraten sie uns nichts. Da kriegt man doch erst recht Angst.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "afa6e978",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-b27b26f92c": {
-  "text": "Ich will nicht wie ’ne kaputte Schallplatte klingen, aber ich sag’s noch mal.",
-  "status": "draft",
+  "text": "Ich will ja nicht klingen wie ’ne Platte mit Sprung, aber ich sag’s noch mal.",
+  "status": "reviewed",
   "src": "b27b26f9",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-b508c83780": {
   "text": "/[label(Nobutake)]",
-  "status": "draft",
+  "status": "reviewed",
   "src": "b508c837",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-b72aa83991": {
   "text": "Segmentadresse Nr. 18 entdeckt.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "b72aa839",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-b817428937": {
   "text": "Ich muss zurück in mein Zimmer und die Daten holen.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "b8174289",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-b89f010ac0": {
   "text": "Vor meiner Versetzung hierher hat man mir Aufzeichnungen über die Gnosis gezeigt.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "b89f010a",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-ba0185d44d": {
   "text": "Wenn jemand den falschen Schalter drückt, kann das Ding die ganze Ladung fallen lassen.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "ba0185d4",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-bb49067f60": {
-  "text": "Mal sehen, mein Zimmer müsste … hier geradeaus sein, den Korridor runter.",
-  "status": "draft",
+  "text": "Mal sehen, mein Zimmer ist doch … hier geradeaus den Gang runter.",
+  "status": "reviewed",
   "src": "bb49067f",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-c1fc00b4fd": {
   "text": "weil ich die ganze Zeit an ihn denke.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "c1fc00b4",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-c29f76b1ab": {
-  "text": "Diese Version springt zur zweiten Hälfte.\n",
-  "status": "draft",
+  "text": "In dieser Version geht’s direkt zur zweiten Hälfte.\n",
+  "status": "reviewed",
   "src": "c29f76b1",
   "note": "Entwicklerhinweis/Platzhalter im Quellskript, als solcher übersetzt.",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-c30cd8248c": {
   "text": "Manche Kollegen glauben’s bis heute nicht. Wer’s glaubt, ist vor Angst wie gelähmt.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "c30cd824",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-c4f9343410": {
-  "text": "Bitte machen Sie das rückgängig. Ich krieg sonst den Ärger ab.",
-  "status": "draft",
+  "text": "Bitte machen Sie das rückgängig. Sonst werde ich angebrüllt.",
+  "status": "reviewed",
   "src": "c4f93434",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-c7648bc13b": {
   "text": "Tut mir leid, hier geht’s vorerst nicht weiter.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "c7648bc1",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-c99c5513e7": {
   "text": "Waah! Was zum Teufel war das?! Holt mich hier raus!",
-  "status": "draft",
+  "status": "reviewed",
   "src": "c99c5513",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-ca45895154": {
-  "text": "Was sind die eigentlich? Sind sie wirklich so, wie es im Video vom Militär heißt?",
-  "status": "draft",
+  "text": "Was sind die eigentlich? Sind die wirklich so, wie’s im Militärvideo heißt?",
+  "status": "reviewed",
   "src": "ca458951",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-d10b042865": {
   "text": "Nein! Ich will noch nicht sterben! Hilfe!",
-  "status": "draft",
+  "status": "reviewed",
   "src": "d10b0428",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-d118d4c558": {
-  "text": "W-warten Sie, Sie sind doch von Vector? Sie sind Wissenschaftlerin, oder? Mein Kollege ist da hinten. Können Sie ihm gut zureden? Er kommt nicht raus.\nEr hat sich da verkrochen.",
-  "status": "draft",
+  "text": "W-warten Sie, Sie sind doch von Vector? Sie sind Wissenschaftlerin, oder? Mein Kollege ist da hinten. Könnten Sie ihm bitte gut zureden? Er kommt nicht raus.\nEr hat sich da verkrochen.",
+  "status": "reviewed",
   "src": "d118d4c5",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-d17fac2172": {
   "text": "Finger weg vom Schalter! Sonst fällt die Palette samt Containern runter, und hier ist die Hölle los.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "d17fac21",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-d43fb7fe42": {
-  "text": "Die liegen wohl in meinem Zimmer. Ich hol sie besser.",
-  "status": "draft",
+  "text": "Die hab ich wohl im Zimmer gelassen. Ich hol sie besser.",
+  "status": "reviewed",
   "src": "d43fb7fe",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-d58ab784e0": {
-  "text": "Äh … ach, die Realianerwartungsdaten müssen mit.",
-  "status": "draft",
+  "text": "Ach, die Wartungsdaten der Realianer müssen mit.",
+  "status": "reviewed",
   "src": "d58ab784",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-dda0266339": {
-  "text": "Bitte. Sie müssen nichts Fachliches sagen. Hören Sie ihm einfach zu. Wenn ihm eine Wissenschaftlerin oder jemand von höherem Rang zuhört, beruhigt er sich\nbestimmt. Bitte.",
-  "status": "draft",
+  "text": "Bitte. Sie müssen nichts Fachliches sagen. Hören Sie ihm einfach zu. Wenn ihm eine Wissenschaftlerin oder jemand von höherem Rang zuhört,\nwird er sich wohl beruhigen. Bitte.",
+  "status": "reviewed",
   "src": "dda02663",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-e274eeff76": {
   "text": "nicht",
-  "status": "draft",
+  "status": "reviewed",
   "src": "e274eeff",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-e64039a019": {
-  "text": "Denen da oben ist der Grabstein wohl wichtiger als unser Leben. Wenn sie uns schon so verheizen, könnten sie uns wenigstens was vorlügen,\ndamit wir uns keine Sorgen mehr machen.",
-  "status": "draft",
+  "text": "Denen da oben ist der Grabstein wohl wichtiger als unser Leben. Wenn sie uns schon so verheizen, könnten sie uns wenigstens was vorlügen,\num uns zu beruhigen.",
+  "status": "reviewed",
   "src": "e64039a0",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-e6f38ba08d": {
   "text": "geht das Ding",
-  "status": "draft",
+  "status": "reviewed",
   "src": "e6f38ba0",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-efc463c1a8": {
   "text": "Ereigniskette (erste Hälfte abgeschlossen).\n",
-  "status": "draft",
+  "status": "reviewed",
   "src": "efc463c1",
   "note": "Entwicklerhinweis/Platzhalter im Quellskript, als solcher übersetzt.",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-f081207551": {
   "text": "Ach, Frau Uzuki. Wissen Sie etwas über die Gnosis?",
-  "status": "draft",
+  "status": "reviewed",
   "src": "f0812075",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-f2b644e18f": {
   "text": "Für den zweiten Durchgang gibt es noch keinen Text!",
-  "status": "draft",
+  "status": "reviewed",
   "src": "f2b644e1",
   "note": "Entwicklerhinweis/Platzhalter im Quellskript, als solcher übersetzt.",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-fadec60e5f": {
-  "text": "Na toll. Ich sagte doch, lassen Sie das …",
-  "status": "draft",
+  "text": "Na toll. Ich hab Sie doch gewarnt …",
+  "status": "reviewed",
   "src": "fadec60e",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-fdc091a885": {
-  "text": "Das fiel zufällig mit der Kranstörung zusammen. Tut mir wirklich leid.",
-  "status": "draft",
+  "text": "Und ausgerechnet da fing der Kran an zu spinnen. Tut mir wirklich leid.",
+  "status": "reviewed",
   "src": "fdc091a8",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  }
 }

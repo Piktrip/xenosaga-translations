@@ -1,30 +1,30 @@
 {
  "ep1-u65ca992b48": {
   "text": "  Die F・BSHOT ist eine kompakte, leichte\n  Strahlenwaffe für KOS-MOS. Sie nutzt den\n  Rigel-Teilchenbeschleuniger von Venture Link\n  und den Sensorstrahl von Alkimia Industries.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "65a7b020",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-u742f005705": {
   "text": "@*{0C545448}{15020401}  Vectors Erste F&E-Abteilung liefert nun\n  {0C782A2A}F・BSHOT {0C545448}als neue Zusatzwaffe für KOS-MOS.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "167bb300",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-u9c83be2de6": {
-  "text": "  @*{0C782A2A}◆ Speichern Sie den Anhang dieser Mail.\n     Rüsten Sie KOS-MOS damit aus wie in\n     den folgenden Menüs beschrieben.",
-  "status": "draft",
+  "text": "  @*{0C782A2A}◆ Speichern Sie den Anhang dieser E-Mail.\n     Rüsten Sie KOS-MOS damit aus. Wie das\n     geht, zeigen die folgenden Menüs.",
+  "status": "reviewed",
   "src": "d72f1dd4",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-ud664afeadc": {
-  "text": "  Bitte {0C808080}speichern Sie den Anhang {0C545448}dieser Mail.",
-  "status": "draft",
+  "text": "  Bitte {0C808080}speichern Sie den Anhang{0C545448} der E-Mail.",
+  "status": "reviewed",
   "src": "2d17c81d",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  }
 }

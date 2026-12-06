@@ -1,100 +1,100 @@
 {
  "ep1-0cb8926a84": {
-  "text": "Wir müssen sie heute abliefern.\nDie fragen sicher bald danach.",
-  "status": "draft",
+  "text": "Wir müssen die Daten heute abliefern.\nDie fragen sicher bald danach.",
+  "status": "reviewed",
   "src": "0cb8926a",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-2670e9914b": {
   "text": "Allen?",
-  "status": "draft",
+  "status": "reviewed",
   "src": "2670e991",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-30ff160bbf": {
   "text": "Geht’s dir … gut?",
-  "status": "draft",
+  "status": "reviewed",
   "src": "30ff160b",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-3c3b28c32e": {
-  "text": "Tut mir leid … Aber die Daten\nsind bestimmt klasse.",
-  "status": "draft",
+  "text": "Tut mir leid … Aber ich wette,\ndie Daten sind richtig gut.",
+  "status": "reviewed",
   "src": "3c3b28c3",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-4de759dd8b": {
-  "text": "Hm? Ach … nichts. Wir sollten\nlieber die Daten auswerten.",
-  "status": "draft",
+  "text": "Hm? Ach … nichts. Wir sollten\nuns an die Auswertung machen.",
+  "status": "reviewed",
   "src": "4de759dd",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-5deb1530d7": {
   "text": "Ja … danke.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "5deb1530",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-8551001892": {
   "text": "Ich dachte schon, ich krieg\neinen Herzinfarkt.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "85510018",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-9015a5d713": {
-  "text": "Achtung, bitte.\nWir verlassen planmäßig das Tor",
-  "status": "draft",
+  "text": "Achtung, bitte.\nDer Toraustritt erfolgt planmäßig",
+  "status": "reviewed",
   "src": "9015a5d7",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-a6580b5784": {
   "text": "Das kannst du … nicht dauernd machen, Chefin.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "a6580b57",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-abd9c4d805": {
-  "text": "in etwa drei Minuten.\nBegeben Sie sich umgehend\nauf die Ihnen zugewiesenen Posten.",
-  "status": "draft",
+  "text": "in etwa drei Minuten.\nAlle Mann, begeben Sie sich umgehend\nauf die Ihnen zugewiesenen Posten.",
+  "status": "reviewed",
   "src": "abd9c4d8",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-c511c0db0d": {
   "text": "Chefin?!",
-  "status": "draft",
+  "status": "reviewed",
   "src": "c511c0db",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-ce6f43bb99": {
   "text": "Ich wiederhole …",
-  "status": "draft",
+  "status": "reviewed",
   "src": "ce6f43bb",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-d41de80e85": {
-  "text": "Hab ich mein Glück diesmal\nein bisschen zu sehr ausgereizt?",
-  "status": "draft",
+  "text": "Ob ich’s diesmal ein bisschen\nzu weit getrieben hab?",
+  "status": "reviewed",
   "src": "d41de80e",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-ed70b469bf": {
   "text": "War noch was?",
-  "status": "draft",
+  "status": "reviewed",
   "src": "ed70b469",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  }
 }

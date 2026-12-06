@@ -1,107 +1,107 @@
 {
  "ep1-3db37c0fa2": {
   "text": "Leute wie ihr haben hier nichts zu suchen!",
-  "status": "draft",
+  "status": "reviewed",
   "src": "3db37c0f",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-400962afd5": {
   "text": "Hm …? Was wollt ihr?",
-  "status": "draft",
+  "status": "reviewed",
   "src": "400962af",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-410437bc6b": {
   "text": "Der Kapitän und ich haben, glaub ich, mal Fracht vom Ladehangar auf dem Dach runtergelassen.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "410437bc",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-5e21cef180": {
   "text": "Sieht aus, als wär’s von innen verriegelt.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "5e21cef1",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-6a9fee02ab": {
-  "text": "Oh? Da drüben sehe ich ein Deck, das zum Dach der Elsa führt!!",
-  "status": "draft",
+  "text": "Oh, da drüben sehe ich ein Deck, das zum Dach der Elsa führt!",
+  "status": "reviewed",
   "src": "6a9fee02",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-72a00adc56": {
   "text": "Darüber kommen wir vielleicht in die Elsa!",
-  "status": "draft",
+  "status": "reviewed",
   "src": "72a00adc",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-78b35d11bc": {
   "text": "Die Elsa hat doch einen Lastenaufzug.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "78b35d11",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-7ff28a8c36": {
-  "text": "Laut Meldung der Zentrale sind wohl ein paar Leute von diesem Schiff entkommen.",
-  "status": "draft",
+  "text": "Laut Zentrale sind hier an Bord wohl ein paar Leute entwischt.",
+  "status": "reviewed",
   "src": "7ff28a8c",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-93753a7bf1": {
   "text": "Irgendwie müssen wir doch in die Elsa kommen!",
-  "status": "draft",
+  "status": "reviewed",
   "src": "93753a7b",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-a3b1a611f8": {
-  "text": "Dann seid ihr also die …!!",
-  "status": "draft",
+  "text": "Dann seid ihr also die …!",
+  "status": "reviewed",
   "src": "a3b1a611",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-c2d6cc6d9c": {
   "text": "Hm?! Wer zum Teufel seid ihr?!",
-  "status": "draft",
+  "status": "reviewed",
   "src": "c2d6cc6d",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-ca573a32e0": {
   "text": "Von hier aus kommt man wohl aufs Dach der Elsa. Rüberspringen?",
-  "status": "draft",
+  "status": "reviewed",
   "src": "ca573a32",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-d0527e8628": {
   "text": "Hm? Von innen verriegelt? Wo war doch gleich der andere Zugang zur Elsa …?",
-  "status": "draft",
+  "status": "reviewed",
   "src": "d0527e86",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-d700827d61": {
   "text": "Also von innen verriegelt.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "d700827d",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-e3496d12f7": {
   "text": "Von innen verriegelt?!",
-  "status": "draft",
+  "status": "reviewed",
   "src": "e3496d12",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  }
 }

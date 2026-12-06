@@ -1,23 +1,23 @@
 {
  "ep1-u412e1e4a5d": {
-  "text": "{0D02}Wow! Mit so viel Gewinn hätte ich nie gerechnet, \nals ich mein Geld in Venture Link gesteckt habe!{0D00}{1F}",
-  "status": "draft",
+  "text": "{0D02}Wow! Dass meine Investition in Venture Link so viel\nabwirft, hätte ich nie gedacht!{0D00}{1F}",
+  "status": "reviewed",
   "src": "896af222",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-u8f30c57545": {
   "text": "{0D02}Die Investition hat sich gelohnt.{0D00}{1F}",
-  "status": "draft",
+  "status": "reviewed",
   "src": "cb977865",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-ua244fb04b8": {
-  "text": "{0D02}Ich speichere die Datei im Anhang und probiere gleich,\n{0C804040}KOS-MOS {0C808080}damit auszurüsten.{0D00}{1F}",
-  "status": "draft",
+  "text": "{0D02}Ich speichere den Anhang und versuch gleich,\n{0C804040}KOS-MOS{0C808080} damit auszurüsten.{0D00}{1F}",
+  "status": "reviewed",
   "src": "3996b842",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  }
 }

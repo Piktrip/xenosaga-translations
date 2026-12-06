@@ -1,31 +1,31 @@
 {
  "ep1-u64fac6f97f": {
   "text": "Connection Gear",
-  "status": "draft",
+  "status": "reviewed",
   "src": "64fac6f9",
   "note": "Wie in den bereits übersetzten Dialogen als Gerätebezeichnung unverändert.",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-u7faabb0ab2": {
   "text": " Ein PDA, den Shion und die anderen oft benutzen.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "4aaa4412",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-u861e06bb01": {
-  "text": " Am ehesten lässt es sich mit einem fortschrittlichen\n PC oder Mobiltelefon vergleichen.",
-  "status": "draft",
+  "text": " Man kann es sich als Weiterentwicklung des PCs\n oder des Mobiltelefons vorstellen.",
+  "status": "reviewed",
   "src": "2247d24f",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-ua5231e3780": {
-  "text": " Beim Einschalten erscheinen ein holografischer\n Bildschirm und eine holografische Tastatur. Weitere\n Funktionen lassen sich als Plug-ins herunterladen.",
-  "status": "draft",
+  "text": " Beim Einschalten erscheinen ein holografischer\n Bildschirm und eine holografische Tastatur.\n Herunterladbare Plug-ins erweitern die Funktionen.",
+  "status": "reviewed",
   "src": "134e1e57",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  }
 }

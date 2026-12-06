@@ -1,30 +1,30 @@
 {
  "ep1-u55d38f7195": {
-  "text": " In der Blütezeit des Lebensrecyclinggesetzes ließen viele\n Menschen ihre körperlichen Fähigkeiten künstlich steigern\n oder die Kapazität ihres Gehirns erhöhen. Der Begriff\n bezeichnet sie und ihre Nachkommen.",
-  "status": "draft",
+  "text": " In der Hochphase des Lebensrecyclinggesetzes entschieden\n sich viele für künstliche Eingriffe, die ihre körperlichen\n Fähigkeiten oder ihre Hirnkapazität steigern sollten. Der\n Begriff bezeichnet diese Menschen und ihre Nachkommen.",
+  "status": "reviewed",
   "src": "a18d8cc4",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-u5fa35e257b": {
   "text": "Übermenschen",
-  "status": "draft",
+  "status": "reviewed",
   "src": "5fa35e25",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-u8640c8081d": {
   "text": " Das geltende Recht der Föderation verbietet jede\n Diskriminierung dieser Menschen. Dennoch begegnet man\n ihnen vielerorts in der Galaxis mit Feindseligkeit. Die\n Kukai-Stiftung schützt sie und ermöglicht ihnen, ihren\n Lebensunterhalt selbst zu bestreiten.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "16a2cb11",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-ub8235b2439": {
-  "text": " Allen nennt sie zwar „Mutanten“, doch äußerlich\n unterscheiden sich diese begabten Menschen nicht von\n gewöhnlichen Menschen. ",
-  "status": "draft",
+  "text": " Allen nennt sie zwar „Mutanten“, doch trotz ihrer\n besonderen Begabungen unterscheiden sie sich äußerlich\n nicht von gewöhnlichen Menschen. ",
+  "status": "reviewed",
   "src": "ad4761fd",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  }
 }

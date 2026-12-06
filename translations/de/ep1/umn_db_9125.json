@@ -1,16 +1,16 @@
 {
  "ep1-u08f7cbfdf1": {
   "text": "Wartungseinheit",
-  "status": "draft",
+  "status": "reviewed",
   "src": "08f7cbfd",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-uefd634afec": {
-  "text": " Mobile Einheit zur regelmäßigen Wartung von KOS-MOS.\n Ist KOS-MOS abgeschaltet, prüft sie deren Systeme.",
-  "status": "draft",
+  "text": " Mobile Einheit zur regelmäßigen Wartung von KOS-MOS.\n Sie prüft auch deren Systeme, sobald KOS-MOS aus ist.",
+  "status": "reviewed",
   "src": "34ba7422",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  }
 }

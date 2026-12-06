@@ -1,23 +1,23 @@
 {
  "ep1-u1bf4937400": {
-  "text": " Jedes Terminal ist sprungfähig und hat in einem\n Heckabteil rund zehn kleine ferngesteuerte\n Waffeneinheiten an Bord.",
-  "status": "draft",
+  "text": " Jedes Terminal ist sprungfähig. Im Heckabteil\n befinden sich rund zehn kleine ferngesteuerte\n Waffeneinheiten.",
+  "status": "reviewed",
   "src": "8be9b9ed",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-u4091cb6e29": {
   "text": " Unbemanntes Kampfschiff der U-TIC-Organisation.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "4f824ad8",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-u489f983e64": {
   "text": "Auto-Tech-Terminal",
-  "status": "draft",
+  "status": "reviewed",
   "src": "489f983e",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  }
 }

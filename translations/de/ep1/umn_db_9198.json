@@ -1,38 +1,38 @@
 {
  "ep1-u2834ad954a": {
   "text": " Ein jüngerer Kollege von Allen.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "87f59c84",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-u2bf47df8a0": {
-  "text": " Sein Hobby ist Judo.\n Und er ist in Miyuki verliebt. Vielleicht.",
-  "status": "draft",
+  "text": " Sein Hobby ist Judo.\n Und er ist in Miyuki verliebt – vielleicht.",
+  "status": "reviewed",
   "src": "40aa94a8",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-u8210cdc0c3": {
-  "text": " Nichts macht ihm mehr Spaß, als seinem Mentor Allen das\n Leben schwer zu machen.",
-  "status": "draft",
+  "text": " Es macht ihm großen Spaß, seinem Mentor Allen das\n Leben schwer zu machen.",
+  "status": "reviewed",
   "src": "ceee69c3",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-u867dabba6e": {
   "text": "Togashi",
-  "status": "draft",
+  "status": "reviewed",
   "src": "867dabba",
   "note": "Eigenname gemäß Glossar unverändert.",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-uf077c06e39": {
-  "text": " Togashi kam kurz nach dem Vorfall, bei dem KOS-MOS außer\n Kontrolle geriet, in Vectors Erste F&E-Abteilung.",
-  "status": "draft",
+  "text": " Unmittelbar nachdem KOS-MOS außer Kontrolle geraten\n war, stieß Togashi zu Vectors Erster F&E-Abteilung.",
+  "status": "reviewed",
   "src": "0546fb2f",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  }
 }

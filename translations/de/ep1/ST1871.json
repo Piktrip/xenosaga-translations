@@ -1,23 +1,23 @@
 {
  "ep1-7c2fc62536": {
   "text": "wenn du willst, helf ich diR.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "7c2fc625",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-b250824ab3": {
   "text": "uuh, gruseliG! ich hasse soldaten mit waffeN!",
-  "status": "draft",
+  "status": "reviewed",
   "src": "b250824a",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-d54cf6263c": {
   "text": "du steckst wohl in der klemmE.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "d54cf626",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  }
 }

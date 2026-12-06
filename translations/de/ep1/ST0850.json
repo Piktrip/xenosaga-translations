@@ -1,51 +1,51 @@
 {
  "ep1-1775cd75af": {
   "text": "Das ist wohl der Überwachungsraum.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "1775cd75",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-6bdb7b3911": {
   "text": "/[label(Fernaktivierungseinheit)]",
-  "status": "draft",
+  "status": "reviewed",
   "src": "6bdb7b39",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-8d720f7ea1": {
-  "text": "Geht nicht auf. Wohl abgeschlossen.\n",
-  "status": "draft",
+  "text": "Geht nicht auf. Wohl verschlossen.\n",
+  "status": "reviewed",
   "src": "8d720f7e",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-9bd92da89d": {
   "text": "Das sollte das Schloss öffnen. Schnell zur Zelle zurück.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "9bd92da8",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-a434b61881": {
-  "text": "Das muss der Überwachungsraum sein. Hier sehe ich den ganzen Grundriss der Basis im Detail.\n",
-  "status": "draft",
+  "text": "Das muss der Überwachungsraum sein. Hier sehe ich den Aufbau der ganzen Basis bis ins Detail.\n",
+  "status": "reviewed",
   "src": "a434b618",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-cabc0d9906": {
   "text": "Hm? Was ist das?",
-  "status": "draft",
+  "status": "reviewed",
   "src": "cabc0d99",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-d058d7a7d9": {
   "text": "Eindringling erkannt. Angriff eingeleitet.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "d058d7a7",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  }
 }

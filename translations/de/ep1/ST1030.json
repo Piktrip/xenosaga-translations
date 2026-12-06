@@ -1,205 +1,205 @@
 {
  "ep1-0300910109": {
   "text": "/[label(Mary)]",
-  "status": "draft",
+  "status": "reviewed",
   "src": "03009101",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-13c4031b12": {
   "text": "Warte mal kurz.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "13c4031b",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-17b96e3d0f": {
-  "text": "Ich dachte, da wär was über mir …",
-  "status": "draft",
+  "text": "Ich glaub, ich hab da oben was gespürt …",
+  "status": "reviewed",
   "src": "17b96e3d",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-2f864d2c2a": {
   "text": "Das müsste doch gehen, oder?",
-  "status": "draft",
+  "status": "reviewed",
   "src": "2f864d2c",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-40a8e21c50": {
   "text": "Hm?\n",
-  "status": "draft",
+  "status": "reviewed",
   "src": "40a8e21c",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-41ccc164ab": {
-  "text": "Schauen wir uns die Brücke an? Hilf mit, Kleiner Meister.",
-  "status": "draft",
+  "text": "Sehen wir uns mal auf der Brücke um. Hilfst du mit, Kleiner Meister?",
+  "status": "reviewed",
   "src": "41ccc164",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-5b94e8afb0": {
   "text": "Ja … wohl schon. Aber fass es noch nicht an.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "5b94e8af",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-6a3cec785b": {
   "text": "Ja. Bevor er uns findet …",
-  "status": "draft",
+  "status": "reviewed",
   "src": "6a3cec78",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-6a5c25bbb8": {
   "text": "Kleiner Meister, wo willst du hin?",
-  "status": "draft",
+  "status": "reviewed",
   "src": "6a5c25bb",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-6f67ef8b34": {
-  "text": "Sieht aus wie die Brücke.",
-  "status": "draft",
+  "text": "Das hier ist wohl die Brücke.",
+  "status": "reviewed",
   "src": "6f67ef8b",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-7404501167": {
   "text": "Was ist los, Kleiner Meister? Stimmt was nicht?",
-  "status": "draft",
+  "status": "reviewed",
   "src": "74045011",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-74f1ebe740": {
   "text": "Dauert vielleicht etwas, aber ich krieg das hin.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "74f1ebe7",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-818ad8cbfa": {
-  "text": "Klar. Wir sind wegen des Zentralrechners hier.",
-  "status": "draft",
+  "text": "Klar. Wir wollen doch an den Zentralrechner.",
+  "status": "reviewed",
   "src": "818ad8cb",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-91e65bb4be": {
-  "text": "Bitte verlassen Sie alle sofort das Schiff.",
-  "status": "draft",
+  "text": "Gesamte Besatzung, bitte sofort von Bord.",
+  "status": "reviewed",
   "src": "91e65bb4",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-9210cbbfd3": {
   "text": "Also … weißt du, was du tun musst?",
-  "status": "draft",
+  "status": "reviewed",
   "src": "9210cbbf",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-92a907b33b": {
-  "text": "Verstehe. Sieht nicht so aus, als würde dir das Probleme machen.",
-  "status": "draft",
+  "text": "Verstehe. Sieht aus, als würdest du das locker hinkriegen.",
+  "status": "reviewed",
   "src": "92a907b3",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-993a3e77fa": {
   "text": "Sicherheitssystem aktiviert.\n",
-  "status": "draft",
+  "status": "reviewed",
   "src": "993a3e77",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-9e973f500d": {
   "text": "Kleiner Meister, nicht anfassen, hab ich gesagt! Das ist das falsche Terminal! Was jetzt?!",
-  "status": "draft",
+  "status": "reviewed",
   "src": "9e973f50",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-bb44e98980": {
   "text": "Hm …?",
-  "status": "draft",
+  "status": "reviewed",
   "src": "bb44e989",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-c5f1b4132c": {
   "text": "Jetzt müssen wir noch nicht zurück.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "c5f1b413",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-cdb6a1d402": {
   "text": "Mary!",
-  "status": "draft",
+  "status": "reviewed",
   "src": "cdb6a1d4",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-d9bb291ac1": {
   "text": "Hä …? Was ist das denn …?",
-  "status": "draft",
+  "status": "reviewed",
   "src": "d9bb291a",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-e4bfff0676": {
   "text": "Das Terminal blinkt. Bedienen?",
-  "status": "draft",
+  "status": "reviewed",
   "src": "e4bfff06",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-e7b115fcfe": {
-  "text": "Bitte verlassen Sie alle sofort das Schiff.\n",
-  "status": "draft",
+  "text": "Gesamte Besatzung, bitte sofort von Bord.\n",
+  "status": "reviewed",
   "src": "e7b115fc",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-e92285f216": {
   "text": "Kleiner Meister, weißt du noch, was unser Ziel ist?",
-  "status": "draft",
+  "status": "reviewed",
   "src": "e92285f2",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-f0b2f4d906": {
   "text": "Das Ding da?",
-  "status": "draft",
+  "status": "reviewed",
   "src": "f0b2f4d9",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-f19d147bf1": {
   "text": "Wenn das hier dafür ist, dann …",
-  "status": "draft",
+  "status": "reviewed",
   "src": "f19d147b",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-f3e36fd250": {
-  "text": "Dann bringen wir’s schnell hinter uns!",
-  "status": "draft",
+  "text": "Dann schnell ans Werk!",
+  "status": "reviewed",
   "src": "f3e36fd2",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-fe850a7461": {
   "text": "Hm, die Konsole ist seltsam. Die sticht echt raus.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "fe850a74",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  }
 }

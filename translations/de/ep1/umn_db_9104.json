@@ -1,16 +1,16 @@
 {
  "ep1-ue0793b1a1d": {
   "text": " Mitgliedsplanet der Galaktischen Föderation.\n Hier fand das Konzert der Seraphim Sisters statt.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "50988616",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-uf0e71b512a": {
   "text": "Keltia",
-  "status": "draft",
+  "status": "reviewed",
   "src": "f0e71b51",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  }
 }

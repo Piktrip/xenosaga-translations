@@ -1,16 +1,16 @@
 {
  "ep1-2d4c60a483": {
   "text": "EVS (Umgebungssimulator) verlassen?",
-  "status": "draft",
+  "status": "reviewed",
   "src": "2d4c60a4",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-3d1378d508": {
   "text": "Medikit erhalten!\n",
-  "status": "draft",
+  "status": "reviewed",
   "src": "3d1378d5",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  }
 }

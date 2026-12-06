@@ -1,37 +1,37 @@
 {
  "ep1-u020f660d22": {
   "text": "{15020407}{0C5D5D57}  Waaaaaaas? Ist das dein Eeeeeeernst?",
-  "status": "draft",
+  "status": "reviewed",
   "src": "dd8fa581",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-u60605b42d1": {
-  "text": "  P.S.\n  Hier im Büro komm ich auch gaaanz\n  alleine bestens klar!!{0D00}{15020400}",
-  "status": "draft",
+  "text": "  PS:\n  Meine Arbeit hier im Büro krieg ich\n  gaaaanz allein bestens hin!!{0D00}{15020400}",
+  "status": "reviewed",
   "src": "e7162aa8",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-ub1f5bf20d0": {
   "text": "  So ein Mist. Ich bin etwas enttäuscht.\n  Dein Job scheint dich ganz schön zu\n  fordern. Na gut, diesmal geb ich auf.\n  Sobald KOS-MOS’ Waffe fertig ist,\n  schick ich sie dir.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "01cf12c1",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-udb13f1e33e": {
   "text": "  Na dann, viel Glück bei der Arbeit.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "f575d752",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-uf7722d9300": {
   "text": "{0D02}So ein Mist …",
-  "status": "draft",
+  "status": "reviewed",
   "src": "0d7b5203",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  }
 }

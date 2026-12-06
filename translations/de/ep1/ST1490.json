@@ -1,37 +1,37 @@
 {
  "ep1-10bb30ebe5": {
   "text": "Da ist ein Knopf. Drücken?",
-  "status": "draft",
+  "status": "reviewed",
   "src": "10bb30eb",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-3f3827c5b6": {
-  "text": "Wenn Sie den Aufzug wieder in Betrieb nehmen wollen, prüfen Sie, ob der Bereich sicher ist, und deaktivieren Sie die Sicherungen auf jeder Etage./[waitkey(64)]/[close()]",
-  "status": "draft",
+  "text": "So nehmen Sie den Aufzug wieder in Betrieb: Prüfen Sie, ob der Bereich sicher ist. Deaktivieren Sie dann auf jeder Etage die Sicherungen./[waitkey(64)]/[close()]",
+  "status": "reviewed",
   "src": "3f3827c5",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-b6ac80c545": {
   "text": "Am Aufzug steht etwas. Lesen?\n",
-  "status": "draft",
+  "status": "reviewed",
   "src": "b6ac80c5",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-c4fabe1aaf": {
-  "text": "Der Aufzug ist per Notabschaltung außer Betrieb.\n",
-  "status": "draft",
+  "text": "Notabschaltung aktiv. Aufzug außer Betrieb.\n",
+  "status": "reviewed",
   "src": "c4fabe1a",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-e83e3b347a": {
   "text": "/[label(Information)]",
-  "status": "draft",
+  "status": "reviewed",
   "src": "e83e3b34",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  }
 }

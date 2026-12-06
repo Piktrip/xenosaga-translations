@@ -1,93 +1,93 @@
 {
  "ep1-0fd34a5d63": {
-  "text": "Das ist unser Chef …\nDer ganz oben.",
-  "status": "draft",
+  "text": "Das ist unser Chef …\nDer Oberboss.",
+  "status": "reviewed",
   "src": "0fd34a5d",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-3170b49d60": {
   "text": "Was machen wir mit denen?",
-  "status": "draft",
+  "status": "reviewed",
   "src": "3170b49d",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-6478267359": {
   "text": "Lasst sie doch bei\nder Stiftung reparieren.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "64782673",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-83b762da82": {
   "text": "Hey, Kleiner Meister …",
-  "status": "draft",
+  "status": "reviewed",
   "src": "83b762da",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-a01af1cd77": {
   "text": "Wir haben bei der Arbeit\nein paar Passagiere aufgelesen,\ndie nach Miltia wollen.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "a01af1cd",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-caa401e73a": {
   "text": "Das ist übel.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "caa401e7",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-cc45b8451c": {
   "text": "In dem Zustand\nkommt ihr nicht weit.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "cc45b845",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-d7a6fda9d6": {
   "text": "Bringt doch erst mal\ndie Elsa wieder in Schuss.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "d7a6fda9",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-e181cdb7b7": {
-  "text": "Die scheinen ganz schön tief\nin irgendwas drin zu stecken …",
-  "status": "draft",
+  "text": "Die stecken wohl bis zum Hals\nin irgendeinem Schlamassel …",
+  "status": "reviewed",
   "src": "e181cdb7",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-eb61e0d3c2": {
-  "text": "Wem sagst du das.",
-  "status": "draft",
+  "text": "Wem sagst du das!",
+  "status": "reviewed",
   "src": "eb61e0d3",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-edb5924346": {
   "text": "Mann, was zum Teufel\nist hier eigentlich los …?",
-  "status": "draft",
+  "status": "reviewed",
   "src": "edb59243",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-ee4bd6cb5b": {
-  "text": "He, ist das der Kleine Meister?",
-  "status": "draft",
+  "text": "Hey, ist das der Kleine Meister?",
+  "status": "reviewed",
   "src": "ee4bd6cb",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-fac5282e3e": {
-  "text": "Und Mama hat sich was eingefangen.\nMit Untersuchungen und Analysen\nist also erst mal nichts.",
-  "status": "draft",
+  "text": "Und Mama hat sich was eingefangen.\nUntersuchungen und Analysen\nfallen also erst mal flach.",
+  "status": "reviewed",
   "src": "fac5282e",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  }
 }

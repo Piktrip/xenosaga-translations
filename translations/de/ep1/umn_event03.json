@@ -1,51 +1,51 @@
 {
  "ep1-u41c2657f68": {
-  "text": "{0D02}Ja, aber es macht mich auch wütend. Dass jemand\nKI für so was missbraucht …{0D00}{1F}",
-  "status": "draft",
+  "text": "{0D02}Ja, aber es macht mich auch wütend. Ich fass es nicht,\ndass jemand KI für so was missbraucht …{0D00}{1F}",
+  "status": "reviewed",
   "src": "a78794a3",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-u5d45efa2d6": {
   "text": "{0D02}Wenn es bei Verletzten bliebe, wär ich schon froh.{0D00}{1F}",
-  "status": "draft",
+  "status": "reviewed",
   "src": "1dcc2904",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-u734cd4e835": {
-  "text": "{0D02}Na, überleg dir das gut, bevor du dich\nentscheidest.{1F}Ich vermute, sie wissen, wie’s hier aussieht, und sind\nschon beim Schreiben der E-Mail davon ausgegangen,\ndass du ihre Bitte abschlägst.{0D00}{1F}",
-  "status": "draft",
+  "text": "{0D02}Überleg dir das gut, bevor du dich entscheidest.{1F}Ich glaub, die wissen, wie’s hier aussieht. Als sie dir\ndie E-Mail geschickt haben, haben sie wohl schon mit\neiner Absage gerechnet.{0D00}{1F}",
+  "status": "reviewed",
   "src": "431c5383",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-u8e7e80a471": {
-  "text": "{0D02}Hm … was mach ich bloß?{1F}Der Eindringling weiß anscheinend, wie man Vectors\nSicherheitsleute manipuliert. Der ist gerissen.{1F}Wenn wir nicht aufpassen …{0D00}{1F}",
-  "status": "draft",
+  "text": "{0D02}Hm … was mach ich bloß?{1F}Der Eindringling weiß anscheinend, wie er Vectors\nSicherheitsdienst austricksen kann. Der ist gerissen.{1F}Wenn wir nicht aufpassen …{0D00}{1F}",
+  "status": "reviewed",
   "src": "debc167a",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-ua6052d7691": {
   "text": "{0D02}Na, was machst du jetzt? Hilfst du bei der Suche,\ndamit sie den Eindringling schnappen?{0D00}{1F}",
-  "status": "draft",
+  "status": "reviewed",
   "src": "5e90028c",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-uc4d7a9308f": {
   "text": "{0D02}…{1F}Wenn doch alle so viel Respekt vor einer KI wie mir\nhätten wie du, Shion.{0D00}{1F}",
-  "status": "draft",
+  "status": "reviewed",
   "src": "3826dde6",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-udb20bc0788": {
-  "text": "{0D02}Wenn ihr nicht aufpasst, wird noch jemand verletzt.{1F}Das wolltest du doch sagen, oder?{0D00}{1F}",
-  "status": "draft",
+  "text": "{0D02}Wenn ihr nicht aufpasst, könnte jemand verletzt werden.{1F}Das wolltest du doch sagen, oder?{0D00}{1F}",
+  "status": "reviewed",
   "src": "85ef75b6",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  }
 }

@@ -1,23 +1,23 @@
 {
  "ep1-u4339465279": {
   "text": "Wartungslabor",
-  "status": "draft",
+  "status": "reviewed",
   "src": "43394652",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-uaab858416e": {
-  "text": " Auf der Elsa dient ein Raum in der Ecke des\n A.G.W.S.-Hangars als Wartungslabor. KOS-MOS legte\n einen Bypass vom Kogenerator dorthin, wo sich ihre\n Wartungseinheit befand.",
-  "status": "draft",
+  "text": " An Bord der Elsa dient ein Raum in einer Ecke des\n A.G.W.S.-Hangars als Wartungslabor. KOS-MOS legte\n einen Bypass vom Kogenerator zu diesem Labor, in\n dem ihre Wartungseinheit untergebracht war.",
+  "status": "reviewed",
   "src": "9d7e7290",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-ufdf77fcdc9": {
-  "text": " Ein Raum, der für die Wartung von A.G.W.S. ausgerüstet ist.",
-  "status": "draft",
+  "text": " Ein Raum mit Ausrüstung zur Wartung von A.G.W.S.",
+  "status": "reviewed",
   "src": "efb9f9b2",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  }
 }

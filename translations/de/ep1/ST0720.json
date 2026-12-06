@@ -1,65 +1,65 @@
 {
  "ep1-06e5f20c77": {
   "text": "Elektromagnetboden deaktivieren?",
-  "status": "draft",
+  "status": "reviewed",
   "src": "06e5f20c",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-096c5b10e7": {
   "text": "Elektromagnetboden aktivieren?",
-  "status": "draft",
+  "status": "reviewed",
   "src": "096c5b10",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-1877f1c5a3": {
   "text": "Elektromagnetboden wird deaktiviert.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "1877f1c5",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-5a6d5aa763": {
   "text": "Elektromagnetboden wird aktiviert.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "5a6d5aa7",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-815c5d70e4": {
   "text": "Da sind Sie ja endlich. Hören Sie: Da hinten ist das feindliche Mutterschiff.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "815c5d70",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-ae7cb11626": {
   "text": "Wer zum Teufel sind Sie …?",
-  "status": "draft",
+  "status": "reviewed",
   "src": "ae7cb116",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-b8994f8f6a": {
-  "text": "Das feindliche Mutterschiff da hinten ist Ihr Gast. Bereiten Sie ihm einen warmen Empfang.",
-  "status": "draft",
+  "text": "Das feindliche Mutterschiff da hinten ist Ihr Gast. Dann zeigen Sie ihm mal, wie wir Gäste empfangen.",
+  "status": "reviewed",
   "src": "b8994f8f",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-da3b9532ac": {
   "text": "Ah, Sie gehören wohl zur Besatzung des Kreuzers, den der Kapitän gerade gerettet hat.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "da3b9532",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-eb734918cd": {
   "text": "Bleiben Sie wachsam!",
-  "status": "draft",
+  "status": "reviewed",
   "src": "eb734918",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  }
 }

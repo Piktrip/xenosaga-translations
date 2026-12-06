@@ -1,79 +1,79 @@
 {
  "ep1-097633a231": {
   "text": "Sieht nach irgendwelchen Daten aus.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "097633a2",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-1adc957b7c": {
-  "text": "Nein, Mama … niemals …",
-  "status": "draft",
+  "text": "Nein, Mama hat … nie …",
+  "status": "reviewed",
   "src": "1adc957b",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-3eced68030": {
   "text": "MOMO, hat Dr. Mizrahi dir je etwas erzählt?",
-  "status": "draft",
+  "status": "reviewed",
   "src": "944bd22d",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-837a2d6927": {
   "text": "Ein Realianer?",
-  "status": "draft",
+  "status": "reviewed",
   "src": "837a2d69",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-9471c2c942": {
-  "text": "Aber warum sind all die Daten hier? Wozu sind die da?",
-  "status": "draft",
+  "text": "Aber warum sind die Daten hier? Wozu das alles?",
+  "status": "reviewed",
   "src": "9471c2c9",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-9805a77d9a": {
-  "text": "Baujahr und Hersteller sind verschieden, aber alle stammen aus der Zeit vor 4752.",
-  "status": "draft",
+  "text": "Baujahre und Hersteller sind unterschiedlich. Aber alle stammen aus der Zeit vor 4752.",
+  "status": "reviewed",
   "src": "9805a77d",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-aead6591b7": {
   "text": "Lamech Modell 3 …",
-  "status": "draft",
+  "status": "reviewed",
   "src": "aead6591",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-c340093291": {
   "text": "Anscheinend wurden diese Realianer alle wegen irgendwelcher Auffälligkeiten ins Wartungszentrum auf Miltia verlegt.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "c3400932",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-ce5583c156": {
   "text": "Aber ein ziemlich alter. Baujahr 4474 T.C., Lamech Modell 3 von Tyrrell.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "ce5583c1",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-f2ed3e8043": {
   "text": "Hier sind viele Daten über frühe Realianermodelle gespeichert.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "f2ed3e80",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-f418678788": {
   "text": "Das Modell wurde bis ein Jahr vor dem Miltianischen Konflikt gebaut.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "f4186787",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  }
 }

@@ -1,58 +1,58 @@
 {
  "ep1-c1fdacc8958": {
   "text": "Gnosis",
-  "status": "draft",
+  "status": "reviewed",
   "src": "1fdacc89",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-c232d34abde": {
   "text": "{1E34}: Drehen",
-  "status": "draft",
+  "status": "reviewed",
   "src": "126f5e95",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-c43a8b4dfe7": {
   "text": "{1E00}: Menü ausblenden",
-  "status": "draft",
+  "status": "reviewed",
   "src": "cf08bf5b",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-c9c255b9e1f": {
   "text": "{1E01}: Analyse",
-  "status": "draft",
+  "status": "reviewed",
   "src": "38a6ed26",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-ccd445dce37": {
   "text": "{1E00}Indexsuche:",
-  "status": "draft",
+  "status": "reviewed",
   "src": "44360f0b",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-ce5341d5af0": {
   "text": "{1E36}: Zoom -",
-  "status": "draft",
+  "status": "reviewed",
   "src": "125d3657",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-ce8c941f66f": {
-  "text": "Daten zu allen bisher angetroffenen Gnosis ansehen.",
-  "status": "draft",
+  "text": "Daten zu allen Gnosis ansehen, denen Sie begegnet sind.",
+  "status": "reviewed",
   "src": "e8c941f6",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-cebddcc0df8": {
   "text": "{1E35}: Zoom +",
-  "status": "draft",
+  "status": "reviewed",
   "src": "086c651e",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  }
 }

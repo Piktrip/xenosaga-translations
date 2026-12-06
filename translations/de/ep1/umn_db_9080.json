@@ -1,23 +1,23 @@
 {
  "ep1-u247126eeb2": {
   "text": " Hier befindet sich das Hauptquartier der Flotte, die\n die Kukai-Stiftung umstellte. Eine Person mit Verbindung\n zur U-TIC-Organisation hat hier eine Machtposition inne.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "4ac15349",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-ue4c77d79ab": {
   "text": "Gedalya",
-  "status": "draft",
+  "status": "reviewed",
   "src": "e4c77d79",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-uf802a3bf9a": {
   "text": " Ein autonomer Staat der Galaktischen Föderation.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "24a5431f",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  }
 }

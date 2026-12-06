@@ -1,16 +1,16 @@
 {
  "ep1-u12b52e70c0": {
   "text": "@*{15020407}{0C545448}  Raz Vandevorst, du bist auf\n  {0C782A2A}Pleroma{0C545448}.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "99b3faef",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-ubf779ae051": {
   "text": "{0D02}Pleroma",
-  "status": "draft",
+  "status": "reviewed",
   "src": "a0d7471d",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  }
 }

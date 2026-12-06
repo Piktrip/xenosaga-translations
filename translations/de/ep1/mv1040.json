@@ -1,44 +1,44 @@
 {
  "ep1-m14ed46810c": {
-  "text": "Sobald der Peilsender sitzt,\nbreche ich auf.",
-  "status": "draft",
+  "text": "Ich bringe den Peilsender an\nund breche sofort auf.",
+  "status": "reviewed",
   "src": "532de0b5",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-m47baf9d0dd": {
   "text": "… Verstanden.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "103ab857",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-m6bac77cf08": {
-  "text": "Ein Emulator.",
-  "status": "draft",
+  "text": "Es war ein Emulator.",
+  "status": "reviewed",
   "src": "162d9793",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-m836a80024f": {
   "text": "… Bestätigt.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "79147264",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-mcad6c6bda4": {
   "text": "Das Zielobjekt war\nnicht das Original …",
-  "status": "draft",
+  "status": "reviewed",
   "src": "cab835c2",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-me293181e7b": {
   "text": "Wie geplant nehme ich\nKurs auf Zweit-Miltia.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "87358491",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  }
 }

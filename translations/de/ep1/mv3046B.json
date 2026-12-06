@@ -1,107 +1,107 @@
 {
  "ep1-m0e5498e3a3": {
   "text": "Aber nur eine Runde.\nWer weiß, was da oben ist.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "1d77df86",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-m17631f22e7": {
   "text": "Danke …",
-  "status": "draft",
+  "status": "reviewed",
   "src": "edacb9c0",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-m28518f233b": {
-  "text": "Was? Oben rumfliegen?",
-  "status": "draft",
+  "text": "Was? Ich soll oben eine Runde drehen?",
+  "status": "reviewed",
   "src": "bcf6a623",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-m2ff17e34f2": {
   "text": "Na gut …",
-  "status": "draft",
+  "status": "reviewed",
   "src": "39e51bcb",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-m3502bc4322": {
-  "text": "Kapitän! Seitlich ist eine\nÖffnung zum Andocken!",
-  "status": "draft",
+  "text": "Kapitän! Seitlich ist eine Öffnung.\nDa können wir andocken!",
+  "status": "reviewed",
   "src": "91556e95",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-m3ec2f961ec": {
-  "text": "Bitte, einmal oben rum!",
-  "status": "draft",
+  "text": "Bitte, dreh oben eine Runde!",
+  "status": "reviewed",
   "src": "8deb26b0",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-m4bf41d963f": {
-  "text": "Da …",
-  "status": "draft",
+  "text": "Das ist es …",
+  "status": "reviewed",
   "src": "dde108e8",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-m6e19cf24e2": {
   "text": "Halt!",
-  "status": "draft",
+  "status": "reviewed",
   "src": "73a827f8",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-ma08454a1e6": {
-  "text": "… der Ort, den ich aus dem",
-  "status": "draft",
+  "text": "… der Ort, den ich",
+  "status": "reviewed",
   "src": "60423b06",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-mab36f0e54d": {
   "text": "Das ist …",
-  "status": "draft",
+  "status": "reviewed",
   "src": "5a97cdc8",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-mb1d187c76e": {
   "text": "Gut! Bring uns rein, Tony.\nSchön vorsichtig.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "6598659f",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-mbce1c01249": {
   "text": "Hä?",
-  "status": "draft",
+  "status": "reviewed",
   "src": "73fef01e",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-mc55195ed68": {
-  "text": "Tony, zeigst du mir die Oberseite …?",
-  "status": "draft",
+  "text": "Tony, kann ich das von oben sehen …?",
+  "status": "reviewed",
   "src": "0e1be942",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-mc7e98297fa": {
-  "text": "Verstanden! Ich nähere mich …",
-  "status": "draft",
+  "text": "Verstanden! Gehe näher ran\nund steuere auf die …",
+  "status": "reviewed",
   "src": "4be2caa5",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-md289e11cb6": {
-  "text": "Klinikfenster gesehen hab …",
-  "status": "draft",
+  "text": "durchs Klinikfenster gesehen hab …",
+  "status": "reviewed",
   "src": "915690e3",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  }
 }

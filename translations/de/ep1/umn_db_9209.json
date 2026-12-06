@@ -1,23 +1,23 @@
 {
  "ep1-u66ece83e9e": {
-  "text": " Einsatz des Hilbert-Effekts über ein außergewöhnlich\n großes Gebiet.",
-  "status": "draft",
+  "text": " Einsatz des Hilbert-Effekts in einem außergewöhnlich\n großen Gebiet.",
+  "status": "reviewed",
   "src": "a1c6eef8",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-ubbf4bbf4b1": {
-  "text": " Normalerweise deckt der Hilbert-Effekt von KOS-MOS einen\n Radius von etwa 300.000 km ab. Als Shion den gewaltigen\n Schwarm Gnosis herannahen sah, beschloss sie, den\n Wirkradius auf mehrere Hundert Astronomische Einheiten\n (AE) auszudehnen.",
-  "status": "draft",
+  "text": " Der Hilbert-Effekt von KOS-MOS ist normalerweise auf\n einen Radius von etwa 300.000 km eingestellt. Als Shion\n den gewaltigen Gnosis-Schwarm herannahen sah, beschloss\n sie, den Wirkradius auf mehrere hundert astronomische\n Einheiten (AE) auszudehnen.",
+  "status": "reviewed",
   "src": "e976d371",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-uf5cd91e4ab": {
   "text": "Hilbert-Effekt mit extremer Reichweite",
-  "status": "draft",
+  "status": "reviewed",
   "src": "f5cd91e4",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  }
 }

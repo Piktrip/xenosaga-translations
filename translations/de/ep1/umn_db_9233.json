@@ -1,24 +1,24 @@
 {
  "ep1-u266e7ea07b": {
   "text": " Ein Unternehmen mit Schwerpunkt auf kybernetischer\n Technik und Biotechnologie.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "c27cadc0",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-u74ec95ca4c": {
   "text": "Ziggurat Industries",
-  "status": "draft",
+  "status": "reviewed",
   "src": "74ec95ca",
   "note": "Unternehmensname unverändert, wie in SCE02001A.",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-u864cca2c14": {
-  "text": " Nach Inkrafttreten des Artenschutzgesetzes löste es\n seine angeschlagene Kybernetikabteilung auf und steckte\n die Mittel in die Entwicklung von Nanotechnologie.",
-  "status": "draft",
+  "text": " Nach Inkrafttreten des Artenschutzgesetzes löste es\n seine angeschlagene Kybernetikabteilung auf und nutzte\n die Mittel fortan zur Entwicklung von Nanotechnologie.",
+  "status": "reviewed",
   "src": "63257567",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  }
 }

@@ -1,65 +1,65 @@
 {
  "ep1-228501b524": {
   "text": "Alarm!\n",
-  "status": "draft",
+  "status": "reviewed",
   "src": "228501b5",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-358108da13": {
   "text": "Da steht …",
-  "status": "draft",
+  "status": "reviewed",
   "src": "358108da",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-446694e3ef": {
   "text": "Schalter für Tür Nr. 5 betätigen?",
-  "status": "draft",
+  "status": "reviewed",
   "src": "446694e3",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-46bfe4902c": {
   "text": "Da steht:",
-  "status": "draft",
+  "status": "reviewed",
   "src": "46bfe490",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-555bb55dd6": {
-  "text": "Na, den Rest muss ich nicht lesen.",
-  "status": "draft",
+  "text": "Ach, den Rest spar ich mir.",
+  "status": "reviewed",
   "src": "555bb55d",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-a98452afdd": {
   "text": "„Alarm!\n",
-  "status": "draft",
+  "status": "reviewed",
   "src": "a98452af",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-c3cb75e05b": {
   "text": "Machen Sie sich zum Nahkampf bereit.“",
-  "status": "draft",
+  "status": "reviewed",
   "src": "c3cb75e0",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-ddcbba9b70": {
   "text": "Die haben Alarm ausgelöst.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "ddcbba9b",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-e41245928c": {
-  "text": "Tür Nr. 5. Verdammt, abgeschlossen.\n",
-  "status": "draft",
+  "text": "Tür Nr. 5. Verdammt, verriegelt.\n",
+  "status": "reviewed",
   "src": "e4124592",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  }
 }

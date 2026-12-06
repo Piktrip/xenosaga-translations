@@ -1,283 +1,283 @@
 {
  "ep1-0ff3a5dc8f": {
-  "text": "Überspringen wir die 300er-Vorgänge",
-  "status": "draft",
+  "text": "Überspringen wir alle 300er-Vorgänge",
+  "status": "reviewed",
   "src": "0ff3a5dc",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-2131c960a9": {
   "text": "Alle Vorgänge bis 300 abgeschlossen.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "2131c960",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-2a75c59ef2": {
   "text": "Außerdem willst du’s doch\nauch ausprobieren, oder?",
-  "status": "draft",
+  "status": "reviewed",
   "src": "2a75c59e",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-30c57a7820": {
   "text": "Du, Allen …",
-  "status": "draft",
+  "status": "reviewed",
   "src": "30c57a78",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-36809f0663": {
   "text": "Stimmt. Die Reaktionswerte\nsind wirklich gut.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "36809f06",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-3a67d5eb7f": {
-  "text": "Können wir das nicht erst mal\nim Objektivmodus testen?",
-  "status": "draft",
+  "text": "Können wir das nicht wenigstens\nim Objektivmodus testen?",
+  "status": "reviewed",
   "src": "3a67d5eb",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-3bf3eca8ab": {
-  "text": "wundert es mich, dass Sie noch\nnicht umgekippt sind.",
-  "status": "draft",
+  "text": "Ein Wunder, dass Sie noch nicht\numgekippt sind.",
+  "status": "reviewed",
   "src": "3bf3eca8",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-3c2d345267": {
   "text": "Aber wenn was passiert,\nbreche ich von hier aus ab,",
-  "status": "draft",
+  "status": "reviewed",
   "src": "3c2d3452",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-4916513e2d": {
-  "text": "Chefin, die Datenübertragung\nläuft glatt.",
-  "status": "draft",
+  "text": "Chefin, die Datenübertragung\nläuft reibungslos.",
+  "status": "reviewed",
   "src": "4916513e",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-5870f600df": {
   "text": "Ist das Programm für die\n400er-Vorgänge startklar?",
-  "status": "draft",
+  "status": "reviewed",
   "src": "5870f600",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-61ae071b0d": {
   "text": "Hätten wir zehn Sekunden später\neingegriffen,",
-  "status": "draft",
+  "status": "reviewed",
   "src": "61ae071b",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-68e5cf7bf9": {
   "text": "und fangen bei 400 an.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "68e5cf7b",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-6bdab217b4": {
-  "text": "also reiz dein Glück nicht aus!",
-  "status": "draft",
+  "text": "also leg’s nicht drauf an!",
+  "status": "reviewed",
   "src": "6bdab217",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-6cc91966b3": {
   "text": "Ob sie mal dran denkt, was ich\nfür sie alles durchmache?",
-  "status": "draft",
+  "status": "reviewed",
   "src": "6cc91966",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-7157eb6ff3": {
   "text": "Jetzt reicht’s!",
-  "status": "draft",
+  "status": "reviewed",
   "src": "7157eb6f",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-76618b0113": {
   "text": "Weißt du noch, was letztes Mal\npassiert ist …?",
-  "status": "draft",
+  "status": "reviewed",
   "src": "76618b01",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-87235e0b4b": {
   "text": "… Mann. Das ist wieder\ntypisch für sie.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "87235e0b",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-8784a28308": {
   "text": "Ich will genaue Berichte von\njeder Überwachungsstation.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "8784a283",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-968f2f4b06": {
   "text": "hätten wir dich gar nicht mehr\n zurückholen können.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "968f2f4b",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-9880877f53": {
-  "text": "Wenn die Werte so bleiben,\nhaben wir bald tolle Ergebnisse.",
-  "status": "draft",
+  "text": "Wenn wir die Werte halten,\nhaben wir bald richtig gute Ergebnisse.",
+  "status": "reviewed",
   "src": "9880877f",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-988ea74308": {
   "text": "Aber, Chefin!",
-  "status": "draft",
+  "status": "reviewed",
   "src": "988ea743",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-9b602a55e1": {
-  "text": "Wir haben die ganze Nacht am\nnativen A-LINE-Protokoll gebaut …",
-  "status": "draft",
+  "text": "Wir haben die ganze Nacht am\nnativen A-LINE-Protokoll gearbeitet …",
+  "status": "reviewed",
   "src": "9b602a55",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-9bcec86219": {
   "text": "Du weißt, dass wir so keine\ngenauen Daten bekommen!",
-  "status": "draft",
+  "status": "reviewed",
   "src": "9bcec862",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-9d4521a518": {
-  "text": "So oft, wie Sie sich um\nChefingenieurin Uzuki sorgen,",
-  "status": "draft",
+  "text": "Sie machen sich ja ständig Sorgen\num Chefingenieurin Uzuki.",
+  "status": "reviewed",
   "src": "9d4521a5",
   "note": "Chefingenieurin Uzuki ist hier der formelle Titel, nicht die direkte Anrede Chefin.",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-9fe550ea96": {
   "text": "Dann starten Sie das Programm!",
-  "status": "draft",
+  "status": "reviewed",
   "src": "9fe550ea",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-a560a57155": {
   "text": "Und halt dich ans Programm …!",
-  "status": "draft",
+  "status": "reviewed",
   "src": "a560a571",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-a66cf81e9a": {
   "text": "Na schön …",
-  "status": "draft",
+  "status": "reviewed",
   "src": "a66cf81e",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-abaa989012": {
   "text": "Na ja, schon, aber …",
-  "status": "draft",
+  "status": "reviewed",
   "src": "abaa9890",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-ad13db9f53": {
   "text": "Schon gut, schon gut …",
-  "status": "draft",
+  "status": "reviewed",
   "src": "ad13db9f",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-ae0c74aa8a": {
   "text": "Das A-LINE-Protokoll\nsieht gut aus.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "ae0c74aa",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-b808d6072f": {
   "text": "Na also!\nLos geht’s.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "b808d607",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-d227215a36": {
-  "text": "H… hey!",
-  "status": "draft",
+  "text": "H-hey!",
+  "status": "reviewed",
   "src": "d227215a",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-d8502bde7a": {
-  "text": "Bei der kleinsten Abweichung\nbreche ich sofort ab.",
-  "status": "draft",
+  "text": "Bei der kleinsten Auffälligkeit\nbreche ich sofort ab.",
+  "status": "reviewed",
   "src": "d8502bde",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-d914105f63": {
   "text": "Hä … 400? Chefin, das ist doch …",
-  "status": "draft",
+  "status": "reviewed",
   "src": "d914105f",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-e9019d2910": {
   "text": "Ja doch … Mama.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "e9019d29",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-ecc4947174": {
   "text": "Diesmal hab ich ein gutes Gefühl.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "ecc49471",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-f3967c49e7": {
   "text": "jederzeit.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "f3967c49",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-fc87c027ad": {
   "text": "Chefin?",
-  "status": "draft",
+  "status": "reviewed",
   "src": "fc87c027",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-fcd574a5e6": {
   "text": "Mir passiert schon nichts.\nFalls doch, komme ich\nalleine wieder raus.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "fcd574a5",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-ff354c739e": {
   "text": "Wir können loslegen,",
-  "status": "draft",
+  "status": "reviewed",
   "src": "ff354c73",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  }
 }

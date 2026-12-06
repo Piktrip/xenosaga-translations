@@ -1,44 +1,44 @@
 {
  "ep1-t0fa6fb73d8": {
   "text": "　Boshafter Fluch　　S\n　　Konfusion",
-  "status": "draft",
+  "status": "reviewed",
   "src": "f41ca418",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-t2d04eabef9": {
   "text": "　Eis des Grolls　　E/I\n",
-  "status": "draft",
+  "status": "reviewed",
   "src": "5abafcb8",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-t5c5b194ff8": {
   "text": "　Donner des Zorns　　E/L\n",
-  "status": "draft",
+  "status": "reviewed",
   "src": "abf14121",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-t743e05e2f5": {
   "text": "　Flucht　　\n　　",
-  "status": "draft",
+  "status": "reviewed",
   "src": "75241042",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-td33b9911f7": {
   "text": "　Flammen des Hasses　　E/F\n",
-  "status": "draft",
+  "status": "reviewed",
   "src": "cfabbbe1",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-tdfcffcd867": {
   "text": "　Der Schaden wird absorbiert!",
-  "status": "draft",
+  "status": "reviewed",
   "src": "ba82a741",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  }
 }

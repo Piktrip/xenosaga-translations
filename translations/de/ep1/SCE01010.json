@@ -1,72 +1,72 @@
 {
  "ep1-2f562c3d37": {
-  "text": "Mir sind schon drei Leute\nverschwunden!",
-  "status": "draft",
+  "text": "Drei von meinen Leuten\nsind schon verschwunden!",
+  "status": "reviewed",
   "src": "2f562c3d",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-44dde2308f": {
   "text": "Welcher Idiot hat Zivilisten\nauf dieses Schiff gelassen?!",
-  "status": "draft",
+  "status": "reviewed",
   "src": "44dde230",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-50f7487d90": {
   "text": "Vorsicht!!",
-  "status": "draft",
+  "status": "reviewed",
   "src": "50f7487d",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-796d2d4648": {
   "text": "Das tut mir furchtbar leid!!",
-  "status": "draft",
+  "status": "reviewed",
   "src": "796d2d46",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-8fd5b98357": {
-  "text": "Was glotzt du \nso blöd?!",
-  "status": "draft",
+  "text": "Was glotzt du\nso blöd?!",
+  "status": "reviewed",
   "src": "8fd5b983",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-9f761447c6": {
-  "text": "Hier oben hat nur befugtes\nPersonal Zutritt!",
-  "status": "draft",
+  "text": "Hier oben haben nur Befugte Zutritt!",
+  "status": "reviewed",
   "src": "9f761447",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-a2f6234a42": {
-  "text": "Wenn meine Männer hier solche Püppchen\nwie dich sehen, fangen sie an zu faulenzen!",
-  "status": "draft",
+  "text": "Meine Leute fangen an zu faulenzen,\nwenn hier Tussis wie du rumlaufen!",
+  "status": "reviewed",
   "src": "a2f6234a",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-e019e67281": {
   "text": "Verdammter Faulpelz!!",
-  "status": "draft",
+  "status": "reviewed",
   "src": "e019e672",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-efa27fe5bb": {
   "text": "Verzieh dich, verdammt!",
-  "status": "draft",
+  "status": "reviewed",
   "src": "efa27fe5",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-f0082d4eb4": {
   "text": "Pass doch auf, du Faulpelz!!",
-  "status": "draft",
+  "status": "reviewed",
   "src": "f0082d4e",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  }
 }

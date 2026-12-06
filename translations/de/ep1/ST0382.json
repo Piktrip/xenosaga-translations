@@ -1,58 +1,58 @@
 {
  "ep1-0b956e97a0": {
   "text": "Feldwebel! Halten Sie durch, Feldwebel Swaine!",
-  "status": "draft",
+  "status": "reviewed",
   "src": "0b956e97",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-2d3e043e8c": {
-  "text": "Luftschleuse per Schalter betätigen?",
-  "status": "draft",
+  "text": "Schalter für die Luftschleuse. Betätigen?",
+  "status": "reviewed",
   "src": "2d3e043e",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-2ddb65a85c": {
-  "text": "D-du bist doch die, mit der wir Fangen gespielt haben! H-hör zu, im A.G.W.S.-Hangar liegt ein Plug-in fürs Connection Gear! Damit kannst du\nüber dessen Sendefunktion kleine Sprengladungen abfeuern! Spreng den Wagen, der im Weg steht, dann können wir raus! H-holst du’s?! W-wenn du trödelst, kommen sie! I-ich halt sie hier auf!",
-  "status": "draft",
+  "text": "A-ach, du bist die, mit der wir F-Fangen gespielt haben! H-hör zu, im A.G.W.S.-Hangar liegt ein Plug-in fürs Connection Gear! Damit kannst du\nüber die Sendefunktion kleine Sprengladungen abfeuern! Sprengen wir den Wagen da weg, kommen wir raus! H-holst du’s mir?! W-wenn du dich nicht beeilst, kommen sie! I-ich halt sie hier auf!",
+  "status": "reviewed",
   "src": "2ddb65a8",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-43b3b48bec": {
-  "text": "… He, was zum Teufel sind das für Dinger? Ein Schlag, und der Container war hin. Nicht mal das Verdampfer-Plug-in hat den klein gekriegt!",
-  "status": "draft",
+  "text": "… He, was zum Teufel sind das für Dinger? Ein Schlag, und der Container war hin. Nicht mal das Verdampfer-Plug-in hat den kleingekriegt!",
+  "status": "reviewed",
   "src": "43b3b48b",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-7da78fcb88": {
   "text": "[Schlüssel Nr. 7] erhalten!!",
-  "status": "draft",
+  "status": "reviewed",
   "src": "7da78fcb",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-a9d7339a2c": {
   "text": "Aber ich hab gerade gesehen, wie sie sich im elektromagnetischen Netz verfangen haben.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "a9d7339a",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-c89bc983ae": {
-  "text": "Lass mich in Ruhe. Ich hab keinen einzigen Kameraden mehr, der mit mir kämpft.",
-  "status": "draft",
+  "text": "Lass mich in Ruhe. Kein einziger Kamerad mehr, der noch an meiner Seite kämpft.",
+  "status": "reviewed",
   "src": "c89bc983",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-f6b7c88132": {
   "text": "Luftschleuse wird betätigt.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "f6b7c881",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  }
 }

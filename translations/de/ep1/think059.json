@@ -1,23 +1,23 @@
 {
  "ep1-td4bb142f5a": {
   "text": "　Strahlkanone　　E\n",
-  "status": "draft",
+  "status": "reviewed",
   "src": "f7dda019",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-te0b05d4871": {
   "text": "　Plasmastrahl　　E/B\n",
-  "status": "draft",
+  "status": "reviewed",
   "src": "05dc7321",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-te52408d3f6": {
   "text": "　Zwillingsgranate　　E\n",
-  "status": "draft",
+  "status": "reviewed",
   "src": "165e33a2",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  }
 }

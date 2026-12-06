@@ -1,212 +1,212 @@
 {
  "ep1-0091de86d3": {
   "text": "Zu Hause läuft das\nbei mir genauso.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "0091de86",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-04c17525ca": {
-  "text": "Was war das?!",
-  "status": "draft",
+  "text": "Wie bitte?!",
+  "status": "reviewed",
   "src": "04c17525",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-04da90e350": {
   "text": "Das hab ich meinem faulen Bruder\nzu verdanken.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "04da90e3",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-0865474f08": {
   "text": "… Wasser!",
-  "status": "draft",
+  "status": "reviewed",
   "src": "0865474f",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-0ba1ca739c": {
-  "text": "Einer hier an Bord\nkann nichts als essen …",
-  "status": "draft",
+  "text": "Einer hier an Bord\nmacht nichts als essen …",
+  "status": "reviewed",
   "src": "0ba1ca73",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-1c5299fa79": {
   "text": "Wir wechseln uns ab.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "1c5299fa",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-2130531a38": {
   "text": "Wer kocht denn sonst\nbei euch?",
-  "status": "draft",
+  "status": "reviewed",
   "src": "2130531a",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-37a98c8720": {
   "text": "Klar.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "37a98c87",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-38e1074160": {
   "text": "Chefin … ähm …",
-  "status": "draft",
+  "status": "reviewed",
   "src": "38e10741",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-3fc63d5f5b": {
   "text": "Wasser!",
-  "status": "draft",
+  "status": "reviewed",
   "src": "3fc63d5f",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-4074d6de55": {
-  "text": "Mann, hab ich Kohldampf!\n– Lasst uns essen!\n– Haut rein!",
-  "status": "draft",
+  "text": "Mann, hab ich Kohldampf!\n– Ran ans Essen!\n– Haut rein!",
+  "status": "reviewed",
   "src": "4074d6de",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-4df9c086a3": {
   "text": "Na?\nGar nicht schlecht, oder?",
-  "status": "draft",
+  "status": "reviewed",
   "src": "4df9c086",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-58cb42f834": {
   "text": "Ja! Echt nicht übel …",
-  "status": "draft",
+  "status": "reviewed",
   "src": "58cb42f8",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-6a1ec370f9": {
   "text": "Kann ich auch Wasser haben …?",
-  "status": "draft",
+  "status": "reviewed",
   "src": "6a1ec370",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-6bafbaea96": {
-  "text": "Seit wann kann\ndas Mädel denn kochen?",
-  "status": "draft",
+  "text": "Das Mädel soll\nso gut kochen können?",
+  "status": "reviewed",
   "src": "6bafbaea",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-6d41982973": {
   "text": "Hier an Bord gibt’s sonst\nnicht mal ’ne Spur Östrogen.\nDa kannst du gutes Essen vergessen.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "6d419829",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-8b6952b4a9": {
-  "text": "Schade … das kommt wohl davon,\nwenn die ganze Besatzung\nnur aus Männern besteht.",
-  "status": "draft",
+  "text": "Schade … das kommt wohl davon,\nwenn man nur Männer\nan Bord hat.",
+  "status": "reviewed",
   "src": "8b6952b4",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-8f610dfd6f": {
   "text": "Ist aber auch egal,\nes schmeckt IMMER mies.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "8f610dfd",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-9434081d48": {
   "text": "Ach … halt den Mund!",
-  "status": "draft",
+  "status": "reviewed",
   "src": "9434081d",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-969e54b9aa": {
   "text": "Chefin, das schmeckt super!",
-  "status": "draft",
+  "status": "reviewed",
   "src": "969e54b9",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-aba507a145": {
   "text": "Tja … hier an Bord kann dir\nkeiner das Wasser reichen.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "aba507a1",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-b00a7133b7": {
-  "text": "Aber Käpt'n,\ndu haust doch selbst rein …",
-  "status": "draft",
+  "text": "Aber Käpt'n,\ndu stopfst dir doch selbst den Mund voll …",
+  "status": "reviewed",
   "src": "b00a7133",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-bea9c0c4e2": {
   "text": "Oh! Tut mir leid!\nHab dich gar nicht bemerkt …",
-  "status": "draft",
+  "status": "reviewed",
   "src": "bea9c0c4",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-c3ecd5a627": {
   "text": "Stör mich nicht beim Essen.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "c3ecd5a6",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-c943ac902f": {
   "text": "Ach, kommt schon!",
-  "status": "draft",
+  "status": "reviewed",
   "src": "c943ac90",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-cb8c2d70aa": {
   "text": "Kommt, Leute,\nes gibt Essen!",
-  "status": "draft",
+  "status": "reviewed",
   "src": "cb8c2d70",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-cd97f78a0a": {
   "text": "Der sitzt den ganzen Tag nur rum\nund liest Bücher.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "cd97f78a",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-d03b30bb00": {
   "text": "Wem sagst du das!",
-  "status": "draft",
+  "status": "reviewed",
   "src": "d03b30bb",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-d5b6ff8ec8": {
   "text": "… gar nicht bemer…",
-  "status": "draft",
+  "status": "reviewed",
   "src": "d5b6ff8e",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-d7c946cdbb": {
-  "text": "Du hast ja alle Hände voll zu tun.",
-  "status": "draft",
+  "text": "Du kümmerst dich ja um alles.",
+  "status": "reviewed",
   "src": "d7c946cd",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  }
 }

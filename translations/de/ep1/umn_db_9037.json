@@ -1,38 +1,38 @@
 {
  "ep1-u1c8f951669": {
-  "text": " Die Anforderungen an die Qualifikation sind höher\n als in anderen medizinischen Berufen. Die Tätigkeit\n zählt daher zu den anspruchsvolleren.",
-  "status": "draft",
+  "text": " Die Anforderungen an die Qualifikation sind höher\n als in anderen medizinischen Berufen. Der Beruf\n zählt daher zu den anspruchsvolleren.",
+  "status": "reviewed",
   "src": "4741895d",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-u485c185cfb": {
-  "text": " Die meisten Betreuer arbeiten bei Unternehmen,\n die Realianer herstellen.",
-  "status": "draft",
+  "text": " Die meisten dieser Fachärzte arbeiten bei den\n Unternehmen, die Realianer herstellen.",
+  "status": "reviewed",
   "src": "8435894e",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-u6086e7f1ef": {
-  "text": " Der Bedarf an Betreuern ist anhaltend hoch.\n Deshalb wurden vielerorts provisorische\n Wartungsstationen für Realianer eingerichtet.",
-  "status": "draft",
+  "text": " Der Bedarf an solchen Fachärzten ist jedoch\n unvermindert hoch. Deshalb entstanden vielerorts\n provisorische Wartungsstationen für Realianer.",
+  "status": "reviewed",
   "src": "8387d3f4",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-ue8b84350e7": {
-  "text": "Psychologischer Betreuer",
-  "status": "draft",
+  "text": "Facharzt für Realianer",
+  "status": "reviewed",
   "src": "e8b84350",
   "note": "Wie in ST0060. Der Eintrag beschreibt jedoch ausdrücklich einen ärztlichen Beruf mit Zuständigkeit auch für die körperliche Gesundheit der Realianer.",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-uf6010af38b": {
-  "text": " Facharzt für die körperliche und seelische\n Gesundheit von Realianern.",
-  "status": "draft",
+  "text": " Facharzt, der für die körperliche und seelische\n Gesundheit von Realianern zuständig ist.",
+  "status": "reviewed",
   "src": "aee002dc",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  }
 }

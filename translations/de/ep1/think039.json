@@ -1,79 +1,79 @@
 {
  "ep1-t08f78285ba": {
   "text": "　Gegen Jr. gerichtetes Bewusstsein\n　zerstört",
-  "status": "draft",
+  "status": "reviewed",
   "src": "b161e279",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-t20829fe6ff": {
   "text": "　Reaktion auf Shions Bewusstsein\n",
-  "status": "draft",
+  "status": "reviewed",
   "src": "7bc55d45",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-t2db80f46a6": {
   "text": "　1/4 der aktuellen HP verloren\n",
-  "status": "draft",
+  "status": "reviewed",
   "src": "b2b715ec",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-t37aad27449": {
   "text": "　Gegen Shion gerichtetes Bewusstsein\n　zerstört",
-  "status": "draft",
+  "status": "reviewed",
   "src": "72fa3da7",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-t4369bfe49c": {
   "text": "　Chaosaura　　S\n　　Konfusion",
-  "status": "draft",
+  "status": "reviewed",
   "src": "9e04f135",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-t61e1133ed6": {
   "text": "　Psychowelle　　E\n",
-  "status": "draft",
+  "status": "reviewed",
   "src": "26e3d9db",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-t6d393cd98b": {
   "text": "　Wahnsinnshieb　　P/S\n　　Pilot-K. o.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "41b32267",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-t877d6cdb24": {
   "text": "　Gravitationshieb　　E\n",
-  "status": "draft",
+  "status": "reviewed",
   "src": "d4034c69",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-t9e3aa8aac6": {
-  "text": "　Ätherumkehr\n　　HP-Heilung",
-  "status": "draft",
+  "text": "　Ätherumkehr\n　　HP wiederhergestellt",
+  "status": "reviewed",
   "src": "5c7845b0",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-ta84a0452bb": {
-  "text": "　Todesstoß nur durch Shion und Jr.!\n",
-  "status": "draft",
+  "text": "　Shion und Jr. müssen den letzten Treffer landen!\n",
+  "status": "reviewed",
   "src": "60e1e21f",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-taa9f5ffd4d": {
   "text": "　Reaktion auf das Bewusstsein von Jr.\n",
-  "status": "draft",
+  "status": "reviewed",
   "src": "35fd7f58",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  }
 }

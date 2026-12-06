@@ -1,72 +1,72 @@
 {
  "ep1-u2f50935a31": {
-  "text": "  Das Plug-in nutzt freie Rechenzeit auf\n  dem Connection Gear. So beeinträchtigt es\n  den normalen Betrieb des Connection Gear\n  nicht. Die nötigen Rechenläufe wiederholt \n  es nur, wenn du das Connection Gear\n  gerade nicht benutzt.",
-  "status": "draft",
+  "text": "  Das Plug-in nutzt freie Rechenzeit auf dem\n  Connection Gear. Der normale Betrieb wird\n  dadurch nicht gestört. Die nötigen Schritte \n  wiederholt es nur, wenn du das Gerät\n  gerade nicht benutzt.",
+  "status": "reviewed",
   "src": "23bf4539",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-u4e9e44482b": {
-  "text": "  Ich erklär dir kurz, was Sprinkle alles\n  kann, damit du Bescheid weißt.",
-  "status": "draft",
+  "text": "  Ich erklär dir kurz, was Sprinkle kann.",
+  "status": "reviewed",
   "src": "8ed9ee50",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-u5aa6b7e388": {
   "text": "  P. S.\n  Vielleicht krieg ich’s auch ohne\n  deine Hilfe fertig.{0D00}{15020400}",
-  "status": "draft",
+  "status": "reviewed",
   "src": "ed604445",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-u667bbc47d5": {
-  "text": "  @*Ich hab dir die Datei weitergeleitet.\n  {0C808080}Bitte {0C308080}speicher{0C808080} die {0C308080}Datei {0C808080}im Anhang\n  dieser Mail.{0C545448}",
-  "status": "draft",
+  "text": "  @*Die nötige Datei hab ich weitergeleitet.\n  {0C808080}Bitte {0C308080}speicher{0C808080} die {0C308080}Datei {0C808080}aus dem Anhang\n  dieser Mail.{0C545448}",
+  "status": "reviewed",
   "src": "c5cce090",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-u7e876fab8a": {
-  "text": "  Die Ergebnisse gehen {0C808080}automatisch an\n  Boris zurück und landen auf diesem\n  „geheimen Server“.{0C545448}",
-  "status": "draft",
+  "text": "  Die Ergebnisse gehen {0C808080}automatisch an Boris\n  und an diesen „geheimen Server“.{0C545448}",
+  "status": "reviewed",
   "src": "db823d8b",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-u857ac3610a": {
   "text": "{0D02}Hier ist Sprinkle",
-  "status": "draft",
+  "status": "reviewed",
   "src": "cbdc62b7",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-ubd546ef551": {
-  "text": "  Also dann, {0C808080}an die Arbeit{0C545448}! Wobei die\n  ganze Arbeit ja eigentlich das\n  Connection Gear erledigt!",
-  "status": "draft",
+  "text": "  Na dann, {0C808080}an die Arbeit{0C545448}! Wobei das\n  Connection Gear ja eh alles für uns macht!",
+  "status": "reviewed",
   "src": "f912cf78",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-uc7c1d619e1": {
-  "text": "{15020401}{0C545448}{15020407}  Super! Ich wusste, du machst mit! Hihi …",
-  "status": "draft",
+  "text": "{15020401}{0C545448}{15020407}  Super! Ich dachte mir, du machst mit! Hihi …",
+  "status": "reviewed",
   "src": "a2f9c8dc",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-udb406238de": {
   "text": "  Im Anhang steckt ein Plug-in namens\n  {0C308080}Sprinkle{0C545448}. Die Softwarefirma Magnelli\n  Systems stellt es kostenlos zur\n  Verfügung.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "038c28eb",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-uf25bed7b72": {
   "text": "  Das ist die Grundidee hinter Sprinkle.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "0950be19",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  }
 }

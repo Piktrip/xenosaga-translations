@@ -1,108 +1,107 @@
 {
  "ep1-02759c274f": {
   "text": "Ja, genau, ein Kinderspiel!",
-  "status": "draft",
+  "status": "reviewed",
   "src": "02759c27",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-18269ae54f": {
   "text": "„Du Idiot!\n",
-  "status": "draft",
+  "status": "reviewed",
   "src": "18269ae5",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-294918b553": {
   "text": "/[label(Gefahr)]",
-  "status": "draft",
+  "status": "reviewed",
   "src": "294918b5",
-  "note": "Gefahr ist hier der Titel einer Systemmeldung, kein Figurenname. Bewusste Abweichung vom Glossarvorschlag Danger (siehe j022.notes.md).",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-4e9853b6d1": {
   "text": "Entriegelt.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "4e9853b6",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-5ba7359b04": {
   "text": " Ist wegen des Notfalls verriegelt!\n",
-  "status": "draft",
+  "status": "reviewed",
   "src": "5ba7359b",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-63ea6bd92e": {
   "text": "Entriegeln\nNicht entriegeln",
-  "status": "draft",
+  "status": "reviewed",
   "src": "63ea6bd9",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-6d7d2ddf3a": {
-  "text": "Dann machen wir uns an die Wartung von KOS-MOS, ja?\n",
-  "status": "draft",
+  "text": "Dann legen wir mit der Wartung von KOS-MOS los, ja?\n",
+  "status": "reviewed",
   "src": "6d7d2ddf",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-7c7b9da25b": {
-  "text": "und die sind ganz in Ordnung. Ich will ihnen nach und nach entgegenkommen.",
-  "status": "draft",
+  "text": "Die sind wohl ganz in Ordnung. Ich will versuchen, ihnen nach und nach entgegenzukommen.",
+  "status": "reviewed",
   "src": "7c7b9da2",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-839b3e1677": {
   "text": "Sie können das Schiff derzeit nicht verlassen.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "839b3e16",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-ca47b0b9c9": {
   "text": "Ah, Chefin, da bist du ja. Na, gut ausgeruht?",
-  "status": "draft",
+  "status": "reviewed",
   "src": "ca47b0b9",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-da19aae792": {
   "text": "Hm, klingt gut. Viel Glück! Na dann, bis später!",
-  "status": "draft",
+  "status": "reviewed",
   "src": "da19aae7",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-de3caeda03": {
   "text": "Ah, Chefin!!",
-  "status": "draft",
+  "status": "reviewed",
   "src": "de3caeda",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-e6c58f44ed": {
   "text": "Entriegeln?",
-  "status": "draft",
+  "status": "reviewed",
   "src": "e6c58f44",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-e9f9c363a9": {
   "text": "Ah, Shion, wie war’s? Irgendwas Ungewöhnliches?",
-  "status": "draft",
+  "status": "reviewed",
   "src": "e9f9c363",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-f00ddfd2f6": {
   "text": "Ja! Jetzt geht’s mir wieder gut.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "f00ddfd2",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  }
 }

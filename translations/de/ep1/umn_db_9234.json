@@ -1,66 +1,66 @@
 {
  "ep1-u12d882010f": {
-  "text": " Anders als MOMO, die sich wünscht, ein Mensch zu sein,\n will Ziggy ganz zur Maschine werden. Bei jeder weiteren\n Nachrüstung lässt er wieder einen Teil seines\n menschlichen Körpers ersetzen.",
-  "status": "draft",
+  "text": " MOMO sehnt sich danach, ein Mensch zu sein. Ziggy\n will genau das Gegenteil: Er arbeitet unablässig daran,\n ganz zur Maschine zu werden. Bei jedem Umbau lässt er\n ein weiteres Stück seines menschlichen Körpers entfernen.",
+  "status": "reviewed",
   "src": "2cc546a7",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-u3848fdafa2": {
   "text": " Derzeit ist er dem S.O.C.E. zugeteilt. Laut Gesetz der\n Föderation wird der Körper nach dem Tod zu „öffentlichem\n Eigentum“. Damit verliert man das Recht, über das eigene\n Schicksal zu bestimmen. Vielleicht sieht Ziggy sich\n deshalb nur als Ausrüstung im Besitz des S.O.C.E.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "54d94fa0",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-u3fafd30d3b": {
-  "text": " Zuletzt diente er als Kapitän in der 1875. Spezialeinheit\n der Föderationspolizei, die dem Kommando für\n Spezialoperationen unterstand.",
-  "status": "draft",
+  "text": " Zuletzt hatte er den Rang eines Kapitäns beim 1875.\n Spezialeinsatzkommando der Föderationspolizei.",
+  "status": "reviewed",
   "src": "04b345a5",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-u6ac90c4094": {
   "text": " Als er 4667 T.C. im Alter von 30 Jahren starb, wurde\n sein Körper der Wissenschaft gespendet. Zwei Jahre später\n wurde er als Kampfcyborg wieder zum Leben erweckt.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "41d809c7",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-u7aafa65c75": {
   "text": " GEBOREN: T.C. 4637",
-  "status": "draft",
+  "status": "reviewed",
   "src": "10eaf7c3",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-u82d0802e39": {
   "text": " Früher hieß er Jan Sauer.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "b0bddc60",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-u833f8c51c5": {
   "text": "Ziggy",
-  "status": "draft",
+  "status": "reviewed",
   "src": "833f8c51",
   "note": "Eigenname gemäß Glossar unverändert.",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-ub51ab5a3ec": {
-  "text": " Man sieht ihm sein hohes Alter nicht an. Aus Erfahrung\n gibt er praktischen und präzisen Rat.",
-  "status": "draft",
+  "text": " Sein sehr hohes Alter sieht man ihm nicht an. Dank\n jahrelanger Erfahrung ist sein Rat praxisnah und präzise.",
+  "status": "reviewed",
   "src": "97931fb4",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-uc3b9671d49": {
   "text": " Kampfcyborg, der MOMO retten und schützen soll. Sie\n ist eine Beobachtungsrealianerin der 100er-Serie.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "4f9f6817",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  }
 }

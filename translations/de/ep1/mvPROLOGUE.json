@@ -1,93 +1,93 @@
 {
  "ep1-m01f5a8d592": {
   "text": "Was ist? Haben Sie was gefunden?",
-  "status": "draft",
+  "status": "reviewed",
   "src": "dceb5b6d",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-m10e60d836f": {
-  "text": "Das muss …!",
-  "status": "draft",
+  "text": "Das muss es …!",
+  "status": "reviewed",
   "src": "32769904",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-m122b58760c": {
-  "text": "Der Boden ist hart.\nGraben Sie vorsichtig.",
-  "status": "draft",
+  "text": "Dort ist der Boden hart.\nGraben Sie vorsichtig.",
+  "status": "reviewed",
   "src": "0e535c28",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-m3c710cfb04": {
-  "text": "Der Ort passt zur Studie …",
-  "status": "draft",
+  "text": "Der Ort ist wie in der Studie …",
+  "status": "reviewed",
   "src": "571d5a97",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-m4d1273919b": {
   "text": "Doktor! Dr. Masuda!",
-  "status": "draft",
+  "status": "reviewed",
   "src": "4b6a25c4",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-m4e090dc084": {
-  "text": "Ja.",
-  "status": "draft",
+  "text": "Jawohl.",
+  "status": "reviewed",
   "src": "e234845d",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-m67de3b92e0": {
   "text": "Anders als die anderen.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "ef51e4c1",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-m77f77607b4": {
   "text": "Ich wusste es!",
-  "status": "draft",
+  "status": "reviewed",
   "src": "5eb1b197",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-m8aee2a0c14": {
-  "text": "Das muss es sein!\nZeigen Sie’s uns.",
-  "status": "draft",
+  "text": "Das muss es sein!\nGut, zeigen Sie’s uns.",
+  "status": "reviewed",
   "src": "e8d2f790",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-m8c1d0528fd": {
-  "text": "Ja. Über den Gang vom Seeufer.",
-  "status": "draft",
+  "text": "Ja. Wir sind vom Seeufer\ndem Gang gefolgt.",
+  "status": "reviewed",
   "src": "265c9334",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-md941b717ac": {
   "text": "Dort drüben.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "689cde94",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-mde1fefdb77": {
   "text": "Dieses Licht …",
-  "status": "draft",
+  "status": "reviewed",
   "src": "f7955a24",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-mf746fbddbc": {
-  "text": "… Danke. Morgen arbeiten Sie\nan der Nordklippe.",
-  "status": "draft",
+  "text": "… Danke. Morgen konzentrieren Sie\nsich auf die Nordklippe.",
+  "status": "reviewed",
   "src": "416ffaa6",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  }
 }

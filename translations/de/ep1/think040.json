@@ -1,86 +1,86 @@
 {
  "ep1-t10c5948b07": {
-  "text": "　Reaktion auf Shions Bewusstsein\n(Shion war zuvor am Zug)",
-  "status": "draft",
+  "text": "　Reaktion auf Shions Bewusstsein\n(Shion war im vorigen Zug dran)",
+  "status": "reviewed",
   "src": "a190a8ed",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-t26f1e57d3a": {
   "text": "　Berserkerfaust　P/S\n　　Gelegentlich Pilot-K. o.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "86124031",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-t43db8f3e0a": {
   "text": "　Verwüstete Erde　　E\n",
-  "status": "draft",
+  "status": "reviewed",
   "src": "3bee40db",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-t4980ae5288": {
   "text": "　Ätherangriff steigt, als er sieht,\n　dass beide kampfunfähig sind.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "46dc2615",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-t4e2c14c2e1": {
-  "text": "　Shion und Jr. …\n　Nur sie beide können\n　ihre Vergangenheit besiegen.",
-  "status": "draft",
+  "text": "　Shion und Jr. …\n　Nur sie beide können\n　ihre Vergangenheit überwinden.",
+  "status": "reviewed",
   "src": "b2156f1a",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-t6aafdcf22b": {
   "text": "　Wahnimpuls　　S\n　　AP halbiert",
-  "status": "draft",
+  "status": "reviewed",
   "src": "76c52791",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-t6d3dd795cb": {
   "text": "　Gegen Shion gerichtetes Bewusstsein\nzerstört",
-  "status": "draft",
+  "status": "reviewed",
   "src": "d0d844c4",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-t6f24826f8a": {
-  "text": "　Ewige Heilung\n　　HP-Heilung für alle",
-  "status": "draft",
+  "text": "　Ewige Heilung\n　　Alle erhalten HP zurück",
+  "status": "reviewed",
   "src": "9d742394",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-ta815adfce6": {
   "text": "　Krafttilger　　E\n",
-  "status": "draft",
+  "status": "reviewed",
   "src": "fa2606c3",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-tc64786ba23": {
   "text": "　Gravitationsstoß\n　　1/4 der aktuellen HP verloren",
-  "status": "draft",
+  "status": "reviewed",
   "src": "575f9e51",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-tc6eecebb05": {
   "text": "　Gegen Jr. gerichtetes Bewusstsein\nzerstört",
-  "status": "draft",
+  "status": "reviewed",
   "src": "2eec41ed",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-tf8b4839b83": {
-  "text": "　Reaktion auf das Bewusstsein von Jr.\n(Jr. war zuvor am Zug)",
-  "status": "draft",
+  "text": "　Reaktion auf das Bewusstsein von Jr.\n(Jr. war im vorigen Zug dran)",
+  "status": "reviewed",
   "src": "5f1bc94b",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  }
 }

@@ -1,58 +1,58 @@
 {
  "ep1-c5df8b1b040": {
   "text": "Datenbank zu Figuren und\nGnosis ansehen.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "5df8b1b0",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-c61074f1c95": {
   "text": "Datenbank",
-  "status": "draft",
+  "status": "reviewed",
   "src": "61074f1c",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-c62e430ac07": {
   "text": "Bereits besuchte Orte\nsimulieren.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "62e430ac",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-c8abc4b1391": {
-  "text": "Mails lesen und beantworten.\nAnhänge laden.",
-  "status": "draft",
+  "text": "E-Mails lesen und beantworten.\nAnhänge laden.",
+  "status": "reviewed",
   "src": "8abc4b13",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-c92379cbb8e": {
   "text": "E-Mail",
-  "status": "draft",
+  "status": "reviewed",
   "src": "92379cbb",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-c9e5eb08a8a": {
   "text": "EVS (Umgebungssimulator)",
-  "status": "draft",
+  "status": "reviewed",
   "src": "9e5eb08a",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-caf121cd379": {
   "text": "Liste der aktiven\nPlug-ins ansehen.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "af121cd3",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-cc602bf0995": {
   "text": "Plug-in-Modul",
-  "status": "draft",
+  "status": "reviewed",
   "src": "c602bf09",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  }
 }

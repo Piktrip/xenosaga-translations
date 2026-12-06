@@ -1,58 +1,58 @@
 {
  "ep1-u3d6184b23e": {
   "text": "  Da steckt die Arbeit vieler Leute aus der\n  Zweiten F&E-Abteilung drin. Deine und\n  meine natürlich auch!",
-  "status": "draft",
+  "status": "reviewed",
   "src": "324b530d",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-u4aedfaacae": {
   "text": "{0D02}Die neue Waffe ist fertig!",
-  "status": "draft",
+  "status": "reviewed",
   "src": "4cc29470",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-u4fd126c7c6": {
   "text": "  P.S.\n  Richtest du KOS-MOS bitte noch schöne\n  Grüße von Boris aus?{0D00}{15020400}",
-  "status": "draft",
+  "status": "reviewed",
   "src": "d6a5aabd",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-u512239ccf5": {
   "text": "  Sie heißt {0C308080}F・SCYTHE{0C545448}!",
-  "status": "draft",
+  "status": "reviewed",
   "src": "7c4c1ae3",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-u5d8cdb314b": {
   "text": "{0C545448}{15020401}  Danke fürs Warten! Bei den Berechnungen\n  gab’s keine größeren Probleme. Und jetzt\n  hab ich für KOS-MOS eine richtig starke\n  Zusatzwaffe fertig!",
-  "status": "draft",
+  "status": "reviewed",
   "src": "648f7e79",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-u90d3933985": {
-  "text": "  Mit der {0C808080}F・SCYTHE{0C545448} erwischst du\n  mit einem Hieb gleich mehrere Gegner.\n  Superpraktisch: Ein einziger Schwung\n  trifft die ganze vordere Reihe und\n  richtet mühelos Schaden an!",
-  "status": "draft",
+  "text": "  Mit der {0C808080}F・SCYTHE{0C545448} erwischst du gleich\n  mehrere Gegner auf einmal. Superpraktisch:\n  Ein Schwung, und die ganze vordere Reihe\n  kriegt was ab!",
+  "status": "reviewed",
   "src": "27db8d8f",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-u9e0868f107": {
   "text": "  Besieg damit die Gnosis und bring der\n  Welt den Frieden zurück!",
-  "status": "draft",
+  "status": "reviewed",
   "src": "a0f630a3",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-udc8c3f9ec9": {
   "text": "  @*{0C808080}Rüste KOS-MOS bitte damit aus.{0C545448}",
-  "status": "draft",
+  "status": "reviewed",
   "src": "8998384c",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  }
 }

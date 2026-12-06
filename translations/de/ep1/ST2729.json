@@ -1,9 +1,9 @@
 {
  "ep1-b3ca081eb9": {
   "text": "Zu steil zum Klettern.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "b3ca081e",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  }
 }

@@ -1,23 +1,23 @@
 {
  "ep1-u0719fc75a0": {
-  "text": " Vor hundert Jahren diente Ziggy in der 1875.\n Spezialeinheit der Föderationspolizei, die auf\n Terrorabwehr spezialisiert war.",
-  "status": "draft",
+  "text": " Vor 100 Jahren gehörte Ziggy dem 1875.\n Spezialeinsatzkommando der Föderationspolizei\n an, das auf Terrorabwehr spezialisiert war.",
+  "status": "reviewed",
   "src": "cefdb05e",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-u1a1be10c67": {
   "text": " Wörtlich bedeutet der Begriff „Antiterrorismus“.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "b681f59b",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-u51c99a5b0a": {
   "text": "Terrorabwehr",
-  "status": "draft",
+  "status": "reviewed",
   "src": "51c99a5b",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  }
 }

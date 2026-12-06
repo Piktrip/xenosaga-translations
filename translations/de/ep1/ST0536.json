@@ -1,9 +1,9 @@
 {
  "ep1-0048aca965": {
   "text": "(Du)\n",
-  "status": "draft",
+  "status": "reviewed",
   "src": "0048aca9",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  }
 }

@@ -1,23 +1,23 @@
 {
  "ep1-u1fcb94c86b": {
-  "text": " Im Spiel bezeichnet der Begriff ein digitales Verfahren,\n das Shions Hirnareale mit den entsprechenden\n Bereichen in KOS-MOS verknüpft.",
-  "status": "draft",
+  "text": " Im Spiel bezeichnet der Begriff ein digitales Verfahren,\n das Shions Hirnareale mit den jeweils entsprechenden\n Bereichen von KOS-MOS verknüpft.",
+  "status": "reviewed",
   "src": "a402a7e0",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-u4955de1003": {
   "text": "Penfield-Kartierung",
-  "status": "draft",
+  "status": "reviewed",
   "src": "4955de10",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-u4be53a22b1": {
-  "text": " Eine Karte des Gehirns, die die funktionellen Areale\n der Großhirnrinde zeigt.",
-  "status": "draft",
+  "text": " Eine Karte des Gehirns, die die verschiedenen\n Funktionsareale der Großhirnrinde darstellt.",
+  "status": "reviewed",
   "src": "1d4bada2",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  }
 }

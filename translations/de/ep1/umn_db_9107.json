@@ -1,23 +1,23 @@
 {
  "ep1-u39c18cb0ab": {
-  "text": " Die deutsche Bezeichnung für einen Kirschbrand.",
-  "status": "draft",
+  "text": " Die deutsche Bezeichnung für Kirschbrand.",
+  "status": "reviewed",
   "src": "4f91fea9",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-u7d95573486": {
   "text": "Kirschwasser",
-  "status": "draft",
+  "status": "reviewed",
   "src": "7d955734",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-uf92de7f0f7": {
-  "text": " Eine Beobachtungsrealianerin, die Joachim Mizrahi\n schuf, um Daten für den Prototyp MOMO zu sammeln.",
-  "status": "draft",
+  "text": " Eine Beobachtungsrealianerin, die Joachim Mizrahi\n eigens zur Datenerhebung für den Prototyp MOMO schuf.",
+  "status": "reviewed",
   "src": "40f55310",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  }
 }

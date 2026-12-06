@@ -1,492 +1,492 @@
 {
  "ep1-m060b04e356": {
   "text": "Aaah!\nSie macht’s wirklich!",
-  "status": "draft",
+  "status": "reviewed",
   "src": "b2d885fa",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-m0a76cba81f": {
   "text": "Die Mission hat daher Vorrang.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "ae90ad31",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-m0daa60291f": {
-  "text": "Was zum …?",
-  "status": "draft",
+  "text": "Was zum Teufel?",
+  "status": "reviewed",
   "src": "28cf04e8",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-m1261be84b3": {
   "text": "Shion, Allen, passen Sie auf sich auf.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "77f7f650",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-m21e04cd4f7": {
   "text": "Korrekt.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "303ef0a6",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-m231ae3d939": {
-  "text": "Ach so … Wir sollen hier sitzen\nund auf die Kavallerie warten?",
-  "status": "draft",
+  "text": "Ach so … Wir sollen also hier sitzen\nund warten, bis uns jemand raushaut?",
+  "status": "reviewed",
   "src": "00152804",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-m25ee1131fd": {
-  "text": "Sie halten meine Mission auf.\nTun Sie, was Sie wollen.",
-  "status": "draft",
+  "text": "Sie halten mich von meiner Mission ab.\nTun Sie, was Sie für richtig halten.",
+  "status": "reviewed",
   "src": "786eca82",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-m2cfa63d56f": {
   "text": "Shion.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "f2d70e1c",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-m2e6d343fb6": {
-  "text": "Das geht nicht!",
-  "status": "draft",
+  "text": "Das kannst du doch nicht machen!",
+  "status": "reviewed",
   "src": "4bccb34a",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-m34d3a6c952": {
   "text": "Hey, chaos. Du bist wach.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "6a12343e",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-m34f3a76a9c": {
   "text": "Ersticken?!",
-  "status": "draft",
+  "status": "reviewed",
   "src": "a0ce4a37",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-m34fcd6ef3f": {
-  "text": "Hol uns an Bord oder ich\nmach die Luke auf!",
-  "status": "draft",
+  "text": "Hol uns an Bord,\noder ich mach die Luke auf!",
+  "status": "reviewed",
   "src": "e3ee358c",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-m3b4d656f57": {
   "text": "Was meinen Sie?",
-  "status": "draft",
+  "status": "reviewed",
   "src": "a2c9eb8c",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-m3cd4bdf782": {
   "text": "Hörst du?!",
-  "status": "draft",
+  "status": "reviewed",
   "src": "05424667",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-m4231df26de": {
   "text": "Wer garantiert uns,\ndass die Föderation Hilfe schickt?!",
-  "status": "draft",
+  "status": "reviewed",
   "src": "fc4c1e59",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-m43ca0e55f4": {
-  "text": "Das ist nur logisch.",
-  "status": "draft",
+  "text": "Das ist die logische Schlussfolgerung.",
+  "status": "reviewed",
   "src": "8c04ac4c",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-m4452f8fe1c": {
-  "text": "Du weißt, was der Hebel macht?",
-  "status": "draft",
+  "text": "Du weißt, was passiert,\nwenn ich den Hebel umlege, oder?",
+  "status": "reviewed",
   "src": "54c7c300",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-m49bc6116dd": {
   "text": "Hol uns sofort an Bord!",
-  "status": "draft",
+  "status": "reviewed",
   "src": "c7f9f6d6",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-m49f286c964": {
   "text": "Bitte bleiben Sie dort.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "a7e34cbc",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-m4c6152546d": {
   "text": "Aaah! Was machst du da, Chefin?!",
-  "status": "draft",
+  "status": "reviewed",
   "src": "17d678fd",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-m4e79d5e91c": {
-  "text": "Die Föderation schickt wohl bald Hilfe.",
-  "status": "draft",
+  "text": "Ein Rettungsschiff der Föderation\ndürfte bald eintreffen.",
+  "status": "reviewed",
   "src": "b2068ff1",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-m4f37bc4e13": {
-  "text": "Meine Befehle erwähnen Sie leider nicht.",
-  "status": "draft",
+  "text": "Sie sind in meinen Befehlen\nleider nicht erwähnt.",
+  "status": "reviewed",
   "src": "b00d5ab7",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-m566e68acdc": {
-  "text": "Du fliegst wo…?",
-  "status": "draft",
+  "text": "Du fliegst wohin …?",
+  "status": "reviewed",
   "src": "9ff73d45",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-m596da421c9": {
-  "text": "Bei dem Krach …\nWer kann da schlafen?",
-  "status": "draft",
+  "text": "Bei dem Krach kann doch keiner schlafen.",
+  "status": "reviewed",
   "src": "10b1191e",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-m59c11bce3c": {
   "text": "Hältst du mich für einen\ngefühllosen Androiden?",
-  "status": "draft",
+  "status": "reviewed",
   "src": "b1310016",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-m5ebc46a16c": {
-  "text": "Sie würden vorher ersticken.",
-  "status": "draft",
+  "text": "Sie würden allerdings vorher ersticken.",
+  "status": "reviewed",
   "src": "39a568cd",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-m5fd48c63e8": {
   "text": "Ruhe, Allen!",
-  "status": "draft",
+  "status": "reviewed",
   "src": "dcfe88a6",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-m6a859296be": {
-  "text": "Also, geht das für dich klar?",
-  "status": "draft",
+  "text": "Also, ist das für dich in Ordnung?",
+  "status": "reviewed",
   "src": "89d5fa6f",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-m706e07c7a4": {
   "text": "… KOS-MOS?!",
-  "status": "draft",
+  "status": "reviewed",
   "src": "daacffe0",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-m76bbfa3975": {
-  "text": "H-He?!",
-  "status": "draft",
+  "text": "H-hey?!",
+  "status": "reviewed",
   "src": "1700bf5a",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-m776eca004b": {
-  "text": "Bitte, keine Dummheiten!",
-  "status": "draft",
+  "text": "Bitte, mach jetzt nichts Verrücktes!",
+  "status": "reviewed",
   "src": "66061604",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-m7e96185323": {
   "text": "Das hab ich nie gesagt!",
-  "status": "draft",
+  "status": "reviewed",
   "src": "94a679b4",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-m86891c3306": {
   "text": "Moment mal!",
-  "status": "draft",
+  "status": "reviewed",
   "src": "e335a63e",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-m88270f26d2": {
-  "text": "Ich bin auf einem zivilen Schiff\nin der Nähe.",
-  "status": "draft",
+  "text": "Ich bin an Bord eines zivilen Schiffs,\ndas gerade dieses Gebiet durchquert.",
+  "status": "reviewed",
   "src": "e5c98fa6",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-m8bbbda7629": {
-  "text": "KOS-MOS! Du glaubst wohl nicht,\ndass ich’s tue?!",
-  "status": "draft",
+  "text": "KOS-MOS! Du glaubst wohl nicht,\ndass ich’s wirklich tue?!",
+  "status": "reviewed",
   "src": "b60920c8",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-m93a68b14ca": {
   "text": "Dann …",
-  "status": "draft",
+  "status": "reviewed",
   "src": "0593ddc6",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-m942a432109": {
-  "text": "Halt, KOS-MOS!",
-  "status": "draft",
+  "text": "Moment mal, KOS-MOS!",
+  "status": "reviewed",
   "src": "bee4e36e",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-m9534ed01b5": {
-  "text": "Befehl der Zentrale.",
-  "status": "draft",
+  "text": "Das sind meine Befehle von der Zentrale.",
+  "status": "reviewed",
   "src": "b798df9c",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-m96886c50af": {
   "text": "Stimmt’s …?",
-  "status": "draft",
+  "status": "reviewed",
   "src": "a738de48",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-m98ad5c3613": {
-  "text": "Wir sollten sie retten.",
-  "status": "draft",
+  "text": "Ich finde, wir sollten sie retten.",
+  "status": "reviewed",
   "src": "5ae6cd1e",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-m9c0022eb95": {
   "text": "Ihr Luftvorrat reicht\nnoch für 46 Stunden.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "d6141ca0",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-m9f3f7de5b5": {
   "text": "Hilf ihr doch.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "e111137d",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-ma4f3885c66": {
   "text": "Hör zu, KOS-MOS.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "6a11a96d",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-mab392354e3": {
   "text": "Und wenn keiner kommt?",
-  "status": "draft",
+  "status": "reviewed",
   "src": "6a45572f",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-mad082355c4": {
-  "text": "Dass du mir das zutraust,\nist das schlimmste Trauma …",
-  "status": "draft",
+  "text": "Am schlimmsten ist doch,\ndass du so was überhaupt von mir denkst …",
+  "status": "reviewed",
   "src": "2f0a81bc",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-mb055c3f1c8": {
-  "text": "trifft binnen 15 Stunden Hilfe ein.",
-  "status": "draft",
+  "text": "trifft binnen 15 Stunden\nein Rettungsschiff ein.",
+  "status": "reviewed",
   "src": "854bf452",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-mb50d9f2d04": {
-  "text": "Sie entscheiden, Kapitän.",
-  "status": "draft",
+  "text": "Dann liegt es an Ihnen, Kapitän.",
+  "status": "reviewed",
   "src": "51389659",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-mb6af29d752": {
-  "text": "Ihre Überlebenschancen sind hoch.\nSicher ist es nicht.",
-  "status": "draft",
+  "text": "Ihre Überlebenschancen sind hoch,\naber Ihr Überleben ist nicht gesichert.",
+  "status": "reviewed",
   "src": "1c3fb91c",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-mb721b9e586": {
   "text": "Sie hat wohl nichts dagegen.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "15c99143",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-mba01cc9c5a": {
-  "text": "Ich übernehme das Schiff.\nKurs Zweit-Miltia.",
-  "status": "draft",
+  "text": "Ich übernehme das Kommando über\ndieses Schiff und fliege nach Zweit-Miltia.",
+  "status": "reviewed",
   "src": "272c4c31",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-mbdb6f1bbfc": {
   "text": "Wie meinst du das?\nKlar bin ich traumatisiert!",
-  "status": "draft",
+  "status": "reviewed",
   "src": "ee5be617",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-mbeaa856938": {
-  "text": "Und deine Direktive?",
-  "status": "draft",
+  "text": "Verstößt das nicht gegen deine Direktive?",
+  "status": "reviewed",
   "src": "3c05d630",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-mc64f7ef317": {
   "text": "Moment mal! Was ist mit uns?",
-  "status": "draft",
+  "status": "reviewed",
   "src": "9d8571be",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-mcd78ac6284": {
   "text": "Tony?",
-  "status": "draft",
+  "status": "reviewed",
   "src": "a01d23e7",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-mcdb31e7329": {
-  "text": "Doch! Du hältst mich\nfür einen Androiden!",
-  "status": "draft",
+  "text": "Hast du doch! Du hältst mich für\n’nen Androiden, gib’s zu!",
+  "status": "reviewed",
   "src": "a1e92406",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-md0c52c19bb": {
   "text": "Das ist mein Ernst!",
-  "status": "draft",
+  "status": "reviewed",
   "src": "4c07e545",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-md0cb623f00": {
-  "text": "Keine Zeit. Ich beende\nden Funkkontakt.",
-  "status": "draft",
+  "text": "Dafür ist jetzt keine Zeit.\nIch beende den Funkkontakt.",
+  "status": "reviewed",
   "src": "52fd4e72",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-md8121e5730": {
   "text": "KOS-MOS, was hast du vor?",
-  "status": "draft",
+  "status": "reviewed",
   "src": "c42c88a7",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-mdc25bf15a3": {
   "text": "Mit 96 % Wahrscheinlichkeit",
-  "status": "draft",
+  "status": "reviewed",
   "src": "d117dbfe",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-me0fbbad5b4": {
-  "text": "KOS-MOS, keine Alleingänge.",
-  "status": "draft",
+  "text": "Du kannst nicht auf eigene Faust handeln,\nKOS-MOS.",
+  "status": "reviewed",
   "src": "bd617490",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-mea3efe1b50": {
   "text": "Das lasse ich nicht zu!",
-  "status": "draft",
+  "status": "reviewed",
   "src": "6acd035e",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-meb83cda6a0": {
   "text": "Du sollst uns doch\nlebend zurückbringen …",
-  "status": "draft",
+  "status": "reviewed",
   "src": "ba839c60",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-mec3fcb5baa": {
-  "text": "Klingt, als meint sie’s ernst.",
-  "status": "draft",
+  "text": "Klingt, als ob sie’s ernst meint.",
+  "status": "reviewed",
   "src": "c5a12ba0",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-mf00c533bed": {
   "text": "Wir verhungern beide\nin dieser Kapsel!",
-  "status": "draft",
+  "status": "reviewed",
   "src": "4338999b",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-mf7df20638b": {
   "text": "Hier … bleiben?",
-  "status": "draft",
+  "status": "reviewed",
   "src": "93989115",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-mf7fea47ad5": {
   "text": "Na, wenn du meinst …\nVon mir aus.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "dc0325f7",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-mf8e9019e8d": {
   "text": "Äh … aber …",
-  "status": "draft",
+  "status": "reviewed",
   "src": "a4193644",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-mf957397da1": {
   "text": "Chefin, das war echt unnötig …",
-  "status": "draft",
+  "status": "reviewed",
   "src": "f1acc7e7",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-mfd3338b525": {
   "text": "Wo bist du gerade?!",
-  "status": "draft",
+  "status": "reviewed",
   "src": "08bec41a",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-mfdc81dbc81": {
-  "text": "KOS-MOS, du?!",
-  "status": "draft",
+  "text": "KOS-MOS, bist du das?!",
+  "status": "reviewed",
   "src": "9f653850",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  }
 }

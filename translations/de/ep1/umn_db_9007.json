@@ -1,23 +1,23 @@
 {
  "ep1-u4bd048669b": {
   "text": "Albedos Mech",
-  "status": "draft",
+  "status": "reviewed",
   "src": "4bd04866",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-ua02253b7ee": {
   "text": " Auch seine Hauptenergiequelle scheint weder ein\n Standard- noch ein Transfergenerator zu sein.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "3508b40f",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-udf4ea75d00": {
-  "text": " Über diesen Mech ist bislang wenig bekannt. Er ist\n über 10 m hoch, kommt ohne Systeme wie das D.S.S.S.\n aus und kann kilometerlange Gnosis mit einem\n einzigen Schlag vernichten. Damit ist er den A.G.W.S.\n überlegen.",
-  "status": "draft",
+  "text": " Über diesen Mech ist bislang wenig bekannt. Er ist\n über 10 m hoch, hat kein D.S.S.S. und kann Gnosis\n von mehreren Kilometern Länge mit einem Schlag\n vernichten. Das deutet darauf hin, dass er den\n A.G.W.S. überlegen ist.",
+  "status": "reviewed",
   "src": "d07368fb",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  }
 }

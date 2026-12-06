@@ -1,100 +1,100 @@
 {
  "ep1-m0011847d3d": {
-  "text": "Nicht so erstaunt.\nDas ist die Macht des Willens,",
-  "status": "draft",
+  "text": "Du brauchst nicht so zu staunen.\nDas ist die Macht des Willens,",
+  "status": "reviewed",
   "src": "142d9fe2",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-m0721eab0ef": {
   "text": "W-was ist das?",
-  "status": "draft",
+  "status": "reviewed",
   "src": "cfbd3340",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-m2340f8098e": {
   "text": "eine Urkraft, die in jedem steckt.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "6cb43809",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-m39b8450bee": {
   "text": "Sieh nur.\nDas Ding hat sich schon vollgefressen.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "de21ccbf",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-m4a23e9b3c2": {
-  "text": "Ich hatte dich fast schon aufgegeben,\nRubedo.",
-  "status": "draft",
+  "text": "Ich dachte schon, du kommst gar nicht mehr,\nRubedo.",
+  "status": "reviewed",
   "src": "2522fff6",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-m74a760107d": {
   "text": "Bist du …\nWie machst du das …?",
-  "status": "draft",
+  "status": "reviewed",
   "src": "b2f28295",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-m8a1f8bc312": {
-  "text": "Wo waren wir stehen geblieben?",
-  "status": "draft",
+  "text": "Machen wir da weiter,\nwo wir aufgehört haben?",
+  "status": "reviewed",
   "src": "db3f8ffb",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-m947b6e3647": {
   "text": "Und weißt du was?",
-  "status": "draft",
+  "status": "reviewed",
   "src": "37f73d0e",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-m97448077dc": {
-  "text": "Du kommst spät!",
-  "status": "draft",
+  "text": "Du kommst zu spät!",
+  "status": "reviewed",
   "src": "8212798f",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-m9c8d40ae12": {
   "text": "Spür meinen Schmerz am eigenen Leib!",
-  "status": "draft",
+  "status": "reviewed",
   "src": "e17fbdbe",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-mb7dd96c250": {
-  "text": "Was du siehst,\nist nur deine Wahrnehmung davon.",
-  "status": "draft",
+  "text": "Was du da siehst, ist nur die Art,\nwie du diese Kraft wahrnimmst.",
+  "status": "reviewed",
   "src": "e69b5863",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-mce74784e64": {
   "text": "Also …\nnur zu …",
-  "status": "draft",
+  "status": "reviewed",
   "src": "ddedbc4b",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-meaf9977820": {
-  "text": "Nun, was machen wir jetzt?",
-  "status": "draft",
+  "text": "Na, was machen wir jetzt?",
+  "status": "reviewed",
   "src": "9051ea2d",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-mec21c04a68": {
   "text": "Wahrnehmung und Schmerz\nsind ein und dasselbe.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "e51e6706",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  }
 }

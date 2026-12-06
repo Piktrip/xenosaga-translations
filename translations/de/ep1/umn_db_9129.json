@@ -1,30 +1,30 @@
 {
  "ep1-u2fcf3c9efe": {
   "text": " Ein Mal, das auf Cherenkovs Stirn erschien.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "54c585a7",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-ucc3618395e": {
   "text": "Mal auf der Stirn",
-  "status": "draft",
+  "status": "reviewed",
   "src": "cc361839",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-ue5f6fc7dce": {
-  "text": " Dazu werden tiefere Hautschichten auf molekularer\n Ebene verändert und mit dem korrigierten Hirnareal\n verbunden. Das Mal tritt deshalb hervor, sobald die\n Gefühlsregung eine bestimmte Schwelle überschreitet.",
-  "status": "draft",
+  "text": " Dazu wird die Haut in der Tiefe auf molekularer Ebene\n verändert und mit dem korrigierten Hirnareal verbunden.\n Das Mal wird sichtbar, wenn die Gefühle der Person\n eine bestimmte Intensität überschreiten.",
+  "status": "reviewed",
   "src": "cc78c267",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-ufab4116686": {
-  "text": " Dieses Mal erhält jeder, der sich einer\n Persönlichkeitskorrektur unterzogen hat.",
-  "status": "draft",
+  "text": " Dieses Mal erhält jeder, bei dem eine\n Persönlichkeitskorrektur vorgenommen wurde.",
+  "status": "reviewed",
   "src": "659c4e9d",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  }
 }

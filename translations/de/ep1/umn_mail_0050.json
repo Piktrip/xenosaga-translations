@@ -1,23 +1,23 @@
 {
  "ep1-u0b7cb568d9": {
   "text": "{0D02}Ich investiere in Shijima",
-  "status": "draft",
+  "status": "reviewed",
   "src": "085db21c",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-u9b19237cc7": {
   "text": "  Deshalb {0C808080}investiere ich in\n  {0C308080}Shijima Steel Manufacturing{0C545448}.{0D00}",
-  "status": "draft",
+  "status": "reviewed",
   "src": "dc35da7f",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-ud13260393f": {
-  "text": "@*{15020401}{0C545448}  Nach den jüngsten Angriffen der Gnosis\n  wird der Bedarf an A.G.W.S. unweigerlich\n  steigen. Ich rechne damit, dass Shijima\n  Steel Manufacturing umgehend A.G.W.S.\n  bereitstellen und die nötigen Teile für\n  den Bau liefern muss.",
-  "status": "draft",
+  "text": "@*{15020401}{0C545448}  Zuletzt häuften sich die Gnosis-Angriffe.\n  Der Bedarf an A.G.W.S. muss also steigen.\n  Ich rechne damit, dass Shijima Steel\n  Manufacturing umgehend A.G.W.S.-Einheiten\n  einsetzen und die nötigen Teile für deren\n  Bau liefern muss.",
+  "status": "reviewed",
   "src": "8c6f2f09",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  }
 }

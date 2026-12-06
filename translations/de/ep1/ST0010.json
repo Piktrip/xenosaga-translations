@@ -1,515 +1,515 @@
 {
  "ep1-00ab2d9405": {
   "text": "Ich glaube, ich habe die Ursache der Störung im Encephalon gefunden …",
-  "status": "draft",
+  "status": "reviewed",
   "src": "00ab2d94",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-00ee88bea1": {
-  "text": "Ja, die Störung dauerte nur 0,002 Nanosekunden. Die Quelle scheint nicht lokal zu sein. Vermutlich kam sie aus dem U.M.N.",
-  "status": "draft",
+  "text": "Ja, nur 0,002 Nanosekunden lang. Die Störung kam wohl nicht von hier, sondern aus dem U.M.N.",
+  "status": "reviewed",
   "src": "00ee88be",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-08bfd75def": {
-  "text": "Danke. Aber wir sind fast fertig. Mir geht’s gut. Mach dir keine Sorgen um mich.",
-  "status": "draft",
+  "text": "Danke, aber wir sind fast fertig. Ich komm schon klar. Mach dir keine Sorgen um mich.",
+  "status": "reviewed",
   "src": "08bfd75d",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-0dda18b469": {
-  "text": "Du weißt schon, das Verdampfer-Plug-in, mit dem wir Hindernisse zerstört haben. Ob sie es auch nach unseren Testdaten bauen?",
-  "status": "draft",
+  "text": "Weißt du noch, das Verdampfer-Plug-in, mit dem wir Hindernisse zerstört haben? Ob sie das auch anhand unserer Testdaten bauen?",
+  "status": "reviewed",
   "src": "0dda18b4",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-0e2fbaf55e": {
   "text": "Hä? Wie bitte?",
-  "status": "draft",
+  "status": "reviewed",
   "src": "0e2fbaf5",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-109021fe3e": {
-  "text": "Mal sehen … Ein erzwungener Eingriff von außen?",
-  "status": "draft",
+  "text": "Mal sehen … Ein gewaltsamer Eingriff von außen?",
+  "status": "reviewed",
   "src": "109021fe",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-1153289584": {
   "text": "Ach, Chefin, haben Sie Allen getroffen?",
-  "status": "draft",
+  "status": "reviewed",
   "src": "11532895",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-1507cee79a": {
   "text": "Eine E-Mail für Shion!!",
-  "status": "draft",
+  "status": "reviewed",
   "src": "1507cee7",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-167a41c6ec": {
   "text": "Mann, ich wette, wir sind bloß wegen der Laune von irgendeinem hohen Tier hier.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "167a41c6",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-16fe2a3d19": {
   "text": "Oh? Dann haben wir uns wohl gerade verpasst. Danke, ich such ihn mal.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "16fe2a3d",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-171acf1670": {
   "text": "Chefin, denk an die „rote Vector-Kiste“. Hol’s dir beim nächsten Encephalon-Tauchgang!",
-  "status": "draft",
+  "status": "reviewed",
   "src": "171acf16",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-183579e4f7": {
   "text": "Wie ich’s fand? Na ja, zur Selbstverteidigung wär’s vielleicht nützlich. Aber letztlich sind das nur Daten im Simulator. Wer weiß, wie es sich im echten Kampf schlägt?",
-  "status": "draft",
+  "status": "reviewed",
   "src": "183579e4",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-1b399bf336": {
   "text": "Evelyn, bilde ich mir das ein, oder klingst du langsam wie Miyuki?",
-  "status": "draft",
+  "status": "reviewed",
   "src": "1b399bf3",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-1b48b0f76f": {
   "text": "N-nichts. Nur ein bisschen Kopfweh.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "1b48b0f7",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-1bc75a145c": {
-  "text": "Verstanden. Bitte im Tauchsitz Platz nehmen. Verbindung wird aufgebaut. Stellvertreter, bitte Protokoll prüfen.",
-  "status": "draft",
+  "text": "Verstanden. Nehmen Sie bitte im Tauchsitz Platz. Verbindung wird aufgebaut. Stellvertreter, bitte Protokoll prüfen.",
+  "status": "reviewed",
   "src": "1bc75a14",
   "note": "„Assistant Chief“ bezeichnet hier Shions Stellvertreter Allen. „Chefin“ gilt nur als Anrede für Shion. Der Glossarhinweis auf das Teilwort „Chief“ greift hier deshalb nicht.",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-1cac1639c8": {
-  "text": "Ein Alabasterengel mit stabilem Nanoröhrenrahmen, kräftigen, elastischen Tetrazytosemuskeln und Kevlarsehnen – alles in einer schlanken Gestalt!",
-  "status": "draft",
+  "text": "Ein Alabasterengel mit stabilem Nanoröhrenrahmen, kräftigen, elastischen Tetrazytosemuskeln und Kevlarsehnen – und dabei so schlank!",
+  "status": "reviewed",
   "src": "1cac1639",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-1d2757e7c3": {
   "text": "/[label(Karol Hadji)]",
-  "status": "draft",
+  "status": "reviewed",
   "src": "1d2757e7",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-1ef9e51423": {
-  "text": "Wir hatten gehofft, du würdest es beim letzten Versuch mitnehmen. Aber so, wie das gelaufen ist, hattest du bestimmt keine Zeit zum Suchen.",
-  "status": "draft",
+  "text": "Wir hatten gehofft, du nimmst das Geschenk beim letzten Versuch mit. Aber so, wie der gelaufen ist, hattest du sicher keine Zeit zum Suchen.",
+  "status": "reviewed",
   "src": "1ef9e514",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-1f511a6893": {
   "text": "Er ist noch nicht lange bei uns. Über KOS-MOS muss er noch einiges lernen.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "1f511a68",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-1fac95333e": {
   "text": "Chefin, auf mich wirkt es, als würden Sie sich vor Ihrer Verantwortung als Ingenieurin drücken.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "1fac9533",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-2072b2306b": {
-  "text": "Erklär den Betonköpfen doch mal, dass Forschung und Entwicklung was Lebendiges sind.",
-  "status": "draft",
+  "text": "Erklär den Betonköpfen mal, dass Forschung und Entwicklung nicht nach Schema F laufen.",
+  "status": "reviewed",
   "src": "2072b230",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-21bead6986": {
-  "text": "Das sind zwar nur Testdaten aus dem Encephalon, aber spannend war’s schon, oder? Wenn der Test bei beiden problemlos lief, müssen wir nur noch die echten Modelle auf ihre Funktion prüfen.",
-  "status": "draft",
+  "text": "Das waren nur im Encephalon erzeugte Testdaten, aber spannend war’s schon, oder? Wenn der Test bei beiden problemlos lief, bleiben nur noch Funktionstests an den echten Modellen.",
+  "status": "reviewed",
   "src": "21bead69",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-22a1894ef5": {
   "text": "/[label(Basil)]",
-  "status": "draft",
+  "status": "reviewed",
   "src": "22a1894e",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-22db01fc56": {
   "text": "Hä? N-nein. Wo denkst du hin! Niemals!",
-  "status": "draft",
+  "status": "reviewed",
   "src": "22db01fc",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-2326ee09fd": {
-  "text": "Ich hab nichts gesagt, weil ich dachte, du merkst es selbst. Aber das sieht nicht danach aus. Also verrat ich’s dir lieber.",
-  "status": "draft",
+  "text": "Ich hab nichts gesagt, weil ich gehofft hab, dass du selbst draufkommst. Aber das wird wohl nichts. Dann muss ich’s dir sagen.",
+  "status": "reviewed",
   "src": "2326ee09",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-243ba8b383": {
   "text": "Der Kapitän ist ganz umgänglich, aber der Fregattenkapitän …",
-  "status": "draft",
+  "status": "reviewed",
   "src": "243ba8b3",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-24943ebfbb": {
   "text": "/[label(Shion)]",
-  "status": "draft",
+  "status": "reviewed",
   "src": "24943ebf",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-26076c0451": {
   "text": "Fürs zweite Mal fehlt der Dialog noch.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "26076c04",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-26f846eefc": {
-  "text": "Der Fregattenkapitän wird wohl langsam ungeduldig, so wie die Entwicklung läuft.",
-  "status": "draft",
+  "text": "So wie das Projekt läuft, wird der Fregattenkapitän wohl richtig unruhig.",
+  "status": "reviewed",
   "src": "26f846ee",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-27ce142a12": {
-  "text": "Hi, Janice. Machst du Pause?",
-  "status": "draft",
+  "text": "Ach, hallo, Janice. Machst du gerade Pause?",
+  "status": "reviewed",
   "src": "27ce142a",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-294725fb2c": {
-  "text": "Ich forsche weiter nach, aber vielleicht finde ich nichts.",
-  "status": "draft",
+  "text": "Ich gehe der Sache nach. Kann aber sein, dass ich nichts finde.",
+  "status": "reviewed",
   "src": "294725fb",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-29fe7a6a95": {
   "text": "Einen wichtigen Tipp?",
-  "status": "draft",
+  "status": "reviewed",
   "src": "29fe7a6a",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-2a281b337a": {
   "text": "Chefin, wiederholen wir den Startversuch?",
-  "status": "draft",
+  "status": "reviewed",
   "src": "2a281b33",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-2b1848f826": {
-  "text": "Ach, Chefin, nichts für ungut. Er muss los.",
-  "status": "draft",
+  "text": "Ach, Chefin, Entschuldigung. Er muss los.",
+  "status": "reviewed",
   "src": "2b1848f8",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-2ca75afb72": {
   "text": "Wie sollen wir denn Geleitschutz geben? Die rechnen doch nicht ernsthaft mit einer Waffe, die noch in der Entwicklung ist.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "2ca75afb",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-2ce2f9bcf5": {
   "text": "Sag mal, Chefin, wie fandest du das M.W.S. und das A.G.W.S.?",
-  "status": "draft",
+  "status": "reviewed",
   "src": "2ce2f9bc",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-2e874fdf29": {
   "text": "Moment mal.\n",
-  "status": "draft",
+  "status": "reviewed",
   "src": "2e874fdf",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-2ef8b8e3fc": {
   "text": "Weil ich’s sage! Mach schon!",
-  "status": "draft",
+  "status": "reviewed",
   "src": "2ef8b8e3",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-33dd591c16": {
   "text": "N-nein, nicht wirklich.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "33dd591c",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-346e50b88a": {
   "text": "/[label(Forscher)]",
-  "status": "draft",
+  "status": "reviewed",
   "src": "346e50b8",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-35524cc050": {
   "text": "Du hast doch zu tun, oder?! Du MUSST was zu tun haben! Oder besser: Du SOLLTEST!",
-  "status": "draft",
+  "status": "reviewed",
   "src": "35524cc0",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-3fe165cfea": {
-  "text": "Ich weiß, es ist nicht leicht, vor anderen zu sprechen.",
-  "status": "draft",
+  "text": "Vor Publikum zu reden ist nicht ohne, ich weiß.",
+  "status": "reviewed",
   "src": "3fe165cf",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-405d6a6ed4": {
   "text": "Der Kapitän war also wie immer?",
-  "status": "draft",
+  "status": "reviewed",
   "src": "405d6a6e",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-42ed2bd67e": {
   "text": "Im Protokoll steht nichts dazu. Ich kann mir darauf keinen Reim machen.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "42ed2bd6",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-4592968a42": {
   "text": "Encephalon-Tauchgang [Simulationsraum] starten?\n",
-  "status": "draft",
+  "status": "reviewed",
   "src": "4592968a",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-45ca4d2503": {
   "text": "Wie fanden Sie übrigens Miyukis M.W.S.?",
-  "status": "draft",
+  "status": "reviewed",
   "src": "45ca4d25",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-466c2c829b": {
-  "text": "So hab ich das noch nie gesehen. Wer hat das gesagt?",
-  "status": "draft",
+  "text": "Wow, so hab ich das noch nie gesehen. Von wem ist das?",
+  "status": "reviewed",
   "src": "466c2c82",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-474b98d63d": {
   "text": "Du musst ja nicht nur dem Kapitän Bericht erstatten.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "474b98d6",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-4905ee56a3": {
   "text": "Du solltest dich echt auf der Brücke melden.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "4905ee56",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-4a78035519": {
   "text": "/[label(Janice)]",
-  "status": "draft",
+  "status": "reviewed",
   "src": "4a780355",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-4b04d5271b": {
   "text": "Ganz sicher? Na gut, wenn du meinst.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "4b04d527",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-4d6d60e325": {
   "text": "Genau. Du kennst doch die „rote Vector-Kiste“ im Encephalon, oder?",
-  "status": "draft",
+  "status": "reviewed",
   "src": "4d6d60e3",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-4f0806cedb": {
   "text": "Was?! Jetzt gleich? Wieso?",
-  "status": "draft",
+  "status": "reviewed",
   "src": "4f0806ce",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-4fc70ffa92": {
-  "text": "Der Simulator von KOS-MOS sollte doch von außen abgeschottet sein.",
-  "status": "draft",
+  "text": "Der Simulator von KOS-MOS müsste doch abgeschottet sein.",
+  "status": "reviewed",
   "src": "4fc70ffa",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-525bd2c120": {
-  "text": "Ich wünschte, unsere Forschung würde endlich handfeste Fortschritte machen.",
-  "status": "draft",
+  "text": "Ich wünschte, wir kämen mit unserer Forschung endlich spürbar voran.",
+  "status": "reviewed",
   "src": "525bd2c1",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-52dc9335ad": {
   "text": "Ach, kannst du die Daten zum Connection Gear für mich an die Zentrale schicken?",
-  "status": "draft",
+  "status": "reviewed",
   "src": "52dc9335",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-5300ced406": {
   "text": "Eine humanoide Maschine, eleganter als jeder Mensch. Ist das nicht unglaublich?",
-  "status": "draft",
+  "status": "reviewed",
   "src": "5300ced4",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-5336675d62": {
   "text": "Chefin, da kommt wohl einiges an Arbeit auf Sie zu.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "5336675d",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-56c814c5d6": {
   "text": "Chefin, was haben die sich davon versprochen, uns zu dieser Flotte abzukommandieren?",
-  "status": "draft",
+  "status": "reviewed",
   "src": "56c814c5",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-577cb5f545": {
   "text": "E-Mail lesen\nNicht lesen",
-  "status": "draft",
+  "status": "reviewed",
   "src": "577cb5f5",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-5a82701836": {
-  "text": "Chefin, ich wollte schon länger fragen: Warum ist Ihnen das System für ästhetisches Empfinden von KOS-MOS so wichtig? Wir sollten lieber ihre Peripheriesysteme erforschen, um ihre Bewaffnung voranzubringen.",
-  "status": "draft",
+  "text": "Chefin, ich wollte schon länger fragen: Warum ist Ihnen das System für ästhetisches Empfinden von KOS-MOS so wichtig? Um ihre Waffen weiterzuentwickeln, sollten wir lieber ihre Peripheriesysteme erforschen.",
+  "status": "reviewed",
   "src": "5a827018",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-5adc0177db": {
   "text": "Chefin, beeil dich lieber.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "5adc0177",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-5d434a1d95": {
   "text": "Wenn er uns trotzdem an Bord geholt hat, steckt da bestimmt was dahinter.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "5d434a1d",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-5d9c0e8e09": {
-  "text": "Vor allem das M.W.S. lag mir. Fast, als hätte da jemand nachgeholfen.",
-  "status": "draft",
+  "text": "Vor allem das M.W.S. lag mir. Fast zu gut, um Zufall zu sein.",
+  "status": "reviewed",
   "src": "5d9c0e8e",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-5da50a7cb8": {
   "text": "Ach, keine Sorge, Allen. Es lief perfekt! Die ganze Brücke war hin und weg!",
-  "status": "draft",
+  "status": "reviewed",
   "src": "5da50a7c",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-5e70bade9b": {
-  "text": "Chefin, Sie haben den letzten Test wohl absichtlich platzen lassen … Soll KOS-MOS überhaupt einsatzbereit werden? Denken Sie daran: KOS-MOS\nist nicht nur für Sie da.",
-  "status": "draft",
+  "text": "Chefin, Sie haben den letzten Test wohl absichtlich vereitelt … Ich weiß nicht, ob Sie KOS-MOS einsatzbereit haben wollen. Denken Sie daran: KOS-MOS\nist nicht nur für Sie da.",
+  "status": "reviewed",
   "src": "5e70bade",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-60347a6740": {
-  "text": "Chefin, musst du nicht bald zur Meldung auf die Brücke?",
-  "status": "draft",
+  "text": "Chefin, wird’s nicht Zeit für die Meldung auf der Brücke?",
+  "status": "reviewed",
   "src": "60347a67",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-6280c4bf25": {
-  "text": "Jedenfalls sollten Sie dem Kapitän rasch Bericht erstatten. Viel Glück!",
-  "status": "draft",
+  "text": "Jedenfalls sollten Sie mit dem Bericht jetzt schnell zum Kapitän. Viel Glück!",
+  "status": "reviewed",
   "src": "6280c4bf",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-64de75f190": {
   "text": "N-na ja, es lief gut. Glaub ich jedenfalls.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "64de75f1",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-660c2814bf": {
   "text": "Ähm … Chefin, vorhin gab es eine seltsame Störung. Ist beim Tauchgang etwas Ungewöhnliches passiert?",
-  "status": "draft",
+  "status": "reviewed",
   "src": "660c2814",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-664b8006d6": {
-  "text": "Äh, wo geht's noch mal zur Brücke?",
-  "status": "draft",
+  "text": "Äh, wo geht’s noch mal zur Brücke?",
+  "status": "reviewed",
   "src": "664b8006",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-698a021858": {
   "text": "Das sehe ich auch so.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "698a0218",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-69c3697221": {
   "text": "Ich.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "69c36972",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-6eae3a5b06": {
   "text": "...",
@@ -520,514 +520,514 @@
  },
  "ep1-718c6c6aec": {
   "text": "Aber sag mal, wozu ist diese Flotte eigentlich unterwegs? Neulich sah es aus, als würden sie etwas bergen.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "718c6c6a",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-7615aaf859": {
-  "text": "Chefin, meinen Sie, KOS-MOS kann gegen die wirklich was ausrichten? Ich mache mir Sorgen.",
-  "status": "draft",
+  "text": "Chefin, glauben Sie, dass KOS-MOS gegen die wirklich was ausrichten kann? Ich mache mir Sorgen.",
+  "status": "reviewed",
   "src": "7615aaf8",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-7acd0d1bb5": {
   "text": "Chefin, lassen Sie sich nicht entmutigen.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "7acd0d1b",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-7c182f6dc3": {
-  "text": "Beeil dich lieber und geh zur Brücke. Wenn der Bericht zu spät kommt, kannst du dir ewig was anhören.",
-  "status": "draft",
+  "text": "Geh lieber gleich zur Brücke. Wenn der Bericht zu spät kommt, kannst du dir ewig was anhören.",
+  "status": "reviewed",
   "src": "7c182f6d",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-7e94f25e8d": {
-  "text": "KOS-MOS soll sich dank ihrer Motorsteuerung eleganter bewegen als ein Mensch. Simulationen sind nützlich, aber ich will messen, wie stark Antrieb und Rahmen im Einsatz belastet werden.",
-  "status": "draft",
+  "text": "KOS-MOS’ Motorsteuerung ist darauf ausgelegt, dass sie sich eleganter bewegt als ein Mensch. Simulationen sind nützlich, aber ich will sie in Aktion sehen und prüfen, wie stark Aktor und Rahmen dabei belastet werden.",
+  "status": "reviewed",
   "src": "7e94f25e",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-802d2c21e9": {
-  "text": "Andererseits wär mir auch nicht wohl, wenn das Militär sie als Waffe richtig schätzen würde.",
-  "status": "draft",
+  "text": "Andererseits wär mir auch nicht ganz wohl, wenn das Militär sie als Waffe wirklich zu schätzen wüsste.",
+  "status": "reviewed",
   "src": "802d2c21",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-803e524704": {
   "text": "He, John Bell!",
-  "status": "draft",
+  "status": "reviewed",
   "src": "803e5247",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-80604590ed": {
   "text": "Ich glaub, es wird dir gefallen.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "80604590",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-85a5ca9ad4": {
   "text": "Fürs fünfte Mal fehlt der Dialog noch.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "85a5ca9a",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-872dd34f3c": {
   "text": "Ja …",
-  "status": "draft",
+  "status": "reviewed",
   "src": "872dd34f",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-876b9694bc": {
   "text": "Chefin, Sie sind noch hier?",
-  "status": "draft",
+  "status": "reviewed",
   "src": "876b9694",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-8b62f44908": {
   "text": "Was ist los, Chefin …?",
-  "status": "draft",
+  "status": "reviewed",
   "src": "8b62f449",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-90236d1af1": {
   "text": "Ja\nNein",
-  "status": "draft",
+  "status": "reviewed",
   "src": "90236d1a",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-91b1a7c4cb": {
   "text": "Fehlen Ihnen noch Objekte vom letzten Mal? Holen Sie sie am besten jetzt. In der echten Welt sind sie bestimmt auch nützlich!",
-  "status": "draft",
+  "status": "reviewed",
   "src": "91b1a7c4",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-91c316cc1c": {
-  "text": "Vielleicht sieht sie das auch so. Sie hat mir gerade gemailt: Sie schickt ein echtes M.W.S.",
-  "status": "draft",
+  "text": "Vielleicht denkt sie genauso. Sie hat mir gerade gemailt, dass sie das echte Gerät schickt.",
+  "status": "reviewed",
   "src": "91c316cc",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-9240146283": {
   "text": "Ich weiß. Theoretisch ist das unmöglich.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "92401462",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-933156b120": {
-  "text": "Chefin, Sie haben sicher Ihre Gründe. Aber eine Maschine hat nur dann einen Sinn, wenn sie ihren Zweck erfüllt. Wäre KOS-MOS nicht am glücklichsten, wenn sie zeigen könnte, was alles in ihr steckt?",
-  "status": "draft",
+  "text": "Chefin, Sie haben sicher Ihre Gründe. Aber eine Maschine ist nur so viel wert wie das, was sie tatsächlich leistet. Wäre KOS-MOS nicht am glücklichsten, wenn sie zeigen könnte, was alles in ihr steckt?",
+  "status": "reviewed",
   "src": "933156b1",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-93593d0219": {
   "text": "(Was geht hier vor?)",
-  "status": "draft",
+  "status": "reviewed",
   "src": "93593d02",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-93778266d4": {
-  "text": "Ein kleiner Tipp, Chefin, weil du dich so leicht verläufst: Zur Brücke kommst du mit dem zentralen Aufzug.",
-  "status": "draft",
+  "text": "Chefin, weil du dich so leicht verläufst, ein Tipp: Zur Brücke kommst du mit dem zentralen Aufzug.",
+  "status": "reviewed",
   "src": "93778266",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-9beb872d2c": {
   "text": "/[label(Togashi)]",
-  "status": "draft",
+  "status": "reviewed",
   "src": "9beb872d",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-9f3490c87e": {
   "text": "Willkommen zurück, Chefin.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "9f3490c8",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-a120dfdaa7": {
-  "text": "Selbst wenn ich frage, sagen die mir nichts …",
-  "status": "draft",
+  "text": "Selbst auf Nachfrage sagen die mir wohl nichts …",
+  "status": "reviewed",
   "src": "a120dfda",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-a244bffcfb": {
   "text": "/[label(Evelyn)]",
-  "status": "draft",
+  "status": "reviewed",
   "src": "a244bffc",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-a362953e50": {
   "text": "Psychologische Algorithmen zu entwickeln, wäre wohl eher was für Hellseher …",
-  "status": "draft",
+  "status": "reviewed",
   "src": "a362953e",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-a54f45bcfa": {
   "text": "Noch nicht. Wieso? War’s was Wichtiges?",
-  "status": "draft",
+  "status": "reviewed",
   "src": "a54f45bc",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-a594a74d94": {
   "text": "Schon gut. Wie war’s wirklich?",
-  "status": "draft",
+  "status": "reviewed",
   "src": "a594a74d",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-a5be554f53": {
   "text": "Ach, hallo, Chefin. Allen ist gerade los, um ein paar Sachen zu erledigen.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "a5be554f",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-ad6ec6bf24": {
-  "text": "Anscheinend hab ich gerade zu tun.",
-  "status": "draft",
+  "text": "Anscheinend soll ich gerade was zu tun haben.",
+  "status": "reviewed",
   "src": "ad6ec6bf",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-b027e7b359": {
-  "text": "Cherenkov hieß er, oder? Kein netter Kerl …",
-  "status": "draft",
+  "text": "Cherenkov hieß er, oder? Nicht gerade freundlich …",
+  "status": "reviewed",
   "src": "b027e7b3",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-b21d9353be": {
-  "text": "Echt, die bürden uns alles Mögliche auf, unter dem Vorwand, KOS-MOS zu testen …",
-  "status": "draft",
+  "text": "Die drücken uns echt alles aufs Auge, solange sie’s als Test für KOS-MOS ausgeben können …",
+  "status": "reviewed",
   "src": "b21d9353",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-b31b54067d": {
-  "text": "Ich will KOS-MOS endlich in Bewegung sehen!",
-  "status": "draft",
+  "text": "Ich will KOS-MOS endlich laufen sehen!",
+  "status": "reviewed",
   "src": "b31b5406",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-b488f50e2e": {
   "text": "Ach, Chefin. W-wie war’s?",
-  "status": "draft",
+  "status": "reviewed",
   "src": "b488f50e",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-b5bd5b46e1": {
   "text": "Hat ganz gut funktioniert.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "b5bd5b46",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-b5c1aa7f54": {
   "text": "/[label(John Bell)]",
-  "status": "draft",
+  "status": "reviewed",
   "src": "b5c1aa7f",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-b85181ed00": {
-  "text": "Wie man's auch dreht, die vom Militär sind einfach ein rauer Haufen.",
-  "status": "draft",
+  "text": "Wie man’s auch dreht und wendet, die vom Militär sind ein rauer Haufen.",
+  "status": "reviewed",
   "src": "b85181ed",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-b94870c767": {
   "text": "Genau das Gegenteil. Vielleicht interessiert es sie einfach nicht.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "b94870c7",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-b94de73e02": {
-  "text": "Trödelst du immer noch? Na ja, ab und zu muss man sich auch mal Zeit für die schönen Dinge nehmen.",
-  "status": "draft",
+  "text": "Trödelst du immer noch? Na ja, ab und zu muss man auch mal die Seele baumeln lassen.",
+  "status": "reviewed",
   "src": "b94de73e",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-b97ebad742": {
   "text": "Was? Nicht schon wieder, Chefin! An deinem Orientierungssinn musst du echt arbeiten.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "b97ebad7",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-bacaec9f3e": {
   "text": "Ah, Chefin! Genau zur rechten Zeit.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "bacaec9f",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-bb4253aa36": {
-  "text": "Äh … n-nein. Frag ihn am besten selbst. Ja, so machst du’s …",
-  "status": "draft",
+  "text": "Äh … n-nein. Frag ihn am besten selbst. Ja, das ist besser …",
+  "status": "reviewed",
   "src": "bb4253aa",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-bdf41d1cc1": {
   "text": "Wenn du dich verläufst, schau einfach auf die Infotafeln. Okay, Chefin?",
-  "status": "draft",
+  "status": "reviewed",
   "src": "bdf41d1c",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-bf9179f2bb": {
   "text": "Echt?! Na klar! Ich hab KOS-MOS ja entwickelt!",
-  "status": "draft",
+  "status": "reviewed",
   "src": "bf9179f2",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-c000d58fba": {
   "text": "Beim nächsten Mal läuft’s besser …",
-  "status": "draft",
+  "status": "reviewed",
   "src": "c000d58f",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-c71c466928": {
-  "text": "Ach, wenn Sie ihn nicht gesehen haben, ist’s egal.",
-  "status": "draft",
+  "text": "Ach, schon gut, wenn Sie ihn noch nicht gesehen haben.",
+  "status": "reviewed",
   "src": "c71c4669",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-c7621f2269": {
   "text": "Ähm … Oh! Das Hilbert-FAPP … Gib mir die Version, die die Turek-Funktion berücksichtigt!",
-  "status": "draft",
+  "status": "reviewed",
   "src": "c7621f22",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-c7c632a286": {
-  "text": "Chefin? Allen würde Sie gern zu einem Da…",
-  "status": "draft",
+  "text": "Chefin? Allen hier würde Sie gern zu einem Da…",
+  "status": "reviewed",
   "src": "c7c632a2",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-c8471b30e4": {
   "text": "Los geht’s\nNein",
-  "status": "draft",
+  "status": "reviewed",
   "src": "c8471b30",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-ca7bdd01fc": {
-  "text": "Was hat Ihr Bericht ergeben?",
-  "status": "draft",
+  "text": "Wie ist Ihr Bericht angekommen?",
+  "status": "reviewed",
   "src": "ca7bdd01",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-ca8fd1a27d": {
-  "text": "Na ja, das lässt sich kaum vermeiden. Die müssen ja auch an Dinge wie das Budget denken.",
-  "status": "draft",
+  "text": "Na ja, anders geht’s kaum. Die müssen ja aufs Budget achten und auf vieles andere.",
+  "status": "reviewed",
   "src": "ca8fd1a2",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-d0c8e328de": {
   "text": "Ach, hallo, Chefin. Wie geht’s?",
-  "status": "draft",
+  "status": "reviewed",
   "src": "d0c8e328",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-d68cdfb42e": {
-  "text": "Hat Allen gesagt, was er zu tun hatte?",
-  "status": "draft",
+  "text": "Hat Allen gesagt, was er erledigen wollte?",
+  "status": "reviewed",
   "src": "d68cdfb4",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-d9c1f78448": {
-  "text": "Oh je … Wenn man dich auf die Brücke ruft, ist das nie ein gutes Zeichen. Beeil dich lieber. Wenn der Bericht zu spät kommt, kannst du dir ewig was anhören.",
-  "status": "draft",
+  "text": "Oh je … Wenn sie dich auf die Brücke rufen, ist das nie ein gutes Zeichen. Beeil dich lieber. Wenn der Bericht zu spät kommt, kannst du dir ewig was anhören.",
+  "status": "reviewed",
   "src": "d9c1f784",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-df8591bf96": {
-  "text": "Ich erklär's ihm später in Ruhe.",
-  "status": "draft",
+  "text": "Ich red später mit ihm und erklär ihm das.",
+  "status": "reviewed",
   "src": "df8591bf",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-e08a14f9e2": {
   "text": "Was? SO mies haben sie mich nicht behandelt …",
-  "status": "draft",
+  "status": "reviewed",
   "src": "e08a14f9",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-e1136f68f5": {
-  "text": "Verstanden. Bitte im Tauchsitz Platz nehmen. Verbindung wird aufgebaut. Stellvertreter … Ach, er ist ja nicht da. Togashi, bitte Protokoll prüfen.",
-  "status": "draft",
+  "text": "Verstanden. Nehmen Sie bitte im Tauchsitz Platz. Verbindung wird aufgebaut. Stellvertreter … Hoppla, er ist ja nicht da. Togashi, bitte Protokoll prüfen.",
+  "status": "reviewed",
   "src": "e1136f68",
   "note": "„Assistant Chief“ bezeichnet hier Shions Stellvertreter Allen. „Chefin“ gilt nur als Anrede für Shion. Der Glossarhinweis auf das Teilwort „Chief“ greift hier deshalb nicht.",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-e1a5a8b780": {
-  "text": "Cheeefin! Chefin! John Bell hat gerade viel zu tun! Du hast doch zu tun, oder?! ODER, Johnny?!",
-  "status": "draft",
+  "text": "Cheeefin! Chefin! John Bell hat gerade alle Hände voll zu tun! Stimmt’s? STIMMT’S, Johnny?!",
+  "status": "reviewed",
   "src": "e1a5a8b7",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-e1e68958b7": {
   "text": "Hm … das war seltsam …",
-  "status": "draft",
+  "status": "reviewed",
   "src": "e1e68958",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-e2b38104bd": {
   "text": "Er ist ein kluger Mann … Er weiß sicher, dass wir uns im Kampf noch nicht auf KOS-MOS verlassen können.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "e2b38104",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-e2d712ea89": {
-  "text": "Also, gleich vorm Labor hängt ein Plan an der Infotafel. Da siehst du, wie du von dort zur Brücke kommst.",
-  "status": "draft",
+  "text": "Gleich vorm Labor hängt ein Plan an der Infotafel. Da siehst du, wie du zur Brücke kommst.",
+  "status": "reviewed",
   "src": "e2d712ea",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-ef006b6cd0": {
   "text": "Ach, richtig! Ich wollte dir noch einen wichtigen Tipp geben.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "ef006b6c",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-ef5c81b916": {
   "text": "Chefin, lass dich von vorhin nicht runterziehen. Viel Glück!",
-  "status": "draft",
+  "status": "reviewed",
   "src": "ef5c81b9",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-efc9d97658": {
-  "text": "Genau die. Wir haben dir eine Kleinigkeit reingelegt, als Dank für all deine Mühe.",
-  "status": "draft",
+  "text": "Genau die. Wir haben dir da eine Kleinigkeit reingelegt, als Dank für deine ganze Arbeit.",
+  "status": "reviewed",
   "src": "efc9d976",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-f15719caee": {
   "text": "Mach doch auch mal Pause. Wenn du dich weiter so verausgabst, hältst du nicht durch.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "f15719ca",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-f348c921e6": {
   "text": "Ich will endlich sehen, wie elegant sie sich bewegt!",
-  "status": "draft",
+  "status": "reviewed",
   "src": "f348c921",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-f3ac3f8cb3": {
   "text": "Du meinst die „rote Vector-Kiste“ mit der ganzen Ausrüstung?",
-  "status": "draft",
+  "status": "reviewed",
   "src": "f3ac3f8c",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-f66685cdaa": {
   "text": "Chefin! Willkommen zurück! Wie lief’s? Wie hat das Militär reagiert? Was halten die von meiner KOS-MOS?!",
-  "status": "draft",
+  "status": "reviewed",
   "src": "f66685cd",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-f6d62615c1": {
   "text": "Und der Kapitän hat so unverbindlich gelächelt wie immer, stimmt’s?",
-  "status": "draft",
+  "status": "reviewed",
   "src": "f6d62615",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-f74bd85e8a": {
   "text": "… Sag mal, Togashi, verheimlichst du mir was?",
-  "status": "draft",
+  "status": "reviewed",
   "src": "f74bd85e",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-fc07cd52e8": {
   "text": "Nichts auf der Welt geschieht ohne Grund. Nehmen wir unser Experiment von vorhin. Der Unfall ist nur passiert, weil wir diese Erfahrung machen mussten.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "fc07cd52",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-fcb3ed62c8": {
-  "text": "Tja, Miyuki hat beim M.W.S. wohl ordentlich mitgemischt. Die hat bestimmt wieder was vor.",
-  "status": "draft",
+  "text": "Tja, Miyuki hat beim M.W.S. wohl ordentlich mitgemischt. Die führt bestimmt wieder was im Schilde.",
+  "status": "reviewed",
   "src": "fcb3ed62",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-fdec4b2eb2": {
-  "text": "Wenn KOS-MOS endlich erwacht, wird mein Anteil an ihrer Entwicklung gebührend gewürdigt!",
-  "status": "draft",
+  "text": "Ich kann’s kaum erwarten, dass KOS-MOS erwacht! Dann wird endlich mein Beitrag zu ihrer Entwicklung gewürdigt!",
+  "status": "reviewed",
   "src": "fdec4b2e",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-ff3b9c3bab": {
   "text": "W-was?! Von wegen! Ich bin NICHT wie Miyuki!",
-  "status": "draft",
+  "status": "reviewed",
   "src": "ff3b9c3b",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-ff55deb92c": {
   "text": "/[label(Allen)]",
-  "status": "draft",
+  "status": "reviewed",
   "src": "ff55deb9",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  }
 }

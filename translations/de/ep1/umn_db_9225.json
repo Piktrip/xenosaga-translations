@@ -1,23 +1,23 @@
 {
  "ep1-u1b7a996d4a": {
-  "text": " Bei dieser Flugtechnik überlagert das Kraftfeld des\n Schiffs die Innenwände des Hyperraums. So erreicht\n das Schiff eine hohe Geschwindigkeit.",
-  "status": "draft",
+  "text": " Bei dieser Flugtechnik wird das Schiff so gesteuert,\n dass sein Kraftfeld die Innenwände des Hyperraums\n schneidet. So erreicht es eine hohe Geschwindigkeit.",
+  "status": "reviewed",
   "src": "6a239e0c",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-u1f14a34dc5": {
   "text": "Wellenritt",
-  "status": "draft",
+  "status": "reviewed",
   "src": "1f14a34d",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-u23b2535ba3": {
-  "text": " Das Schiff gerät dabei bis an den äußersten Rand\n des Hyperraums. Das erfordert außergewöhnliches\n fliegerisches Können.",
-  "status": "draft",
+  "text": " Die Technik treibt das Schiff bis an den äußersten\n Rand des Hyperraums. Das erfordert außergewöhnliches\n fliegerisches Können.",
+  "status": "reviewed",
   "src": "9f6620a7",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  }
 }

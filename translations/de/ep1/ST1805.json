@@ -1,205 +1,205 @@
 {
  "ep1-0281b96fb4": {
   "text": "Nach so einem Vorfall können wir es vor der Zivilbevölkerung nicht mehr geheim halten.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "0281b96f",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-15715b7959": {
   "text": "Um einen Fluchtweg freizuhalten, fährt diese Linie vorerst nur noch in den Wohnbereich.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "15715b79",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-1e8f265041": {
   "text": "Was passiert ist, macht mir Sorgen,\n",
-  "status": "draft",
+  "status": "reviewed",
   "src": "1e8f2650",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-1fc42fe820": {
   "text": "Ob sie allein klarkommt? Wir sollten sie holen!",
-  "status": "draft",
+  "status": "reviewed",
   "src": "1fc42fe8",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-20b9a799ff": {
   "text": "Verdammt!!",
-  "status": "draft",
+  "status": "reviewed",
   "src": "20b9a799",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-303461233a": {
   "text": "Strategisch wäre es ratsam, MOMO zu retten, bevor sich die Lage verschlechtert.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "30346123",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-303cd886fa": {
   "text": "Möchten Sie in den Wohnbereich?",
-  "status": "draft",
+  "status": "reviewed",
   "src": "303cd886",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-44db804bc6": {
   "text": "Ich mache mir Sorgen um MOMO.\n",
-  "status": "draft",
+  "status": "reviewed",
   "src": "44db804b",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-4e26f0db13": {
   "text": "Ich?",
-  "status": "draft",
+  "status": "reviewed",
   "src": "4e26f0db",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-56e3f1d3a7": {
   "text": "Die Leute kommen nicht gut damit klar, dass es die Gnosis wirklich gibt.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "56e3f1d3",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-5dc11eb521": {
   "text": "MOMO ist noch auf der Stiftung.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "5dc11eb5",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-674417e7e1": {
-  "text": "Vielleicht sollten wir sie lieber abholen.",
-  "status": "draft",
+  "text": "Vielleicht holen wir sie besser ab.",
+  "status": "reviewed",
   "src": "674417e7",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-727881f813": {
   "text": "Vielleicht sollten wir nach ihr sehen.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "727881f8",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-74db7961c1": {
-  "text": "Für die Stiftung wurde eine offizielle Evakuierungswarnung ausgegeben. Bitte seien Sie während Ihres Aufenthalts besonders vorsichtig.",
-  "status": "draft",
+  "text": "Für die Stiftung gilt eine offizielle Evakuierungsempfehlung. Bitte seien Sie während Ihres Aufenthalts besonders vorsichtig.",
+  "status": "reviewed",
   "src": "74db7961",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-844793886d": {
   "text": "Wer weiß, was der Kapitän sagt, wenn wir ohne MOMO zurückkommen …",
-  "status": "draft",
+  "status": "reviewed",
   "src": "84479388",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-8e574a0f57": {
   "text": "Verstanden.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "8e574a0f",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-a2899de600": {
-  "text": "Suchen wir sie lieber, bevor wir zurück zur Elsa gehen …",
-  "status": "draft",
+  "text": "Wir sollten sie finden, bevor wir zurück zur Elsa gehen …",
+  "status": "reviewed",
   "src": "a2899de6",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-afb14fb7ec": {
   "text": "Wir sollten sie holen!",
-  "status": "draft",
+  "status": "reviewed",
   "src": "afb14fb7",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-b682680443": {
   "text": "Mann, was für ein Mist.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "b6826804",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-bc1c1fa813": {
   "text": "MOMO …",
-  "status": "draft",
+  "status": "reviewed",
   "src": "bc1c1fa8",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-c1425b5179": {
-  "text": "Das war blöd, MOMO auf der Stiftung zu lassen.",
-  "status": "draft",
+  "text": "War wohl blöd, MOMO auf der Stiftung zu lassen.",
+  "status": "reviewed",
   "src": "c1425b51",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-cd6f76eccf": {
-  "text": "aber was noch passieren könnte, macht mir mehr Angst.",
-  "status": "draft",
+  "text": "aber noch mehr Sorgen macht mir, was passieren könnte.",
+  "status": "reviewed",
   "src": "cd6f76ec",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-d3f1344c1d": {
   "text": "Ich mache mir Sorgen um MOMO.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "d3f1344c",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-e04e9cf5cd": {
   "text": "Wo zum Teufel ist sie hin?",
-  "status": "draft",
+  "status": "reviewed",
   "src": "e04e9cf5",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-e1f7eaa35d": {
   "text": "Seit wir MOMO auf der Stiftung zurückgelassen haben, mache ich mir Sorgen um sie.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "e1f7eaa3",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-e889406d47": {
   "text": "Fahrt zum Wohnbereich.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "e889406d",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-eb02bedc94": {
-  "text": "MOMO … War es richtig, sie allein zu lassen?",
-  "status": "draft",
+  "text": "MOMO … Hätten wir sie wirklich allein lassen sollen?",
+  "status": "reviewed",
   "src": "eb02bedc",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-f4664404d8": {
-  "text": "Dieser Bereich wird bald abgeriegelt. Bitte gehen Sie zügig in den Wohnbereich.",
-  "status": "draft",
+  "text": "Dieser Bereich wird bald abgeriegelt. Bitte begeben Sie sich umgehend in den Wohnbereich.",
+  "status": "reviewed",
   "src": "f4664404",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-f561e41b21": {
   "text": "Die Suche nach MOMO hat Vorrang …",
-  "status": "draft",
+  "status": "reviewed",
   "src": "f561e41b",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  }
 }

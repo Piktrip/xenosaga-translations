@@ -1,30 +1,30 @@
 {
  "ep1-u141f85522d": {
-  "text": " Kurz für Multiple Observative Mimetic Organicus.\n Aktivierungsdatum unbekannt.",
-  "status": "draft",
+  "text": " Kürzel für Multiple Observative Mimetic Organicus.\n Aktivierungsdatum unbekannt.",
+  "status": "reviewed",
   "src": "1028069f",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-u45bfea8221": {
   "text": " Joachim Mizrahi schuf sie. Sie ähnelt seiner verstorbenen\n Tochter Sakura Mizrahi und sieht aus wie eine\n Zwölfjährige. ",
-  "status": "draft",
+  "status": "reviewed",
   "src": "9f2da957",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-ub605e565c7": {
-  "text": " Eine Realianerin der 100er-Serie und ein Prototyp. Sie\n soll Gnosis beobachten und Kontakt zu ihnen aufnehmen.\n Nur ein „besonderer Sinn“ kann diese Wesen erfassen. ",
-  "status": "draft",
+  "text": " MOMO ist eine Realianerin der 100er-Serie, ein Prototyp\n zur Beobachtung und Kontaktaufnahme mit Gnosis.\n Diese sind nur mit einem „besonderen Sinn“ wahrnehmbar. ",
+  "status": "reviewed",
   "src": "ad09169e",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-uee21da627b": {
   "text": "MOMO",
-  "status": "draft",
+  "status": "reviewed",
   "src": "ee21da62",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  }
 }

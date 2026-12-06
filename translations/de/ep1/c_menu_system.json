@@ -1,65 +1,65 @@
 {
  "ep1-c39b345e770": {
   "text": "Vibration",
-  "status": "draft",
+  "status": "reviewed",
   "src": "39b345e7",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-c3de2581188": {
   "text": "Audioausgabe",
-  "status": "draft",
+  "status": "reviewed",
   "src": "3de25811",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-c54c0fec9ea": {
   "text": "Anzeigeoptionen",
-  "status": "draft",
+  "status": "reviewed",
   "src": "54c0fec9",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-c754164850f": {
   "text": "Einstellungen",
-  "status": "draft",
+  "status": "reviewed",
   "src": "75416485",
-  "by": "claude",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-ca928a9608a": {
   "text": " Fortfahren?",
-  "status": "draft",
+  "status": "reviewed",
   "src": "a928a960",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-cae7bcced54": {
   "text": "Radaranzeige",
-  "status": "draft",
+  "status": "reviewed",
   "src": "ae7bcced",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-cc04786b2cd": {
   "text": "Cursorposition merken",
-  "status": "draft",
+  "status": "reviewed",
   "src": "c04786b2",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-cd1f8e5ea93": {
   "text": "Auswahl",
-  "status": "draft",
+  "status": "reviewed",
   "src": "d1f8e5ea",
-  "by": "claude",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-ce09212c7d3": {
   "text": "Fäh.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "e09212c7",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  }
 }

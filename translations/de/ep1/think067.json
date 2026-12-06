@@ -1,58 +1,58 @@
 {
  "ep1-t42f0084bde": {
   "text": "　Angriffsbann　　S\n　　△-Taste gesperrt",
-  "status": "draft",
+  "status": "reviewed",
   "src": "40d36701",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-t4670006100": {
   "text": "　Angriffsbann　　S\n　　□-Taste gesperrt",
-  "status": "draft",
+  "status": "reviewed",
   "src": "57a61a5e",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-t58b8200592": {
-  "text": "　[Angriffsbann]\n　Von der Falle vereitelt!",
-  "status": "draft",
+  "text": "　[Angriffsbann]\n　Die Falle verhindert den Angriff!",
+  "status": "reviewed",
   "src": "f766a201",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-t7c49882d3d": {
   "text": "　Temposchub\n　　Tempo 25",
-  "status": "draft",
+  "status": "reviewed",
   "src": "ec5ce4d2",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-t9dee32b36f": {
   "text": "　Körperstoß　　P/S\n　　Pilot-K. o.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "25705e88",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-tad33fb7cea": {
   "text": "　Kältespray　　E/S\n　　Bremse",
-  "status": "draft",
+  "status": "reviewed",
   "src": "9bd47ae0",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-tf0e7178b71": {
   "text": "　Leichentuch　　P/S\n　　Sofort-K. o. (selten)",
-  "status": "draft",
+  "status": "reviewed",
   "src": "690f0d11",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-tf8508a9bcd": {
   "text": "　Angriffsbann　　S\n　　○-Taste gesperrt",
-  "status": "draft",
+  "status": "reviewed",
   "src": "a9a6b49c",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  }
 }

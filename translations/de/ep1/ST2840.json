@@ -1,16 +1,16 @@
 {
  "ep1-cd0ae6a857": {
   "text": "Im Nebenraum scheint ein Gerät zu sein, das etwas mit Schall zu tun hat.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "cd0ae6a8",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-f6b03571d0": {
   "text": "Da steht „System: Lied der Nephilim“.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "f6b03571",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  }
 }

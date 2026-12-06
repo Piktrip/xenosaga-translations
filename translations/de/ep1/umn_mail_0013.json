@@ -1,23 +1,23 @@
 {
  "ep1-u35a48f06ef": {
   "text": "{0D02}Ich investiere in Hasegawa",
-  "status": "draft",
+  "status": "reviewed",
   "src": "bb583aed",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-u652b3894bd": {
   "text": "  @*{0C545448}{15020407} Bei meiner Arbeit hat mir das Heilmittel\n  von {0C308080}Hasegawa Biochemical {0C545448}schon oft\n  geholfen. Wenn ich mal wieder die Nacht\n  durcharbeite, ist es unverzichtbar.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "db40c860",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-u725bb32ec0": {
   "text": "  {0C808080}Ich hoffe, dass Hasegawa mit meiner Anlage\n  ein noch wirksameres Heilmittel entwickeln\n  kann.{0C545448}",
-  "status": "draft",
+  "status": "reviewed",
   "src": "db15413d",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  }
 }

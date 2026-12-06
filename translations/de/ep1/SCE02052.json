@@ -1,156 +1,156 @@
 {
  "ep1-12ce98af08": {
-  "text": "Bis dahin sind wir\nlängst hier raus.",
-  "status": "draft",
+  "text": "Wir sehen zu, dass wir vorher\nhier rauskommen.",
+  "status": "reviewed",
   "src": "12ce98af",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-1aae7cb0f6": {
-  "text": "Ich weiß nicht, es ist nur …",
-  "status": "draft",
+  "text": "Ich weiß nicht. Es ist nur …",
+  "status": "reviewed",
   "src": "1aae7cb0",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-1acf5625a4": {
   "text": "Oder vielleicht\nirgendein Gerät …",
-  "status": "draft",
+  "status": "reviewed",
   "src": "1acf5625",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-1bd070e773": {
   "text": "Aber das ist natürlich",
-  "status": "draft",
+  "status": "reviewed",
   "src": "1bd070e7",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-1c55235f5a": {
   "text": "könnte es für die Gnosis\nvon Bedeutung sein …",
-  "status": "draft",
+  "status": "reviewed",
   "src": "1c55235f",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-1e0e3d7d81": {
   "text": "KOS-MOS, wo genau\nist die Elsa gerade?",
-  "status": "draft",
+  "status": "reviewed",
   "src": "1e0e3d7d",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-28005558a6": {
   "text": "Nahe dem Zentrum sind die Magnet-\nund Gravitationsfelder der Gnosis\ninstabil geworden.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "28005558",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-38f520c86e": {
-  "text": "Das ist ganz nah.\nGehen wir?",
-  "status": "draft",
+  "text": "Das ist nicht weit.\nGehen wir?",
+  "status": "reviewed",
   "src": "38f520c8",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-40e2490caf": {
   "text": "Ein Gebäude?",
-  "status": "draft",
+  "status": "reviewed",
   "src": "40e2490c",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-44ef035106": {
   "text": "Verloren …?",
-  "status": "draft",
+  "status": "reviewed",
   "src": "44ef0351",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-99548f5804": {
   "text": "Position unbekannt.\nIch habe ihr Signal verloren.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "99548f58",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-b40d6a4567": {
   "text": "nur unsere Sicht der Dinge.\nWir könnten völlig falschliegen.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "b40d6a45",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-b86689acf9": {
-  "text": "Die letzten bekannten Koordinaten liegen\nauf der unteren Ebene, 300 Meter\nunter unserer derzeitigen Position.",
-  "status": "draft",
+  "text": "Die letzten bekannten Koordinaten zeigen\nauf die untere Ebene, 300 Meter\nunter unserer derzeitigen Position.",
+  "status": "reviewed",
   "src": "b86689ac",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-c57d8654f0": {
   "text": "Und was ist mit uns …?",
-  "status": "draft",
+  "status": "reviewed",
   "src": "c57d8654",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-ca769f3d44": {
   "text": "Sieht aus, als wären wir …\nim Zentrum angekommen …",
-  "status": "draft",
+  "status": "reviewed",
   "src": "ca769f3d",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-cf853c051a": {
-  "text": "Hoffentlich sieht die Elsa\nnicht genauso aus wie\ndie Wracks hier.",
-  "status": "draft",
+  "text": "Hoffentlich ist die Elsa nicht\nin demselben Zustand\nwie die Wracks hier.",
+  "status": "reviewed",
   "src": "cf853c05",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-d8baec73fa": {
   "text": "Was ist das?",
-  "status": "draft",
+  "status": "reviewed",
   "src": "d8baec73",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-e031921eb0": {
   "text": "Enden wir auch so?",
-  "status": "draft",
+  "status": "reviewed",
   "src": "e031921e",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-e3eaf077f9": {
-  "text": "Anders gesagt, wenn das Ding\nvon Menschen gebaut wurde,",
-  "status": "draft",
+  "text": "Anders gesagt: Wenn das Ding\nvon Menschen gebaut wurde,",
+  "status": "reviewed",
   "src": "e3eaf077",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-e779247294": {
   "text": "Ja …?",
-  "status": "draft",
+  "status": "reviewed",
   "src": "e7792472",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-eb1f0aed07": {
-  "text": "könnte es ein Schiff oder ein anderes Wrack sein,\ndas genau wie wir\nverschluckt wurde …",
-  "status": "draft",
+  "text": "könnte es ein Schiff oder sonst ein Wrack sein,\ndas genau wie wir verschluckt wurde …",
+  "status": "reviewed",
   "src": "eb1f0aed",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-f7b802ce52": {
   "text": "Na ja, wenn das wirklich das Zentrum ist,",
-  "status": "draft",
+  "status": "reviewed",
   "src": "f7b802ce",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  }
 }

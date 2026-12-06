@@ -1,51 +1,51 @@
 {
  "ep1-u0756de94d1": {
   "text": "{0D02}SmashCourt Tennis™ jetzt erhältlich!",
-  "status": "draft",
+  "status": "reviewed",
   "src": "aeeebb4d",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-u5b8ccad526": {
-  "text": "  Meine Freunde und ich lieben das Spiel.\n  Dir macht’s bestimmt auch Spaß!",
-  "status": "draft",
+  "text": "  Meine Freunde und ich haben Riesenspaß\n  damit. Dir geht’s bestimmt genauso!",
+  "status": "reviewed",
   "src": "f71b6101",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-u77408cb9a1": {
   "text": "                      Ich hab mir SMASHCOURT\n                      TENNIS™ PRO TOURNAMENT\n                      geholt. Spielspaß ohne\n                      Ende, stundenlang!",
-  "status": "draft",
+  "status": "reviewed",
   "src": "6aae6821",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-u83a7c2cc1b": {
   "text": "bunnie@namco.com",
-  "status": "draft",
+  "status": "reviewed",
   "src": "83a7c2cc",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-u97496be6f8": {
-  "text": "  Alle Bewegungen wurden per Motion Capture\n  erfasst. So fieberst du bei jedem\n  Aufschlag, Volley und Schmetterball mit.\n  Ach, fast vergessen: Der Ball verhält\n  sich auf Sand, Rasen und Hartplatz\n  jeweils anders. So fühlt es sich an, als\n  würdest du bei den renommiertesten\n  Tennisturnieren der Welt mitspielen.",
-  "status": "draft",
+  "text": "  Alle Bewegungen wurden per Motion Capture\n  erfasst. Ob Aufschlag, Volley oder\n  Schmetterball, du fühlst dich mittendrin.\n  Ach, fast vergessen: Der Ball springt\n  auf Sand, Rasen und Hartplatz jeweils\n  anders. So fühlt es sich an, als würdest\n  du bei den renommiertesten Tennisturnieren\n  der Welt mitspielen.",
+  "status": "reviewed",
   "src": "bb912c68",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-ua6f15b83cc": {
   "text": "  Du kannst Einzel und Doppel spielen und\n  deine Gewinne sogar gegen verschiedene\n  Preise eintauschen.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "10b6cf7b",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-ucfca1051d4": {
-  "text": "                      Fünf Spielmodi stehen\n                      dir zur Wahl. Spiel\n                      als eine von mehreren\n                      Tennislegenden des\n                      21. Jahrhunderts. ",
-  "status": "draft",
+  "text": "                      Es gibt fünf Spielmodi\n                      zur Auswahl. Such dir\n                      eine der Tennislegenden\n                      des 21. Jahrhunderts\n                      als Spielfigur aus. ",
+  "status": "reviewed",
   "src": "0ec73478",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  }
 }

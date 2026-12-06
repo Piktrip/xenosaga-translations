@@ -1,16 +1,16 @@
 {
  "ep1-47ad79d9db": {
   "text": "Zur Geburt unseres kleinen Engels.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "47ad79d9",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-e8fde69c57": {
   "text": "28. Oktober\n",
-  "status": "draft",
+  "status": "reviewed",
   "src": "e8fde69c",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  }
 }

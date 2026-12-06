@@ -1,17 +1,17 @@
 {
  "ep1-0c8b422e99": {
-  "text": "Foto … Ge-burts-tag …",
-  "status": "draft",
+  "text": "Foto … Ge … burtstag …",
+  "status": "reviewed",
   "src": "0c8b422e",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-2205b2d75d": {
   "text": "PIN bestätigt.\n",
-  "status": "draft",
+  "status": "reviewed",
   "src": "2205b2d7",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-24637c71f9": {
   "text": "0\n1\n2\n3\n4\n5\n6\n7\n8\n9",
@@ -22,100 +22,100 @@
  },
  "ep1-2b18c65279": {
   "text": "Noch 12 Menschen zu retten!",
-  "status": "draft",
+  "status": "reviewed",
   "src": "2b18c652",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-2e17ae593f": {
-  "text": "Ungültige Nummer.\n",
-  "status": "draft",
+  "text": "Ungültige Ziffer.\n",
+  "status": "reviewed",
   "src": "2e17ae59",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-4795b27eb6": {
   "text": "Alle gerettet!",
-  "status": "draft",
+  "status": "reviewed",
   "src": "4795b27e",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-5684866081": {
   "text": "Bitte geben Sie Ihre PIN ein.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "56848660",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-60e701b754": {
   "text": "Die Gnosis … die Gnosis haben Papa getötet!",
-  "status": "draft",
+  "status": "reviewed",
   "src": "60e701b7",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-68f38a64c6": {
   "text": "Wäääh!",
-  "status": "draft",
+  "status": "reviewed",
   "src": "68f38a64",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-6e5a3dcf0d": {
-  "text": "M-mein Schatz ist im Tresor … der Code ist …\n",
-  "status": "draft",
+  "text": "M-mein Schatz ist im Tresor … der Code … lautet …\n",
+  "status": "reviewed",
   "src": "6e5a3dcf",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-754ea4c177": {
   "text": "Bitte geben Sie die zweite Ziffer ein.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "754ea4c1",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-83a6fd7b78": {
   "text": "Bitte versuchen Sie es erneut.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "83a6fd7b",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-8990017cb9": {
   "text": "Schloss wird entriegelt.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "8990017c",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-c9f58732e9": {
   "text": "Bitte geben Sie die vierte Ziffer ein.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "c9f58732",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-cfe485d43d": {
   "text": "Wäääh, ich hatte solche Angst!",
-  "status": "draft",
+  "status": "reviewed",
   "src": "cfe485d4",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-f49cd98bcb": {
   "text": "Bitte geben Sie die dritte Ziffer ein.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "f49cd98b",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-f67fd84b92": {
   "text": "Eingabe bestätigt.\n",
-  "status": "draft",
+  "status": "reviewed",
   "src": "f67fd84b",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  }
 }

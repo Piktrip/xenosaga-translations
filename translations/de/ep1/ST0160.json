@@ -1,934 +1,934 @@
 {
  "ep1-00210493f4": {
   "text": "Tempo-Stim DX erhalten!/[waitkey(64)]/[close()]",
-  "status": "draft",
+  "status": "reviewed",
   "src": "00210493",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-002399e420": {
   "text": "Na, hast du deine Ziele getroffen? Sammle die Objekte auf, die aus den Kisten gefallen sind. Vor der nächsten Runde räumen wir sie weg.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "002399e4",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-0067492b39": {
   "text": "Das Bohrspiel\nSteuerung\nSpielmodi\nPreise\nErklärung beenden",
-  "status": "draft",
+  "status": "reviewed",
   "src": "0067492b",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-0447264334": {
   "text": "Spiel starten\nErklärung anhören\nAbbrechen",
-  "status": "draft",
+  "status": "reviewed",
   "src": "04472643",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-06116aa340": {
   "text": "Das war die Erklärung zum Bohrspiel. Soll ich sie wiederholen?",
-  "status": "draft",
+  "status": "reviewed",
   "src": "06116aa3",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-07489b7e18": {
   "text": "Freier Modus\nMISSION 1\n/[color(0xfa3232)]MISSION 2/[color(0x808080)]\nMISSION 3\n/[color(0xfa3232)]MISSION 4/[color(0x808080)]",
-  "status": "draft",
+  "status": "reviewed",
   "src": "07489b7e",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-081f2491e9": {
   "text": "Mit der R2-Taste wechseln Sie schnell zwischen drei Ansichten. Wenn Sie das geschickt nutzen, haben Sie bessere Chancen.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "081f2491",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-098d38d814": {
   "text": "Hier finden Sie den /[color(0x329bbe)]Bohrschlüssel/[color(0x808080)], der Ihnen Zugang zu seltenen Preisen verschafft.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "098d38d8",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-0a4cb5a067": {
-  "text": "Du siehst aus wie ein blutiger Anfänger. Bleib lieber bei Bohrspiel.",
-  "status": "draft",
+  "text": "Du bist wohl noch ganz grün hinter den Ohren. Sag lieber „Bohrspiel“.",
+  "status": "reviewed",
   "src": "0a4cb5a0",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-0e696f5046": {
-  "text": "Hm … sorry. Du hast sie gehört. Komm später wieder, ja?",
-  "status": "draft",
+  "text": "Hm … tut mir leid. Hast sie gehört. Komm später wieder.",
+  "status": "reviewed",
   "src": "0e696f50",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-0f734a43b5": {
-  "text": "Mit der Ｘ-Taste brechen Sie das Bohrspiel ab. Ein abgebrochenes Bohrspiel können Sie nicht wiederholen.",
-  "status": "draft",
+  "text": "Mit der Ｘ-Taste brechen Sie das Bohrspiel ab. Eine abgebrochene Runde können Sie nicht erneut spielen.",
+  "status": "reviewed",
   "src": "b2aefbe1",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-0fb574c82b": {
   "text": "*murmel, murmel, murmel*",
-  "status": "draft",
+  "status": "reviewed",
   "src": "0fb574c8",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-10f4ccff9b": {
   "text": "Echt?! Endlich! Ich wusste, ihr habt’s drauf! Das gute Stück ist etwas abgenutzt, aber nehmt es ruhig mit. Das ist der stärkste Bohrer der Welt!",
-  "status": "draft",
+  "status": "reviewed",
   "src": "10f4ccff",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-10f648abc3": {
   "text": "/[label(Bohrspielfan)]",
-  "status": "draft",
+  "status": "reviewed",
   "src": "10f648ab",
-  "by": "claude",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-1187908018": {
   "text": "Das war die Erklärung zu den Spielmodi. Soll ich sie wiederholen?",
-  "status": "draft",
+  "status": "reviewed",
   "src": "11879080",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-11f41de023": {
   "text": "Soll ich dir den freien Modus erklären?",
-  "status": "draft",
+  "status": "reviewed",
   "src": "11f41de0",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-1390cc8814": {
   "text": "Der ist dreimal so gut wie die aus Mission 3. Wer den kleinkriegen will, braucht echte Bohrleidenschaft.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "1390cc88",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-13e6ce85ee": {
-  "text": "Dein /[color(0x329bbe)]Bohrschlüssel/[color(0x808080)] ist noch unbenutzt! Drück vor einer BOHR-Tür die ○-Taste!",
-  "status": "draft",
+  "text": "Dein /[color(0x329bbe)]Bohrschlüssel/[color(0x808080)] ist noch unbenutzt! Drück die ○-Taste vor einer der Türen beim „DRILL“-Schild!",
+  "status": "reviewed",
   "src": "9adad217",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-142bc087e5": {
-  "text": "Du hast 50 Sekunden und kannst den Bohrer so oft bewegen, wie du willst. Schnapp dir in der Zeit den flinken weißen Dämon …",
-  "status": "draft",
+  "text": "Du hast 50 Sekunden und kannst den Bohrer so oft bewegen, wie du willst. Schnapp dir in der Zeit den weißen Dämon, der sich bewegt …",
+  "status": "reviewed",
   "src": "142bc087",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-143dd5d048": {
   "text": "Verdammt, verdammt, verdammt! Wo ist der /[color(0x329bbe)]Bohrschlüssel/[color(0x808080)]?! ",
-  "status": "draft",
+  "status": "reviewed",
   "src": "143dd5d0",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-14ec85a16f": {
   "text": "Wir haben doch das eine Ding, weißt du noch?",
-  "status": "draft",
+  "status": "reviewed",
   "src": "14ec85a1",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-1511151f23": {
-  "text": "Wir kaufen an!",
-  "status": "draft",
+  "text": "Wir kaufen!",
+  "status": "reviewed",
   "src": "1511151f",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-17a4d54ad3": {
-  "text": "Was in den Kisten steckt, folgt im freien Modus wohl einem Muster. Es gibt alle möglichen Kisten, aber in manchen ist zum Beispiel immer Geld. Wenn du weißt, was in welcher Sorte steckt, kannst du dir gezielt holen, was du willst.",
-  "status": "draft",
+  "text": "Im freien Modus ist wohl nicht ganz zufällig, was in den Kisten steckt. Es gibt alle möglichen Sorten, aber in manchen ist zum Beispiel immer Geld. Wenn du rauskriegst, was in welcher steckt, kannst du dir gezielt holen, was du willst.",
+  "status": "reviewed",
   "src": "17a4d54a",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-17bd92e1cc": {
   "text": "Verzeihung, die Mission ist noch nicht verfügbar. Bitte wählen Sie eine andere.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "17bd92e1",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-1836712986": {
-  "text": "Zerstör in der Zeit alle Kisten. Selbst wenn alle kaputt sind, zählt die Mission erst, wenn der Bohrarm wieder am Start ist.\nAlso aufgepasst! Ein echter Bohrer bringt seine Arbeit auch zu Ende.",
-  "status": "draft",
+  "text": "Zerstör in der Zeit alle Kisten. Auch wenn alle kaputt sind, ist die Mission erst geschafft, wenn der Bohrarm wieder am Start ist.\nAlso aufgepasst! Wer wirklich was vom Bohren versteht, bringt die Sache zu Ende.",
+  "status": "reviewed",
   "src": "18367129",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-183d542179": {
   "text": "Das … das ist doch …",
-  "status": "draft",
+  "status": "reviewed",
   "src": "183d5421",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-1b4f3e8673": {
   "text": "Welchen Modus spielst du gern? Ich schwör auf den freien Modus. Echt spannend, was da rauskommt! Mit Glück findest du einen /[color(0x329bbe)]Bohrschlüssel/[color(0x808080)] und kannst sogar\nPreise holen. Den freien Modus kann ich echt empfehlen.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "1b4f3e86",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-1c35bab853": {
   "text": "Ach, vergiss, was ich gesagt hab … Hat ja eh nichts mit dir zu tun.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "1c35bab8",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-1f33e5a9df": {
   "text": "Mission 4 geschafft.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "1f33e5a9",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-23a78cbc0b": {
   "text": "Kein Zeitlimit. Du kannst den Bohrer 5-mal bewegen.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "23a78cbc",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-23fbbe8c52": {
   "text": "Freier Modus\nMISSION 1\nMISSION 2\n/[color(0xfa3232)]MISSION 3/[color(0x808080)]\nMISSION 4",
-  "status": "draft",
+  "status": "reviewed",
   "src": "23fbbe8c",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-264fc6ca1a": {
   "text": "Ich hab dir die Flags gesetzt. Damit gelten alle Missionen als geschafft.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "264fc6ca",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-270247745f": {
   "text": "Ergebnis für Muster D erhalten. Dieses Muster war nicht vorgesehen. Bitte prüfen Sie den Quellcode.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "27024774",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-271939b4c5": {
   "text": "Der heißt Bunnie!!",
-  "status": "draft",
+  "status": "reviewed",
   "src": "271939b4",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-28cd0fadce": {
-  "text": "Wie konnte mein Bunnie verlieren …? Es lag wohl an den alten Schaltkreisen …",
-  "status": "draft",
+  "text": "Wie konnte mein Bunnie verlieren …? Es lag wohl daran, dass ich die alten Schaltkreise …",
+  "status": "reviewed",
   "src": "28cd0fad",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-29857d118d": {
   "text": "/[label(Debako)]",
-  "status": "draft",
+  "status": "reviewed",
   "src": "29857d11",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-2b032a5b44": {
   "text": "Badeanzug erhalten!/[waitkey(64)]/[close()]",
-  "status": "draft",
+  "status": "reviewed",
   "src": "2b032a5b",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-2b38fe21ed": {
   "text": "Freier Modus\n/[color(0xfa3232)]MISSION 1/[color(0x808080)] \n/[color(0xfa3232)]MISSION 2/[color(0x808080)] \nIn Arbeit\nIn Arbeit",
-  "status": "draft",
+  "status": "reviewed",
   "src": "2b38fe21",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-2bcc8bdee6": {
   "text": "Freier Modus\nMISSION 1\nMISSION 2\nMISSION 3\n/[color(0xfa3232)]MISSION 4/[color(0x808080)]",
-  "status": "draft",
+  "status": "reviewed",
   "src": "2bcc8bde",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-2d261c866d": {
   "text": "Schaffst du’s, gibt’s was Besonderes. Ziel genau! Danebenbohren kommt dich teuer zu stehen.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "2d261c86",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-2e99bf0497": {
   "text": "Du bist wohl zum ersten Mal hier. Meld dich doch erst mal an. Der Schalter ist gleich beim Eingang.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "2e99bf04",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-304bd5a75d": {
   "text": "Was geht, Alter?",
-  "status": "draft",
+  "status": "reviewed",
   "src": "304bd5a7",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-305ca3f1ec": {
   "text": "Freier Modus\n/[color(0xfa3232)]MISSION 1/[color(0x808080)]\nMISSION 2\n/[color(0xfa3232)]MISSION 3/[color(0x808080)]\n/[color(0xfa3232)]MISSION 4/[color(0x808080)]",
-  "status": "draft",
+  "status": "reviewed",
   "src": "305ca3f1",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-3195d227d4": {
   "text": "Sobald das Bohrspiel beginnt, bewegen Sie den Bohrarm mit der □-Taste. Solange Sie die □-Taste gedrückt halten, bewegt er sich weiter.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "08f42e80",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-340687794b": {
   "text": "… Ein seltsamer Knopf. Drücken?",
-  "status": "draft",
+  "status": "reviewed",
   "src": "34068779",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-36c32fbb7e": {
   "text": "Äh … ähm … ja … Ich nenn sie weiße Dämonen. Na ja, zerstör sie alle, dann ist die Mission geschafft.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "36c32fbb",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-3ad0e2c91b": {
   "text": "Was?! Uff, d-der … g-geht nicht ab …",
-  "status": "draft",
+  "status": "reviewed",
   "src": "3ad0e2c9",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-3d62136a1e": {
   "text": "(Und ich bin 20.000 G los!)",
-  "status": "draft",
+  "status": "reviewed",
   "src": "3d62136a",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-3db1338c2c": {
   "text": "Das brauchst du gar nicht!!",
-  "status": "draft",
+  "status": "reviewed",
   "src": "3db1338c",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-3e4347dd75": {
   "text": "Hollyanna!",
-  "status": "draft",
+  "status": "reviewed",
   "src": "3e4347dd",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-3f7b2023e5": {
   "text": "Möchten Sie das Bohrspiel beenden?",
-  "status": "draft",
+  "status": "reviewed",
   "src": "3f7b2023",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-3fd540d434": {
-  "text": "Eine Kiste darunter wird zerstört. Ist dort nichts, war’s ein Fehlversuch. Solange der Bohrer stillsteht, können Sie die Ansicht mit dem linken Analogstick frei ändern.",
-  "status": "draft",
+  "text": "Die Kiste darunter geht kaputt. Ist dort keine, geht der Versuch daneben. Wenn Sie den Bohrer gerade nicht bewegen, können Sie die Ansicht mit dem linken Analogstick frei ändern.",
+  "status": "reviewed",
   "src": "3fd540d4",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-423a778269": {
   "text": "Du spielst nicht?! Und ich dachte, du hättest echte Bohrleidenschaft. Na, komm wieder, wenn du Lust hast!",
-  "status": "draft",
+  "status": "reviewed",
   "src": "423a7782",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-4398113556": {
   "text": "Die Tür geht ohne /[color(0x329bbe)]Bohrschlüssel/[color(0x808080)] nicht auf! Hast du einen /[color(0x329bbe)]Bohrschlüssel/[color(0x808080)], gehört der Preis dir!",
-  "status": "draft",
+  "status": "reviewed",
   "src": "43981135",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-4553776898": {
-  "text": "Natürlich geht es hier um mehr als Zerstörung. Auf Sie warten allerlei Objekte und seltene Preise! Wer eine echte Bohrleidenschaft hat,\nsollte es unbedingt ausprobieren! Eine Runde kostet 200 G.",
-  "status": "draft",
+  "text": "Natürlich geht es hier um mehr als Zerstörung. Auf Sie warten allerlei Objekte und seltene Preise! Wir freuen uns auf alle, die aus echter\nBohrleidenschaft mitmachen! Eine Runde kostet 200 G.",
+  "status": "reviewed",
   "src": "45537768",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-4561425e51": {
   "text": "Willkommen beim Bohrspiel!! Zum ersten Mal hier, was? Zeig mal deinen /[color(0x329bbe)]Bohrpass/[color(0x808080)].",
-  "status": "draft",
+  "status": "reviewed",
   "src": "4561425e",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-464ef71fc0": {
   "text": "Freier Modus\n/[color(0xfa3232)]MISSION 1/[color(0x808080)]\n/[color(0xfa3232)]MISSION 2/[color(0x808080)]\n/[color(0xfa3232)]MISSION 3/[color(0x808080)]\n/[color(0xfa3232)]MISSION 4/[color(0x808080)]",
-  "status": "draft",
+  "status": "reviewed",
   "src": "464ef71f",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-46d26b7a81": {
-  "text": "Oje, du hast wohl nicht genug Geld. Mann! Für 200 G hättest du massenhaft superseltene Objekte abstauben können!",
-  "status": "draft",
+  "text": "Oje, du hast wohl nicht genug Geld. Mann! Für 200 G hättest du mit etwas Glück massenhaft superseltene Objekte abstauben können!",
+  "status": "reviewed",
   "src": "46d26b7a",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-47f926090e": {
   "text": "Freier Modus\n/[color(0xfa3232)]MISSION 1/[color(0x808080)] \nMISSION 2\nIn Arbeit\nIn Arbeit",
-  "status": "draft",
+  "status": "reviewed",
   "src": "47f92609",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-484400cbac": {
   "text": "Endlich hat jemand einen /[color(0x329bbe)]Bohrschlüssel/[color(0x808080)] gefunden …! Was war da wohl drin? Das lässt mir nachts keine Ruhe …",
-  "status": "draft",
+  "status": "reviewed",
   "src": "484400cb",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-48f2d00bd0": {
   "text": "Ich finde ihn einfach nicht. Den /[color(0x329bbe)]Bohrschlüssel/[color(0x808080)] …",
-  "status": "draft",
+  "status": "reviewed",
   "src": "48f2d00b",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-49d8138742": {
-  "text": "Jawohl. Hier ist Ihr Preis. Viel Freude damit.",
-  "status": "draft",
+  "text": "Jawohl. Hier ist Ihr Preis. Viel Freude damit!",
+  "status": "reviewed",
   "src": "49d81387",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-4d9bc2bddf": {
   "text": "Warte, du warst das, oder?! Du hast den /[color(0x329bbe)]Bohrschlüssel/[color(0x808080)] gefunden, stimmt’s?!",
-  "status": "draft",
+  "status": "reviewed",
   "src": "4d9bc2bd",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-4dd96b3a23": {
   "text": "Tut mir leid. Diesmal musst du mit dem schwächsten Bohrer spielen.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "4dd96b3a",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-50722d4645": {
   "text": "Freier Modus\nMISSION 1\n/[color(0xfa3232)]MISSION 2/[color(0x808080)]\n/[color(0xfa3232)]MISSION 3/[color(0x808080)]\n/[color(0xfa3232)]MISSION 4/[color(0x808080)]",
-  "status": "draft",
+  "status": "reviewed",
   "src": "50722d46",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-50ce549893": {
   "text": "Spiel starten\nAnleitung anhören\nAbbrechen",
-  "status": "draft",
+  "status": "reviewed",
   "src": "50ce5498",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-51259110cc": {
-  "text": "Pass auf, selbst wenn alle weißen Dämonen erledigt sind, zählt die Mission erst, wenn der Bohrarm wieder am Start ist. Ein echter Bohrer bringt seine Arbeit auch zu Ende.",
-  "status": "draft",
+  "text": "Aufgepasst! Auch wenn alle weißen Dämonen erledigt sind, ist die Mission erst geschafft, wenn der Bohrarm wieder am Start ist. Wer wirklich was vom Bohren versteht, bringt die Sache zu Ende.",
+  "status": "reviewed",
   "src": "51259110",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-53c0430020": {
   "text": "Opa, kauf ganz viele, ja?",
-  "status": "draft",
+  "status": "reviewed",
   "src": "53c04300",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-5444aaa33a": {
-  "text": "Wie gewünscht. Ich setze den normalen Bohrer ein.",
-  "status": "draft",
+  "text": "Wie Sie wünschen. Ich setze den normalen Bohrer ein.",
+  "status": "reviewed",
   "src": "5444aaa3",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-549a67784b": {
   "text": "Freier Modus\n/[color(0xfa3232)]MISSION 1/[color(0x808080)]\n/[color(0xfa3232)]MISSION 2/[color(0x808080)]\nMISSION 3\n/[color(0xfa3232)]MISSION 4/[color(0x808080)]",
-  "status": "draft",
+  "status": "reviewed",
   "src": "549a6778",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-55012ca337": {
   "text": "Mit welchem Bohrer willst du spielen?",
-  "status": "draft",
+  "status": "reviewed",
   "src": "55012ca3",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-55b4a35f58": {
-  "text": "Du hast 90 Sekunden und kannst den Bohrer so oft bewegen, wie du willst. Schnapp dir in der Zeit die flinken weißen Dämonen …",
-  "status": "draft",
+  "text": "Du hast 90 Sekunden und kannst den Bohrer so oft bewegen, wie du willst. Schnapp dir in der Zeit die weißen Dämonen, die sich bewegen …",
+  "status": "reviewed",
   "src": "55b4a35f",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-56f371957a": {
   "text": "Willkommen beim Bohrspiel!! Sind Sie zum ersten Mal hier? Lassen Sie bitte Ihren /[color(0x329bbe)]Bohrpass/[color(0x808080)] am Schalter links prüfen.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "56f37195",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-5738d58278": {
   "text": "Grr, mir soll keiner zuvorkommen! Schnapp mir bloß nichts weg!",
-  "status": "draft",
+  "status": "reviewed",
   "src": "5738d582",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-573e37682e": {
   "text": "Du hast 80 Sekunden und kannst den Bohrer so oft bewegen, wie du willst. Zerstör in der Zeit alle Kisten.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "573e3768",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-589079fec5": {
   "text": "Pah. Im BS zählen nur die Missionen. Hoppla, tut mir leid. Bohrspiel heißt es natürlich. Alte Hasen wie ich sagen BS.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "589079fe",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-59def935ef": {
   "text": "Nur noch eine Tür … Ich suche schon ewig. Wenigstens einen Preis muss ich kriegen. Hinter den anderen vier war bestimmt nichts Tolles. Ganz sicher.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "59def935",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-5a589c95e0": {
   "text": "Ihr habt alle 5 Bunnies zerstört?! Hollyanna, gib ihnen ihren Preis …",
-  "status": "draft",
+  "status": "reviewed",
   "src": "5a589c95",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-5a686683f7": {
   "text": "Das war die Erklärung zu den Preisen. Soll ich sie wiederholen?",
-  "status": "draft",
+  "status": "reviewed",
   "src": "5a686683",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-5a996d2ce4": {
   "text": "Freier Modus\n/[color(0xfa3232)]MISSION 1/[color(0x808080)]\n/[color(0xfa3232)]MISSION 2/[color(0x808080)]\n/[color(0xfa3232)]MISSION 3/[color(0x808080)]\nMISSION 4",
-  "status": "draft",
+  "status": "reviewed",
   "src": "5a996d2c",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-61673a645a": {
   "text": "Mission 2 geschafft.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "61673a64",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-6170c02ce8": {
   "text": "Spielbalance und Dialoge im Bohrspiel sind noch vorläufig.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "6170c02c",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-618086e35c": {
-  "text": "Zuerst der freie Modus. Sie zielen auf zufällig platzierte Kisten und zerstören sie. Dieser Modus ist sehr beliebt. Unsere Bohrfans spielen ihn immer wieder,\num an die Objekte in den Kisten zu kommen.",
-  "status": "draft",
+  "text": "Der erste ist der freie Modus. Sie zielen auf zufällig verteilte Kisten und zerstören sie. Der Modus ist sehr beliebt. Unsere Bohrfans spielen ihn immer wieder,\num an die Objekte in den Kisten zu kommen.",
+  "status": "reviewed",
   "src": "618086e3",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-6234d22f24": {
-  "text": "Jawohl. Ihr Sonderpreis. Viel Freude damit.",
-  "status": "draft",
+  "text": "Jawohl. Ihr seltener Sonderpreis. Viel Freude damit!",
+  "status": "reviewed",
   "src": "6234d22f",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-636c6355d4": {
   "text": "Der /[color(0x329bbe)]Bohrschlüssel/[color(0x808080)] steckt wohl auch immer in derselben Sorte Kiste. Ist aber nur ein Gerücht.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "636c6355",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-638d74fd17": {
   "text": "Ach, wie schade. Komm wieder, wenn du mehr Geld hast, ja?",
-  "status": "draft",
+  "status": "reviewed",
   "src": "638d74fd",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-63b980f3ba": {
   "text": "Soll ich dir die Mission erklären?",
-  "status": "draft",
+  "status": "reviewed",
   "src": "63b980f3",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-64432bd643": {
   "text": "Das dauert noch, Herr Holgar. Es tut mir leid für unsere Gäste. Hoffentlich kommen sie später wieder.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "64432bd6",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-651fa78228": {
   "text": "Eine vernichtende Niederlage! Hollyanna, jetzt zufrieden? Gib ihnen ihren Preis!",
-  "status": "draft",
+  "status": "reviewed",
   "src": "651fa782",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-6587b7638d": {
   "text": "Jetzt reicht’s. Die Kundschaft wartet. Gib es ihnen endlich!",
-  "status": "draft",
+  "status": "reviewed",
   "src": "6587b763",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-681f55fb60": {
-  "text": "Ach ja, selbst wenn der weiße Dämon erledigt ist, zählt die Mission erst, wenn der Bohrarm wieder am Start ist. Denk dran, das Essen ist erst vorbei, wenn du die Gabel weglegst.",
-  "status": "draft",
+  "text": "Ach ja, auch wenn der weiße Dämon erledigt ist, ist die Mission erst geschafft, wenn der Bohrarm wieder am Start ist. Denk dran: Das Essen ist erst vorbei, wenn du die Gabel weglegst.",
+  "status": "reviewed",
   "src": "681f55fb",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-6925378666": {
   "text": "Früher hab ich damit alles plattgemacht, was mir vor die Nase kam. Ab jetzt habt ihr die Wahl zwischen „Stärkster Bohrer“ und „Normaler Bohrer“.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "69253786",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-6cae380f7d": {
   "text": "Freier Modus\n/[color(0xfa3232)]MISSION 1/[color(0x808080)]\n/[color(0xfa3232)]MISSION 2/[color(0x808080)]\nMISSION 3\nMISSION 4",
-  "status": "draft",
+  "status": "reviewed",
   "src": "6cae380f",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-6d75cedf9b": {
   "text": "Ich will Objekte!\n",
-  "status": "draft",
+  "status": "reviewed",
   "src": "6d75cedf",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-701ef147b8": {
   "text": "Was …?! Verzeihung! Ich habe aus Versehen den schwächsten Bohrer eingesetzt!",
-  "status": "draft",
+  "status": "reviewed",
   "src": "701ef147",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-716c5e4316": {
-  "text": "Alles klar! Ab jetzt bist du bei uns Kunde. Hollyanna da drüben erklärt dir das Bohrspiel. Komm zu mir, wenn du\nspielen willst.",
-  "status": "draft",
+  "text": "Alles klar, der Pass stimmt! Dann kannst du jetzt bei uns spielen. Hollyanna da drüben erklärt dir das Bohrspiel. Komm zu mir, wenn du\nspielen willst.",
+  "status": "reviewed",
   "src": "716c5e43",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-71bbbdd807": {
   "text": "Nicht in jeder Kiste steckt ein Objekt. Ab und zu findest du aber einen /[color(0x329bbe)]Bohrschlüssel/[color(0x808080)].",
-  "status": "draft",
+  "status": "reviewed",
   "src": "71bbbdd8",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-71bd8b2a20": {
   "text": "Mit echter Bohrleidenschaft können all unsere Preise Ihnen gehören!",
-  "status": "draft",
+  "status": "reviewed",
   "src": "71bd8b2a",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-71c94a8f1f": {
   "text": "Wer alle Missionen schafft, soll von Holgar eine Wahnsinnsbelohnung kriegen. Hm … Er hat den stärksten Bohrer. Ob er wohl …",
-  "status": "draft",
+  "status": "reviewed",
   "src": "71c94a8f",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-730e8df697": {
   "text": "Bohrspiel wird beendet.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "730e8df6",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-7849106efe": {
   "text": "Gib her!\n",
-  "status": "draft",
+  "status": "reviewed",
   "src": "7849106e",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-78d4004554": {
   "text": "/[label(Rentner)]",
-  "status": "draft",
+  "status": "reviewed",
   "src": "78d40045",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-78e927ac36": {
-  "text": "Ich bin mit Hollyanna befreundet, aber sie verrät es mir trotzdem nicht. Egal, wie oft ich frag, sie redet nur von Bunnie. Sie hängt echt ein bisschen zu sehr\nan Bunnie.",
-  "status": "draft",
+  "text": "Ich bin mit Hollyanna befreundet, aber sie verrät es mir trotzdem nicht. Egal, wie oft ich frag, sie redet nur von Bunnie. Sie ist richtig fixiert\nauf Bunnie.",
+  "status": "reviewed",
   "src": "78e927ac",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-78ec3ef1d8": {
-  "text": "Echt?! Du spielst?! Welchen Modus willst du?",
-  "status": "draft",
+  "text": "Echt, du machst mit?! Welchen Modus willst du?",
+  "status": "reviewed",
   "src": "78ec3ef1",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-78fc18f350": {
   "text": "Mission 3 geschafft!",
-  "status": "draft",
+  "status": "reviewed",
   "src": "78fc18f3",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-79ee3d6e46": {
   "text": "Hoppla, ich würd euch ja gern einen geben, aber die Preise für diese Mission sind alle weg. Hollyanna, gib ihnen stattdessen was anderes!",
-  "status": "draft",
+  "status": "reviewed",
   "src": "79ee3d6e",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-7dc34c75ff": {
   "text": "Was?! Wie lange dauert das noch?",
-  "status": "draft",
+  "status": "reviewed",
   "src": "7dc34c75",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-815413b94f": {
-  "text": "Auf der Schachtel mit der Schleife steht „Spektakulärer Preis im Inneren!“",
-  "status": "draft",
+  "text": "Auf der Schachtel mit der Schleife steht „Hier wartet ein Spitzenpreis!“",
+  "status": "reviewed",
   "src": "815413b9",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-8268c7095a": {
   "text": "Ein anspruchsvolles, actionreiches Spiel, das Sie mitreißt. Sie steuern einen Bohrer und zerstören damit verschiedene Dinge.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "8268c709",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-82b6dca39c": {
   "text": "Hier, ein Medikit als Trostpreis. Zeig mir nächstes Mal wieder deine Bohrleidenschaft, ja?",
-  "status": "draft",
+  "status": "reviewed",
   "src": "82b6dca3",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-843983b5cd": {
-  "text": "Was ist mit dir?! Du grinst ja so …\n",
-  "status": "draft",
+  "text": "Was ist mit dir?! Du grinst so zufrieden …\n",
+  "status": "reviewed",
   "src": "843983b5",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-876d688c75": {
   "text": "Ho ho ho, ich kauf euch Objekte ab. Am besten ganz viele, dann freut sich Tam umso mehr.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "876d688c",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-87c87b1b9f": {
   "text": "/[label(Debug Chick)]",
-  "status": "draft",
+  "status": "reviewed",
   "src": "87c87b1b",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-88c484bc77": {
   "text": "Freier Modus\nMISSION 1\n/[color(0xfa3232)]MISSION 2/[color(0x808080)]\nMISSION 3\nMISSION 4",
-  "status": "draft",
+  "status": "reviewed",
   "src": "88c484bc",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-89aec05976": {
   "text": "Du hast doch noch massig Kohle, yo!\n",
-  "status": "draft",
+  "status": "reviewed",
   "src": "89aec059",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-89b1350a72": {
-  "text": "Schon wieder geschafft?! Ihr seid echt nicht schlecht. Hollyanna, gib ihnen ihren Prei…",
-  "status": "draft",
+  "text": "Schon wieder geschafft?! Ihr seid echt klasse. Hollyanna, gib ihnen ihren Prei…",
+  "status": "reviewed",
   "src": "89b1350a",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-8ad30f3e6d": {
   "text": "Noch ist keine Tür offen, aber ich muss ihn bald finden. Sonst schnappt mir jemand den Preis weg … jemand schnappt ihn mir weg!",
-  "status": "draft",
+  "status": "reviewed",
   "src": "8ad30f3e",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-8b3bddaf22": {
   "text": "Der Bohrengel wurde zerstört.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "8b3bddaf",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-8d93ca6eb3": {
-  "text": "Jawohl, verzeihen Sie. Glückwunsch. Hier ist Ihr Preis. Viel Freude damit.",
-  "status": "draft",
+  "text": "Jawohl, verzeihen Sie. Herzlichen Glückwunsch. Hier ist Ihr Preis. Viel Freude damit!",
+  "status": "reviewed",
   "src": "8d93ca6e",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-93925fcadf": {
-  "text": "Wir sind stolz auf die große Auswahl an seltenen Objekten in unserem Bohrspiel!! ",
-  "status": "draft",
+  "text": "Wir sind stolz darauf, Ihnen beim Bohrspiel eine große Auswahl an seltenen Objekten bieten zu können!! ",
+  "status": "reviewed",
   "src": "93925fca",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-96f15c2875": {
-  "text": "Dann bewegen Sie den Bohrer selbst, ebenfalls mit der □-Taste. Sind Bohrarm und Bohrer in Position, senkt sich die Spitze.\nDas geschieht automatisch.",
-  "status": "draft",
+  "text": "Dann bewegen Sie den Bohrer selbst, ebenfalls mit der □-Taste. Sobald Bohrarm und Bohrer in Position sind, fährt die Bohrspitze\nautomatisch nach unten.",
+  "status": "reviewed",
   "src": "90ec8af7",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-9787d5e5bb": {
   "text": "Dich hab ich hier noch nie gesehen. Wenn du bohren willst, meld dich erst mal an.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "9787d5e5",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-993a13abe7": {
   "text": "Die Mission hast du schon geschafft. Noch mal?\n",
-  "status": "draft",
+  "status": "reviewed",
   "src": "993a13ab",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-999a7b9186": {
   "text": "/[label(Tam)]",
-  "status": "draft",
+  "status": "reviewed",
   "src": "999a7b91",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-9a2f632228": {
-  "text": "Vielleicht kommen neue Missionen dazu. Schauen Sie öfter mal vorbei und spielen Sie eine Runde!",
-  "status": "draft",
+  "text": "Schauen Sie öfter mal vorbei. Vielleicht gibt es schon eine neue Mission!",
+  "status": "reviewed",
   "src": "9a2f6322",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-9c86003686": {
   "text": "Du hast 120 Sekunden und kannst den Bohrer so oft bewegen, wie du willst.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "9c860036",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-9d88c530f7": {
   "text": "Ha ha … Alle Türen sind auf. Die hast du doch alle aufgemacht, oder? Ich hab’s gewusst. Könnte ich doch nur so bohren wie du …",
-  "status": "draft",
+  "status": "reviewed",
   "src": "9d88c530",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-9ddc6714b8": {
   "text": "Das war alles. Kann ich Ihnen noch helfen?",
-  "status": "draft",
+  "status": "reviewed",
   "src": "9ddc6714",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-9e7ecefc60": {
   "text": "Genau. Mit so viel Bohrleidenschaft haben sie es sich verdient.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "9e7ecefc",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-a3b8ae29b2": {
   "text": "Im Missionsmodus soll’s eine neue Mission geben. Diesmal bewegen sich die Ziele. Das ist sogar mir zu viel.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "a3b8ae29",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-a4353687f3": {
   "text": "Verdammt, verdammt, verdammt! Nachher schnappt sich jemand den Preis, während ich nach einem /[color(0x329bbe)]Bohrschlüssel/[color(0x808080)] suche. Schnapp mir bloß nichts weg!",
-  "status": "draft",
+  "status": "reviewed",
   "src": "a4353687",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-a4a9e20a04": {
-  "text": "Diese weißen Dämonen sind unsere modernsten mechanischen Puppen. Ich bezweifle, dass jemand sie alle erwischt.",
-  "status": "draft",
+  "text": "Diese weißen Dämonen sind unsere modernsten mechanischen Puppen. Ich bezweifle, dass jemand sie alle kaputtkriegt.",
+  "status": "reviewed",
   "src": "a4a9e20a",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-a68e0bcb9e": {
-  "text": "Oh! Verzeihung! Glückwunsch. Hier ist Ihr Preis. Viel Freude damit.",
-  "status": "draft",
+  "text": "Oh! Verzeihung! Herzlichen Glückwunsch. Hier ist Ihr Preis. Viel Freude damit!",
+  "status": "reviewed",
   "src": "a68e0bcb",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-abb3267aa3": {
   "text": "...!!",
@@ -939,408 +939,408 @@
  },
  "ep1-b067e92254": {
   "text": "Ähm, Herr Holgar, es ist noch nicht fertig …",
-  "status": "draft",
+  "status": "reviewed",
   "src": "b067e922",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-b4ca7d3588": {
   "text": "Dann viel Spaß beim Bohrspiel!",
-  "status": "draft",
+  "status": "reviewed",
   "src": "b4ca7d35",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-b4f5f916eb": {
   "text": "Jagdbrille erhalten!/[waitkey(64)]/[close()]",
-  "status": "draft",
+  "status": "reviewed",
   "src": "b4f5f916",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-b64e45b339": {
   "text": "Normaler Bohrer\nStärkster Bohrer",
-  "status": "draft",
+  "status": "reviewed",
   "src": "b64e45b3",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-b6633f49e4": {
   "text": "Na, bummelst du nur ein bisschen herum? Vom Zuschauen gewinnst du keine Preise.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "b6633f49",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-b6685161f3": {
-  "text": "Jawohl. Ihr Preis ist ein Set für das Kartenspiel, das gerade so gefragt ist. Viel Freude damit.",
-  "status": "draft",
+  "text": "Jawohl. Als Preis bekommen Sie ein Kartenspielset, das zurzeit sehr gefragt ist. Viel Freude damit!",
+  "status": "reviewed",
   "src": "b6685161",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-b7644b03ed": {
-  "text": "Für jeden /[color(0x329bbe)]Bohrschlüssel/[color(0x808080)] gibt es einen Preis. Im Missionsmodus gibt es fürs Bestehen sogar Luxuspreise. Probieren Sie es aus!",
-  "status": "draft",
+  "text": "Tauschen Sie einen /[color(0x329bbe)]Bohrschlüssel/[color(0x808080)] gegen einen Preis. Im Missionsmodus gibt es bei Erfolg besonders wertvolle Preise. Probieren Sie es aus!",
+  "status": "reviewed",
   "src": "b7644b03",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-b8decb0581": {
   "text": "Langsame Drehung\nNormale Drehung\nSchnelle Drehung\nSehr schnelle Drehung",
-  "status": "draft",
+  "status": "reviewed",
   "src": "b8decb05",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-b94187145a": {
   "text": "Freier Modus\nMISSION 1\nMISSION 2\nIn Arbeit\nIn Arbeit",
-  "status": "draft",
+  "status": "reviewed",
   "src": "b9418714",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-b978fd9ba2": {
   "text": "Zwei Türen sind offen … Nur noch drei sind zu.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "b978fd9b",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-ba783c7fc1": {
   "text": "Du kriegst 20.000 G, Gangster!\n",
-  "status": "draft",
+  "status": "reviewed",
   "src": "ba783c7f",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-bc212c5bcb": {
   "text": "Schaffst du’s, gibt’s was Besonderes! Mit ein bisschen Köpfchen ist die Mission nicht schwer.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "bc212c5b",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-bc614577b2": {
-  "text": "Ich gönn dir ein bisschen Bling-Bling.",
-  "status": "draft",
+  "text": "Ich lass ein bisschen Bling-Bling für dich springen.",
+  "status": "reviewed",
   "src": "bc614577",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-be6655040d": {
   "text": "Verdammt, verdammt, verdammt! Ich finde keinen /[color(0x329bbe)]Bohrschlüssel/[color(0x808080)]! Hätt ich einen /[color(0x329bbe)]Bohrschlüssel/[color(0x808080)], könnte ich die Tür öffnen! Jeden Preis hier gibt’s nur einmal.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "be665504",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-bf4c29b0a4": {
   "text": "Mission 1 geschafft.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "bf4c29b0",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-c117dfeea9": {
-  "text": "Tipps für die Missionen?! Pah, was für eine lahme Frage! Jeder echte Bohrer hat seine Methode. Die verrat ich dir doch nicht einfach so.",
-  "status": "draft",
+  "text": "Das Geheimnis, wie man Missionen knackt?! Pah, was für eine lahme Frage! Jeder echte Bohrprofi hat seine eigene Taktik. Die verrat ich dir doch nicht einfach so.",
+  "status": "reviewed",
   "src": "c117dfee",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-c1a1392318": {
   "text": "Freier Modus\n/[color(0xfa3232)]MISSION 1/[color(0x808080)]\nMISSION 2\nMISSION 3\n/[color(0xfa3232)]MISSION 4/[color(0x808080)]",
-  "status": "draft",
+  "status": "reviewed",
   "src": "c1a13923",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-c67e95fa5f": {
   "text": "Freier Modus\nMISSION 1\nMISSION 2\nMISSION 3\nMISSION 4",
-  "status": "draft",
+  "status": "reviewed",
   "src": "c67e95fa",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-c7e0b69694": {
   "text": "Das war die Erklärung zur Steuerung. Soll ich sie wiederholen?",
-  "status": "draft",
+  "status": "reviewed",
   "src": "c7e0b696",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-c9f7e550b3": {
   "text": "/[label(Pechvogel)]",
-  "status": "draft",
+  "status": "reviewed",
   "src": "c9f7e550",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-ca423e08b9": {
   "text": "5-mal /[color(0x329bbe)]Kartenpack 821/[color(0x808080)] erhalten./[waitkey(64)]/[close()]",
-  "status": "draft",
+  "status": "reviewed",
   "src": "ca423e08",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-ca5229be21": {
   "text": "Ho ho ho. Übrige Objekte kauf ich euch ab.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "ca5229be",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-cafc5535cd": {
   "text": "Freier Modus\nMISSION 1\n/[color(0xfa3232)]MISSION 2/[color(0x808080)]\n/[color(0xfa3232)]MISSION 3/[color(0x808080)]\nMISSION 4",
-  "status": "draft",
+  "status": "reviewed",
   "src": "cafc5535",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-cc6195e121": {
   "text": "Willkommen! Eine Runde kostet 200 G. Na, Lust?",
-  "status": "draft",
+  "status": "reviewed",
   "src": "cc6195e1",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-cd71666a09": {
   "text": "Im Bohrspiel gibt es zwei Modi.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "cd71666a",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-d2a81fd506": {
   "text": "Wenn du die zerbohrst, gibt’s wohl immer Geld. Mal mehr, mal weniger, aber da bin ich mir sicher.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "d2a81fd5",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-d3603c24df": {
-  "text": "Im freien Modus steckt in manchen Kisten ein /[color(0x329bbe)]Bohrschlüssel/[color(0x808080)]. Wenn Sie einen /[color(0x329bbe)]Bohrschlüssel/[color(0x808080)] finden, nutzen Sie ihn bitte bei der Preisauslage\nunter dem sternförmigen Neonschild „DRILL“.",
-  "status": "draft",
+  "text": "Im freien Modus steckt in manchen Kisten ein /[color(0x329bbe)]Bohrschlüssel/[color(0x808080)]. Wenn Sie einen /[color(0x329bbe)]Bohrschlüssel/[color(0x808080)] finden, lösen Sie ihn bitte bei der Preisauslage ein,\nunter dem sternförmigen Neonschild „DRILL“.",
+  "status": "reviewed",
   "src": "d3603c24",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-d43b0752c1": {
   "text": "Das war sagenhaft! Ihr habt echte Bohrleidenschaft. Hollyanna! Gib ihnen ihren Preis! Und zwar einen besonders seltenen!!",
-  "status": "draft",
+  "status": "reviewed",
   "src": "d43b0752",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-d53fbe3ee3": {
-  "text": "Die heißen Bunnie!!",
-  "status": "draft",
+  "text": "Er heißt Bunnie!!",
+  "status": "reviewed",
   "src": "d53fbe3e",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-d5c89194c6": {
   "text": "Freier Modus\n/[color(0xfa3232)]MISSION 1/[color(0x808080)]\nMISSION 2\n/[color(0xfa3232)]MISSION 3/[color(0x808080)]\nMISSION 4",
-  "status": "draft",
+  "status": "reviewed",
   "src": "d5c89194",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-d6d5e5299a": {
-  "text": "Ho ho ho, die Kleine findet keine Objekte im Bohrspiel. Jetzt soll ich ihr welche kaufen. Wenn ihr welche übrig habt, verkauft ihr sie mir?",
-  "status": "draft",
+  "text": "Ho ho ho, die Kleine kriegt beim Bohrspiel keine Objekte. Jetzt soll ich ihr welche kaufen. Wenn ihr welche übrig habt, verkauft ihr sie mir?",
+  "status": "reviewed",
   "src": "d6d5e529",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-d84561726e": {
-  "text": "Schnell und präzise. Ihr habt alles, was echte Bohrer brauchen! Hollyanna! Gib ihnen ihren Preis!",
-  "status": "draft",
+  "text": "Schnell und präzise. Ihr habt das Zeug zum Bohrprofi! Hollyanna! Gib ihnen ihren Preis!",
+  "status": "reviewed",
   "src": "d8456172",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-d96026114c": {
-  "text": "Wie gewünscht. Ich setze den stärksten Bohrer ein.",
-  "status": "draft",
+  "text": "Wie Sie wünschen. Ich setze den stärksten Bohrer ein.",
+  "status": "reviewed",
   "src": "d9602611",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-da768daea6": {
-  "text": "Diese Leute haben jetzt alle Missionen geschafft.",
-  "status": "draft",
+  "text": "Unsere Gäste haben jetzt alle Missionen geschafft.",
+  "status": "reviewed",
   "src": "da768dae",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-decd8f8f96": {
   "text": "Lassen Sie die Taste los, sobald der Bohrarm an der gewünschten Stelle ist. Dann hält er an.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "decd8f8f",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-dff96ae9dd": {
   "text": "Freier Modus\nMISSION 1\n/[color(0xfa3232)]MISSION 2/[color(0x808080)] \nIn Arbeit\nIn Arbeit",
-  "status": "draft",
+  "status": "reviewed",
   "src": "dff96ae9",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-e03cacf91a": {
-  "text": "Pass auf, selbst wenn alle Kisten kaputt sind, zählt die Mission erst, wenn der Bohrarm wieder am Start ist. Ein echter Bohrer bringt seine Arbeit auch zu Ende.",
-  "status": "draft",
+  "text": "Aufgepasst! Auch wenn alle Kisten kaputt sind, ist die Mission erst geschafft, wenn der Bohrarm wieder am Start ist. Wer wirklich was vom Bohren versteht, bringt die Sache zu Ende.",
+  "status": "reviewed",
   "src": "e03cacf9",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-e0eff00fd6": {
-  "text": "Oh! Verzeihung! Glückwunsch. A-aber was soll ich ihnen geben …?",
-  "status": "draft",
+  "text": "Oh! Verzeihung! Herzlichen Glückwunsch. A-aber was soll ich ihnen geben …?",
+  "status": "reviewed",
   "src": "e0eff00f",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-e3b14976f2": {
   "text": "So langsam kapier ich, was im freien Modus in den Kisten steckt. Kennst du die schmalen grünen Kisten?",
-  "status": "draft",
+  "status": "reviewed",
   "src": "e3b14976",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-e4726374fb": {
-  "text": "D-du meinst, was wir neulich bei der Bohrmeisterschaft bekommen haben …?!",
-  "status": "draft",
+  "text": "M-meinen Sie das, was wir neulich bei der Bohrmeisterschaft bekommen haben …?!",
+  "status": "reviewed",
   "src": "e4726374",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-e5ba2a676c": {
   "text": "He, he, du hörst auf?! Bohrleidenschaft ist wohl nicht mehr angesagt, was? Komm mal wieder spielen …",
-  "status": "draft",
+  "status": "reviewed",
   "src": "e5ba2a67",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-eda9a5954b": {
   "text": "5-mal /[color(0x329bbe)]Kartenpack 822/[color(0x808080)] erhalten./[waitkey(64)]/[close()]",
-  "status": "draft",
+  "status": "reviewed",
   "src": "eda9a595",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-eec4cbc557": {
   "text": "Hm? Du willst wissen, was ein /[color(0x329bbe)]Bohrschlüssel/[color(0x808080)] ist? Du bist wohl neu hier. Meld dich erst mal an.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "eec4cbc5",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-ef1a89d204": {
   "text": "Freier Modus\nMISSION 1\nMISSION 2\n/[color(0xfa3232)]MISSION 3/[color(0x808080)]\n/[color(0xfa3232)]MISSION 4/[color(0x808080)]",
-  "status": "draft",
+  "status": "reviewed",
   "src": "ef1a89d2",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-f011ef57ed": {
-  "text": "Was ist? Wo ist deine Bohrleidenschaft hin? Ich würd ja … äh, tut mir leid. Da ging ich zu weit.",
-  "status": "draft",
+  "text": "Was ist? Wo bleibt deine Bohrleidenschaft? Ich an deiner Stelle … äh, tut mir leid. Da ging ich zu weit.",
+  "status": "reviewed",
   "src": "f011ef57",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-f387e515dd": {
   "text": "/[label(Hollyanna)]",
-  "status": "draft",
+  "status": "reviewed",
   "src": "f387e515",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-f4f01e005f": {
   "text": "Das ist u-unmöglich … m-meine Bunnies …\n",
-  "status": "draft",
+  "status": "reviewed",
   "src": "f4f01e00",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-f59a9fbbf8": {
   "text": "Gib her!",
-  "status": "draft",
+  "status": "reviewed",
   "src": "f59a9fbb",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-f5d5c917d3": {
   "text": "Was soll ich Ihnen erklären?",
-  "status": "draft",
+  "status": "reviewed",
   "src": "f5d5c917",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-f7ed8b838c": {
-  "text": "Ich hab dir das Flag gesetzt. Du bist Bunnie im Encephalon jetzt offiziell begegnet.",
-  "status": "draft",
+  "text": "Ich hab dir das Flag gesetzt. Jetzt zählt’s, als wärst du Bunnie im Encephalon begegnet.",
+  "status": "reviewed",
   "src": "f7ed8b83",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-f93121c2e9": {
-  "text": "Aus zerbohrten Kisten kommen Objekte. Nach dem Spiel kannst du dir nehmen, was du willst.",
-  "status": "draft",
+  "text": "Beim Zerbohren können Objekte aus den Kisten fallen. Sammel nach der Runde ein, was du willst.",
+  "status": "reviewed",
   "src": "f93121c2",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-fadd83d087": {
   "text": "/[label(Bohrprofi)]",
-  "status": "draft",
+  "status": "reviewed",
   "src": "fadd83d0",
-  "by": "claude",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-fafc935573": {
   "text": "Yamato-Gürtel erhalten!/[waitkey(64)]/[close()]",
-  "status": "draft",
+  "status": "reviewed",
   "src": "fafc9355",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-fcc3f56760": {
-  "text": "Der zweite ist der Missionsmodus. Wenn Sie die Aufgaben in der vorgegebenen Zeit erfüllen, erhalten Sie einen einzigartigen Sonderpreis. Diese besonders schweren Missionen im Bohrspiel sind bei unseren erfahrenen Stammgästen sehr beliebt.",
-  "status": "draft",
+  "text": "Der zweite ist der Missionsmodus. Wer die Vorgaben vor Ablauf der Zeit erfüllt, kann einen einmaligen Sonderpreis gewinnen. Die besonders kniffligen Missionen im Bohrspiel sind bei unseren erfahrenen Stammgästen sehr beliebt.",
+  "status": "reviewed",
   "src": "fcc3f567",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-fd0480b4fa": {
   "text": "Freier Modus\n/[color(0xfa3232)]MISSION 1/[color(0x808080)]\nMISSION 2\nMISSION 3\nMISSION 4",
-  "status": "draft",
+  "status": "reviewed",
   "src": "fd0480b4",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-fd884c42a6": {
   "text": "Das macht keinen Spaß!\n",
-  "status": "draft",
+  "status": "reviewed",
   "src": "fd884c42",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-fe79f9d058": {
   "text": "Willkommen beim Bohrspiel!!",
-  "status": "draft",
+  "status": "reviewed",
   "src": "fe79f9d0",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-fecde26213": {
   "text": "Ich krieg keine Objekte!\n",
-  "status": "draft",
+  "status": "reviewed",
   "src": "fecde262",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  }
 }

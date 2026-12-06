@@ -1,44 +1,44 @@
 {
  "ep1-u0348a17564": {
   "text": " GEBOREN: T.C. 4734\n ALTER:   33 Jahre",
-  "status": "draft",
+  "status": "reviewed",
   "src": "36a0e858",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-u1705e0315c": {
   "text": " Mitglied der U-TIC-Organisation und Untergebener\n von Cherenkov.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "e1bbdcf1",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-u625f426920": {
   "text": "Korvettenkapitän",
-  "status": "draft",
+  "status": "reviewed",
   "src": "625f4269",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-u74cb07a7b1": {
-  "text": " Er schleuste sich auf der Woglinde ein, um den Zohar\n in seinen Besitz zu bringen.",
-  "status": "draft",
+  "text": " Er schleuste sich an Bord der Woglinde ein, um\n sich den Zohar anzueignen.",
+  "status": "reviewed",
   "src": "16bc25b6",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-u7675453803": {
-  "text": " Er trägt das Herz auf der Zunge, nimmt seine Pflichten\n aber sehr ernst und achtet penibel auf Vorschriften\n und Pünktlichkeit.",
-  "status": "draft",
+  "text": " Mit seinen Gefühlen hält er selten hinterm Berg. Seine\n Pflichten nimmt er aber sehr ernst. Auf Vorschriften\n und Pünktlichkeit achtet er penibel.",
+  "status": "reviewed",
   "src": "1acb6d71",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-u7b9f4611ff": {
   "text": " Er hat einen älteren Bruder, von dem er bei seiner\n Geburt getrennt wurde.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "345427e3",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  }
 }

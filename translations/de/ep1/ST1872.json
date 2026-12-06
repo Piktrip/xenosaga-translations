@@ -1,23 +1,23 @@
 {
  "ep1-27ecf8abe5": {
   "text": "Vor Kukai.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "27ecf8ab",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-800594fe1c": {
-  "text": "heY! du hast in letzter zeit mehr charakteR!",
-  "status": "draft",
+  "text": "heY! du wirst ja langsam richtig interessanT!",
+  "status": "reviewed",
   "src": "800594fe",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-d2b2048158": {
-  "text": "ihr seid wohl immer im stresS. warum lasst ihr’s nicht mal so locker angehen wie icH?",
-  "status": "draft",
+  "text": "ihr seid wohl immer im stresS. lebt doch mal so entspannt wie icH!",
+  "status": "reviewed",
   "src": "d2b20481",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  }
 }

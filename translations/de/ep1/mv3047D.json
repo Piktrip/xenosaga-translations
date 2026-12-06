@@ -1,44 +1,44 @@
 {
  "ep1-m05f9d43a2c": {
   "text": "MOMO!",
-  "status": "draft",
+  "status": "reviewed",
   "src": "4730f6ce",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-m5bea33fdb3": {
   "text": "Verstehe …",
-  "status": "draft",
+  "status": "reviewed",
   "src": "fd141e42",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-m7538558278": {
   "text": "Geht’s dir gut?!",
-  "status": "draft",
+  "status": "reviewed",
   "src": "1c30b128",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-m90b0b786fc": {
-  "text": "Jetzt ergibt alles einen Sinn …",
-  "status": "draft",
+  "text": "Jetzt ergibt alles Sinn …",
+  "status": "reviewed",
   "src": "6e4644d6",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-md9298bafa8": {
   "text": "Komm schon …\nUnsere Stunde ist gekommen!",
-  "status": "draft",
+  "status": "reviewed",
   "src": "70a2496b",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-mda6c19c288": {
-  "text": "Aber jetzt … Rubedo, wie wär’s,\nwenn wir zwei den Augenblick genießen?",
-  "status": "draft",
+  "text": "Doch jetzt … Rubedo, wie wäre es,\nwenn wir uns etwas Zeit zu zweit gönnen?",
+  "status": "reviewed",
   "src": "259d4194",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  }
 }

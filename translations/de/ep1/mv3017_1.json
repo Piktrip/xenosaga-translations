@@ -1,9 +1,9 @@
 {
  "ep1-m3f7ade5337": {
   "text": "N-nein …",
-  "status": "draft",
+  "status": "reviewed",
   "src": "ebbccf80",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  }
 }

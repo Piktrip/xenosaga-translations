@@ -1,143 +1,143 @@
 {
  "ep1-00666683f6": {
   "text": "*Klatsch*",
-  "status": "draft",
+  "status": "reviewed",
   "src": "00666683",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-3738e78c84": {
   "text": "/[label(Soldat A)]",
-  "status": "draft",
+  "status": "reviewed",
   "src": "3738e78c",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-3cc14091ac": {
   "text": "Verdammt, weg ist sie.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "3cc14091",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-54b5f1f8b4": {
   "text": "Die Realianerin, die Fregattenkapitän Margulis sich geschnappt hat, soll unglaubliche Kräfte haben.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "54b5f1f8",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-56f779935a": {
-  "text": "(Kein Aufsehen erregen, bis ich die Realianerin gefunden habe. Unnötige Kämpfe vermeiden.)",
-  "status": "draft",
+  "text": "(Kein Aufsehen erregen, bis ich die Realianerin gefunden habe. Unnötigen Begegnungen aus dem Weg gehen.)",
+  "status": "reviewed",
   "src": "56f77993",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-58dc1d0cc3": {
   "text": "(Allein wird das schwierig.)",
-  "status": "draft",
+  "status": "reviewed",
   "src": "58dc1d0c",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-59120dd174": {
   "text": "(Ein kleines Shuttle für zwei … Könnte uns bei der Flucht nützen.)",
-  "status": "draft",
+  "status": "reviewed",
   "src": "59120dd1",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-6aba48c855": {
   "text": "/[label(Soldat D)]",
-  "status": "draft",
+  "status": "reviewed",
   "src": "6aba48c8",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-7603ebce90": {
   "text": "Aber Fregattenkapitän Margulis scheint ziemlich an ihr zu hängen.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "7603ebce",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-7a07ff9f2b": {
-  "text": "(Also … Auftrag: eine Realianerin der 100er-Serie befreien. Wo halten sie sie gefangen …?)",
-  "status": "draft",
+  "text": "(Also … Auftrag: eine Realianerin der 100er-Serie befreien. Wo wird sie festgehalten …?)",
+  "status": "reviewed",
   "src": "7a07ff9f",
   "note": "Wie ST0520: Realianerin der 100er-Serie statt 100er-Serie-Realian.",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-818e6d15fc": {
-  "text": "Sie soll in Einzelhaft sitzen, im Bereich hinter dem Schrein.",
-  "status": "draft",
+  "text": "Sie soll hinter dem Schrein in Einzelhaft sitzen.",
+  "status": "reviewed",
   "src": "818e6d15",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-82ab28432a": {
   "text": "Hm?",
-  "status": "draft",
+  "status": "reviewed",
   "src": "82ab2843",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-8add2667da": {
-  "text": "Das künstliche Ding, das wie ein Kind aussieht? Ist bestimmt nur ein Gerücht.",
-  "status": "draft",
+  "text": "Dieses künstliche Wesen, das aussieht wie ein Kind? Ist bestimmt nur ein Gerücht.",
+  "status": "reviewed",
   "src": "8add2667",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-9262dbfa10": {
   "text": "/[label(Soldat B)]",
-  "status": "draft",
+  "status": "reviewed",
   "src": "9262dbfa",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-96cced17e8": {
   "text": "/[label(Soldat C)]",
-  "status": "draft",
+  "status": "reviewed",
   "src": "96cced17",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-b3ae246037": {
   "text": "… War das ’ne Fliege?",
-  "status": "draft",
+  "status": "reviewed",
   "src": "b3ae2460",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-cc9b095699": {
   "text": "(Mehrzweck-A.G.W.S. der U-TIC-Organisation, Typ Mercurio.)",
-  "status": "draft",
+  "status": "reviewed",
   "src": "cc9b0956",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-dac2f05431": {
   "text": "… Hoffentlich ist bald Schichtwechsel.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "dac2f054",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-ef12e7891d": {
   "text": "/[label(Ziggurat 8)]",
-  "status": "draft",
+  "status": "reviewed",
   "src": "ef12e789",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-f4d275b0b0": {
   "text": "Mann, bin ich müde.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "f4d275b0",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  }
 }

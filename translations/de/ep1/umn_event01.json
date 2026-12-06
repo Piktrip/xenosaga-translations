@@ -1,135 +1,135 @@
 {
  "ep1-u00bdb13fb2": {
-  "text": "{0D02}Stimmt. Ich sollte auf die {0C804040}Brücke {0C808080}zum \nKapitän gehen.{0D00}{1F}",
-  "status": "draft",
+  "text": "{0D02}Stimmt. Ich geh besser rauf auf die {0C804040}Brücke{0C808080}\nzum Kapitän.{0D00}{1F}",
+  "status": "reviewed",
   "src": "92e011f1",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-u20086a8978": {
   "text": "{0D02}Das U.M.N. ist {0C804040}eine Informationsquelle, die auf einem\ngroßen, dezentralen Netz beruht{0D00}{0C808080}.{1F}",
-  "status": "draft",
+  "status": "reviewed",
   "src": "5d391bc0",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-u20a628b0d3": {
-  "text": "Damit wir uns in diesem riesigen Netz zurechtfinden,\nhaben wir KI-Agenten wie dich, die Prokuratoren.\nDas Netz heißt {0D02}{0C804040}Unus Mundus Network{0C808080}, kurz U.M.N.{0D00}{1F}",
-  "status": "draft",
+  "text": "Damit wir uns in diesem riesigen Netz zurechtfinden,\nhelfen uns KI-Agenten wie du: die Prokuratoren.\nDas Netz heißt {0D02}{0C804040}Unus Mundus Network{0C808080}, kurz U.M.N.{0D00}{1F}",
+  "status": "reviewed",
   "src": "51485ee3",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-u266b1338d2": {
-  "text": "{0D02}Genau.{1F}Das besteht den Test bestimmt mit Bestnote. Dann\nist es nur eine Frage der Zeit, bis dir jemand so ein\nVerdampfer-Plug-in gibt.{1F}Ach, musst du nicht zum Kapitän?{0D00}{1F}",
-  "status": "draft",
+  "text": "{0D02}Genau.{1F}Das schafft bestimmt die volle Punktzahl. Dann\ndauert’s nicht mehr lang, bis du ein\nVerdampfer-Plug-in bekommst.{1F}Ach, musst du nicht zum Kapitän?{0D00}{1F}",
+  "status": "reviewed",
   "src": "3de5b0c4",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-u46705441f5": {
   "text": "{0D02}Verstehe. Und die andere Aufgabe?{0D00}{1F}",
-  "status": "draft",
+  "status": "reviewed",
   "src": "fd260033",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-u5cd87f0aa8": {
-  "text": "{0D02}Stimmt.{1F}Und stell dir vor, ich hatte das „RIOS 680RR“ schon\nvor der offiziellen Ankündigung!{0D00}{1F}",
-  "status": "draft",
+  "text": "{0D02}Genau.{1F}Und stell dir vor: Das „RIOS 680RR“ hatte ich schon\nvor der offiziellen Ankündigung!{0D00}{1F}",
+  "status": "reviewed",
   "src": "b89cdb0a",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-u61c57d82ab": {
-  "text": "{0D02}Richtig.{1F}Dann lass mich mal meine Arbeit als Prokurator\nmachen.{1F}Ich erkläre dir noch ein bisschen was zu den {0C804040}E-Mails{0C808080}.{1F}Neue E-Mails werden über den alten angezeigt.\nDas heißt, {0C804040}die neuesten stehen immer ganz oben\nin der Liste{0C808080}.{0D00}{1F}",
-  "status": "draft",
+  "text": "{0D02}Genau.{1F}Dann zeig ich dir mal, was ich als Prokurator so mache.{1F}Ich erkläre dir noch was zu den {0C804040}E-Mails{0C808080}.{1F}Neue E-Mails werden über den alten angezeigt.\n{0C804040}Die neuesten stehen also immer ganz oben\nin der Liste{0C808080}.{0D00}{1F}",
+  "status": "reviewed",
   "src": "ebc53295",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-u701d3d01ef": {
-  "text": "{0D02}Genau. Manche E-Mails erwarten eine Antwort.{1F}Bei den meisten davon {0C804040}musst du innerhalb einer\nbestimmten Frist antworten{0C808080}. Schreib also am besten\nso bald wie möglich zurück.{0D00}{1F}",
-  "status": "draft",
+  "text": "{0D02}Genau. Und auf manche E-Mails sollst du antworten.{1F}Meist hast du dafür {0C804040}nur eine bestimmte Frist{0C808080}.\nSchreib also am besten gleich zurück.{0D00}{1F}",
+  "status": "reviewed",
   "src": "cf4332ef",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-u704c82cc5f": {
   "text": "Meinst du das {0D02}{0C804040}Verdampfer-Plug-in{0C808080}?\nDamit kann man bestimmte Objekte auf der Karte\nzerstören.{1F}Wenn es den nächsten Test im Simulator besteht,\nkönnen wir es auch in der Praxis einsetzen.{0D00}{1F}",
-  "status": "draft",
+  "status": "reviewed",
   "src": "b332eab9",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-u8f1fa22223": {
-  "text": "Zum einen {0C804040}ermöglicht es Reisen per Raumsprung{0C808080}.\nSo kommt man sogar leicht von Stern zu Stern.{0D00}{1F}",
-  "status": "draft",
+  "text": "Zum einen ist es {0C804040}das Verkehrsnetz für Raumsprünge{0C808080}.\nDamit sind selbst Reisen von Stern zu Stern einfach.{0D00}{1F}",
+  "status": "reviewed",
   "src": "9318b249",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-u91a49cf680": {
   "text": "{0D02}Noch was: Du kannst {0C804040}zu wichtigen Stellen in E-Mails\nspringen. Drück dazu {0C808080}{1E00}. Probier’s mal aus!{0D00}{1F}",
-  "status": "draft",
+  "status": "reviewed",
   "src": "97b78182",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-u97404f730e": {
   "text": "{0D02}Und zuletzt noch zu den Funktionen des Connection Gear \nbeim Encephalon-Test …{0D00}{1F}",
-  "status": "draft",
+  "status": "reviewed",
   "src": "d1c0fc7c",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-u9af83cd99e": {
-  "text": "{0D02}Mit meinem Connection Gear komme ich an alle möglichen\nInfos. Bei Bedarf baut es eine Verbindung zum\n{0C804040}U.M.N.{0C808080} auf und hält sie offen.{0D00}{1F}",
-  "status": "draft",
+  "text": "{0D02}Mit meinem Connection Gear komme ich an alle möglichen\nInfos. Es verbindet mich bei Bedarf mit dem\n{0C804040}U.M.N.{0C808080} und hält die Verbindung offen.{0D00}{1F}",
+  "status": "reviewed",
   "src": "4b5e2acf",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-ub316be30bb": {
   "text": "{0D02}Da muss ich aufpassen. {0C804040}Die Reihenfolge ist also\nanders als in der Objektliste{0C808080}.{0D00}{1F}",
-  "status": "draft",
+  "status": "reviewed",
   "src": "8a63215f",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-ud02a74c0ae": {
   "text": "{0D02}Die Erste F&E-Abteilung hat dir übrigens Anleitungen\nper E-Mail geschickt. Darin steht, wie du {0C804040}A.G.W.S.\n{0C808080}und deine {0C804040}Figuren{0C808080} ausrüstest.{1F}Wenn dir etwas unklar ist, kannst du dort \nnachlesen.{0D00}{1F}",
-  "status": "draft",
+  "status": "reviewed",
   "src": "13e5be53",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-ud863563726": {
-  "text": "{0D02}Klar, ich antworte dann so schnell wie möglich.{0D00}{1F}",
-  "status": "draft",
+  "text": "{0D02}Alles klar, ich antworte dann so schnell wie möglich.{0D00}{1F}",
+  "status": "reviewed",
   "src": "2386f8ad",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-uf1d64fb852": {
-  "text": "{0D02}Vector Com. hat endlich sein neuestes Modell des\n{0C804040}Connection Gear{0C808080} angekündigt, das {0C804040}RIOS{0C808080}.{0D00}{1F}",
-  "status": "draft",
+  "text": "{0D02}Vector Com. hat endlich das neueste Modell seines\n{0C804040}Connection Gear{0C808080} angekündigt: das {0C804040}RIOS{0C808080}.{0D00}{1F}",
+  "status": "reviewed",
   "src": "c584a759",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-uf862132196": {
   "text": "{0D02}Alles klar.{0D00}{1F}",
-  "status": "draft",
+  "status": "reviewed",
   "src": "1ab5d361",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-ufe26921284": {
   "text": "{0D02}Genau.{1F}In der Galaktischen Föderation erfüllt das U.M.N.\nzwei ganz wichtige Aufgaben.{0D00}{1F}",
-  "status": "draft",
+  "status": "reviewed",
   "src": "8680dc25",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  }
 }

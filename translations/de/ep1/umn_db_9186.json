@@ -1,38 +1,38 @@
 {
  "ep1-u1d07f198a0": {
-  "text": " Sie gehörte zu einer Gruppe, die ein Pharmakonzern illegal\n als sein „Eigentum“ hielt und als Versuchskaninchen\n missbrauchte. Gaignun rettete sie und Mary vor zwölf\n Jahren. Seitdem ist die Stiftung ihr Zuhause.",
-  "status": "draft",
+  "text": " Sie gehörte zu einer Gruppe von Menschen, die ein\n Pharmakonzern widerrechtlich in seiner Gewalt hatte.\n Er behandelte sie als sein „Eigentum“ und missbrauchte sie\n als Versuchskaninchen. Gaignun rettete sie und Mary vor\n zwölf Jahren. Seither ist die Stiftung ihr Zuhause.",
+  "status": "reviewed",
   "src": "8a257b4e",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-u2d4cab8494": {
   "text": "Shelley",
-  "status": "draft",
+  "status": "reviewed",
   "src": "2d4cab84",
   "note": "Eigenname gemäß Glossar unverändert.",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-u4bc13e0b61": {
-  "text": " Als Assistentin des Vorsitzenden der Kukai-Stiftung hilft\n sie Jr. und Gaignun bei der Leitung der Stiftung.",
-  "status": "draft",
+  "text": " Sie ist Assistentin des Vorsitzenden der Kukai-Stiftung\n und unterstützt Jr. und Gaignun bei deren Leitung.",
+  "status": "reviewed",
   "src": "7050305c",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-u6162a4f950": {
   "text": " Ihr voller Name lautet Shelley Godwin.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "6d1c7f02",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-uda608dd47e": {
   "text": " GEBOREN: T.C. 4745\n ALTER:   22 Jahre",
-  "status": "draft",
+  "status": "reviewed",
   "src": "2f4e3e62",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  }
 }

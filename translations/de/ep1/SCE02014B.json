@@ -1,23 +1,23 @@
 {
  "ep1-1999e73b8a": {
-  "text": "Na gut.",
-  "status": "draft",
+  "text": "Na gut,",
+  "status": "reviewed",
   "src": "1999e73b",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-719f059b3c": {
-  "text": "Wenn da nichts ist,\nist wohl alles in Ordnung.",
-  "status": "draft",
+  "text": "wenn da nichts ist,\nist wohl alles in Ordnung.",
+  "status": "reviewed",
   "src": "719f059b",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-d997ce62ab": {
   "text": "Gut gemacht. Komm zurück.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "d997ce62",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  }
 }

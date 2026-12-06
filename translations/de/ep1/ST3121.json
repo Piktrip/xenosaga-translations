@@ -1,10 +1,10 @@
 {
  "ep1-b27bb3a221": {
   "text": "Lässt sich von hier aus nicht öffnen. (vorläufig)",
-  "status": "draft",
+  "status": "reviewed",
   "src": "b27bb3a2",
   "note": "Sichtbaren Platzhaltervermerk aus der Vorlage bis zur redaktionellen Entscheidung beibehalten.",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  }
 }

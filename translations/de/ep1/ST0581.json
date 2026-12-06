@@ -1,10 +1,10 @@
 {
  "ep1-0cb6af37ee": {
   "text": "Es wird schon nichts passieren. Aber wenn was schiefgeht, ist es zu spät.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "0cb6af37",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-16c8f8ac7b": {
   "text": "??",
@@ -14,25 +14,25 @@
   "date": "2026-12-05"
  },
  "ep1-3224536594": {
-  "text": "Übrigens, wolltest du nicht etwas?",
-  "status": "draft",
+  "text": "Sag mal, brauchtest du nicht etwas?",
+  "status": "reviewed",
   "src": "32245365",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-3c0992a2ab": {
-  "text": "Es ist etwas karg hier. Stört dich das?",
-  "status": "draft",
+  "text": "Hier ist’s etwas kahl. Macht dir das was aus?",
+  "status": "reviewed",
   "src": "3c0992a2",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-4bc3300b67": {
-  "text": "Was?! Darf ich nicht mit zu Ziggy? Ich will bei ihm sein!",
-  "status": "draft",
+  "text": "Was?! Darf ich nicht hierbleiben? Ich will bei Ziggy sein!",
+  "status": "reviewed",
   "src": "4bc3300b",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-5bab61eb53": {
   "text": "?",
@@ -43,86 +43,86 @@
  },
  "ep1-7322a6e1fe": {
   "text": "Gut. Er darf unsere Abreise nicht verzögern. Ich helfe dir, ihn zu suchen.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "7322a6e1",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-75c0f2b00e": {
-  "text": "Na ja, mein Bett baue ich mir wenigstens selbst.",
-  "status": "draft",
+  "text": "Ich wollte mir wenigstens mein Bett selbst bauen.",
+  "status": "reviewed",
   "src": "75c0f2b0",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-8e8bbacb3c": {
   "text": "Der Fregattenkapitän kann auf sich aufpassen. Du brauchst dir wohl keine großen Sorgen zu machen.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "8e8bbacb",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-97a46b3f2e": {
   "text": "Perfekt. Hier können wir deinen Wartungsstuhl aufstellen, Ziggy.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "97a46b3f",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-a896d989b0": {
-  "text": "Schon komisch, dass eine Maschine wie ich sich ein Bett zurechtmacht.",
-  "status": "draft",
+  "text": "Schon seltsam. Eine Maschine wie ich, die sich ein Bett baut.",
+  "status": "reviewed",
   "src": "a896d989",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-c7e2394f01": {
   "text": "Hm … sieh mal, das Zimmer ist nicht so groß.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "c7e2394f",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-d20c3a26e5": {
-  "text": "Aber falls doch was passiert ist, würde ich mich mit dir sicherer fühlen.",
-  "status": "draft",
+  "text": "Aber falls doch was passiert ist, fühle ich mich mit dir sicherer.",
+  "status": "reviewed",
   "src": "d20c3a26",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-daa9fd70d1": {
   "text": "Hm … sie meint, du sollst gut auf dich aufpassen.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "daa9fd70",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-e83a84aef6": {
   "text": "Ziggy, was meint sie? Was kann schiefgehen?",
-  "status": "draft",
+  "status": "reviewed",
   "src": "e83a84ae",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-ed2785b0ee": {
   "text": "Ach ja! Fregattenkapitän Cherenkov ist verschwunden. Hilfst du mir, ihn zu suchen?",
-  "status": "draft",
+  "status": "reviewed",
   "src": "ed2785b0",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-f2368deebd": {
-  "text": "Wow, du bist ja handwerklich begabt.",
-  "status": "draft",
+  "text": "Wow, du hast echt ein Händchen dafür.",
+  "status": "reviewed",
   "src": "f2368dee",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-f49ddd2f50": {
   "text": "Ah, hallo, Ziggy! Was machst du da?",
-  "status": "draft",
+  "status": "reviewed",
   "src": "f49ddd2f",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  }
 }

@@ -1,23 +1,23 @@
 {
  "ep1-u688170898c": {
   "text": " Vector Industries fertigt seine A.G.W.S. nicht in Serie.\n Es sind Testmodelle für den späteren zivilen Markt.\n Zugang haben daher nur staatliche Spezialeinheiten\n und bestimmte Truppenteile.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "5271d65f",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-u9794e2a1d6": {
   "text": " Je nach Aufgabe sind A.G.W.S. unterschiedlich gebaut.\n Die Standardmodelle der Föderationstruppen haben\n alle ein genormtes, austauschbares Cockpitmodul.\n Durch einen Wechsel von Gliedmaßen, Waffen und\n Panzerung lassen sie sich an verschiedene Lagen und\n Einsatzumgebungen anpassen.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "c5bd00bf",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-ub77cc1aa49": {
   "text": " Auch die A.G.W.S. an Bord der Durandal stammten\n von Vector und wurden auf demselben Weg beschafft.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "2535ebb1",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  }
 }

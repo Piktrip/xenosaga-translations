@@ -1,16 +1,16 @@
 {
  "ep1-u8d90535019": {
-  "text": " Der zentrale Supercomputer des Yuriev-Instituts.\n Das Forschungsinstitut wurde von der Hyams-Gruppe\n gegründet, einem Großkonzern, der mit Vector\n konkurriert.",
-  "status": "draft",
+  "text": " Ein zentraler Supercomputer des Yuriev-Instituts.\n Dieses Forschungsinstitut wurde von der Hyams-Gruppe\n aufgebaut, einem Großkonzern, der mit Vector\n konkurriert.",
+  "status": "reviewed",
   "src": "bde47761",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-ufddfcfe165": {
   "text": "Pieta",
-  "status": "draft",
+  "status": "reviewed",
   "src": "fddfcfe1",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  }
 }

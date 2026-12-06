@@ -1,30 +1,30 @@
 {
  "ep1-u06ce38f1a5": {
   "text": " Gerüchten zufolge war er an Bord der Woglinde,\n um den Zohar sicherzustellen.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "2d9b0356",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-u1b887fd81c": {
   "text": " Ob er derselbe Offizier war, der Shion zurechtwies,\n ist bislang unbekannt.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "5dbb08b6",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-u79f818a84f": {
   "text": "Korvettenkapitän Vanderkam",
-  "status": "draft",
+  "status": "reviewed",
   "src": "79f818a8",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-ua2c2c3ab04": {
   "text": " Ein Korvettenkapitän der U-TIC-Organisation.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "bccc0bcd",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  }
 }

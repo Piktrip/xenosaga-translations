@@ -1,9 +1,9 @@
 {
  "ep1-ca98239f2f0": {
   "text": "OHNE W.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "a98239f2",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  }
 }

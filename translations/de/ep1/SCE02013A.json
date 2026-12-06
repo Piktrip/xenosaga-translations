@@ -1,16 +1,16 @@
 {
  "ep1-94b8040cab": {
   "text": "Ist das …",
-  "status": "draft",
+  "status": "reviewed",
   "src": "94b8040c",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-cc70b76991": {
   "text": "Ist das derselbe Archetyp\nwie damals?",
-  "status": "draft",
+  "status": "reviewed",
   "src": "cc70b769",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  }
 }

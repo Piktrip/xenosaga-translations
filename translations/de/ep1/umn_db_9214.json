@@ -1,38 +1,38 @@
 {
  "ep1-u1c9f5a04da": {
   "text": " Abkürzung für „U.M.N. phone“ (U.M.N.-Telefon).",
-  "status": "draft",
+  "status": "reviewed",
   "src": "18320aff",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-u67ce10c92e": {
-  "text": " Ein tragbares Funkgerät, das in dieser Zeit\n weit verbreitet ist. ",
-  "status": "draft",
+  "text": " Ein drahtloses Kommunikationsgerät, das in dieser Zeit\n weit verbreitet ist. ",
+  "status": "reviewed",
   "src": "7513486a",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-u7467e3620a": {
-  "text": " Das Connection Gear nutzt eine militärische Sonderleitung.\n Ist das Hauptsystem der Gefechtszentrale (CIC, Combat\n Intelligence Center) überlastet, kommt eine Verbindung\n über das UNP leichter zustande.",
-  "status": "draft",
+  "text": " Das Connection Gear nutzt eine Leitung, die dem Militär\n vorbehalten ist. Ist das Hauptsystem der Gefechtszentrale\n (CIC, Combat Intelligence Center) überlastet, bekommt man\n über das UNP leichter eine Verbindung.",
+  "status": "reviewed",
   "src": "ab85373e",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-ub0db48ff89": {
   "text": " Auch das Connection Gear, das Shion ständig benutzt,\n hat eine Kommunikationsfunktion. Da es aber recht teuer\n ist, benutzt es nicht jeder. Shion hat außerdem ein\n U.M.N.-Telefon dabei, falls sie das Connection Gear\n nicht zur Kommunikation nutzen kann.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "c5027e0d",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-ucad71fcec0": {
   "text": "UNP",
-  "status": "draft",
+  "status": "reviewed",
   "src": "cad71fce",
   "note": "Acronym der Langform, unverändert.",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  }
 }

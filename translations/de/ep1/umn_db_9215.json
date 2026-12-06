@@ -1,30 +1,30 @@
 {
  "ep1-u136fc4c150": {
   "text": " Der verstorbene Dr. Dmitri Yuriev, Leiter des\n Yuriev-Instituts, erschuf 669 Einheiten.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "224a5303",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-u8b497ca4e0": {
   "text": " Abkürzung für „U-DO Retro Virus“ (U-DO-Retrovirus).\n Auch als U-Retrovirus bekannt.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "270529b1",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-udfcd3997ac": {
   "text": " Dr. Yuriev ist der genetische Vater der U.R.T.V.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "0e907e48",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-uebbdd8f876": {
-  "text": " Eine Biowaffe, deren Lebensenergie eine Wellenlänge\n hat, die die von U-DO neutralisiert.",
-  "status": "draft",
+  "text": " Eine Biowaffe, deren Lebensenergie auf einer Wellenlänge\n schwingt, die jene von U-DO auslöscht.",
+  "status": "reviewed",
   "src": "d5212e6e",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  }
 }

@@ -1,30 +1,30 @@
 {
  "ep1-u113c6e21ce": {
   "text": " Eine der drei F&E-Kernabteilungen von Vector Industries.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "035d6cf9",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-u11c54d6740": {
   "text": " Shion soll eine Versetzung in diese Abteilung beantragt\n haben. Ihre Beweggründe kannte niemand.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "128c8233",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-u6d4db1abbe": {
   "text": "Dritte F&E-Abteilung von Vector",
-  "status": "draft",
+  "status": "reviewed",
   "src": "6d4db1ab",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-uf4c20e49cd": {
-  "text": " Sie betreut ausschließlich die Entwicklung, Produktion,\n Ausbildung und Auslieferung von Realianern.",
-  "status": "draft",
+  "text": " Ihre einzige Aufgabe ist die Aufsicht über Entwicklung,\n Produktion, Ausbildung und Auslieferung von Realianern.",
+  "status": "reviewed",
   "src": "0cb5fa28",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  }
 }

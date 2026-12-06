@@ -1,23 +1,23 @@
 {
  "ep1-4166114d29": {
   "text": "Was ist? Starr mich nicht so an.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "4166114d",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-4edd5a10ab": {
-  "text": "Puh, endlich steht alles wieder wie vorher. Mich stört’s schon, wenn was auch nur ein bisschen verrutscht!",
-  "status": "draft",
+  "text": "Puh, endlich steht alles wieder wie vorher. Wenn hier auch nur das Kleinste verrutscht, macht mich das ganz kirre!",
+  "status": "reviewed",
   "src": "4edd5a10",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-6d96c21a35": {
   "text": "Ich arbeite gerade …",
-  "status": "draft",
+  "status": "reviewed",
   "src": "6d96c21a",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  }
 }

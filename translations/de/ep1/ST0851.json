@@ -1,23 +1,23 @@
 {
  "ep1-76ffc04187": {
   "text": "Die Eindringlinge sind wohl da lang! Sucht sie!",
-  "status": "draft",
+  "status": "reviewed",
   "src": "76ffc041",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-7d79161692": {
   "text": "Terminal bedienen?",
-  "status": "draft",
+  "status": "reviewed",
   "src": "7d791616",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-c00851336f": {
   "text": "Lässt sich nicht bedienen.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "c0085133",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  }
 }

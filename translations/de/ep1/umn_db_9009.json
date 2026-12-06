@@ -1,37 +1,37 @@
 {
  "ep1-u085fb68be5": {
   "text": "… von Anfang an Teil des Plans",
-  "status": "draft",
+  "status": "reviewed",
   "src": "085fb68b",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-u1b6ae99223": {
   "text": " Da Margulis’ „Plan 31“ und „Plan 401“ ineinandergreifen,\n dürfte Ziggy mit seinen Vermutungen weitgehend\n richtigliegen.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "17717269",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-u22a44efe1a": {
-  "text": " Ziggy vermutet, dass man bereits Vorkehrungen\n getroffen hatte, um seine Rettungsaktion zu vereiteln,\n selbst wenn er MOMO erfolgreich befreit hätte.",
-  "status": "draft",
+  "text": " Ziggy vermutet, dass es längst einen Gegenplan gab,\n der selbst bei einer erfolgreichen Rettung MOMOs\n gegriffen hätte.",
+  "status": "reviewed",
   "src": "59267df8",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-u8dd701c916": {
-  "text": " Tatsächlich hängt der Vorfall um MOMO eng mit den\n Ereignissen um den Zohar-Emulator zusammen.",
-  "status": "draft",
+  "text": " Tatsächlich steht der Vorfall um MOMO in engem\n Zusammenhang mit den Ereignissen um den Zohar-Emulator.",
+  "status": "reviewed",
   "src": "9ef0ffba",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-ue4e6475d0e": {
-  "text": " Der Gegenplan sah vor, Bilder von der Woglinde zu\n übertragen, sobald MOMO der Regierung von Miltia\n oder einer ihr unterstellten Organisation übergeben\n würde. Ihre früheren Entführer sollten MOMO dabei\n wieder in ihre Gewalt bringen.",
-  "status": "draft",
+  "text": " Der Gegenplan sah vor, Bilder von der Woglinde zu\n übertragen, sobald MOMO der Regierung von Miltia\n oder einer mit ihr verbundenen Organisation übergeben\n würde. Ihre früheren Entführer sollten MOMO dabei\n wieder in ihre Gewalt bringen.",
+  "status": "reviewed",
   "src": "0e1eaa90",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  }
 }

@@ -1,30 +1,30 @@
 {
  "ep1-u5f979c9706": {
   "text": " Die Woglinde hatte viele Rettungskapseln an Bord. Als\n Shion und Allen flohen, war nur noch eine übrig.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "82114e91",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-u719b7b5926": {
-  "text": " Die Kapsel fasst höchstens zwei Personen. Ihre\n Lebenserhaltung reicht für 500 Stunden. Dem restlichen\n Sauerstoff nach hatte Shions Kapsel offenbar schon\n beim Start oder davor eine Störung.",
-  "status": "draft",
+  "text": " Die Kapsel fasst höchstens zwei Personen. Ihr\n Lebenserhaltungssystem läuft bis zu 500 Stunden.\n Der verbliebene Sauerstoffvorrat deutet darauf hin, dass\n Shions Kapsel spätestens beim Start eine Störung hatte.",
+  "status": "reviewed",
   "src": "68e2f36b",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-ua91ed7c899": {
   "text": " Ein Fahrzeug zur Personenrettung im Notfall.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "77ac9a8b",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-uf3d1ac44c0": {
   "text": "Rettungskapsel",
-  "status": "draft",
+  "status": "reviewed",
   "src": "f3d1ac44",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  }
 }

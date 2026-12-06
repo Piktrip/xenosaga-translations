@@ -1,44 +1,44 @@
 {
  "ep1-21e05be4a0": {
-  "text": "Soso … Wahrscheinlich\neiner von den Regierungskötern.",
-  "status": "draft",
+  "text": "Soso … Wahrscheinlich\neiner der Regierungsköter.",
+  "status": "reviewed",
   "src": "21e05be4",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-2903f9e7e0": {
   "text": "Bei Block D haben unsere Sensoren\nden Eindringling verloren.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "2903f9e7",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-7c3f0ec519": {
-  "text": "Alle Einheiten patrouillieren\nbereits in der Gegend.",
-  "status": "draft",
+  "text": "Alle Einheiten patrouillieren\nin dem Bereich.",
+  "status": "reviewed",
   "src": "7c3f0ec5",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-b8d31b712e": {
   "text": "Umstellen Sie Block D. Wir schneiden\nihnen von beiden Seiten den Weg ab.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "b8d31b71",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-c5f7942591": {
   "text": "Herr Fregattenkapitän!\nDer Eindringling ist hinter der 100er-Serie her!",
-  "status": "draft",
+  "status": "reviewed",
   "src": "c5f79425",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-df1db8bb15": {
   "text": "Jawohl.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "df1db8bb",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  }
 }

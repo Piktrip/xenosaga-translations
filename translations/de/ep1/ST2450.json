@@ -1,37 +1,37 @@
 {
  "ep1-27800c07cf": {
-  "text": "Sobald Sie diese Tür öffnen, müssen Sie sich selbst gegenübertreten. Das wird schwer und schmerzlich … doch es ist wichtig für Sie und für uns.",
-  "status": "draft",
+  "text": "Sobald Sie diese Tür öffnen, müssen Sie sich selbst ins Auge sehen. Das wird schwer und schmerzlich … doch es ist wichtig für Sie und für uns.",
+  "status": "reviewed",
   "src": "27800c07",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-4a3147632a": {
   "text": "Jetzt ist sie entriegelt.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "4a314763",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-9723ede863": {
   "text": "/[label(Nephilim)]",
-  "status": "draft",
+  "status": "reviewed",
   "src": "9723ede8",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-dc5569b89b": {
   "text": "Nun, gehen wir.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "dc5569b8",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-de685b7b91": {
   "text": "/[label(Febronia)]",
-  "status": "draft",
+  "status": "reviewed",
   "src": "de685b7b",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  }
 }

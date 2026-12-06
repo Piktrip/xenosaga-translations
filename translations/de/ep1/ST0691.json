@@ -1,122 +1,122 @@
 {
  "ep1-028db80460": {
-  "text": "Aber der Feind ist ins Schiff eingedrungen. Dafür ist es noch viel zu früh.",
-  "status": "draft",
+  "text": "Aber feindliche Einheiten sind an Bord. Dafür ist es noch viel zu früh.",
+  "status": "reviewed",
   "src": "028db804",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-190651f938": {
-  "text": "Einverstanden. Viel können wir nicht tun, aber wir helfen. Ich bin dafür verantwortlich.",
-  "status": "draft",
+  "text": "Einverstanden. Viel können wir nicht tun, aber wir helfen. Es ist an mir, das in Ordnung zu bringen.",
+  "status": "reviewed",
   "src": "190651f9",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-2ac4acaab8": {
   "text": "Das sind Auto-Techs der U-TIC-Organisation.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "2ac4acaa",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-2b7ab87726": {
   "text": "Solange wir das Mutterschiff nicht zerstören, kommen immer neue Kampfeinheiten nach.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "2b7ab877",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-2cbe0728c3": {
   "text": "Wer ist hinter euch her?",
-  "status": "draft",
+  "status": "reviewed",
   "src": "2cbe0728",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-395285c349": {
   "text": "Wir sind von ihrer Basis geflohen. Das sind die letzten Verfolger. Das Mutterschiff hat leider ein Transfersystem.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "395285c3",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-736fea994d": {
   "text": "Was? Ach nein, mach dir keinen Kopf. Du kannst nichts dafür, Ziggy.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "736fea99",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-759b2d1dab": {
   "text": "Gut, dann schnell!",
-  "status": "draft",
+  "status": "reviewed",
   "src": "759b2d1d",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-81d4e94e0e": {
-  "text": "Wichtiger ist, dass wir was gegen das Mutterschiff tun!",
-  "status": "draft",
+  "text": "Wir müssen uns jetzt um das Mutterschiff kümmern!",
+  "status": "reviewed",
   "src": "81d4e94e",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-97d19fa040": {
   "text": "Das ist MOMO …",
-  "status": "draft",
+  "status": "reviewed",
   "src": "97d19fa0",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-9b8ec156be": {
-  "text": "Aber wichtiger: Seid ihr zwei allein auf dem Schiff?",
-  "status": "draft",
+  "text": "Aber sagt mal, seid ihr zwei allein auf dem Schiff?",
+  "status": "reviewed",
   "src": "9b8ec156",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-9b99ffe466": {
-  "text": "Im Grunde unbemannte Kampfflieger.",
-  "status": "draft",
+  "text": "Im Grunde sind das unbemannte Kampfflieger.",
+  "status": "reviewed",
   "src": "9b99ffe4",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-b1b734cc40": {
-  "text": "XX-Boden wird bewegt. Personal im Fahrbereich, begeben Sie sich bitte sofort in Sicherheit.",
-  "status": "draft",
+  "text": "XX-Boden in Bewegung. Verlassen Sie umgehend den Fahrbereich und begeben Sie sich in Sicherheit.",
+  "status": "reviewed",
   "src": "b1b734cc",
   "note": "XX ist ein Platzhalter im Original und bleibt erhalten.",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-c120065f3a": {
-  "text": "Ich würd ja sagen: „Zum Glück seid ihr heil.“",
-  "status": "draft",
+  "text": "Verstehe. „Zum Glück seid ihr heil“, würd ich sagen.",
+  "status": "reviewed",
   "src": "c120065f",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-cd7a89dde8": {
-  "text": "Wenn wir nichts tun, überrennt der Feind also das Schiff.",
-  "status": "draft",
+  "text": "Wenn wir nichts tun, nehmen sie das ganze Schiff ein.",
+  "status": "reviewed",
   "src": "cd7a89dd",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-e7af192d07": {
-  "text": "Sie ist eine Realianerin. Sie ist wie ich bei der Föderationsregierung.",
-  "status": "draft",
+  "text": "Sie ist eine Realianerin. Wie ich steht sie im Dienst der Föderationsregierung.",
+  "status": "reviewed",
   "src": "e7af192d",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-e827f259c8": {
   "text": "Ach nein, ich bin nur Passagierin.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "e827f259",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  }
 }

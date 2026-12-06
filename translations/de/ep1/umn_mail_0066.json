@@ -1,59 +1,59 @@
 {
  "ep1-u35d17d6f85": {
   "text": "{0C545448}    Um KOS-MOS mit F・RSHOT auszurüsten,\n    müssen Sie erst {0C808080}den Anhang speichern{0C545448}.\n    Rüsten Sie KOS-MOS anschließend über\n    die folgenden Menüs damit aus.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "4ce9ff75",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-u3e301d5ad7": {
   "text": " @*{0C782A2A}◆ Hinweise zu F・RSHOT{0C545450}",
-  "status": "draft",
+  "status": "reviewed",
   "src": "7888c2e3",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-u5a1764cb1e": {
-  "text": " @*{0C782A2A}・Neu für KOS-MOS sind ein Technikangriff\n   und eine Zusatzwaffe.{0C808080}",
-  "status": "draft",
+  "text": " @*{0C782A2A}・KOS-MOS erhält außerdem einen neuen\n   Technikangriff und eine Zusatzwaffe.{0C808080}",
+  "status": "reviewed",
   "src": "c8d524c6",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-u60c79c3198": {
-  "text": "      ┗┫   Charakter  ┃",
-  "status": "draft",
+  "text": "      ┗┫    Gruppe    ┃",
+  "status": "reviewed",
   "src": "c66e6c23",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-u7519b9447f": {
   "text": "  {0C545448}KOS-MOS hat eine neue Zusatzwaffe erhalten:\n  {0C782A2A}F・RSHOT{0C545448}.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "d0f3368f",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-u88e54d3814": {
   "text": " ┃Zusatzwaffe │{0C308080}F・RSHOT{0C808080}            ┃",
-  "status": "draft",
+  "status": "reviewed",
   "src": "88478fd9",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-uaf272ec1c1": {
   "text": " ┃Technik     │{0C308080}X・BUSTER{0C808080}           ┃",
-  "status": "draft",
+  "status": "reviewed",
   "src": "34ca4dd2",
   "note": "Spaltenkürzel „Technik“ wie in 0041. Im Fließtext steht „Technik-Angriff“.",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-ufed587c665": {
   "text": "{0D02}Technikangriff freigegeben (2)",
-  "status": "draft",
+  "status": "reviewed",
   "src": "6b4df729",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  }
 }

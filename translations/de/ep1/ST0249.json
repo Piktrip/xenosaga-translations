@@ -1,9 +1,9 @@
 {
  "ep1-fd021cff96": {
   "text": "Jetzt kann ich die Tür aufschließen!\n",
-  "status": "draft",
+  "status": "reviewed",
   "src": "fd021cff",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  }
 }

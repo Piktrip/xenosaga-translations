@@ -1,44 +1,44 @@
 {
  "ep1-m192a20824a": {
-  "text": "Weißt du, wenn du so in Gedanken bist,\npassiert noch was.",
-  "status": "draft",
+  "text": "Wenn du so in Gedanken herumläufst,\npassiert dir noch was.",
+  "status": "reviewed",
   "src": "cb948f95",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-m85c4938150": {
   "text": "Alles in Ordnung?",
-  "status": "draft",
+  "status": "reviewed",
   "src": "d4d2a668",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-m8bff772526": {
-  "text": "Ja … tut mir leid.\nIch war nur in Gedanken …",
-  "status": "draft",
+  "text": "Ja … tut mir leid.\nIch hab bloß über was nachgedacht …",
+  "status": "reviewed",
   "src": "85be823e",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-m960dd9b87a": {
-  "text": "Schau nicht so erstaunt.",
-  "status": "draft",
+  "text": "Schau nicht so überrascht.",
+  "status": "reviewed",
   "src": "f7f5fd23",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-mb0a2197eab": {
   "text": "Hm? Ja …\nIch bin heute irgendwie neben der Spur …",
-  "status": "draft",
+  "status": "reviewed",
   "src": "59ba4920",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-md2add0067a": {
   "text": "Hast du nicht was Wichtiges vergessen?",
-  "status": "draft",
+  "status": "reviewed",
   "src": "75493ebd",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  }
 }

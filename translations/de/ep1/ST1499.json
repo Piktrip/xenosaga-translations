@@ -1,9 +1,9 @@
 {
  "ep1-d513138fc3": {
-  "text": "Wenn Sie den Aufzug wieder in Betrieb nehmen wollen, prüfen Sie, ob der Bereich sicher ist, und deaktivieren Sie die sechs Sicherungen auf jeder Etage./[waitkey(64)]/[close()]",
-  "status": "draft",
+  "text": "So nehmen Sie den Aufzug wieder in Betrieb: Prüfen Sie, ob der Bereich sicher ist. Deaktivieren Sie dann auf jeder Etage die sechs Sicherungen./[waitkey(64)]/[close()]",
+  "status": "reviewed",
   "src": "d513138f",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  }
 }

@@ -1,30 +1,30 @@
 {
  "ep1-0d7db7bd41": {
   "text": "Das hier …\n",
-  "status": "draft",
+  "status": "reviewed",
   "src": "0d7db7bd",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-16bf116bdc": {
   "text": "ist der Raum, in dem ich geboren wurde.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "16bf116b",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-16e54784ef": {
   "text": "Hier bist du …?",
-  "status": "draft",
+  "status": "reviewed",
   "src": "16e54784",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-eb4d0fa85d": {
   "text": "Was?\n",
-  "status": "draft",
+  "status": "reviewed",
   "src": "eb4d0fa8",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  }
 }

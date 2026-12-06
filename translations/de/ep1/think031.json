@@ -1,37 +1,37 @@
 {
  "ep1-t1fd07040dc": {
   "text": "　 Donnerbrecher　　P/L\n",
-  "status": "draft",
+  "status": "reviewed",
   "src": "8514883d",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-t235a053046": {
   "text": "　Wehrt ab\n",
-  "status": "draft",
+  "status": "reviewed",
   "src": "c8e8a479",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-t23fff714b3": {
   "text": "　Zeus-Kanone　　E/L\n",
-  "status": "draft",
+  "status": "reviewed",
   "src": "e242c2aa",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-t74d2087cb5": {
   "text": "　Gravitationsbombe　　E\n",
-  "status": "draft",
+  "status": "reviewed",
   "src": "b48bf5e0",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-tf2fe39111b": {
   "text": "　 Elektrowelle　　E/L\n",
-  "status": "draft",
+  "status": "reviewed",
   "src": "15856e1d",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  }
 }

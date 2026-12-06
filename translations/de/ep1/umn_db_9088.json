@@ -1,37 +1,37 @@
 {
  "ep1-u6edc9753ca": {
   "text": "Helmer",
-  "status": "draft",
+  "status": "reviewed",
   "src": "6edc9753",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-u83fcb03727": {
-  "text": " Abgeordneter der amtierenden Regierung des\n autonomen Staates Miltia.",
-  "status": "draft",
+  "text": " Vertreter der amtierenden Regierung des autonomen\n Staates Miltia.",
+  "status": "reviewed",
   "src": "1ba650c0",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-uabd6864aee": {
   "text": " Er fürchtet den Machtzuwachs der U-TIC-Organisation\n und das Erwachen von U-DO.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "9e7fa94d",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-ubeddfb505b": {
-  "text": " Der ehemalige Offizier steht Jr. und Gaignun als\n wohlgesinnter Verbündeter zur Seite. Er war an der\n Gründung der Kukai-Stiftung beteiligt.",
-  "status": "draft",
+  "text": " Der ehemalige Offizier steht Jr. und Gaignun als\n Verbündeter zur Seite und war an der Gründung der\n Kukai-Stiftung beteiligt.",
+  "status": "reviewed",
   "src": "5e511ee8",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-ubf273df932": {
   "text": " GEBOREN: 4711 T.C.\n ALTER:   56 Jahre",
-  "status": "draft",
+  "status": "reviewed",
   "src": "522bedef",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  }
 }

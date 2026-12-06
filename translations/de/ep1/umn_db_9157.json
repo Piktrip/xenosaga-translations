@@ -1,23 +1,23 @@
 {
  "ep1-u026223e615": {
   "text": " Kurz für „Phasentransferpatrone“.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "ea61bb2f",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-u779e86f3d9": {
   "text": " Energiepatrone für die Phasentransferkanone,\n die zugleich als Aktivierungsschlüssel dient.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "37fe83f2",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-ue3285f7bd1": {
   "text": "PT-Patrone",
-  "status": "draft",
+  "status": "reviewed",
   "src": "e3285f7b",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  }
 }

@@ -1,37 +1,37 @@
 {
  "ep1-u1451fd1c01": {
-  "text": " Sie besteht rein aus mechanischen Bauteilen, was im\n Zeitalter moderner Realianertechnik selten ist. Sie\n handelt nach Logik und Wahrscheinlichkeit, stellt aber\n die Erfüllung ihres Auftrags über alles. Sie schützt\n ihre Schöpferin Shion bedingungslos.",
-  "status": "draft",
+  "text": " Sie besteht ausschließlich aus mechanischen Bauteilen,\n eine Seltenheit im Zeitalter fortgeschrittener\n Realianertechnik. Sie folgt der Logik und wägt\n Wahrscheinlichkeiten ab. Über allem steht ihr Auftrag.\n Ihre Schöpferin Shion schützt sie bedingungslos.",
+  "status": "reviewed",
   "src": "6f2283a7",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-u1abf65a94a": {
-  "text": " Ein Betriebssystem mit simulierter Persönlichkeit\n erleichtert die Kommunikation. Ihre Sprache verrät,\n dass sie als Androide den Menschen dient. Da sie aber\n Logik und Wahrscheinlichkeit den Vorrang gibt, ist sie\n mitunter schwer zu handhaben.",
-  "status": "draft",
+  "text": " Ein Betriebssystem, das eine Persönlichkeit simuliert,\n erleichtert die Kommunikation. An ihrer Sprache merkt\n man, dass sie den Menschen als Android dient. Doch\n weil sie sich vor allem an Logik und Wahrscheinlichkeiten\n hält, ist sie mitunter schwer zu handhaben.",
+  "status": "reviewed",
   "src": "7ed984d0",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-u2f76a78f15": {
-  "text": " Ein gepanzerter weiblicher Androide, entwickelt vom\n interstellaren Konzern Vector Industries.",
-  "status": "draft",
+  "text": " Ein gepanzerter weiblicher Android des\n interstellaren Konzerns Vector Industries.",
+  "status": "reviewed",
   "src": "ac2bdaae",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-u9af8e15abd": {
   "text": "KOS-MOS",
-  "status": "draft",
+  "status": "reviewed",
   "src": "9af8e15a",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-uefe7760deb": {
-  "text": " KOS-MOS ist die Kurzbezeichnung für ein taktisches\n Anti-Gnosis-System. Sie steht für „Kosmos Obey\n Strategic Multiple Operation Systems“.",
-  "status": "draft",
+  "text": " Das Kürzel KOS-MOS bezeichnet allgemein ein taktisches\n Anti-Gnosis-System. Es steht für „Kosmos Obey\n Strategic Multiple Operation Systems“.",
+  "status": "reviewed",
   "src": "ecf9aa39",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  }
 }

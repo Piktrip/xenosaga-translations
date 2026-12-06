@@ -1,23 +1,23 @@
 {
  "ep1-u1521c5cc2b": {
-  "text": "  Ich bin bloß ein Fan von Dr. Andreas und\n  {0C808080}stecke mein Geld deshalb in {0C308080}ACM{0C545448}.",
-  "status": "draft",
+  "text": "  Ich bin ein schlichter Mensch und Fan von\n  Dr. Andreas. {0C808080}Ich werde in {0C308080}ACM{0C545448} investieren.",
+  "status": "reviewed",
   "src": "bdfb40e8",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-u51f2bacfca": {
   "text": "{0D02}Ich investiere in ACM",
-  "status": "draft",
+  "status": "reviewed",
   "src": "19972d47",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-ua0729ac151": {
   "text": "@*{0C545448}{15020401}  Bei ACM denkt man meist an Dr. Andreas.\n  Er gehörte zu dem Team, das die\n  theoretischen Grundlagen für\n  Imaginärrechner gelegt hat.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "37bf10ce",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  }
 }

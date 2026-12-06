@@ -1,9 +1,9 @@
 {
  "ep1-ecd5ee3a0b": {
   "text": "„→Kommandozentrale“",
-  "status": "draft",
+  "status": "reviewed",
   "src": "741f8ff0",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  }
 }

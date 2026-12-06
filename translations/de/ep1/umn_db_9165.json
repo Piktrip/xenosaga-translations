@@ -1,37 +1,37 @@
 {
  "ep1-u0c95dc6163": {
   "text": "PM",
-  "status": "draft",
+  "status": "reviewed",
   "src": "0c95dc61",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-u0e594f094d": {
   "text": " Kurz für „Pistolet Makarova“ (Makarow-Pistole).\n Gaignun schenkte sie Jr.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "68788b8b",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-u1b596c2fc7": {
-  "text": " Gaignun ersteigerte die Pistole bei einer Auktion.\n Die Sowjetunion hatte sie als Geschenk für eine\n ausländische Persönlichkeit anfertigen lassen.",
-  "status": "draft",
+  "text": " Gaignun erwarb die Pistole auf einer Auktion. Die\n Sowjetunion hatte sie als Geschenk für eine bedeutende\n Persönlichkeit aus dem Ausland anfertigen lassen.",
+  "status": "reviewed",
   "src": "b8d4a5fe",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-ub96871b253": {
-  "text": " Die Selbstladepistole aus der UdSSR löste 1951 bei\n der Sowjetarmee die Tokarew TT-1933 ab. Ihr Geschoss\n im Kaliber 9 × 18 mm ist langsamer und hat weniger\n Durchschlagskraft als das der älteren Tokarew. Acht\n Patronen passen ins Magazin, eine ins Patronenlager.",
-  "status": "draft",
+  "text": " Die Selbstladepistole aus der UdSSR löste 1951 bei\n der Sowjetarmee die Tokarew TT-1933 ab. Ihr Geschoss\n (9 × 18 mm) ist langsamer als das der älteren Tokarew\n und hat deshalb weniger Durchschlagskraft. Das\n Magazin fasst acht Patronen, das Patronenlager eine.",
+  "status": "reviewed",
   "src": "21e52811",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-udb8e77e53f": {
   "text": " Was kaum jemand weiß: Jr. hatte sich bei einer\n anderen Auktion bereits eine SPP-1 ersteigert,\n ohne dass Gaignun davon wusste …",
-  "status": "draft",
+  "status": "reviewed",
   "src": "69abd4c6",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  }
 }

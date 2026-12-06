@@ -1,100 +1,100 @@
 {
  "ep1-t15ce65ea62": {
   "text": "             <A.G.W.S.-Steuerung>\n",
-  "status": "draft",
+  "status": "reviewed",
   "src": "15ce65ea",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-t23cefa0bb6": {
   "text": "　Auch das Untermenü ändert sich etwas.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "a49b7b7b",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-t3138055e57": {
-  "text": "　[A.G.W.S.]\n　Mit diesem Befehl steigen Sie aus dem\n　A.G.W.S. aus. Damit endet Ihr Zug.",
-  "status": "draft",
+  "text": "　[A.G.W.S.]\n　Steigen Sie aus dem A.G.W.S. aus.\n　Damit endet Ihr Zug.",
+  "status": "reviewed",
   "src": "990c3f8c",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-t33e4713f30": {
-  "text": "　Warnung!\n　Bei 0 Struktur-HP lässt sich das A.G.W.S.\n　im laufenden Kampf nicht wiederherstellen!",
-  "status": "draft",
+  "text": "　Warnung!\n　Fallen die Struktur-HP (SHP) auf 0, ist das\n　A.G.W.S. in diesem Kampf nicht mehr zu retten!",
+  "status": "reviewed",
   "src": "12b58457",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-t3d6a5f8a01": {
-  "text": "　[ABWEHR]\n　Verringert den erlittenen Schaden. So können Sie\n　gut AP für spätere Züge ansparen.",
-  "status": "draft",
+  "text": "　[ABWEHR]\n　Sie erleiden weniger Schaden und können\n　AP für spätere Züge ansparen.",
+  "status": "reviewed",
   "src": "8bd8241e",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-t3e4c06e22c": {
-  "text": "　[POSITION]\n　Ändert Ihre Position. Das kann den erlittenen\n　Schaden verändern und Angriffe einschränken.\n",
-  "status": "draft",
+  "text": "　[POSITION]\n　Je nach Position erleiden Sie mehr oder weniger\n　Schaden. Nicht überall sind alle Angriffe möglich.\n",
+  "status": "reviewed",
   "src": "24303da3",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-t425cc6b3a6": {
   "text": "　Wählen Sie zuerst „A.G.W.S.“ im Menü.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "fb9c3cb4",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-t743f8c65f7": {
-  "text": "　Wählen Sie dann mit Rechts/Links seine Position\n　und rufen Sie es mit {1E1B}.",
-  "status": "draft",
+  "text": "　Wählen Sie mit Links oder Rechts eine Position\n　und rufen Sie das A.G.W.S. mit {1E1B}.",
+  "status": "reviewed",
   "src": "8081704b",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-t92792c6805": {
   "text": "　In diesem Kampf können Sie ein A.G.W.S. steuern.\n　Wählen Sie dazu „A.G.W.S.“ im Untermenü.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "55711862",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-t99a4c86a98": {
-  "text": "　Mit dem Ruf endet Ihr Zug.",
-  "status": "draft",
+  "text": "　Sobald Sie das A.G.W.S. rufen, endet Ihr Zug.",
+  "status": "reviewed",
   "src": "c25c3369",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-ta233c4140f": {
-  "text": "　Ein A.G.W.S. greift mit {1E1C} und {1E1D} an.\n　Wie viele AP das kostet, hängt von der Waffe ab.",
-  "status": "draft",
+  "text": "　Im A.G.W.S. greifen Sie mit {1E1C} und {1E1D} an.\n　Wie viele AP das kostet, hängt von der Waffe ab.",
+  "status": "reviewed",
   "src": "35dd6faf",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-tdb40aec918": {
   "text": "　[OBJEKT]\n　Im A.G.W.S. ist dieser Befehl nicht verfügbar.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "b2e08a64",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-te52555192b": {
   "text": "　Pistolen-Dreifachschuss　　P\n",
-  "status": "draft",
+  "status": "reviewed",
   "src": "129c8f15",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-tf6dea83ce5": {
-  "text": "　[W-ACT]\n　Mit derselben Waffe an beiden Armen\n　ist dieser Angriff für 6 AP möglich.\n　(Äther ist nicht einsetzbar.)",
-  "status": "draft",
+  "text": "　[W-ACT]\n　Rüsten Sie beide Arme mit baugleichen Waffen aus.\n　Der Angriff kostet 6 AP.\n　(Äther ist nicht verfügbar.)",
+  "status": "reviewed",
   "src": "158767e9",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  }
 }

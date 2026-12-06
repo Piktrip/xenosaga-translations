@@ -1,79 +1,79 @@
 {
  "ep1-t06ddce4e00": {
   "text": "　Das Untermenü ändert sich etwas.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "01652bff",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-t0c2efb4b48": {
-  "text": "[ABWEHR]\n　Verringert den erlittenen Schaden.\n　So können Sie gut AP ansparen.",
-  "status": "draft",
+  "text": "[ABWEHR]\n　Sie erleiden weniger Schaden.\n　So können Sie gut AP ansparen.",
+  "status": "reviewed",
   "src": "9e47d102",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-t2a05e5abd9": {
-  "text": "　Wählen Sie dann mit Rechts/Links seine Position.\n　Um es zu rufen, drücken Sie \ndie ○-Taste.",
-  "status": "draft",
+  "text": "　Wählen Sie die Position mit Links oder\n　Rechts am Steuerkreuz. Drücken Sie die\n○-Taste, um das A.G.W.S. zu rufen.",
+  "status": "reviewed",
   "src": "dcadc91e",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-t35f5850a00": {
   "text": "　Greifen Sie im A.G.W.S. mit □ und △ an.\n　Die AP-Kosten hängen von der Waffe ab.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "22cd6fed",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-t3d9c70c568": {
   "text": "[W-ACT]\n　Nur mit der gleichen Waffe an beiden Armen.\n　Der Angriff kostet 6 AP.\n　(Äther ist nicht verfügbar.)",
-  "status": "draft",
+  "status": "reviewed",
   "src": "e43feb07",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-t68f8b78312": {
-  "text": "[POSITION]\n　Damit wechseln Sie Ihre Position.\n　Das beeinflusst den erlittenen Schaden und\nkann Ihre Angriffe einschränken.",
-  "status": "draft",
+  "text": "[POSITION]\n　Wechselt Ihre Position. Das kann den\n　erlittenen Schaden ändern und Ihre\nAngriffsmöglichkeiten einschränken.",
+  "status": "reviewed",
   "src": "4d5d4543",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-t82e54c5f21": {
   "text": "　Wählen Sie zuerst „A.G.W.S.“ im Menü.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "d6b36c4a",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-t85f94e2a7e": {
-  "text": "[A.G.W.S.]\n　Damit steigen Sie aus dem A.G.W.S. aus.\n　Danach endet Ihr Zug.",
-  "status": "draft",
+  "text": "[A.G.W.S.]\n　Damit verlassen Sie das A.G.W.S.\n　Danach endet Ihr Zug.",
+  "status": "reviewed",
   "src": "84c53329",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-t9aaa861c4e": {
   "text": "　Shion und MOMO können ein A.G.W.S. steuern.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "22d9d9c7",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-t9d316e492b": {
   "text": "　Bei 0 Struktur-HP lässt sich das A.G.W.S.\n　im laufenden Kampf nicht wiederherstellen!",
-  "status": "draft",
+  "status": "reviewed",
   "src": "becb8679",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-tada2249ff5": {
   "text": "[OBJEKT]\n　Im A.G.W.S. ist dieser Befehl nicht verfügbar.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "353b0e2a",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  }
 }

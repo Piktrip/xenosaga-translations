@@ -1,16 +1,16 @@
 {
  "ep1-4637bfaa04": {
   "text": "Alarmstufe AAA.\n",
-  "status": "draft",
+  "status": "reviewed",
   "src": "4637bfaa",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-da004fed6f": {
   "text": "Zutritt ab hier verboten.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "da004fed",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  }
 }

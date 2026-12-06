@@ -1,51 +1,51 @@
 {
  "ep1-0c4b3932a9": {
-  "text": "Ach, danke für vorhin. Ich helf hier nur aus, also kann ich mich nicht wirklich revanchieren. Tut mir leid, dass du leer ausgehst.",
-  "status": "draft",
+  "text": "Ach, danke für vorhin. Ich helf hier ja nur aus, da kann ich mich schlecht revanchieren. Tut mir leid, dass du leer ausgehst.",
+  "status": "reviewed",
   "src": "0c4b3932",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-38faca5ace": {
   "text": "Das hält nicht lang. Bald kracht’s wieder richtig! Das ist bloß die Ruhe vor dem Sturm.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "38faca5a",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-5f9ef152e8": {
-  "text": "Hä? Soldat? Nee, ich hab’s mir anders überlegt. Ich werd kein Soldat! Ich hätte viel zu viel Schiss vor diesen Monstern!",
-  "status": "draft",
+  "text": "Hä? Soldat? Nee, ich hab’s mir anders überlegt. Ich werd kein Soldat! Gegen diese Monster kämpfen? Da hätt ich zu viel Schiss!",
+  "status": "reviewed",
   "src": "5f9ef152",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-5fb21f4507": {
-  "text": "Ich sollte ihm wohl besser zuhören.",
-  "status": "draft",
+  "text": "Ich sollte ihm wohl mehr zuhören.",
+  "status": "reviewed",
   "src": "5fb21f45",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-6f5e99f0cd": {
-  "text": "Ein eigener Laden, das ist was. Eine Reinigung ist das Beste. Sicherheit geht vor!",
-  "status": "draft",
+  "text": "Selbstständig sein, das ist was. Eine eigene Reinigung ist das Beste. Sicherheit geht vor!",
+  "status": "reviewed",
   "src": "6f5e99f0",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-81c7678ed3": {
-  "text": "In der Familie ist es plötzlich ganz still. Ist ja gut, dass sie sich nicht mehr streiten, aber irgendwie fehlt mir was.",
-  "status": "draft",
+  "text": "Plötzlich ist es in der Familie ganz still. Keine Ahnung, warum. Ist ja gut, dass sie sich nicht streiten, aber irgendwas fehlt mir.",
+  "status": "reviewed",
   "src": "81c7678e",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-acb8bca79f": {
   "text": "Ich war wohl zu hart zu ihm. Wenn er wirklich Soldat werden will, ist daran doch nichts verkehrt.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "acb8bca7",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  }
 }

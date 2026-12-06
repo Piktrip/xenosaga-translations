@@ -1,16 +1,16 @@
 {
  "ep1-050f139d11": {
-  "text": "Ich war richtig fies zu Allen. Das war nicht fair.\n",
-  "status": "draft",
+  "text": "Ich hätte Allen nicht so was Gemeines sagen dürfen.\n",
+  "status": "reviewed",
   "src": "050f139d",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-caacde350f": {
-  "text": "Ich muss ihn um Verzeihung bitten. Persönlich.",
-  "status": "draft",
+  "text": "Ohne persönliche Entschuldigung hab ich keine Ruhe.",
+  "status": "reviewed",
   "src": "caacde35",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  }
 }

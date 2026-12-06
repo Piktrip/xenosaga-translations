@@ -1,23 +1,23 @@
 {
  "ep1-t2073699b3e": {
   "text": "　Hyperraketenwerfer　P/S\n　　Panzerdefekt",
-  "status": "draft",
+  "status": "reviewed",
   "src": "88f63ea6",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-t2affd5a505": {
   "text": "　Hypergranate　　E\n",
-  "status": "draft",
+  "status": "reviewed",
   "src": "d2ecf426",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-td268ba5209": {
   "text": "Tut nichts",
-  "status": "draft",
+  "status": "reviewed",
   "src": "d268ba52",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  }
 }

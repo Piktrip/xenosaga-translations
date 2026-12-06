@@ -1,45 +1,45 @@
 {
  "ep1-u192e2f5092": {
   "text": " Vector Industries, Inc.\n Erste F&E-Abteilung / Kontakt: Ross",
-  "status": "draft",
+  "status": "reviewed",
   "src": "a5e150bd",
   "note": "Der Glossarvorschlag „Kontakt (U-DO)“ gilt nicht für die Angabe einer Ansprechperson.",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-u4d74943cad": {
   "text": " ┃     ● U-TIC-Schlachtschiff      ┃",
-  "status": "draft",
+  "status": "reviewed",
   "src": "92313b12",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-u68d7e872af": {
   "text": "{0D02}Neue Karte hinzugefügt (1)",
-  "status": "draft",
+  "status": "reviewed",
   "src": "85a3658e",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-uc23625014b": {
   "text": "{15020401}{0C545448}  Es gibt eine neue Karte für das {0C782A2A}EVS\n  (Umgebungssimulator){0C545448}.{0C808080}",
-  "status": "draft",
+  "status": "reviewed",
   "src": "43defd89",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-uc47d69196c": {
   "text": " ┃           {0C308080}Neue Karte{0C808080}             ┃",
-  "status": "draft",
+  "status": "reviewed",
   "src": "06d109d2",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-uf5d3343660": {
   "text": "  Sobald weitere Karten verfügbar sind,\n  informieren wir Sie per E-Mail.{0C808080} ",
-  "status": "draft",
+  "status": "reviewed",
   "src": "ae8710da",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  }
 }

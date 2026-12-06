@@ -1,44 +1,44 @@
 {
  "ep1-u0da0941671": {
   "text": "  Hamilton Heavy Industries hat beschlossen,\n  in den Nanoreaktormarkt zurückzukehren.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "4da45d2f",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-u78f21b2200": {
-  "text": "  Nach dieser Ankündigung stieg der Kurs\n  der Aktie. {0C808080}Hamilton Heavy Industries wird\n  daher eine Dividende ausschütten.{0C545448}",
-  "status": "draft",
+  "text": "  Nach der Ankündigung stieg der Aktienkurs\n  von Hamilton Heavy Industries. {0C808080}Das\n  Unternehmen schüttet deshalb eine\n  Dividende aus.{0C545448}",
+  "status": "reviewed",
   "src": "19d3cb21",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-u800091e536": {
   "text": "{0D02}Dividende von Hamilton",
-  "status": "draft",
+  "status": "reviewed",
   "src": "751ac81c",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-u8ca2d575a5": {
   "text": "  In einem Nanoreaktor lösen Nanomaschinen\n  am Ausgangsmaterial eines Mikroorganismus\n  eine chemische Reaktion aus. So entsteht\n  ein reaktionsfähiger Organismus.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "03db9132",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-u984e6bb1ae": {
   "text": "  Ein Teil Ihrer Anlage fließt in die\n  Gründung eines neuen Unternehmens.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "4b140dda",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-uf1873bec52": {
   "text": " ┃Dividende:{0C308080} 48000G {0C808080}                    ┃",
-  "status": "draft",
+  "status": "reviewed",
   "src": "d65c2a6b",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  }
 }

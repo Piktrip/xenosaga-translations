@@ -1,23 +1,23 @@
 {
  "ep1-353ef4fbbc": {
-  "text": "Bleibt weg! Verdammt, ihr Mistkerle macht mir den Laden nicht kaputt! Hier stecken die Träume der Kinder drin!\n",
-  "status": "draft",
+  "text": "Weg da! Verdammt, ihr Mistkerle macht mir den Laden nicht kaputt! Hier stecken lauter Kinderträume drin!\n",
+  "status": "reviewed",
   "src": "353ef4fb",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-5a23efd35a": {
-  "text": "D-da hinten geht’s raus. D-da ist eine Abkürzung ins Freie …",
-  "status": "draft",
+  "text": "G-geh da hinten lang, wenn du rauswillst. D-da ist eine Abkürzung ins Freie …",
+  "status": "reviewed",
   "src": "5a23efd3",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-dcfbb791e9": {
   "text": "… Danke, du hast mich gerettet.\n",
-  "status": "draft",
+  "status": "reviewed",
   "src": "dcfbb791",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  }
 }

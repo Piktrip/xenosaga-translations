@@ -1,30 +1,30 @@
 {
  "ep1-u0c5ed0ca1f": {
   "text": " Kapitän des Raumkreuzers Woglinde.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "858d0bda",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-u5486edc21d": {
   "text": " GEBOREN: T.C. 4727\n ALTER:   40 Jahre",
-  "status": "draft",
+  "status": "reviewed",
   "src": "83f792e2",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-u7d86d28cc2": {
-  "text": " Er ist seinem Auftrag treu. Er zeigt sich großzügig\n und verständnisvoll, und alle Untergebenen vertrauen ihm.",
-  "status": "draft",
+  "text": " Er ist pflichtbewusst und zu seinen Untergebenen\n großzügig und verständnisvoll. Sie alle vertrauen ihm.",
+  "status": "reviewed",
   "src": "04c1c093",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-uc38547f390": {
   "text": "Kapitän Moriyama",
-  "status": "draft",
+  "status": "reviewed",
   "src": "c38547f3",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  }
 }

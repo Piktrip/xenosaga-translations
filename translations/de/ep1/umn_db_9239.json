@@ -1,30 +1,30 @@
 {
  "ep1-u2f792300cb": {
   "text": " Auch Beobachtungseinheiten der 100er-Serie genannt.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "707da4e8",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-u86879945e6": {
   "text": " Dieses System und das in KOS-MOS basieren auf derselben\n Technik. Deshalb wird vermutet, dass zwischen beiden\n ein Zusammenhang besteht.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "5b848901",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-ub8d45a7df7": {
   "text": "Realianer der 100er-Serie",
-  "status": "draft",
+  "status": "reviewed",
   "src": "98463a90",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-ud4497555b0": {
-  "text": " Das System der 100er-Serie verbindet das D.S.S.S. mit dem\n Hilbert-Effekt und wurde erst vor Kurzem entwickelt.\n Es wiegt insgesamt über 10 Tonnen und lässt sich daher\n kaum auf die Größe eines Menschen verkleinern. Die\n Ausführung für das Militär bestand deshalb aus zwei\n Teilen: dem Hauptsystem, einem 15 m mal 15 m großen\n Block, der an einen Supercomputer erinnert, und einem\n in Serie gefertigten Realianer der 100er-Serie, der\n als Endgerät dient. ",
-  "status": "draft",
+  "text": " Das System der 100er-Serie verbindet das D.S.S.S. mit dem\n Hilbert-Effekt und wurde erst vor Kurzem entwickelt.\n Es wiegt insgesamt über 10 Tonnen und lässt sich daher\n kaum auf die Größe eines Menschen verkleinern. Deshalb\n erhielt das Militär eine zweiteilige Ausführung: ein\n Hauptsystem in Form eines 15 m × 15 m großen Blocks,\n der an einen Supercomputer erinnert, und einen in Serie\n gefertigten Realianer der 100er-Serie als Endgerät. ",
+  "status": "reviewed",
   "src": "f9224f5f",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  }
 }

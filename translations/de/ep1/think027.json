@@ -1,23 +1,23 @@
 {
  "ep1-t0a4a013d5c": {
   "text": "　　　     Irrlicht　　E\n",
-  "status": "draft",
+  "status": "reviewed",
   "src": "adaea754",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-t49e4af8c51": {
   "text": "　Stimme der Trauer　　S\n　Schlaf",
-  "status": "draft",
+  "status": "reviewed",
   "src": "a89cfc96",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-t8d5d1decdb": {
   "text": "　    Blitz　　E/L\n",
-  "status": "draft",
+  "status": "reviewed",
   "src": "d3ee54ef",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  }
 }

@@ -1,23 +1,23 @@
 {
  "ep1-2f8529529a": {
-  "text": "So! Weiter geht’s!",
-  "status": "draft",
+  "text": "So! Zurück an die Arbeit!",
+  "status": "reviewed",
   "src": "2f852952",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-33477ccce5": {
-  "text": "Gut, bis später!",
-  "status": "draft",
+  "text": "Na dann, bis später!",
+  "status": "reviewed",
   "src": "33477ccc",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-d1a4e1172a": {
   "text": "Okay, viel Glück!",
-  "status": "draft",
+  "status": "reviewed",
   "src": "d1a4e117",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  }
 }

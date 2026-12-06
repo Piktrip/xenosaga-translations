@@ -1,58 +1,58 @@
 {
  "ep1-m11fc9da913": {
   "text": "Verstehe.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "c52c6e18",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-m172a9b8c9e": {
-  "text": "Dann komme ich wohl\nendlich mal in Bewegung.",
-  "status": "draft",
+  "text": "Da bekomme ich wohl endlich mal\nordentlich Bewegung.",
+  "status": "reviewed",
   "src": "ef2331c3",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-m29f2786a91": {
   "text": "Und mein Schätzchen hier\nfreut sich auch.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "598280c8",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-m43122f25a0": {
-  "text": "Nicht mal einen einzelnen Cyborg\nhalten sie auf.",
-  "status": "draft",
+  "text": "Nicht einmal einen einzelnen Cyborg\nkonnten sie aufhalten. Unglaublich.",
+  "status": "reviewed",
   "src": "bd68770f",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-m89fe2d2e70": {
-  "text": "Ihrem Körper verdanken Sie es,\ndass Sie so weit kamen.",
-  "status": "draft",
+  "text": "Nur dank Ihres Körpers\nsind Sie so weit gekommen.",
+  "status": "reviewed",
   "src": "535683dc",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-m9cb300dc81": {
-  "text": "Ziggy, das ist der Mann …",
-  "status": "draft",
+  "text": "Ziggy, das ist er …",
+  "status": "reviewed",
   "src": "b5a8e324",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-mc4bc80234f": {
-  "text": "Ja. Ich weiß.",
-  "status": "draft",
+  "text": "Ja, ich weiß.",
+  "status": "reviewed",
   "src": "daca7978",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-me930002323": {
-  "text": "Trotzdem. Ein erbärmlicher Haufen.",
-  "status": "draft",
+  "text": "Was für ein erbärmlicher Haufen.",
+  "status": "reviewed",
   "src": "a7fa186a",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  }
 }

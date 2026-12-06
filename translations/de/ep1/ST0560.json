@@ -1,226 +1,226 @@
 {
  "ep1-13c75de791": {
-  "text": "Ähm … komm erst mal mit nach oben. Der Kapitän und die anderen warten auf der Brücke auf dich!",
-  "status": "draft",
+  "text": "Ähm … komm erst mal mit nach oben. Der Kapitän wartet mit den anderen auf der Brücke auf dich!",
+  "status": "reviewed",
   "src": "13c75de7",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-175dc645e5": {
-  "text": "Hm, sieht nicht nach einem Defekt aus.",
-  "status": "draft",
+  "text": "Hm, scheint alles in Ordnung zu sein.",
+  "status": "reviewed",
   "src": "175dc645",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-1ce0bad635": {
   "text": "Chefin …",
-  "status": "draft",
+  "status": "reviewed",
   "src": "1ce0bad6",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-227e0b5b9a": {
-  "text": "Keine Ursache. In der Not hilft man sich. Euer Schiff tut mir aber leid. Es war so stark beschädigt, dass wir es abwerfen mussten.",
-  "status": "draft",
+  "text": "Keine Ursache. In der Not hilft man sich. Tut mir nur leid wegen eures Schiffs. Es war so stark beschädigt, dass wir es abwerfen mussten.",
+  "status": "reviewed",
   "src": "227e0b5b",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-3041757125": {
-  "text": "Ach, schon gut. Die Kapsel gehörte ja nicht mir, und fürs Militär ist das sicher nur ein weiteres Stück Ausrüstung.",
-  "status": "draft",
+  "text": "Ach, schon gut. Die Kapsel gehörte ja nicht mir. Und fürs Militär ist das sicher nur ein Ausrüstungsteil unter vielen.",
+  "status": "reviewed",
   "src": "30417571",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-3cc2e2d31d": {
   "text": "Ach, wirklich?",
-  "status": "draft",
+  "status": "reviewed",
   "src": "3cc2e2d3",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-41ad778731": {
-  "text": "Das hat geholfen. Aber es war vor allem Glück.",
-  "status": "draft",
+  "text": "Das half mir. Aber vor allem hatte ich Glück.",
+  "status": "reviewed",
   "src": "41ad7787",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-524575bef2": {
   "text": "Segmentadresse Nr. 14 entdeckt.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "524575be",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-532187f89c": {
-  "text": "Militärische Rettungskapseln sind zwar klein, aber da steckt die neueste Technik drin. Beim richtigen Käufer bringen die ordentlich Geld.",
-  "status": "draft",
+  "text": "Klein, klar. Aber in so ’ner militärischen Rettungskapsel steckt die neueste Technik. Beim richtigen Käufer bringt die ordentlich Geld.",
+  "status": "reviewed",
   "src": "532187f8",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-55c8796e2d": {
-  "text": "Auf meinem letzten Schiff hab ich zufällig ein bisschen gelernt, wie man einen Kran bedient. ",
-  "status": "draft",
+  "text": "Auf meinem letzten Schiff hatte ich zufällig schon ein bisschen Übung mit einem Kran. ",
+  "status": "reviewed",
   "src": "55c8796e",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-5e3af7d125": {
   "text": "Na, Hammer, du schiebst es aber ganz schön schnell auf den Kapitän.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "5e3af7d1",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-644d882678": {
-  "text": "Tut mir echt leid! Vergiss bitte, was du gehört hast! Das war alles die Idee vom Kapitän.",
-  "status": "draft",
+  "text": "Tut mir echt leid! Tu bitte so, als hättest du das nicht gehört! Das war ganz allein die Idee vom Käpt'n.",
+  "status": "reviewed",
   "src": "644d8826",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-655f9f3b49": {
-  "text": "Kein Problem. Es gehörte uns ohnehin nicht.",
-  "status": "draft",
+  "text": "Kein Problem. Es hat uns ja nie gehört.",
+  "status": "reviewed",
   "src": "655f9f3b",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-68e1db00d4": {
-  "text": "Sag mal, wo ist eigentlich unsere Kapsel hin?",
-  "status": "draft",
+  "text": "Sag mal, wo ist die Kapsel hin, in der wir waren?",
+  "status": "reviewed",
   "src": "68e1db00",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-69dc0dbb1a": {
   "text": "Ach, Mist …",
-  "status": "draft",
+  "status": "reviewed",
   "src": "69dc0dbb",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-77b91781d4": {
   "text": "Das ist das Katapultdeck. Hier haben wir euch beide vorhin an Bord geholt.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "77b91781",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-78e4af9590": {
-  "text": "Ja. Tief in ihr war Fregattenkapitän Cherenkov. Ich konnte ihn nicht retten. Ich … ich begreife nicht, wie das alles passieren konnte.",
-  "status": "draft",
+  "text": "Ja. Dort tief drin hab ich Fregattenkapitän Cherenkov gefunden. Aber ich konnte ihn nicht retten. Ich … ich begreife nicht, wie das alles passieren konnte.",
+  "status": "reviewed",
   "src": "78e4af95",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-81e6b3d7e8": {
   "text": "Was?! Eine Gnosis hat dich gefressen?!",
-  "status": "draft",
+  "status": "reviewed",
   "src": "81e6b3d7",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-8339ef4603": {
-  "text": "Ach so, ihr habt die Kapsel zum Verkauf angeboten?",
-  "status": "draft",
+  "text": "Ach so, ihr bietet die Kapsel also zum Verkauf an?",
+  "status": "reviewed",
   "src": "8339ef46",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-992f6e81e2": {
   "text": "Chefin! Alles in Ordnung?! Bist du verletzt?! Ein Glück! Du bist immer so leichtsinnig. Was ist denn bloß passiert?",
-  "status": "draft",
+  "status": "reviewed",
   "src": "992f6e81",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-a9822584e0": {
   "text": "Ach, die Rettungskapsel? Die haben wir schon weggeräumt.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "a9822584",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-b1dcfecb8e": {
   "text": "Hm … alles im Normalbereich.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "b1dcfecb",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-b5576cdad0": {
   "text": "Du hast uns mit dem Greifarm gerettet. Vielen Dank!",
-  "status": "draft",
+  "status": "reviewed",
   "src": "b5576cda",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-c2a2b39632": {
   "text": "Ach, nichts. Ich suche nur den Fregattenkapitän.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "c2a2b396",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-c2ac278f4c": {
   "text": "Segmentadresse Nr. 14 entschlüsselt.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "c2ac278f",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-c6645c340a": {
-  "text": "Du bist toll! Kaum zu glauben, dass du unser kleines Schiff mit dem Arm aufgefangen hast!",
-  "status": "draft",
+  "text": "Du bist ja unglaublich! Wie du unser kleines Schiff mit dem Arm aufgefangen hast!",
+  "status": "reviewed",
   "src": "c6645c34",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-d5a7d900b6": {
   "text": "Hä? Was machst du da?",
-  "status": "draft",
+  "status": "reviewed",
   "src": "d5a7d900",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-e045006a87": {
-  "text": "Ach, mach dir keinen Kopf. Wenn’s drauf ankommt, muss man sich selbst aus der Patsche helfen.",
-  "status": "draft",
+  "text": "Ach, halb so wild. Wenn ich nicht auf mich aufpasse, tut’s keiner.",
+  "status": "reviewed",
   "src": "e045006a",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-e059fdce70": {
   "text": "Als Segmentadresse Nr. 14 gekennzeichnet.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "e059fdce",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-f02d51c160": {
   "text": "Ja. Wir haben es uns für die Flucht ausgeliehen.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "f02d51c1",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-f0e60d9610": {
   "text": "Ich weiß nicht. Als ich wieder zu mir kam, hatte mich eine Gnosis verschluckt.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "f0e60d96",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-fcb5310458": {
   "text": "Hihi …",
-  "status": "draft",
+  "status": "reviewed",
   "src": "fcb53104",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  }
 }

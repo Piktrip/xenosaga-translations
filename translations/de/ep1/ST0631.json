@@ -1,44 +1,44 @@
 {
  "ep1-18d8b78f4a": {
-  "text": "Es lohnt sich nicht, sich den Kopf zu zerbrechen. Wegen seiner Schulden wird das sowieso gepfändet.",
-  "status": "draft",
+  "text": "Der Hangar wird wegen seiner Schulden sowieso gepfändet. Da lohnt sich die Aufregung nicht.",
+  "status": "reviewed",
   "src": "18d8b78f",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-41f8a96100": {
-  "text": "Oh …? Steht es so schlimm um sein Geld?",
-  "status": "draft",
+  "text": "Oh …? Hat er so große Geldsorgen?",
+  "status": "reviewed",
   "src": "41f8a961",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-4afff4407c": {
-  "text": "Das heißt, der Kapitän hat das geliehene Geld nicht zurückgezahlt.",
-  "status": "draft",
+  "text": "Der Kapitän hat sich Geld geliehen und es nicht zurückgezahlt.",
+  "status": "reviewed",
   "src": "4afff440",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-501af4c642": {
   "text": "Gepfändet?",
-  "status": "draft",
+  "status": "reviewed",
   "src": "501af4c6",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-a80560673d": {
   "text": "Ja, sieht so aus.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "a8056067",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-aaed3fdf55": {
   "text": "Ach, mach dir nichts draus.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "aaed3fdf",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  }
 }

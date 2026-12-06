@@ -1,282 +1,282 @@
 {
  "ep1-c05c0acbb56": {
   "text": "/E.Pkt",
-  "status": "draft",
+  "status": "reviewed",
   "src": "05c0acbb",
-  "by": "claude",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-c0e2c7290c3": {
   "text": "Name{039C}Ep",
-  "status": "draft",
+  "status": "reviewed",
   "src": "6251a47f",
-  "by": "claude",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-c0ffc949b9f": {
   "text": " In Ordnung?",
-  "status": "draft",
+  "status": "reviewed",
   "src": "0ffc949b",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-c185f8e963f": {
   "text": "Schon erlernt: ",
-  "status": "draft",
+  "status": "reviewed",
   "src": "185f8e96",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-c1b492465a4": {
   "text": "Ätherfähigkeit nicht übertragbar.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "1b492465",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-c1c367af6d4": {
   "text": "/Nutz.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "1c367af6",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-c2449d65241": {
   "text": "von ",
-  "status": "draft",
+  "status": "reviewed",
   "src": "2449d652",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-c27e03b877c": {
   "text": "Erlernt: ",
-  "status": "draft",
+  "status": "reviewed",
   "src": "27e03b87",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-c2ad5ddef34": {
   "text": "Entw.\nTransfer\nAbbruch",
-  "status": "draft",
+  "status": "reviewed",
   "src": "2ad5ddef",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-c2e65122113": {
   "text": "Höchste Entwicklungsstufe erreicht.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "2e651221",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-c3a59c4ee70": {
   "text": " an ",
-  "status": "draft",
+  "status": "reviewed",
   "src": "3a59c4ee",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-c46ec81b36f": {
   "text": "Transfer",
-  "status": "draft",
+  "status": "reviewed",
   "src": "46ec81b3",
-  "by": "claude",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-c48061c7a03": {
   "text": "Figur wählen.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "48061c7a",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-c4960c55a54": {
-  "text": "Äther an andere Figuren übertragen.\n(Kostet die Hälfte der E.Pkt)",
-  "status": "draft",
+  "text": "Äther an andere Figuren übertragen.\n(Kostet halb so viele E.Pkt.)",
+  "status": "reviewed",
   "src": "4960c55a",
-  "by": "claude",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-c4b9b795cf3": {
   "text": "Neue Ätherfähigkeit: ",
-  "status": "draft",
+  "status": "reviewed",
   "src": "4b9b795c",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-c53fed5c8b6": {
   "text": "Ätherfähigkeit nur im Kampf nutzbar.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "53fed5c8",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-c5897121cb8": {
   "text": "Mit E.Pkt Ätherfähigkeiten lernen oder an andere Figuren übertragen.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "5897121c",
-  "by": "claude",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-c5ccf95a415": {
   "text": "Ätherfähigkeiten per E.Pkt lernen",
-  "status": "draft",
+  "status": "reviewed",
   "src": "5ccf95a4",
-  "by": "claude",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-c5faa59d4bc": {
-  "text": "Fazit",
-  "status": "draft",
+  "text": "Ergebn.",
+  "status": "reviewed",
   "src": "5faa59d4",
-  "by": "claude",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-c652b480de3": {
   "text": "Äther nutzen mit ",
-  "status": "draft",
+  "status": "reviewed",
   "src": "652b480d",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-c6ece19f628": {
   "text": " erfolgt. {1F}",
-  "status": "draft",
+  "status": "reviewed",
   "src": "c030d96d",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-c85c8ce82c1": {
   "text": "/Entw.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "85c8ce82",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-c9ce30e6193": {
   "text": "Name{039D}Wt",
-  "status": "draft",
+  "status": "reviewed",
   "src": "8f3dc10e",
-  "by": "claude",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-ca026dc205b": {
   "text": "/T.Pkt",
-  "status": "draft",
+  "status": "reviewed",
   "src": "a026dc20",
-  "by": "claude",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-ca2a129ed9e": {
   "text": "Diese Figur hat schon erlernt: ",
-  "status": "draft",
+  "status": "reviewed",
   "src": "a2a129ed",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-cac0afd77c9": {
   "text": "Transfer ",
-  "status": "draft",
+  "status": "reviewed",
   "src": "ac0afd77",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-cae091e26e6": {
-  "text": ".\nZiel für Ätherfähigkeit wählen.",
-  "status": "draft",
+  "text": ".\nEmpfänger für Äther wählen.",
+  "status": "reviewed",
   "src": "ae091e26",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-cb2c904f866": {
-  "text": "{0C808080}{1E00}: Belegt",
-  "status": "draft",
+  "text": "{0C808080}{1E00}: Zu Aktiven",
+  "status": "reviewed",
   "src": "3a89c9c1",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-cb40ace7624": {
   "text": "Name{039C}E.Pkt",
-  "status": "draft",
+  "status": "reviewed",
   "src": "3980d2f8",
-  "by": "claude",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-cbccbfdb217": {
   "text": "Name{039A}E.Pkt",
-  "status": "draft",
+  "status": "reviewed",
   "src": "07f1b739",
-  "by": "claude",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-cc49a22e21c": {
-  "text": "Maximum an Ätherfähigkeiten\nbereits erreicht.",
-  "status": "draft",
+  "text": "Ätherlimit erreicht.\nZuweisung nicht möglich.",
+  "status": "reviewed",
   "src": "c49a22e2",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-cc9db1fad44": {
   "text": "Nicht übertragbar.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "c9db1fad",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-ccb583475ac": {
-  "text": " nicht verfügbar.",
-  "status": "draft",
+  "text": " nicht wählbar.",
+  "status": "reviewed",
   "src": "cb583475",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-cd95e98e0ec": {
   "text": "Äther zuweisen. Nur zugewiesene Ätherfähigkeiten sind nutzbar.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "d95e98e0",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-ce0340f23c7": {
   "text": "{01}Wt",
-  "status": "draft",
+  "status": "reviewed",
   "src": "a28dc104",
-  "by": "claude",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-ce1e0089914": {
   "text": "/Akt",
-  "status": "draft",
+  "status": "reviewed",
   "src": "e1e00899",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-ce2bee8176f": {
-  "text": "Transfer-Äther: nicht entwickelbar oder übertragbar.",
-  "status": "draft",
+  "text": "Übertragener Äther: keine Entwicklung oder Weitergabe.",
+  "status": "reviewed",
   "src": "e2bee817",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-cea4cbb4129": {
-  "text": "Nutz.\nSetz\nE.Pkt\nAbbr.",
-  "status": "draft",
+  "text": "Nutz.\nZuw.\nE.Pkt\nAbbr.",
+  "status": "reviewed",
   "src": "ea4cbb41",
-  "by": "claude",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-cf4c0f5dafa": {
   "text": "/Transfer",
-  "status": "draft",
+  "status": "reviewed",
   "src": "f4c0f5da",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-cfad9fce9c5": {
   "text": "Zu wenig E.Pkt.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "fad9fce9",
-  "by": "claude",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  }
 }

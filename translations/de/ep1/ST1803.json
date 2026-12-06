@@ -1,72 +1,72 @@
 {
  "ep1-0d7b559086": {
-  "text": "Ach, hallo! Kleiner Meister!",
-  "status": "draft",
+  "text": "Ach, wenn das nicht der Kleine Meister ist!",
+  "status": "reviewed",
   "src": "0d7b5590",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-10861531e2": {
   "text": "Meine Familie?\n",
-  "status": "draft",
+  "status": "reviewed",
   "src": "10861531",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-19610a3f94": {
   "text": "Los, los! ",
-  "status": "draft",
+  "status": "reviewed",
   "src": "19610a3f",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-2d76c200d1": {
   "text": "Dieses Schiff ist ausschließlich für Direktflüge zur Kukai-Stiftung vorgesehen.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "2d76c200",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-42668d1515": {
-  "text": "Ich wohne nur mit meiner Katze zusammen.",
-  "status": "draft",
+  "text": "Ich lebe eigentlich allein, mit meiner Katze.",
+  "status": "reviewed",
   "src": "42668d15",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-65044bc1d8": {
-  "text": "Machst du Witze?! Mein Sohn ist dort geboren. Ich kann doch nicht einfach wegbleiben!",
-  "status": "draft",
+  "text": "Machst du Witze?! Ich kann doch nicht einfach dem Ort den Rücken kehren, an dem mein Sohn geboren wurde!",
+  "status": "reviewed",
   "src": "65044bc1",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-66a7ca60a7": {
-  "text": "Dieses Schiff befindet sich gerade im Weltraum nahe der Kukai-Stiftung.",
-  "status": "draft",
+  "text": "Dieses Schiff fliegt derzeit nahe der Kukai-Stiftung.",
+  "status": "reviewed",
   "src": "66a7ca60",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-a5788c2626": {
   "text": "Ooooh …\n",
-  "status": "draft",
+  "status": "reviewed",
   "src": "a5788c26",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-fbde1073ea": {
   "text": "Bitte warten Sie noch einen Moment, bis das Shuttle zur Stiftung bereitsteht.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "fbde1073",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-fead9ff6f5": {
   "text": "Ich floh von der Stiftung und ließ meine Freunde im Stich. Jetzt schäm ich mich, zurückzugehen.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "fead9ff6",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  }
 }

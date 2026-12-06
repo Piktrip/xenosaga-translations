@@ -1,79 +1,79 @@
 {
  "ep1-u21b988895a": {
   "text": " ┃Objekt: {0C308080}Ätherpack S {0C808080}x 5               ┃",
-  "status": "draft",
+  "status": "reviewed",
   "src": "501fdccb",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-u342bb9c9a5": {
   "text": "  {0C308080}Vector-Tenan Pharmaceuticals{0C545448} meldete\n  kürzlich die Fertigstellung des\n  Arzneimittelforschungslabors DRL\n  auf der Dämmerung, das sich seit\n  Längerem im Bau befand.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "ec7422fc",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-u397982ba67": {
-  "text": "┃ Sugiyama Securities                      ┃\n┃  ▽ U.M.N.-Geschäftsgruppe               ┃\n┃  △ Kontakt: K.T.                        ┃",
-  "status": "draft",
+  "text": "┃ Sugiyama Securities                      ┃\n┃  ▽ U.M.N.-Geschäftsabteilung            ┃\n┃  △ Kontakt: K.T.                        ┃",
+  "status": "reviewed",
   "src": "c433dcf8",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-u75f59b0048": {
   "text": "  Die Teams des Forschungslabors Neu-Sendai\n  von Tenan Pharmaceuticals und des\n  F&E-Zentrums für Biotechnologie von Vector\n  haben sich getroffen und arbeiten nun\n  gemeinsam an mehreren Projekten.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "68c8e29c",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-u8a4f0ef002": {
-  "text": "  Dank der reichlich bereitgestellten\n  Mittel war der Bau der Anlage drei Monate\n  früher abgeschlossen. Dadurch verkürzt\n  sich die Laufzeit der bereits\n  begonnenen Forschungsprojekte.\n  Erste Erkenntnisse liegen also\n  schneller vor.",
-  "status": "draft",
+  "text": "  Weil genügend Geld zusammenkam, war die\n  Anlage drei Monate früher fertig.\n  Dadurch verkürzte sich der Zeitplan\n  für die laufende Forschung. So lassen\n  sich schneller Erkenntnisse gewinnen.",
+  "status": "reviewed",
   "src": "4aecfe3c",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-ua468007f97": {
-  "text": "  Nach der Ankündigung von Vector-Tenan\n  Pharmaceuticals haben auch alle anderen\n  Pharmaunternehmen die Preise ihrer\n  aktuellen Produkte gesenkt. Entsprechend\n  {0C808080}fiel auch der Marktpreis dieses Objekts\n  auf breiter Front um rund 10 %{0C545448}.",
-  "status": "draft",
+  "text": "  Auf die Ankündigung von Vector-Tenan\n  Pharmaceuticals hin haben alle anderen\n  Pharmaunternehmen die Preise ihrer\n  aktuellen Produkte gesenkt. {0C808080}Auch dieses\n  Objekt ist marktweit rund 10 % günstiger\n  geworden{0C545448}.",
+  "status": "reviewed",
   "src": "b370cda3",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-ud18af5b03d": {
   "text": " ┃   Dividende für diese Investition    ┃",
-  "status": "draft",
+  "status": "reviewed",
   "src": "8e9b30ef",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-ue41c635117": {
   "text": "  {0C808080}Das ist allein Ihrer Investition zu\n  verdanken.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "c46aa3b6",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-ue629e4abb4": {
   "text": "  Aus gut unterrichteten Kreisen heißt es,\n  dass einige der Projekte wohl schon\n  in naher Zukunft gute Ergebnisse\n  liefern werden.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "3aa6918d",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-uf0adee2a36": {
   "text": "{0D02}Dividende von Vector",
-  "status": "draft",
+  "status": "reviewed",
   "src": "77b5926f",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-uff646bfb36": {
   "text": "  Laut Forschungsergebnissen dürften\n  dank der Zusammenarbeit im Vector-Konzern\n  bald neue Produkte auf den Markt\n  kommen.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "904f67fc",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  }
 }

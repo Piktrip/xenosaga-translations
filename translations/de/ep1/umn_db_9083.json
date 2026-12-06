@@ -1,23 +1,23 @@
 {
  "ep1-u54959f0e17": {
   "text": " Ihr Hauptstadtplanet ist Fünftes Jerusalem.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "adb573ae",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-u64196fb0a3": {
   "text": "GFG (Regierung der Galaktischen Föderation)",
-  "status": "draft",
+  "status": "reviewed",
   "src": "64196fb0",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-udabd1f868f": {
-  "text": " Eine interplanetare Republik aus rund einer halben\n Million Planeten. Jedes Planetensystem verwaltet\n sich im Rahmen des Föderationsrechts\n eigenständig.",
-  "status": "draft",
+  "text": " Eine interplanetare Republik mit rund einer halben\n Million Planeten. Jedes Planetensystem verwaltet\n sich im Rahmen des Föderationsrechts selbst.",
+  "status": "reviewed",
   "src": "cf7b4dbc",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  }
 }

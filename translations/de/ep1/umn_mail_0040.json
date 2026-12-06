@@ -1,23 +1,23 @@
 {
  "ep1-u34cea8981a": {
   "text": "{0D02}Dividende von C.U.D.C.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "0eb3ae40",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-u5a09e23598": {
   "text": " ┃Objekt: {0C308080}Tempo-Stim DX {0C808080} x 2            ┃",
-  "status": "draft",
+  "status": "reviewed",
   "src": "67e2e416",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-uec8d0dcc9c": {
-  "text": "  {0C808080}Keine Frage: Ihre Investition hat\n  entscheidend zum Erfolg dieses Projekts\n  beigetragen.",
-  "status": "draft",
+  "text": "  {0C808080}Der Erfolg dieses Projekts ist nicht zuletzt\n  Ihrer Investition zu verdanken.",
+  "status": "reviewed",
   "src": "f3d77ea5",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  }
 }

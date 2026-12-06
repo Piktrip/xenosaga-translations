@@ -1,79 +1,79 @@
 {
  "ep1-u217c1d3890": {
   "text": "{0D02}War mein Rätsel zu schwer?",
-  "status": "draft",
+  "status": "reviewed",
   "src": "56983956",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-u25af2147dd": {
   "text": "  Richtig ist {0C782A2A}die Durandal{0C808080}.{0C545448}",
-  "status": "draft",
+  "status": "reviewed",
   "src": "a10f663d",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-u4b2bfbdf00": {
-  "text": "  Ich dachte, du und Bunnie würdet ein\n  Rätsel dieses Schwierigkeitsgrads ohne\n  Probleme lösen.",
-  "status": "draft",
+  "text": "  Ich dachte, so ein Rätsel wäre für dich und\n  Bunnie kein Problem.",
+  "status": "reviewed",
   "src": "cfdb220b",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-u6c3e9af600": {
-  "text": "  @*Auf die Aufführung kommt es an. Das letzte\n  Finale ist uns misslungen. Wir haben\n  zurzeit keine Pläne für eine weitere\n  Aufführung.",
-  "status": "draft",
+  "text": "  @*Auf die Aufführung kommt es an. Das letzte\n  Finale ist uns misslungen. Eine weitere\n  Vorstellung ist vorerst nicht geplant.",
+  "status": "reviewed",
   "src": "f2dc8386",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-u6fcbcbea86": {
   "text": "FNM",
-  "status": "draft",
+  "status": "reviewed",
   "src": "6fcbcbea",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-u7a9627b37c": {
   "text": "  {0C808080}Wir haben dir eine Gage von{0C782A2A} 100.000 G\n  {0C808080}gutgeschrieben. {0C545448}Mach damit, was du willst.{0D00}{15020400}",
-  "status": "draft",
+  "status": "reviewed",
   "src": "7bbd245f",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-u7f9e05d922": {
   "text": "  Es spielen Shion Uzuki, Bunnie, der\n  Schlangenbeschwörer und Ange Roppa.\n  Die Bühne ist das U.M.N. {0C808080}Regie führe\n  ich, „FNM“.{0C545448}",
-  "status": "draft",
+  "status": "reviewed",
   "src": "1132e831",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-ub2d958c498": {
   "text": "  Wird sich das tödliche Virus jetzt überall\n  ausbreiten und die Menschheit vernichten?!\n  Nein, so weit wird es nicht kommen.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "7c6a7e2a",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-ud62f6e194f": {
-  "text": "{0C545448}{15020401}  War das Rätsel vom Schlangenbeschwörer\n  zu schwer? {0C808080}Deine Antwort war leider falsch.",
-  "status": "draft",
+  "text": "{0C545448}{15020401}  War das Rätsel des Schlangenbeschwörers\n  zu schwer? {0C808080}Deine Antwort war leider falsch.",
+  "status": "reviewed",
   "src": "a829debf",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-ue4c535e34c": {
-  "text": "  Übrigens arbeite ich für Vector. {0C808080}Ich rate\n  dir, der Sache nicht zu weit nachzugehen.\n  {0C545448}Spiel deine Karten richtig, sonst\n  verbrennst du dir die Finger.",
-  "status": "draft",
+  "text": "  Übrigens arbeite ich für Vector. {0C808080}Bitte geh\n  der Sache nicht zu weit nach.\n  {0C545448}Wenn du dich ungeschickt anstellst,\n  verbrennst du dir die Finger.",
+  "status": "reviewed",
   "src": "4d1e119f",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-uefe1321c43": {
-  "text": "  Mit dem Hack des Schlangenbeschwörers\n  fing alles an. Eine außerordentliche\n  Premiere, eigens für dich inszeniert,\n  {0C808080}damit du deinen ursprünglichen Prokurator\n  in Aktion siehst{0C545448}.",
-  "status": "draft",
+  "text": "  Mit dem Hack des Schlangenbeschwörers fing\n  alles an. Jetzt biete ich dir eine Premiere\n  der besonderen Art, {0C808080}damit du deinen\n  ursprünglichen Prokurator in Aktion siehst{0C545448}.",
+  "status": "reviewed",
   "src": "56cba319",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  }
 }

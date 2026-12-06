@@ -1,23 +1,23 @@
 {
  "ep1-u260546675a": {
   "text": "Schläger",
-  "status": "draft",
+  "status": "reviewed",
   "src": "26054667",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-u365996b359": {
-  "text": " Ob sie speziell etwas gegen Soldaten hatten oder\n einfach nur Streit suchten, ist unklar. Jedenfalls\n verliert Cherenkov die Beherrschung und verprügelt\n sie alle nach Strich und Faden.",
-  "status": "draft",
+  "text": " Ob sie etwas gegen Soldaten haben oder bloß Streit\n suchen, bleibt offen. Jedenfalls verliert Cherenkov\n die Beherrschung und verprügelt sie alle nach\n Strich und Faden.",
+  "status": "reviewed",
   "src": "b08107ef",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-uc662ce7c44": {
-  "text": " Eine Gruppe von Schlägern, die Cherenkov in der\n Dockkolonie zur Rede stellt.",
-  "status": "draft",
+  "text": " Eine Gruppe Schläger, die sich Cherenkov in der\n Dockkolonie in den Weg stellt.",
+  "status": "reviewed",
   "src": "bdbe6994",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  }
 }

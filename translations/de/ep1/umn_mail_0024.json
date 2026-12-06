@@ -1,51 +1,51 @@
 {
  "ep1-u046cac82f0": {
   "text": "  {0C782A2A}-Kazuya",
-  "status": "draft",
+  "status": "reviewed",
   "src": "ad19454e",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-u12049dd47e": {
   "text": "Kazuya Mishima",
-  "status": "draft",
+  "status": "reviewed",
   "src": "12049dd4",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-u20e72c5257": {
-  "text": "  Ich wollte dir ein Foto vom letzten Kampf\n  beim {0C782A2A}King of Iron Fist Tournament{0C808080} schicken!\n  Das war kein Kampf … Ich war viel zu stark\n  und zu gut für ihn!",
-  "status": "draft",
+  "text": "  Ich wollte dir ein Foto von meinem letzten\n  Kampf beim {0C782A2A}King of Iron Fist Tournament{0C808080}\n  schicken. Der Kerl war kein Gegner … Ich\n  war viel zu stark und zu gut für ihn!",
+  "status": "reviewed",
   "src": "2c6fb31c",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-u52df6ed22c": {
   "text": "{0D02}Tekken®4",
-  "status": "draft",
+  "status": "reviewed",
   "src": "9f72ca97",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-ua0f0e53288": {
   "text": "  Ich sag dir Bescheid. Hoffentlich sehen\n  wir uns bald wieder.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "c54cd8cd",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-ube7bc8cdc2": {
   "text": "  Vielleicht ist mein Sohn {0C782A2A}Jin{0C808080} ja ein\n  würdigerer Gegner.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "540f7daf",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-uc0f1f5d45e": {
   "text": "@*{0C808080}  Hey, Shion!",
-  "status": "draft",
+  "status": "reviewed",
   "src": "02a79b6d",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  }
 }

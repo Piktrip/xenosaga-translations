@@ -1,23 +1,23 @@
 {
  "ep1-u887ef3a38d": {
   "text": "Encephalon",
-  "status": "draft",
+  "status": "reviewed",
   "src": "887ef3a3",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-ua98f6e9bff": {
   "text": " Das griechische Wort für „Gehirn“.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "0f1211ea",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-ud9612c8970": {
   "text": " Im Spiel bezeichnet es die simulierte Umgebung\n in KOS-MOS’ Hauptnetzwerk.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "7ac07527",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  }
 }

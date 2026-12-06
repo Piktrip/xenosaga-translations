@@ -1,16 +1,16 @@
 {
  "ep1-ue08b0de999": {
-  "text": "Jr.s und Albedos Kräfte",
-  "status": "draft",
+  "text": "Kräfte von Jr. und Albedo",
+  "status": "reviewed",
   "src": "e08b0de9",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-uf2a5e2091d": {
-  "text": " Die Aura um Jr. und Albedo ist eine ihrer besonderen\n Fähigkeiten. Sie beruht auf Mutationen, die bei\n beiden bei der Geburt ausgelöst wurden.",
-  "status": "draft",
+  "text": " Die Aura um Jr. und Albedo zählt zu ihren besonderen\n Fähigkeiten. Sie geht auf Mutationen zurück, die man\n bei ihrer Geburt gezielt auslöste.",
+  "status": "reviewed",
   "src": "6a608599",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  }
 }

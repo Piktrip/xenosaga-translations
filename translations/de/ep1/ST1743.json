@@ -1,226 +1,226 @@
 {
  "ep1-02aae2c3e1": {
-  "text": "Ach, eine Runde geht noch, bevor ich heimgeh!",
-  "status": "draft",
+  "text": "Ach, vielleicht noch eine Runde, bevor ich geh!",
+  "status": "reviewed",
   "src": "02aae2c3",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-0515c52b0a": {
   "text": "Bitte, bitte?",
-  "status": "draft",
+  "status": "reviewed",
   "src": "0515c52b",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-0c5f3dc984": {
-  "text": "Sag Gaignun danke fürs Geschäft.",
-  "status": "draft",
+  "text": "Sag Gaignun bitte danke fürs Geschäft.",
+  "status": "reviewed",
   "src": "0c5f3dc9",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-209eed3561": {
-  "text": "Kaum ist das Dreieck weg … was ist das da für ’ne Schüssel?",
-  "status": "draft",
+  "text": "Ich dachte, wir sind das Dreieck los … und jetzt so ein Ding in Schüsselform?",
+  "status": "reviewed",
   "src": "209eed35",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-246e96251b": {
-  "text": "Die von der 100er-Serie hat was drauf. Na ja, sie hatte wohl auch einen guten Lehrer.",
-  "status": "draft",
+  "text": "Die von der 100er-Serie hat was drauf. Na ja, ich war wohl auch ein guter Lehrer.",
+  "status": "reviewed",
   "src": "246e9625",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-33e56213ea": {
   "text": "Wenn ich hier Wache schiebe, kann ich spielen, so viel ich will!",
-  "status": "draft",
+  "status": "reviewed",
   "src": "33e56213",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-4012d1fbcd": {
   "text": "Na ja, dann komm ich morgen eben wieder! Ich glaub, ich geh bald heim.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "4012d1fb",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-4fb64f53c7": {
-  "text": "Das Zählen klappt auch perfekt! Die Ausbildung hab ich jetzt hinter mir, oder?",
-  "status": "draft",
+  "text": "Im Zählen bin ich jetzt auch perfekt! Dann darf ich das Training abschließen, oder?",
+  "status": "reviewed",
   "src": "4fb64f53",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-59269c3762": {
   "text": "Ohhh, Kleiner Meister! Heute lief’s gut. Ich war richtig stolz auf mich!",
-  "status": "draft",
+  "status": "reviewed",
   "src": "59269c37",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-59b5c9e30f": {
   "text": "Ich hab gemacht, was der Soldat gesagt hat, und gewinne wie verrückt!",
-  "status": "draft",
+  "status": "reviewed",
   "src": "59b5c9e3",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-5fb75b2e4c": {
-  "text": "Mann, war das gut! Was für ein Tag!",
-  "status": "draft",
+  "text": "Mann, war das gut! Heute lief’s echt super!",
+  "status": "reviewed",
   "src": "5fb75b2e",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-7e518394c2": {
   "text": "Ich weiß, du hast viel zu tun. Aber hör mich doch kurz an! Bitte, bitte?",
-  "status": "draft",
+  "status": "reviewed",
   "src": "7e518394",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-830945f5ce": {
   "text": "Ach, bitte! Mein Geld reicht nicht mal für die Heimfahrt!",
-  "status": "draft",
+  "status": "reviewed",
   "src": "830945f5",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-83626ac608": {
   "text": "Oh, Kleiner Meister?! Ein Problem nach dem anderen, was?",
-  "status": "draft",
+  "status": "reviewed",
   "src": "83626ac6",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-848c17df0d": {
-  "text": "Ich hab’s geschafft! Schau doch!",
-  "status": "draft",
+  "text": "Geschafft! Geschafft, schau doch!",
+  "status": "reviewed",
   "src": "848c17df",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-84f083cd06": {
   "text": "Mann, auf dem Schiff ist ganz schön was los.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "84f083cd",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-8aff1a12fb": {
-  "text": "Hier hab ich auch schon genug Ärger.",
-  "status": "draft",
+  "text": "Na, hier sieht’s für mich auch übel aus.",
+  "status": "reviewed",
   "src": "8aff1a12",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-8fcc119625": {
   "text": "Kleiner Meister! Ich hab’s geschafft!",
-  "status": "draft",
+  "status": "reviewed",
   "src": "8fcc1196",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-914666c668": {
   "text": "Mein Glück fürs ganze Leben ist wohl aufgebraucht.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "914666c6",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-940445fafe": {
   "text": "Kurz vor dem letzten Abschnitt. 【temp】",
-  "status": "draft",
+  "status": "reviewed",
   "src": "f189202c",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-9d70cb35b1": {
-  "text": "Das Leben ist so schön!",
-  "status": "draft",
+  "text": "Schön, am Leben zu sein!",
+  "status": "reviewed",
   "src": "9d70cb35",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-a16887c55b": {
-  "text": "Ich würd dir echt gern helfen, aber im Kämpfen war ich schon als Kind mies.",
-  "status": "draft",
+  "text": "Ich würd dir echt gern helfen, aber kämpfen konnte ich schon als Kind nicht gut.",
+  "status": "reviewed",
   "src": "a16887c5",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-b99bbf0f7a": {
   "text": "Ich muss wenigstens das Geld für die Zugfahrt nach Hause wieder reinholen.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "b99bbf0f",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-bc8beb052c": {
-  "text": "Halt bitte durch. Ich freu mich schon auf gute Nachrichten!",
-  "status": "draft",
+  "text": "Halt durch, ja? Ich hoffe auf gute Nachrichten!",
+  "status": "reviewed",
   "src": "bc8beb05",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-cd3c49284f": {
   "text": "Wenn sie das Riesending da draußen nicht zerstören, soll was Schlimmes passieren!",
-  "status": "draft",
+  "status": "reviewed",
   "src": "cd3c4928",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-d127a1bfc8": {
   "text": "Oh, Jr., hast du kurz Zeit?",
-  "status": "draft",
+  "status": "reviewed",
   "src": "d127a1bf",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-d14a00be1c": {
   "text": "Leihst du mir ein bisschen Geld?",
-  "status": "draft",
+  "status": "reviewed",
   "src": "d14a00be",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-d96710ea48": {
   "text": "He, da seid ihr ja wieder! Wir zählen auf euch!",
-  "status": "draft",
+  "status": "reviewed",
   "src": "d96710ea",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-da134e16be": {
   "text": "Bei dem ganzen Trubel hat der Kapitän wohl keine Zeit zum Spielen, oder?",
-  "status": "draft",
+  "status": "reviewed",
   "src": "da134e16",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-de7cb2352a": {
   "text": "Ich arbeite viel lieber auf diesem Schiff!",
-  "status": "draft",
+  "status": "reviewed",
   "src": "de7cb235",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-e48dd73085": {
   "text": "Ich hab genug. Heute hatte ich einfach Pech.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "e48dd730",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-eec2751180": {
   "text": "Was? Zurück zur Föderationsflotte? Nee, ich bin raus aus der Marineinfanterie!",
-  "status": "draft",
+  "status": "reviewed",
   "src": "eec27511",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  }
 }

@@ -1,86 +1,86 @@
 {
  "ep1-03bcf09d40": {
-  "text": " morgen offiziell zurückgenommen.",
-  "status": "draft",
+  "text": " morgen offiziell fallen gelassen.",
+  "status": "reviewed",
   "src": "03bcf09d",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-0a4bd5399a": {
   "text": "Seien Sie lieber vorsichtig.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "0a4bd539",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-542b508a37": {
   "text": "Ich danke Ihnen.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "542b508a",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-582027a9ac": {
-  "text": "Ich bezweifle, dass man sie\nso leicht ziehen lässt.",
-  "status": "draft",
+  "text": "Ich bezweifle, dass sie sie\nso einfach ziehen lassen.",
+  "status": "reviewed",
   "src": "582027a9",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-64a90d39f9": {
   "text": "Was sie sich wohl\nals Nächstes einfallen lassen …",
-  "status": "draft",
+  "status": "reviewed",
   "src": "64a90d39",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-6c9796f6c4": {
   "text": "Da haben Sie ganze Arbeit geleistet.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "6c9796f6",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-7af0373ee1": {
   "text": "scheint also recht wichtig zu sein.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "7af0373e",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-990ae766bc": {
   "text": "Mizrahis 100er-Serie …",
-  "status": "draft",
+  "status": "reviewed",
   "src": "990ae766",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-a55f3cf779": {
   "text": "Ohne Sie hätten wir es nicht geschafft.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "a55f3cf7",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-d65a390623": {
-  "text": "Die Vorwürfe gegen Zweit-Miltia\nund die Kukai-Stiftung werden",
-  "status": "draft",
+  "text": "Die Anschuldigungen gegen Zweit-Miltia\nund die Kukai-Stiftung werden",
+  "status": "reviewed",
   "src": "d65a3906",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-e17515c9e1": {
-  "text": "Die Föderationsflotte bereitet\nbereits ihren Abzug vor.",
-  "status": "draft",
+  "text": "und die Föderationsflotte\nbereitet ihren Abzug vor.",
+  "status": "reviewed",
   "src": "e17515c9",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-ff8b967b85": {
-  "text": "Heute wurde die Prüfung\nder Aufzeichnungen aus dem\nUnterbewusstsein von KOS-MOS abgeschlossen.",
-  "status": "draft",
+  "text": "Die Aufzeichnungen aus dem\nUnterbewusstsein von KOS-MOS\nsind seit heute ausgewertet,",
+  "status": "reviewed",
   "src": "ff8b967b",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  }
 }

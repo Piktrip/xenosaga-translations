@@ -1,16 +1,16 @@
 {
  "ep1-u60ad5a3b3e": {
   "text": " Französisch für „Pfirsich“.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "5f9c62c9",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-u7ebd217606": {
   "text": "pêche",
-  "status": "draft",
+  "status": "reviewed",
   "src": "2ccdd6e5",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  }
 }

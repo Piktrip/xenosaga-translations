@@ -1,23 +1,23 @@
 {
  "ep1-u13e16c562b": {
   "text": "@*{15020407}{0C545448}  Wo er genau steckt, ist unklar, aber wir\n  konnten die Gegend eingrenzen.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "4014ce09",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-u644bfe6ffd": {
-  "text": "{0D02}Verdacht fällt auf Asteroiden",
-  "status": "draft",
+  "text": "{0D02}Asteroid unter Verdacht",
+  "status": "reviewed",
   "src": "9abd39ed",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-uaa4ab425b2": {
-  "text": "  Der Eindringling steckt wohl auf {0C782A2A}Asteroid\n  Lutz{0C545448} von Hamilton Heavy Industries und\n  hackt sich per Laserkommunikation in die\n  Zweite F&E-Abteilung.{0D00}{15020400}",
-  "status": "draft",
+  "text": "  Der Eindringling versteckt sich wohl auf\n  {0C782A2A}Asteroid Lutz{0C545448} von Hamilton Heavy Industries\n  und hackt sich per Laserkommunikation in\n  die Zweite F&E-Abteilung.{0D00}{15020400}",
+  "status": "reviewed",
   "src": "c32b5249",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  }
 }

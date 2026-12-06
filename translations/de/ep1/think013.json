@@ -1,16 +1,16 @@
 {
  "ep1-t0814dfe633": {
   "text": "　Laserklinge　　P\n",
-  "status": "draft",
+  "status": "reviewed",
   "src": "0c84a32b",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-t8f0d07dccc": {
   "text": "　 Absolute Abwehr\n",
-  "status": "draft",
+  "status": "reviewed",
   "src": "ffe60d70",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  }
 }

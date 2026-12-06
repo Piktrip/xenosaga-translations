@@ -1,394 +1,394 @@
 {
  "ep1-t02637b408a": {
   "text": "\n          Was sind Sonderpunkte?\n",
-  "status": "draft",
+  "status": "reviewed",
   "src": "02637b40",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-t03167519c5": {
   "text": "　Das ist der Ereignisplatz! ⇒⇒",
-  "status": "draft",
+  "status": "reviewed",
   "src": "3918512e",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-t0738657fe9": {
   "text": "　Ab jetzt greifen die Gegner an. Achten Sie auf\n　die Zugfolge, um unnötigen Schaden zu vermeiden.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "83c26987",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-t09994774d9": {
-  "text": "　Mit 6 AP ist nun ein Technikangriff möglich.\n　Geben Sie dafür die passende\n　Tastenkombination ein.",
-  "status": "draft",
+  "text": "　Mit 6 AP können Sie jetzt einen\n　Technikangriff ausführen. Geben Sie\n　die passende Tastenfolge ein.",
+  "status": "reviewed",
   "src": "0855e648",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-t0df4f55a81": {
-  "text": "　Wer in der Zugleiste (GTW) unten rechts\n　auf dem Bildschirm ganz links steht, ist\n　zuerst am Zug. Danach folgt die Figur\n　direkt rechts daneben.",
-  "status": "draft",
+  "text": "　Unten rechts auf dem Bildschirm\n　sehen Sie die Zugleiste (GTW).\n　Die Figur ganz links ist zuerst am Zug.\n　Danach folgt die Figur rechts daneben.",
+  "status": "reviewed",
   "src": "0f5e1197",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-t0ebbdfce0f": {
   "text": "\n　　　{1E1F}⇔ „Mehr kritische Treffer“\n\n　　　Erhöht die Chance auf kritische Treffer.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "f622222a",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-t13c3ffe765": {
-  "text": "　Für besiegte Gegner erhalten Sie Punkte.\n　Mit Sonderpunkten verbessern Sie Fähigkeiten\n　auch unabhängig vom Stufenaufstieg.",
-  "status": "draft",
+  "text": "　Für besiegte Gegner erhalten Sie Sonderpunkte.\n　Damit können sich die Fähigkeiten Ihrer Figuren\n　auch ohne Stufenaufstieg weiterentwickeln.",
+  "status": "reviewed",
   "src": "1d82cb09",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-t1ab3cadd6c": {
-  "text": "　Treffer mit normalen oder Technikangriffen\n　füllen die Boostleiste. Sobald sie voll ist,\n　steigt der Boost-Zähler um 1.",
-  "status": "draft",
+  "text": "　Treffer mit normalen Angriffen oder\n　Technikangriffen füllen die Boost-Leiste.\n　Ist sie voll, steigt der Boost-Zähler um 1.",
+  "status": "reviewed",
   "src": "ad766752",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-t21845d5e8b": {
   "text": "\n                   <Untermenü>\n",
-  "status": "draft",
+  "status": "reviewed",
   "src": "21845d5e",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-t25fd8e3540": {
   "text": "\n                  <Ereignisplatz>\n",
-  "status": "draft",
+  "status": "reviewed",
   "src": "25fd8e35",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-t2aa885cb41": {
   "text": "\n             <Normaler Angriff>\n",
-  "status": "draft",
+  "status": "reviewed",
   "src": "2aa885cb",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-t2b1557b6b1": {
   "text": "\n　{1E1F} Achtung: Erscheint dieses Symbol im Zug der\n　　　　　　Gegner, landen sie eher kritische Treffer!",
-  "status": "draft",
+  "status": "reviewed",
   "src": "48c7e605",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-t2bc46a667d": {
   "text": "　<Doppelobjekt einsetzen>\n　Das kostet 6 AP. Markieren Sie ein Objekt\n　und wählen Sie es mit {1E1D} aus.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "02bbd076",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-t2e239e74c3": {
   "text": "　Mit der R1- oder R2-Taste sehen Sie,\n　welche Figuren Boost nutzen können.\n\n　(Figuren ohne Boost erscheinen nicht.)",
-  "status": "draft",
+  "status": "reviewed",
   "src": "2c56d530",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-t2e770ea5c0": {
   "text": "　[POSITION] (kostet 2 AP)\n　Wechseln Sie im Kampf die Position.\n　Davon hängen mögliche Angriffe und\n　der erlittene Schaden ab.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "431a97cb",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-t31757416ab": {
-  "text": "　Sobald die Symbole aus der Zugleiste\n　verschwinden, wird die Reihenfolge neu bestimmt.\n　Nicht angezeigte Figuren können erst nach\n　der Neusortierung wieder handeln.",
-  "status": "draft",
+  "text": "　Verschwinden die Figurensymbole aus der\n　Zugleiste, wird die Reihenfolge neu bestimmt.\n　Wer nicht angezeigt wird, kann erst nach\n　dieser Neusortierung wieder handeln.",
+  "status": "reviewed",
   "src": "5a9e0798",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-t335b4d55ee": {
-  "text": "　[A.G.W.S.] (kostet 4 AP)\n　Steigen Sie in Ihr zugewiesenes A.G.W.S. ein.\n　Ohne zugewiesenes A.G.W.S. geht das nicht.",
-  "status": "draft",
+  "text": "　[A.G.W.S.] (kostet 4 AP)\n　Die Figur steigt in ihr A.G.W.S. ein.\n　Dazu muss ihr eines zugewiesen sein.",
+  "status": "reviewed",
   "src": "ca8fe44d",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-t3dad91d9e6": {
-  "text": "　Ein Technikangriff kostet 6 AP. Greifen Sie nur\n　einmal an und beenden Sie den Zug mit {1E1E},\n　bleiben 2 AP für den nächsten Zug übrig.\n　(Abwehren klappt ebenfalls.)",
-  "status": "draft",
+  "text": "　Ein Technikangriff kostet 6 AP.\n　Greifen Sie nur einmal an und beenden Sie den\n　Zug mit {1E1E}. So nehmen Sie 2 AP in den nächsten Zug mit.\n　(Das geht auch mit Abwehr.)",
+  "status": "reviewed",
   "src": "fc083858",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-t462cdb293e": {
   "text": "　Granate　　E/F\n",
-  "status": "draft",
+  "status": "reviewed",
   "src": "cd8ca369",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-t48d8b4693c": {
   "text": "　<Technikangriffe für Shion>\n　{1E1C}{1E1C}{1E1B}　 Blitzschlag\n　{1E1D}{1E1D}{1E1B}　 Zauberstrahl",
-  "status": "draft",
+  "status": "reviewed",
   "src": "f74f738e",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-t49695d5677": {
   "text": "　Warnung!\n　Angriffe mit Zusatzwaffen (Taste {1E1B}) sind pro\n　Kampf nur begrenzt oft möglich.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "4238065f",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-t4d405b5af2": {
-  "text": "　Das Objekt wirkt auf die gesamte Gruppe.\n　Dabei werden zwei Exemplare verbraucht.\n　Sie brauchen also zwei gleiche Objekte.",
-  "status": "draft",
+  "text": "　Das Objekt wirkt auf die gesamte Gruppe.\n　Dabei werden zwei Exemplare verbraucht.\n　Sie brauchen also mindestens zwei davon.",
+  "status": "reviewed",
   "src": "47150661",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-t4f4acda945": {
   "text": "　Diese Symbole erscheinen in der Zugleiste:　\n　・{1E3A}＆{1E3D}⇔ „Bio-Typ“\n　・{1E3B}＆{1E3E}⇔ „Mech-Typ“\n　・{1E3C}＆{1E3F}⇔ „Gnosis-Typ“",
-  "status": "draft",
+  "status": "reviewed",
   "src": "59008fde",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-t51c9ee9d35": {
-  "text": "　Wenn Sie nur einmal angreifen und den Zug mit {1E1E}\n　beenden, nehmen Sie 2 AP in den nächsten Zug mit.\n\n　(Abwehren klappt ebenfalls.)",
-  "status": "draft",
+  "text": "　Greifen Sie nur einmal an und beenden Sie den\n　Zug mit {1E1E}. So nehmen Sie 2 AP in den nächsten Zug mit.\n\n　(Das geht auch mit Abwehr.)",
+  "status": "reviewed",
   "src": "7d0b6477",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-t53e1070150": {
   "text": "　Es gibt keinen Befehl zum Fliehen. Um aus\n　einem Kampf zu fliehen, nutzen Sie ein\n　Fluchtpack oder Shions „Adieu“.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "d9915196",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-t58b6330442": {
-  "text": "　Rechts neben der Tastenanzeige stehen die\n　Voraussetzungen für den Angriff:\n　Munition→EP-Verbrauch→Benötigte AP.\n　Sind alle erfüllt, ist der Angriff möglich.",
-  "status": "draft",
+  "text": "　Ob der Angriff möglich ist, sehen Sie\n　rechts neben der Tastenanzeige:\n　Munition → EP-Verbrauch → nötige AP.\n　Alle Bedingungen müssen erfüllt sein.",
+  "status": "reviewed",
   "src": "6748733f",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-t5de90f768c": {
   "text": "　Mit der R1- oder R2-Taste können Sie Boost\n　auch während eines gegnerischen Angriffs nutzen.\n\n　(Ihr Zug folgt direkt nach dem des Gegners.)",
-  "status": "draft",
+  "status": "reviewed",
   "src": "813fe762",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-t5e450d51bb": {
   "text": "　{1E1C} löst meist einen physischen Angriff aus, {1E1D}\n　einen Ätherangriff. Die Beschreibungen von\n　Ätherangriffen sind rot.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "49bc0584",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-t626e205c84": {
   "text": "\n               <Technikangriffe>\n",
-  "status": "draft",
+  "status": "reviewed",
   "src": "626e205c",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-t6c22f81799": {
   "text": "\n             Effekte der Symbole\n",
-  "status": "draft",
+  "status": "reviewed",
   "src": "6c22f817",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-t7230d26efc": {
   "text": "　Ein normaler Angriff kostet 2 AP.\n　Mit 4 AP pro Zug sind also bis zu\n　zwei normale Angriffe möglich.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "eba57d5c",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-t73e088e518": {
   "text": "　Besiegen Sie diesen Gegner mit einem Technikangriff.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "7d1d9f4a",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-t7698979b33": {
   "text": "　Den Figuren sind von links nach rechts\n　{1E1C}, {1E1D} und {1E1B} zugeordnet.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "efa2e20e",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-t795b1c8861": {
-  "text": "　Drücken Sie {1E1E}, ohne vorher etwas zu tun,\n　um das Untermenü zu öffnen.",
-  "status": "draft",
+  "text": "　Drücken Sie {1E1E}, bevor Sie in diesem Zug handeln.\n　So öffnen Sie das Untermenü.",
+  "status": "reviewed",
   "src": "2bc64d51",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-t7c267efd9f": {
-  "text": "　Es gibt drei Gegnertypen. Manche Angriffe\n　wirken besonders gut gegen einen Typ.\n　Lesen Sie die Angriffsbeschreibungen.",
-  "status": "draft",
+  "text": "　Es gibt drei Gegnertypen. Manche Angriffe\n　wirken besonders gut gegen bestimmte Typen.\n　Lesen Sie dazu die Angriffsbeschreibungen.",
+  "status": "reviewed",
   "src": "e5357c9d",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-t87afa35a7d": {
-  "text": "　[S.Pkt] (Skillpunkte)\n　Erlernen Sie damit Fähigkeiten aus Zubehör.",
-  "status": "draft",
+  "text": "　[S.Pkt] (Skillpunkte)\n　Schalten Sie damit Fähigkeiten aus Zubehör frei.",
+  "status": "reviewed",
   "src": "8727b846",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-t899391a5b3": {
   "text": "　Zu den 2 AP aus dem letzten Zug kommen\n　4 AP hinzu. Das ergibt insgesamt 6 AP.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "55272b9f",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-t8bf967e58b": {
   "text": "\n                    <Boost>\n",
-  "status": "draft",
+  "status": "reviewed",
   "src": "8bf967e5",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-t9186125895": {
-  "text": "　In diesem Kampf lässt sich der Zähler schwer\n　erhöhen. Deshalb setzen wir ihn auf 2.",
-  "status": "draft",
+  "text": "　In diesem Kampf ist es schwer, Boost zu sammeln.\n　Darum setzen wir den Boost-Zähler auf 2.",
+  "status": "reviewed",
   "src": "26dbece0",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-t92e8a869d0": {
   "text": "　Energiegeschoss　　E/B\n",
-  "status": "draft",
+  "status": "reviewed",
   "src": "e16ff653",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-t9384395bf1": {
   "text": "　[E.Pkt] (Ätherpunkte)\n　Entwickeln Sie damit Ätherfähigkeiten weiter\n　oder übertragen Sie sie auf andere Figuren.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "f4443ac1",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-t9657330e83": {
   "text": "\n　　　{1E21}⇔ „Mehr Sonderpunkte“\n\n　　　Sie erhalten mehr Sonderpunkte.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "f80465eb",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-t968a293295": {
   "text": "　Besiegen Sie zuerst den Gegner rechts.\n　Er kann alle auf einmal angreifen.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "878963a7",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-t9a421b3c38": {
   "text": "　Es gibt drei Gegnertypen:\n　{1E3A}, {1E3B} und {1E3C}.\n　Bei der Zielwahl erkennen Sie sie an\n　{1E3D}, {1E3E} und {1E3F}.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "477ce205",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-t9c6839e88b": {
-  "text": "　[ÄTHER] (kostet 4 AP)\n　Setzen Sie zugewiesene Äther ein.\n　Dafür brauchen Sie EP.",
-  "status": "draft",
+  "text": "　[ÄTHER] (kostet 4 AP)\n　Setzen Sie ausgerüstete Ätherfähigkeiten ein.\n　Dafür brauchen Sie EP.",
+  "status": "reviewed",
   "src": "e936faec",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-taf67f4740f": {
-  "text": "　[OBJEKT] (kostet 3 AP)\n　Setzen Sie Objekte aus Ihrem Vorrat ein.\n　Ein W kennzeichnet mögliche Doppelobjekte.",
-  "status": "draft",
+  "text": "　[OBJEKT] (kostet 3 AP)\n　Setzen Sie Objekte aus Ihrem Vorrat ein.\n　Ein W markiert Objekte für den Doppeleinsatz.",
+  "status": "reviewed",
   "src": "36c8a691",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-tc874ea3894": {
-  "text": "　Mit der passenden Taste zieht die Figur vor\n　und ist gleich nach der gerade handelnden\n　Figur an der Reihe.",
-  "status": "draft",
+  "text": "　Drücken Sie die zugeordnete Taste. Die Figur\n　zieht vor und ist direkt nach dem laufenden\n　Zug an der Reihe.",
+  "status": "reviewed",
   "src": "1a890ec0",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-tcdd5447d4c": {
-  "text": "　[ABWEHR] (kostet 2 AP)\n　Verringert den erlittenen Schaden und\n　spart AP für einen Technikangriff an.",
-  "status": "draft",
+  "text": "　[ABWEHR] (kostet 2 AP)\n　Sie erleiden weniger Schaden und sparen\n　AP für einen Technikangriff an.",
+  "status": "reviewed",
   "src": "9a17d7fa",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-tcf06a893f8": {
   "text": "　[T.Pkt] (Technikpunkte)\n　Ändern Sie damit die Grundwerte Ihrer Figuren.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "8f82c03e",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-td64a2ae55c": {
-  "text": "\n                <Ernstkampf>\n",
-  "status": "draft",
+  "text": "\n              <Der Kampf beginnt>\n",
+  "status": "reviewed",
   "src": "d64a2ae5",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-tdf06372470": {
   "text": "　Der Gegner in der Mitte hat viele HP.\n　Besiegen Sie ihn am besten mit Technikangriffen.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "5c9ab2da",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-tee05fa8e78": {
   "text": "　<Technikangriffe für KOS-MOS>\n　{1E1C}{1E1C}{1E1B}　 R・BLADE\n　{1E1D}{1E1D}{1E1B}　 R・CANNON\n　{1E1B}          F・GSHOT oder F・MSHOT",
-  "status": "draft",
+  "status": "reviewed",
   "src": "7283c62e",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-tf047410825": {
-  "text": "　Mit Links/Rechts am Steuerkreuz wählen Sie\n　das Ziel. Drücken Sie {1E1C} oder {1E1D} für einen\n　normalen Angriff.",
-  "status": "draft",
+  "text": "　Wählen Sie Ihr Ziel mit Links oder Rechts\n　am Steuerkreuz. Mit {1E1C} oder {1E1D} führen Sie\n　einen normalen Angriff aus.",
+  "status": "reviewed",
   "src": "35641e31",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-tf0d5516905": {
   "text": "　Boost ist nur für Figuren möglich, die mindestens\n　1 Boost haben und unten rechts nicht in der\n　Zugleiste angezeigt werden.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "dc34293f",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-tf82182609a": {
-  "text": "\n　　　{1E20}⇔ „Boostleiste füllt sich schneller“\n\n　　　Die Boostleiste steigt schneller.",
-  "status": "draft",
+  "text": "\n　　　{1E20}⇔ „Boost-Leiste füllt sich schneller“\n\n　　　Treffer füllen die Leiste schneller.",
+  "status": "reviewed",
   "src": "956c76e5",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-tf9bf17a814": {
-  "text": "　Das kleine Feld links neben der Zugleiste\n　wechselt mit jedem Zug in dieser Reihenfolge:\n\n　　　{1E22}→{1E1F}→{1E20}→{1E21}",
-  "status": "draft",
+  "text": "　Das Symbol links neben der Zugleiste\n　wechselt mit jedem Zug in dieser Reihenfolge:\n\n　　　{1E22}→{1E1F}→{1E20}→{1E21}",
+  "status": "reviewed",
   "src": "e3c85aec",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  }
 }

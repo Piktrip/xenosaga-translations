@@ -1,9 +1,9 @@
 {
  "ep1-cdee76a8f6": {
   "text": "Aufzug benutzen?",
-  "status": "draft",
+  "status": "reviewed",
   "src": "cdee76a8",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  }
 }

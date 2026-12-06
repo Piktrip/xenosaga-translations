@@ -1,128 +1,128 @@
 {
  "ep1-074141b18e": {
   "text": "Ein Emulator?",
-  "status": "draft",
+  "status": "reviewed",
   "src": "074141b1",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-1b4e72388a": {
   "text": "He, KOS-MOS, warte!",
-  "status": "draft",
+  "status": "reviewed",
   "src": "1b4e7238",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-23dd008350": {
-  "text": "Meine Analyse hat bestätigt,\ndass es sich mit einer\nWahrscheinlichkeit von 99,99998 %",
-  "status": "draft",
+  "text": "Ich habe das Objekt analysiert.\nMit einer Wahrscheinlichkeit\nvon 99,99998 %",
+  "status": "reviewed",
   "src": "23dd0083",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-50294d65bd": {
-  "text": "D-du hast das Ding\nerschaffen …",
-  "status": "draft",
+  "text": "Sie … Sie haben dieses Ding\nentwickelt …",
+  "status": "reviewed",
   "src": "50294d65",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-5fa34295ac": {
-  "text": "um den Zohar-Emulator handelt,\nder an Bord der Woglinde war.",
-  "status": "draft",
+  "text": "handelt es sich um den Zohar-Emulator,\nder an Bord der Woglinde verwahrt wurde.",
+  "status": "reviewed",
   "src": "5fa34295",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-7525962a5a": {
   "text": "Wir müssen weiter.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "7525962a",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-7ea9cd7793": {
   "text": "So etwas habe ich nie in deiner\nHauptdatenbank gespeichert …",
-  "status": "draft",
+  "status": "reviewed",
   "src": "7ea9cd77",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-8467c7117f": {
   "text": "Und trotzdem …",
-  "status": "draft",
+  "status": "reviewed",
   "src": "8467c711",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-84b4e970d1": {
-  "text": "Willst du sagen, das Original\nist irgendwo anders?",
-  "status": "draft",
+  "text": "Heißt das, das Original\nist irgendwo anders?",
+  "status": "reviewed",
   "src": "84b4e970",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-933b74520d": {
   "text": "Shion!",
-  "status": "draft",
+  "status": "reviewed",
   "src": "933b7452",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-9dd97c50d0": {
-  "text": "Lauf nicht einfach allein los …",
-  "status": "draft",
+  "text": "Geh nicht einfach allein weiter …",
+  "status": "reviewed",
   "src": "9dd97c50",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-c76a937727": {
-  "text": "Sieh mal da …",
-  "status": "draft",
+  "text": "Sieh dir das an …",
+  "status": "reviewed",
   "src": "c76a9377",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-c7f169d5b6": {
-  "text": "wusstest du nichts davon …?",
-  "status": "draft",
+  "text": "wussten Sie nicht mal davon …?",
+  "status": "reviewed",
   "src": "c7f169d5",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-d0eeef7053": {
-  "text": "So hab ich sie doch\ngar nicht programmiert.",
-  "status": "draft",
+  "text": "Ich kann mich nicht erinnern,\nsie so programmiert zu haben.",
+  "status": "reviewed",
   "src": "d0eeef70",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-e921aff2a9": {
   "text": "Aber was macht der Zohar hier …?",
-  "status": "draft",
+  "status": "reviewed",
   "src": "e921aff2",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-f8154710fe": {
   "text": "… Der Zohar?",
-  "status": "draft",
+  "status": "reviewed",
   "src": "f8154710",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-f8ea704384": {
   "text": "Bestätigt …?",
-  "status": "draft",
+  "status": "reviewed",
   "src": "f8ea7043",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-ff17c93602": {
   "text": "KOS-MOS, woher\nweißt du das alles?",
-  "status": "draft",
+  "status": "reviewed",
   "src": "ff17c936",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  }
 }

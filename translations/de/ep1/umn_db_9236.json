@@ -1,24 +1,24 @@
 {
  "ep1-u059a9879ae": {
-  "text": " Der Name stammt vom {15020507}Zohar („Buch des Glanzes“){15020500},\n einem zentralen Schriftwerk der {15020507}Kabbala{15020500}.",
-  "status": "draft",
+  "text": " Der Name stammt vom {15020507}Zohar („Buch des Glanzes“){15020500},\n einem Hauptwerk der {15020507}Kabbala{15020500}.",
+  "status": "reviewed",
   "src": "16cd5da9",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-u3bd07039b8": {
-  "text": " Ein geheimnisvolles goldenes Objekt, das im Zentrum\n der Handlung der gesamten Xenosaga-Reihe steht.",
-  "status": "draft",
+  "text": " Ein geheimnisvolles goldenes Objekt, um das sich die\n Handlung der gesamten Xenosaga-Reihe dreht.",
+  "status": "reviewed",
   "src": "b0b32b97",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-uf9af0cff2d": {
   "text": "Zohar",
-  "status": "draft",
+  "status": "reviewed",
   "src": "f9af0cff",
   "note": "Name des Artefakts gemäß Glossar unverändert.",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  }
 }

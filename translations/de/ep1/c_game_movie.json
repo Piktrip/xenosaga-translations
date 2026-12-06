@@ -1,9 +1,9 @@
 {
  "ep1-c262f060da4": {
-  "text": "{0B}{0D03}Suchfehler im Film.\n\n\n{0C802020}○{0C808080}: Wiederholen\n\n{0C208020}△{0C808080}: Überspringen",
-  "status": "draft",
+  "text": "{0B}{0D03}Sprungfehler im Film.\n\n\n{0C802020}○{0C808080}: Wiederholen\n\n{0C208020}△{0C808080}: Überspringen",
+  "status": "reviewed",
   "src": "4d3c8acc",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  }
 }

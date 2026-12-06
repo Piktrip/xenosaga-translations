@@ -1,303 +1,303 @@
 {
  "ep1-05376e24b3": {
-  "text": "an Bord der Durandal.\nAlle Mann, Ausrüstung prüfen.\nKeine Spuren hinterlassen.",
-  "status": "draft",
+  "text": "an Bord der Durandal vor.\nAlle Mann, Ausrüstung prüfen.\nKeine Spuren hinterlassen.",
+  "status": "reviewed",
   "src": "05376e24",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-10d605fe7f": {
   "text": "Das Ganze ist\nverdammt anstrengend.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "10d605fe",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-1386413e49": {
-  "text": "Also echt,",
-  "status": "draft",
+  "text": "Mal ehrlich,",
+  "status": "reviewed",
   "src": "1386413e",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-1ce9d35f7b": {
-  "text": "Tut mir leid, aber sämtliche Daten\naus dem feindlichen Zentralrechner",
-  "status": "draft",
+  "text": "Leider sind sämtliche Daten\nvom feindlichen Zentralrechner",
+  "status": "reviewed",
   "src": "1ce9d35f",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-1d4cc1fc51": {
   "text": "Soll ich die Daten kopieren oder übertragen?",
-  "status": "draft",
+  "status": "reviewed",
   "src": "1d4cc1fc",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-20b3414cc6": {
-  "text": "Ich muss ständig aufpassen,\nwas ich denke. Sonst schicke ich ihm\nGedanken, die er nicht hören soll.",
-  "status": "draft",
+  "text": "Ich muss ständig aufpassen,\nwas ich denke. Sonst kriegt er Gedanken mit,\ndie ich für mich behalten will.",
+  "status": "reviewed",
   "src": "20b3414c",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-20d68c6e27": {
-  "text": "Ach, das war mir nicht klar.",
-  "status": "draft",
+  "text": "Ach, das wusste ich nicht.",
+  "status": "reviewed",
   "src": "20d68c6e",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-25c24e28c3": {
   "text": "Übertrag die Daten, schnell!",
-  "status": "draft",
+  "status": "reviewed",
   "src": "25c24e28",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-2fae23006f": {
-  "text": "Nee, so weit müssen wir ihnen\nnicht folgen. Wir müssen nur\nwissen, wohin sie wollen.",
-  "status": "draft",
+  "text": "Nee, so weit müssen wir ihnen nicht folgen.\nWir müssen bloß wissen,\nwohin sie wollen.",
+  "status": "reviewed",
   "src": "2fae2300",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-3973a85173": {
   "text": "Du nimmst kein Blatt vor den Mund, Shelley.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "3973a851",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-4347f6d93e": {
-  "text": "Das klingt für mich\nviel praktischer.",
-  "status": "draft",
+  "text": "Find ich viel praktischer.",
+  "status": "reviewed",
   "src": "4347f6d9",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-462b0192c1": {
-  "text": "Beantragt bei der Verwaltung des U.M.N.\neine Ortung.\nWir kehren zurück.",
-  "status": "draft",
+  "text": "Fordert bei der Verwaltung des U.M.N.\neine Ortung an.\nWir kehren zurück.",
+  "status": "reviewed",
   "src": "462b0192",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-47e1aac6fb": {
   "text": "Sobald er eine Waffe in der Hand hat,\nist er auf einmal\nein ganz anderer Mensch.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "47e1aac6",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-511edaa761": {
   "text": "Vermutlich.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "511edaa7",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-5212977d2c": {
   "text": "Schade …",
-  "status": "draft",
+  "status": "reviewed",
   "src": "5212977d",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-5e195575b2": {
   "text": "So lautet wohl\ndie übliche Erklärung.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "5e195575",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-5e1c959e3a": {
   "text": "Stimmt …",
-  "status": "draft",
+  "status": "reviewed",
   "src": "5e1c959e",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-66d28c10fa": {
-  "text": "Ja, mir geht’s gut, aber …\nSchau, was du angerichtet hast!",
-  "status": "draft",
+  "text": "Ja, mir geht’s gut, aber …\nSieh dir an, was du angerichtet hast!",
+  "status": "reviewed",
   "src": "66d28c10",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-6980949dc4": {
-  "text": "Nicht wirklich …",
-  "status": "draft",
+  "text": "Von wegen …",
+  "status": "reviewed",
   "src": "6980949d",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-69cdf7f356": {
   "text": "Der Kleine Meister hat ja keine Wahl.\nEr bleibt nun mal so klein,\nob er will oder nicht …",
-  "status": "draft",
+  "status": "reviewed",
   "src": "69cdf7f3",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-6ab557799d": {
   "text": "Tja, so ist das …",
-  "status": "draft",
+  "status": "reviewed",
   "src": "6ab55779",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-6c8cafac04": {
   "text": "Gut, und jetzt?",
-  "status": "draft",
+  "status": "reviewed",
   "src": "6c8cafac",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-78b52e501f": {
-  "text": "sind verloren.",
-  "status": "draft",
+  "text": "verloren gegangen.",
+  "status": "reviewed",
   "src": "78b52e50",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-798367566e": {
   "text": "Unglaublich …",
-  "status": "draft",
+  "status": "reviewed",
   "src": "79836756",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-79c2687de7": {
-  "text": "muss praktisch sein, wenn du dich\nmit deiner Schwester vernetzen kannst.",
-  "status": "draft",
+  "text": "das ist schon praktisch, wenn du dich\nmit deiner Schwester vernetzen kannst.",
+  "status": "reviewed",
   "src": "79c2687d",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-83b16b7330": {
-  "text": "Du brauchst auch nicht\ndieses lästige Ding hier.",
-  "status": "draft",
+  "text": "Und dieses lästige Ding hier\nbrauchst du auch nicht.",
+  "status": "reviewed",
   "src": "83b16b73",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-8c0ea22627": {
-  "text": "Da schreib ich ihm\nlieber gleich einen Brief.",
-  "status": "draft",
+  "text": "Da wär’s einfacher,\nihm einen Brief zu schreiben.",
+  "status": "reviewed",
   "src": "8c0ea226",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-924e6d49b2": {
   "text": "Kann ich doch nichts für!",
-  "status": "draft",
+  "status": "reviewed",
   "src": "924e6d49",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-9b2cabc7e1": {
   "text": "Eroberungslust, der Drang nach\nabsoluter Macht und der Wunsch\nnach einer richtig großen … Waffe.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "9b2cabc7",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-a6806f2669": {
   "text": "Alles okay, Mary?",
-  "status": "draft",
+  "status": "reviewed",
   "src": "a6806f26",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-a93277402a": {
   "text": "Würde ich nicht sagen. Ihre Gedanken\nspringen ständig hin und her.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "a9327740",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-a96f97f66f": {
-  "text": "Du kannst doch mit Kaiser\nper Telepathie reden, Kleiner Meister?",
-  "status": "draft",
+  "text": "Du kannst doch telepathisch mit Kaiser\nreden, Kleiner Meister?",
+  "status": "reviewed",
   "src": "a96f97f6",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-b156d4f892": {
-  "text": "Sie haben den Code zur manuellen\nÜbersteuerung schon eingegeben …\nDie Partitionen werden gelöscht.",
-  "status": "draft",
+  "text": "Sie haben den Code zur manuellen\nÜbersteuerung bereits eingegeben …\nDie Partitionen werden gelöscht.",
+  "status": "reviewed",
   "src": "b156d4f8",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-b5a670d1ad": {
-  "text": "Das kommt von den ganzen miesen\nActionfilmen, die du dir immer ansiehst!",
-  "status": "draft",
+  "text": "Das kommt von den ganzen billigen\nActionfilmen, die du dir dauernd reinziehst!",
+  "status": "reviewed",
   "src": "b5a670d1",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-bc67c43e21": {
-  "text": "Wobei der Kleine Meister\nwohl einfach einen Komplex\nwegen seiner Größe hat.",
-  "status": "draft",
+  "text": "Wobei der Kleine Meister wohl\nbloß einen Komplex hat,\nweil er so klein ist.",
+  "status": "reviewed",
   "src": "bc67c43e",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-c4e24d5cdf": {
-  "text": "Mach du einfach den Kopf frei\nund warte auf mich.",
-  "status": "draft",
+  "text": "Mach du den Kopf frei\nund warte auf mich.",
+  "status": "reviewed",
   "src": "c4e24d5c",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-cc52f0189d": {
   "text": "Wir sind Menschen, keine Realianer.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "cc52f018",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-d03dbcc4bb": {
-  "text": "Aber ich find den Kleinen Meister\nauch so ziemlich attraktiv.",
-  "status": "draft",
+  "text": "Aber ich find den Kleinen Meister\nso, wie er ist, ziemlich attraktiv.",
+  "status": "reviewed",
   "src": "d03dbcc4",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-d866ee65eb": {
-  "text": "Mary, in zwei Minuten fliegen wir ab.\nBeeil dich, ja?",
-  "status": "draft",
+  "text": "Mary, in zwei Minuten legen wir ab.\nKomm schnell zurück, ja?",
+  "status": "reviewed",
   "src": "d866ee65",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-df5a21bdcf": {
-  "text": "Wir sind im feindlichen\nZentralrechner.",
-  "status": "draft",
+  "text": "Wir haben Zugriff auf den\nfeindlichen Zentralrechner.",
+  "status": "reviewed",
   "src": "df5a21bd",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-e11f9df88e": {
-  "text": "Beeilt euch mit den Vorbereitungen\nfür unsere Aufnahme",
-  "status": "draft",
+  "text": "Bereitet zügig alles für\nunsere Aufnahme",
+  "status": "reviewed",
   "src": "e11f9df8",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-ec14510bbb": {
-  "text": "Sie haben eine Rettungskapsel gestartet.\nSollen wir sie verfolgen?",
-  "status": "draft",
+  "text": "Sie haben eine Rettungskapsel ausgeschleust.\nSollen wir sie verfolgen?",
+  "status": "reviewed",
   "src": "ec14510b",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-f650f41a78": {
   "text": "Ah … ups.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "f650f41a",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  }
 }

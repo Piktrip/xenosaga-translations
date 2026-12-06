@@ -1,16 +1,16 @@
 {
  "ep1-ua0675841bd": {
   "text": " Drohne, die in Kampfsimulationen als Ziel dient.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "1df4c6e7",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-ub639ddf38b": {
   "text": "Zieldrohne",
-  "status": "draft",
+  "status": "reviewed",
   "src": "b639ddf3",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  }
 }

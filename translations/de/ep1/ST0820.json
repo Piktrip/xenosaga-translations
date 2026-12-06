@@ -1,58 +1,58 @@
 {
  "ep1-80517103dc": {
   "text": "(Zum Gehen die R2-Taste gedrückt halten.)",
-  "status": "draft",
+  "status": "reviewed",
   "src": "80517103",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-a4236dfd82": {
   "text": "Segmentadresse Nr. 4 entschlüsselt.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "a4236dfd",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-acd2de56a9": {
-  "text": "(Auf diesem Boden hallen meine Schritte wohl.)",
-  "status": "draft",
+  "text": "(Auf dem Boden hier hallt jeder Schritt.)",
+  "status": "reviewed",
   "src": "acd2de56",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-afaadff6d1": {
   "text": "– Sicherheitsabteilung“",
-  "status": "draft",
+  "status": "reviewed",
   "src": "afaadff6",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-b7ebc42525": {
-  "text": "„Außer Betrieb. Diese Tür lässt sich derzeit von hier aus nicht öffnen. Bitte entschuldigen Sie die Umstände.\n",
-  "status": "draft",
+  "text": "„Außer Betrieb. Diese Tür lässt sich zurzeit von dieser Seite nicht öffnen. Wir bitten um Verständnis.\n",
+  "status": "reviewed",
   "src": "b7ebc425",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-cc10bf1350": {
   "text": "Als Segmentadresse Nr. 4 gekennzeichnet.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "cc10bf13",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-cc1c33a7d3": {
   "text": "(Nicht rennen, sonst wird der Feind aufmerksam.)",
-  "status": "draft",
+  "status": "reviewed",
   "src": "cc1c33a7",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-ce0fc6c7c7": {
   "text": "Segmentadresse Nr. 4 entdeckt.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "ce0fc6c7",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  }
 }

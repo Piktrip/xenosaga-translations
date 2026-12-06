@@ -1,23 +1,23 @@
 {
  "ep1-u78fed2db7a": {
-  "text": " Wiederholte elektrische Entladungen im Gehirn und\n wiederholte Nervenimpulse im limbischen System\n beschleunigen bestimmte Nervenverbindungen dauerhaft\n oder öffnen ganz neue Nervenbahnen.",
-  "status": "draft",
+  "text": " Wiederholte elektrische Entladungen im Gehirn und\n wiederholte Impulse im limbischen System beschleunigen\n die Reizleitung auf bestimmten Nervenbahnen dauerhaft\n oder erschließen ganz neue Bahnen.",
+  "status": "reviewed",
   "src": "fde9e268",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-uf2936a509e": {
   "text": " Als Kindling gilt jeder Vorgang, der die emotionale\n Verfassung der betroffenen Person dauerhaft verändert.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "3fab5ed7",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-uf2d036ef32": {
   "text": "Kindling",
-  "status": "draft",
+  "status": "reviewed",
   "src": "f2d036ef",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  }
 }

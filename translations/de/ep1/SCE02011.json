@@ -1,23 +1,23 @@
 {
  "ep1-37dc29d63d": {
   "text": "Hier ist wohl niemand …",
-  "status": "draft",
+  "status": "reviewed",
   "src": "37dc29d6",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-9e1fab92bf": {
   "text": "So … endlich begegnen wir uns.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "9e1fab92",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-c71fce31dc": {
   "text": "Wo aber ist dein wahres Ich?",
-  "status": "draft",
+  "status": "reviewed",
   "src": "c71fce31",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  }
 }

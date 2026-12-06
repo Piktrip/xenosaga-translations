@@ -1,58 +1,58 @@
 {
  "ep1-u1c98a68582": {
   "text": "Prokurator",
-  "status": "draft",
+  "status": "reviewed",
   "src": "1c98a685",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-u4dd5b69ee4": {
-  "text": " Der Prokurator vermittelt zwischen dem Nutzer und\n dem Mailporter. Um Nachrichten zu senden oder\n zu empfangen, genügt ein Auftrag an den Prokurator.\n Der Nutzer muss den Mailporter nicht selbst bedienen.",
-  "status": "draft",
+  "text": " Der Prokurator vermittelt zwischen dem Nutzer und\n dem Mailporter. Ein Auftrag an den Prokurator genügt,\n um E-Mails zu senden oder zu empfangen. Der Nutzer\n muss sich nicht selbst an den Mailporter wenden.",
+  "status": "reviewed",
   "src": "53a71aef",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-u6001d85c7d": {
-  "text": " Auch Umgebungssimulator und Datenbank lassen sich \n per Prokurator nutzen, mit einem passenden Plug-in.",
-  "status": "draft",
+  "text": " Per Prokurator lassen sich auch Umgebungssimulator\n und Datenbank nutzen. Dafür ist ein spezielles Plug-in nötig.",
+  "status": "reviewed",
   "src": "dd738e30",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-u75c046ffe2": {
-  "text": " Ein KI-Agent, der im Auftrag des Nutzers Dienste\n aus dem U.M.N. abruft.",
-  "status": "draft",
+  "text": " Ein KI-Agent, der im Auftrag des Nutzers Dienste\n des U.M.N. abruft.",
+  "status": "reviewed",
   "src": "6a220dae",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-ua036f89930": {
   "text": " Shion hat ihn übrigens durch einen Prokurator\n ersetzt, den sie selbst entwickelt hat: Bunnie.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "9bfaa4b8",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-ua38f49a947": {
-  "text": " Ein kleinerer Prokurator steckt in Mobilgeräten\n wie dem Connection Gear. In Vectors RIOS-Serie\n heißt der eingebaute Prokurator ANGE.",
-  "status": "draft",
+  "text": " Auf Mobilgeräten wie dem Connection Gear läuft eine\n kleinere Ausführung des Prokurators. In Vectors\n RIOS-Serie heißt der vorinstallierte Prokurator ANGE.",
+  "status": "reviewed",
   "src": "058f3f2b",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-ud2cf66fa6e": {
   "text": " Meist erhält der Prokurator seine Aufträge mündlich.\n Für manche komplexen Vorgänge braucht es eine Tastatur.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "bce54fba",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-ue4fa728f85": {
-  "text": " Ohne Prokurator findet man sich im gewaltigen\n Informationsnetz des U.M.N. kaum zurecht. Er nimmt\n dem Nutzer dort die meisten Routineaufgaben ab.\n So überwacht etwa eine KI namens „Mailporter“\n den Versand und Empfang von Nachrichten.",
-  "status": "draft",
+  "text": " Ein Prokurator ist im gewaltigen Informationsnetz\n des U.M.N. unverzichtbar. Er nimmt dem Nutzer die\n meisten Routineaufgaben ab. Beispielsweise\n überwacht eine KI namens „Mailporter“ den Versand\n und Empfang von E-Mails.",
+  "status": "reviewed",
   "src": "313ebc45",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  }
 }

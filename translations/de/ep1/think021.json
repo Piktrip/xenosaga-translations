@@ -1,30 +1,30 @@
 {
  "ep1-tab6fc4a6ac": {
-  "text": "　Boosterleistung um 50 % gesunken!\n　(Konter-Boost 50 %)",
-  "status": "draft",
+  "text": "　Boosterleistung auf 50 % gesunken!\n　(Konter-Boost 50 %)",
+  "status": "reviewed",
   "src": "cef8d157",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-tadc9652e35": {
   "text": "　Booster deaktiviert!\n(Konter-Boost deaktiviert)",
-  "status": "draft",
+  "status": "reviewed",
   "src": "038a9770",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-tc8c061b788": {
-  "text": "　Boosterleistung zu 50 % wiederhergestellt!\n(Konter-Boost 50 %)",
-  "status": "draft",
+  "text": "　Boosterleistung wieder bei 50 %!\n(Konter-Boost 50 %)",
+  "status": "reviewed",
   "src": "4b69de2a",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-teeed74d772": {
-  "text": "　Boosterleistung um 25 % gesunken!\n　(Konter-Boost 25 %)",
-  "status": "draft",
+  "text": "　Boosterleistung auf 25 % gesunken!\n　(Konter-Boost 25 %)",
+  "status": "reviewed",
   "src": "708d3a61",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  }
 }

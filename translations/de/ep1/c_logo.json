@@ -1,51 +1,51 @@
 {
  "ep1-c07d9c74c3b": {
   "text": "Zu wenig Platz auf der PS2-Speicherkarte\n\nin Slot 2.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "07d9c74c",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-c10c7a6d313": {
   "text": "\n\nOhne Speichern fortfahren?\n\n{0C802020}○{0C808080} Ja / {0C202080}×{0C808080} Nein",
-  "status": "draft",
+  "status": "reviewed",
   "src": "14d452c9",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-c12393b0c36": {
   "text": "PS2-Speicherkarte fehlt.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "12393b0c",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-c2c920855e6": {
   "text": "Zu wenig Platz auf den PS2-Speicherkarten\n\nin Slot 1 und Slot 2.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "2c920855",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-c34e3f57112": {
   "text": "Zu wenig Platz auf der PS2-Speicherkarte\n\nin Slot 1.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "34e3f571",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-ce1f1454e8f": {
   "text": "Bitte stecken Sie eine PS2-Speicherkarte mit\n\nmindestens 165 KB freiem Platz in Slot 1 oder 2.\n\n\n\n{0C202080}×{0C808080} Abbruch",
-  "status": "draft",
+  "status": "reviewed",
   "src": "06fbf350",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-ce37f167cdd": {
   "text": "\n\nZum Speichern wird eine PS2-Speicherkarte mit\n\nmindestens 165 KB freiem Platz benötigt.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "e37f167c",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  }
 }

@@ -1,30 +1,30 @@
 {
  "ep1-u095ed8976c": {
-  "text": " Eine Doppelspaltoptik sitzt im Sensorbereich eines\n A.G.W.S. oder eines anderen Kampffahrzeugs.\n (Militärische A.G.W.S. tragen sie an der Brust,\n Vectors Modelle auf Hüfthöhe.)",
-  "status": "draft",
+  "text": " Das System besteht aus einem Doppelspaltobjektiv im\n Sensorbereich eines A.G.W.S. oder eines anderen\n Kampffahrzeugs. (Bei Militär-A.G.W.S. sitzt es an\n der Brust, bei Vectors Modellen an der Hüfte.)",
+  "status": "reviewed",
   "src": "a68a7d5e",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-u4f476dbd1c": {
-  "text": " Das Gerät arbeitet nach einem ähnlichen Prinzip wie\n der Doppelspaltversuch zur Lichtinterferenz,\n der in der Quantenphysik häufig eingesetzt wird.",
-  "status": "draft",
+  "text": " Das Gerät beruht auf einem ähnlichen Prinzip wie\n der in der Quantenphysik gebräuchliche\n Doppelspaltversuch zur Lichtinterferenz.",
+  "status": "reviewed",
   "src": "d98fdb04",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-uc94176f27f": {
   "text": " Kurz für „Double Slot Sensory System“\n (Doppelspaltsensorsystem). Gesprochen „D-dreifach-S“.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "58104314",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-ud3c0afbb43": {
   "text": " Vector Industries entwickelte das Gerät, um Gnosis\n im imaginären Raum aufzuspüren.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "be2be6bb",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  }
 }

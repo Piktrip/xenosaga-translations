@@ -1,9 +1,9 @@
 {
  "ep1-5b3da7fcb0": {
   "text": "Wegen eines Notfalls sind derzeit alle Bereiche ab hier gesperrt.\n",
-  "status": "draft",
+  "status": "reviewed",
   "src": "5b3da7fc",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  }
 }

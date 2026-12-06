@@ -1,23 +1,23 @@
 {
  "ep1-u747a2658d0": {
   "text": "Weißung",
-  "status": "draft",
+  "status": "reviewed",
   "src": "747a2658",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-uba7fc1f51a": {
   "text": " Bei Shion und Cherenkov kam es fast zur Weißung.\n Cherenkov verwandelte sich später in eine Gnosis.\n Ob Shion dasselbe bevorsteht, ist unbekannt.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "931202e2",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-ucd5cd8044b": {
   "text": " Bei diesem Phänomen wird ein Mensch, den eine Gnosis\n berührt, völlig weiß und zerfällt zu Staub.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "d54d2262",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  }
 }

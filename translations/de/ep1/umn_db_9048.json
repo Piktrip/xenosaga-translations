@@ -1,23 +1,23 @@
 {
  "ep1-u6b9e7c70ed": {
   "text": "Dragon Skull",
-  "status": "draft",
+  "status": "reviewed",
   "src": "6b9e7c70",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-u80186532df": {
-  "text": " KOS-MOS feuerte damit einen Signalsender ab,\n um Vectors Hauptsitz die Transferkoordinaten der\n Gnosis zu übermitteln.",
-  "status": "draft",
+  "text": " KOS-MOS feuerte damit einen Signalsender ab,\n um der Vector-Zentrale die Transferkoordinaten\n der Gnosis zu übermitteln.",
+  "status": "reviewed",
   "src": "7c62748b",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-uc7dd99c861": {
   "text": " Eine vielseitige Schienenkanone, die verschiedene\n Munitionsarten verschießen kann.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "f2d7fdb7",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  }
 }

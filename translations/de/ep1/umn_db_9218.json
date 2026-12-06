@@ -1,16 +1,16 @@
 {
  "ep1-u0e1d14a218": {
   "text": "Variante",
-  "status": "draft",
+  "status": "reviewed",
   "src": "0e1d14a2",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-u56dbf50768": {
   "text": " Der Zentralrechner „Pieta“ besteht aus zahlreichen\n Prozessoren. Abgesehen vom Hauptprozessor werden\n sie alle als Varianten bezeichnet.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "d2948c38",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  }
 }

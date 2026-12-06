@@ -1,30 +1,30 @@
 {
  "ep1-2397347744": {
   "text": "Eine Störung in der Raumzeit. ",
-  "status": "draft",
+  "status": "reviewed",
   "src": "23973477",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-5675a41813": {
   "text": "Hineinspringen?",
-  "status": "draft",
+  "status": "reviewed",
   "src": "5675a418",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-b1edca37d5": {
-  "text": "„←Wald\n",
-  "status": "draft",
+  "text": "„← Wald\n",
+  "status": "reviewed",
   "src": "af4b1eae",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-d42951b2e7": {
-  "text": " →Kirche“",
-  "status": "draft",
+  "text": " → Kirche“",
+  "status": "reviewed",
   "src": "50ffb4c1",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  }
 }

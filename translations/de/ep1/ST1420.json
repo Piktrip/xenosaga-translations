@@ -1,9 +1,9 @@
 {
  "ep1-9a8355d92a": {
   "text": "Das sieht aus wie ein Auto.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "9a8355d9",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  }
 }

@@ -1,23 +1,23 @@
 {
  "ep1-ub92717ad28": {
   "text": "{0D02}Ich investiere in Alkimia",
-  "status": "draft",
+  "status": "reviewed",
   "src": "53251698",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-uc731658c87": {
   "text": "  Deshalb {0C808080}investiere ich in Alkimia\n  Industries{0C545448}.{0D00}{15020400}",
-  "status": "draft",
+  "status": "reviewed",
   "src": "6ccf289b",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-uca5c918ba3": {
-  "text": "{0C545448}  Ich glaube, dass die Forschung von {0C308080}Alkimia\n  Industries {0C545448}helfen kann, leistungsfähigere\n  Strahlenwaffen zu entwickeln. Damit ließe\n  sich {0C808080}auf lange Sicht der wachsenden\n  Kampfkraft der Gnosis etwas entgegensetzen.{0C545448}",
-  "status": "draft",
+  "text": "{0C545448}  Ich glaube, dass {0C308080}Alkimia Industries{0C545448} mit\n  seinem Forschungsschwerpunkt dazu beitragen\n  könnte, Strahlenwaffen leistungsfähiger\n  zu machen. Damit ließe sich {0C808080}auf lange Sicht\n  der wachsenden Kampfkraft der Gnosis etwas\n  entgegensetzen.{0C545448}",
+  "status": "reviewed",
   "src": "94ef9329",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  }
 }

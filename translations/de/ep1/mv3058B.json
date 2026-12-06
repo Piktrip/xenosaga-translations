@@ -1,240 +1,240 @@
 {
  "ep1-m022a5b7582": {
-  "text": "Es freut mich …\ndass ich helfen kann.",
-  "status": "draft",
+  "text": "Es freut mich, Ihnen …\nhelfen zu können.",
+  "status": "reviewed",
   "src": "987365bf",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-m1c7ef12651": {
-  "text": "Ich versuch’s!",
-  "status": "draft",
+  "text": "Ich zieh’s durch!",
+  "status": "reviewed",
   "src": "fefdc998",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-m1ea6ee1c53": {
-  "text": "Du Idiot! Hör auf zu jammern\nund tu was dagegen!",
-  "status": "draft",
+  "text": "Du Idiot! Hör auf zu jammern\nund mach was!",
+  "status": "reviewed",
   "src": "f45a292e",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-m2b041a504a": {
-  "text": "Was wirst du tun?",
-  "status": "draft",
+  "text": "Was hast du vor?",
+  "status": "reviewed",
   "src": "ef5bc3b4",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-m324fc47095": {
-  "text": "Bitte stabilisieren Sie\nsolange das Schiff.",
-  "status": "draft",
+  "text": "Halten Sie das Schiff bitte\nin der Zwischenzeit stabil.",
+  "status": "reviewed",
   "src": "cb44f9b1",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-m4214eac9b5": {
   "text": "Etwas stimmt nicht …",
-  "status": "draft",
+  "status": "reviewed",
   "src": "af665c4c",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-m48ad72d426": {
-  "text": "Unmöglich! Laut Anzeige\nist alles im grünen Bereich!",
-  "status": "draft",
+  "text": "Unmöglich! Die ganze Steuerung\nist im grünen Bereich!",
+  "status": "reviewed",
   "src": "60d87a6d",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-m4a88888cf7": {
   "text": "Sag ich doch! Wir kommen\nviel zu steil rein!",
-  "status": "draft",
+  "status": "reviewed",
   "src": "31f9422c",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-m4e992c752c": {
   "text": "Bitte, KOS-MOS!",
-  "status": "draft",
+  "status": "reviewed",
   "src": "2c6ac247",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-m58b97a2ae5": {
   "text": "Zur Brücke!",
-  "status": "draft",
+  "status": "reviewed",
   "src": "3bf025bd",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-m592641e7c7": {
   "text": "Warte!",
-  "status": "draft",
+  "status": "reviewed",
   "src": "73a827f8",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-m6699aa7342": {
   "text": "KOS-MOS! Tu’s nicht …!",
-  "status": "draft",
+  "status": "reviewed",
   "src": "73643181",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-m6f24ade220": {
   "text": "Aber dabei verbrennst du!",
-  "status": "draft",
+  "status": "reviewed",
   "src": "087ddf35",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-m6f68e9553f": {
-  "text": "Bitte hör auuuf!",
-  "status": "draft",
+  "text": "Bitte, hör auuuf!",
+  "status": "reviewed",
   "src": "3792df03",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-m78b50152ff": {
   "text": "Außenhülle überhitzt!",
-  "status": "draft",
+  "status": "reviewed",
   "src": "7e6f35f8",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-m8013a69625": {
   "text": "Das ist doch Wahnsinn!\nWas willst du damit erreichen?!",
-  "status": "draft",
+  "status": "reviewed",
   "src": "c6ce5741",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-m83b64306e8": {
   "text": "Mehr lässt sich der\nLogikantrieb nicht neigen!",
-  "status": "draft",
+  "status": "reviewed",
   "src": "cf1a4fac",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-m8a00207297": {
   "text": "Die Heckluke ist offen!",
-  "status": "draft",
+  "status": "reviewed",
   "src": "56e2833a",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-m8c018b5306": {
-  "text": "Trümmer haben unsere\nBahnstabilisatoren beschädigt!",
-  "status": "draft",
+  "text": "Apogäums- und Eintrittsstabilisatoren\nvon Trümmern beschädigt!",
+  "status": "reviewed",
   "src": "9ffaa71f",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-m9102303f4f": {
   "text": "Du bist …?",
-  "status": "draft",
+  "status": "reviewed",
   "src": "bb49cad1",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-m97bb92e43d": {
   "text": "Halte ich diese Position eine Minute\nund 20 Sekunden, ist die Elsa gerettet.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "d99a6a4e",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-m9c6ef0d183": {
   "text": "Willst du verglühen?!",
-  "status": "draft",
+  "status": "reviewed",
   "src": "f963e1ab",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-ma48d077c3a": {
   "text": "Shion, ich schirme die Elsa\nmit meinem Energiefeld ab.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "a8bafc71",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-mb9222d72b1": {
   "text": "Geht nicht!\nDie Steuerung reagiert nicht!",
-  "status": "draft",
+  "status": "reviewed",
   "src": "f47cc504",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-mba26519bfe": {
-  "text": "Was?! Welcher Idiot war das?!",
-  "status": "draft",
+  "text": "Was?! Welcher Idiot macht das?!",
+  "status": "reviewed",
   "src": "ad28db99",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-mbe998bd5ee": {
   "text": "Dann korrigier’s!",
-  "status": "draft",
+  "status": "reviewed",
   "src": "8a7c1126",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-mc276a137d6": {
   "text": "Hör sofort auf!",
-  "status": "draft",
+  "status": "reviewed",
   "src": "85fb0c34",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-mc5aa117556": {
-  "text": "Gib deinen Schmerz …\nmir …",
-  "status": "draft",
+  "text": "Überlass deinen Schmerz …\nmir …",
+  "status": "reviewed",
   "src": "7d7d61a0",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-mdda749a1fc": {
-  "text": "Das gibt’s nicht …",
-  "status": "draft",
+  "text": "Das kann nicht sein …?!",
+  "status": "reviewed",
   "src": "e1d8cd09",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-me87901bfe2": {
   "text": "Außenkameras zerstört!",
-  "status": "draft",
+  "status": "reviewed",
   "src": "8fa6d64a",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-mebe659c499": {
   "text": "Was?! Ich hör dich nicht!",
-  "status": "draft",
+  "status": "reviewed",
   "src": "fb60bafb",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-mf52f479253": {
-  "text": "Sollen wir von innen verglühen?!",
-  "status": "draft",
+  "text": "Will der uns von innen grillen?!",
+  "status": "reviewed",
   "src": "efe5e0f2",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-mf7ca95629f": {
   "text": "Tony!",
-  "status": "draft",
+  "status": "reviewed",
   "src": "52e7333a",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-mf895b0aedc": {
   "text": "KOS-MOS!!",
-  "status": "draft",
+  "status": "reviewed",
   "src": "8498c2af",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  }
 }

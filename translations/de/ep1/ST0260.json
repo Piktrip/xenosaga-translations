@@ -1,16 +1,16 @@
 {
  "ep1-306fd4dfe8": {
   "text": "Sprung zum Ereignis.\n",
-  "status": "draft",
+  "status": "reviewed",
   "src": "306fd4df",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-5f160f6058": {
   "text": "Bosskampf wird gestartet.\n",
-  "status": "draft",
+  "status": "reviewed",
   "src": "5f160f60",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  }
 }

@@ -1,24 +1,24 @@
 {
  "ep1-u7486425583": {
-  "text": " Sie erhielt den Namen „Betty“, weil ihre persönlichen\n Sachen mit einem „B“ monogrammiert waren.",
-  "status": "draft",
+  "text": " Ihre persönlichen Sachen trugen ein „B“ als\n Monogramm. Daher erhielt sie den Namen „Betty“.",
+  "status": "reviewed",
   "src": "48d62b83",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-ub908f30d26": {
   "text": "Betty",
-  "status": "draft",
+  "status": "reviewed",
   "src": "b908f30d",
   "note": "Eigenname unverändert.",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-uff3521bb16": {
   "text": " Ein durch Verwandlung entstandenes Gnosis-Exemplar\n im Besitz der Kukai-Stiftung.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "ad770d52",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  }
 }

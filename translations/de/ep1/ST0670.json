@@ -1,30 +1,30 @@
 {
  "ep1-345fd7fb31": {
   "text": "Das sind autonome Kampfterminals, kurz Auto-Techs! Bleib auf der Hut!",
-  "status": "draft",
+  "status": "reviewed",
   "src": "345fd7fb",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-9ca4142934": {
   "text": "Die Eindringlinge sind am Katapult!!",
-  "status": "draft",
+  "status": "reviewed",
   "src": "9ca41429",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-a3c68ba241": {
-  "text": "Das Schiff übernehmen wir!!",
-  "status": "draft",
+  "text": "Wir kümmern uns ums Schiff!!",
+  "status": "reviewed",
   "src": "a3c68ba2",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-a620a906f7": {
-  "text": "Tja, tut mir leid, Kleine, jetzt bist du dran!! Das Katapult ist ganz unten im Schiff.",
-  "status": "draft",
+  "text": "Sorry, Kleine, das musst du übernehmen!! Das Katapult ist ganz unten im Schiff.",
+  "status": "reviewed",
   "src": "a620a906",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  }
 }

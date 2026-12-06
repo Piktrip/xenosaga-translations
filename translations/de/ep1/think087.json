@@ -1,107 +1,107 @@
 {
  "ep1-t116a5868ff": {
-  "text": "Albedo\n„Sie glauben, mit dem Spielzeug\n　können Sie mich besiegen?“",
-  "status": "draft",
+  "text": "Albedo\n„Sie glauben, Sie können mich\n　mit diesem Spielzeug besiegen?“",
+  "status": "reviewed",
   "src": "daa50e3d",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-t2640b8d4da": {
   "text": "　Dunkles Omen　　E\n",
-  "status": "draft",
+  "status": "reviewed",
   "src": "e81924ca",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-t3086d7ffc5": {
   "text": "　Dämonenblick – Seele　　S\n　　HP-Entzug",
-  "status": "draft",
+  "status": "reviewed",
   "src": "c2fed396",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-t4471880817": {
   "text": "　Weißes Licht\n　　Entfernt alle Statusveränderungen",
-  "status": "draft",
+  "status": "reviewed",
   "src": "3588351a",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-t4c8c12d0b4": {
   "text": "　Dämonentrug　　S\n　　Tempo 50",
-  "status": "draft",
+  "status": "reviewed",
   "src": "392bb645",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-t6a8048cc3b": {
-  "text": "　Seelenzorn　　S\n　　Äther-ANG fokussiert",
-  "status": "draft",
+  "text": "　Seelenzorn　　S\n　　Setzt auf Ätherangriffe",
+  "status": "reviewed",
   "src": "a5e127be",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-taddad58986": {
   "text": "　Phönixflügel　　E\n",
-  "status": "draft",
+  "status": "reviewed",
   "src": "e363afdf",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-tb19d6a7377": {
   "text": "　Dunkler Prophet\n　　EP-Entzug",
-  "status": "draft",
+  "status": "reviewed",
   "src": "0bed5a33",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-tc97ef1739a": {
   "text": "　Rubinfaust　　P\n　　Panzerung zerstört",
-  "status": "draft",
+  "status": "reviewed",
   "src": "a9a56931",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-td14b8f35b6": {
   "text": "　Ewiges Relikt\n　　Verlust",
-  "status": "draft",
+  "status": "reviewed",
   "src": "c4c5b1a6",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-td420b89e61": {
   "text": "　Schattenregen　　Ｅ\n",
-  "status": "draft",
+  "status": "reviewed",
   "src": "3285bd3c",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-td659a90ea8": {
   "text": "　Dämonenblick – Nebel　　S\n　　Konfusion + EP-Verlust",
-  "status": "draft",
+  "status": "reviewed",
   "src": "a23382ac",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-tdcd1d4d2ce": {
   "text": "　Lichtsäule　　E\n",
-  "status": "draft",
+  "status": "reviewed",
   "src": "1f19a834",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-tecb82c3cf6": {
   "text": "　Gefallener Engel　　E\n　　",
-  "status": "draft",
+  "status": "reviewed",
   "src": "19daa4cf",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-tef1c1b5e7d": {
   "text": "　Schwarm　　P\n",
-  "status": "draft",
+  "status": "reviewed",
   "src": "0083f6bc",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  }
 }

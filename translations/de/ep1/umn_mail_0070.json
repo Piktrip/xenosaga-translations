@@ -1,40 +1,40 @@
 {
  "ep1-u3dbf33145e": {
   "text": " ┃Technik     │{0C308080}R・HAMMER{0C808080}           ┃",
-  "status": "draft",
+  "status": "reviewed",
   "src": "7525eec4",
   "note": "„Technik“ als Spaltenkürzel wie in 0041 und 0066.",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-u672e7c2f81": {
   "text": " ┃Technik     │{0C308080}S・CHAIN{0C808080}            ┃",
-  "status": "draft",
+  "status": "reviewed",
   "src": "561e1a64",
   "note": "„Technik“ als Spaltenkürzel wie in 0041 und 0066.",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-u7cb319aa8e": {
   "text": "{0D02}Technikangriff freigegeben (3)",
-  "status": "draft",
+  "status": "reviewed",
   "src": "184253e4",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-ud7ed7db852": {
   "text": "  @*{0C782A2A}・KOS-MOS kann nun zwei neue\n    Technikangriffe einsetzen.{0C808080}",
-  "status": "draft",
+  "status": "reviewed",
   "src": "4e71d485",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-ue3c93d8990": {
   "text": "  Vector Industries, Inc.\n   Erste F&E-Abteilung / Kontakt: Lane",
-  "status": "draft",
+  "status": "reviewed",
   "src": "07b6e8ec",
   "note": "„Contact“ in der Signatur bedeutet Ansprechpartner, nicht Kontakt (U-DO).",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  }
 }

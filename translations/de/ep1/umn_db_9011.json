@@ -1,37 +1,37 @@
 {
  "ep1-u447248edbe": {
   "text": " Künstliches menschenähnliches Lebewesen.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "6ea492e8",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-udbf8091acd": {
   "text": " Der Begriff „Android“ ist erstmals im Roman\n „{15020507}Die Eva der Zukunft{15020500}“ von Villiers de L’Isle Adam\n (1838–1889) für die künstliche Frau Hadaly belegt.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "50393aee",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-ue4bbe5b7a4": {
   "text": "Android",
-  "status": "draft",
+  "status": "reviewed",
   "src": "e4bbe5b7",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-ue4f31144e7": {
-  "text": " Eine Figur bemerkt im Spiel: „Kaum zu glauben, dass\n man heutzutage noch einen Androiden baut.“ Dabei\n übersieht sie, dass auch Realianer zu den Androiden\n zählen können. Ihr biologischer Aufbau entspricht\n nahezu dem des Menschen.",
-  "status": "draft",
+  "text": " Im Spiel fällt die Bemerkung: „Kaum zu glauben, dass\n man heutzutage noch einen Androiden baut.“ Der\n Sprecher übersieht, dass auch Realianer zu den\n Androiden zählen können. Ihr biologischer Aufbau\n entspricht nahezu dem des Menschen.",
+  "status": "reviewed",
   "src": "444d603d",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-uf3d402095b": {
   "text": " Die Szene zeigt, wozu Vector technisch fähig ist.\n „Simulierte“ KI, die auf dem spontanen Wachstum von\n Netzwerken beruht, ist längst die Norm. Trotzdem hält\n Vector an dem schwer erreichbaren Ziel fest, eine\n KI vollständig von Menschenhand zu erschaffen.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "2f70f14c",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  }
 }

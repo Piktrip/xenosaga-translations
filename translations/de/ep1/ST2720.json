@@ -1,23 +1,23 @@
 {
  "ep1-2a9e974343": {
   "text": "Zu steil zum Klettern.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "2a9e9743",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-9a66675bd2": {
   "text": "Keine Reaktion. Wohl mit etwas anderem verbunden.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "9a66675b",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-b4e44bd453": {
   "text": "Aufzug betätigen?",
-  "status": "draft",
+  "status": "reviewed",
   "src": "b4e44bd4",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  }
 }

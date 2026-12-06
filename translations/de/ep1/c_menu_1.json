@@ -1,408 +1,408 @@
 {
  "ep1-c00c1bff9de": {
   "text": "EP",
-  "status": "draft",
+  "status": "reviewed",
   "src": "00c1bff9",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-c09eacee00e": {
   "text": "In Reserve",
-  "status": "draft",
+  "status": "reviewed",
   "src": "09eacee0",
-  "by": "claude",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-c0f2ea5baaa": {
-  "text": "Äther-Abw.",
-  "status": "draft",
+  "text": "Ätherabw.",
+  "status": "reviewed",
   "src": "0f2ea5ba",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-c137ef238cd": {
   "text": ".fpk",
-  "status": "draft",
+  "status": "reviewed",
   "src": "137ef238",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-c187579e3a7": {
   "text": "Reserve",
-  "status": "draft",
+  "status": "reviewed",
   "src": "187579e3",
-  "by": "claude",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-c1acb566c1b": {
   "text": "guno_000",
-  "status": "draft",
+  "status": "reviewed",
   "src": "1acb566c",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-c1e0aa13247": {
   "text": "VX-05",
-  "status": "draft",
+  "status": "reviewed",
   "src": "1e0aa132",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-c24d3e4fdd9": {
-  "text": "Stärke",
-  "status": "draft",
+  "text": "Kraft",
+  "status": "reviewed",
   "src": "24d3e4fd",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-c2582d6a0e3": {
   "text": "VX-4000",
-  "status": "draft",
+  "status": "reviewed",
   "src": "2582d6a0",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-c2a17ccd53d": {
   "text": "Shion",
-  "status": "draft",
+  "status": "reviewed",
   "src": "2a17ccd5",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-c3f66052a10": {
   "text": "Von",
-  "status": "draft",
+  "status": "reviewed",
   "src": "3f66052a",
-  "by": "claude",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-c44dd8b2c34": {
   "text": "ukunB",
-  "status": "draft",
+  "status": "reviewed",
   "src": "44dd8b2c",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-c452c5f3529": {
   "text": "AG-02",
-  "status": "draft",
+  "status": "reviewed",
   "src": "452c5f35",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-c457b6bf140": {
   "text": "mtn_meqp",
-  "status": "draft",
+  "status": "reviewed",
   "src": "457b6bf1",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-c486be2ec3e": {
   "text": "VX-7000",
-  "status": "draft",
+  "status": "reviewed",
   "src": "486be2ec",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-c49ba499232": {
   "text": "Im Kampfteam",
-  "status": "draft",
+  "status": "reviewed",
   "src": "49ba4992",
-  "by": "claude",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-c5200bdfc01": {
   "text": "HP",
-  "status": "draft",
+  "status": "reviewed",
   "src": "5200bdfc",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-c585f02aaec": {
   "text": "Geschick",
-  "status": "draft",
+  "status": "reviewed",
   "src": "585f02aa",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-c59864e5945": {
   "text": "menuagws",
-  "status": "draft",
+  "status": "reviewed",
   "src": "59864e59",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-c5c0138f240": {
   "text": "KRA",
-  "status": "draft",
+  "status": "reviewed",
   "src": "5c0138f2",
-  "by": "claude",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-c61ad50a9b9": {
   "text": "Ziel",
-  "status": "draft",
+  "status": "reviewed",
   "src": "61ad50a9",
-  "by": "claude",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-c66cd987653": {
   "text": "Jr.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "66cd9876",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-c6eef664840": {
   "text": "–",
-  "status": "draft",
+  "status": "reviewed",
   "src": "6eef6648",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-c7047e72995": {
   "text": "VIT",
-  "status": "draft",
+  "status": "reviewed",
   "src": "7047e729",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-c70bf7a88ad": {
   "text": "ukunS",
-  "status": "draft",
+  "status": "reviewed",
   "src": "70bf7a88",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-c73a1930681": {
-  "text": "Äther-Ang.",
-  "status": "draft",
+  "text": "Ätherang.",
+  "status": "reviewed",
   "src": "73a19306",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-c76be04395d": {
   "text": "EANG",
-  "status": "draft",
+  "status": "reviewed",
   "src": "76be0439",
-  "by": "claude",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-c833f8c51c5": {
   "text": "Ziggy",
-  "status": "draft",
+  "status": "reviewed",
   "src": "833f8c51",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-c859f397115": {
   "text": "AG-05",
-  "status": "draft",
+  "status": "reviewed",
   "src": "859f3971",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-c88f2e83fcc": {
   "text": "AG-04",
-  "status": "draft",
+  "status": "reviewed",
   "src": "88f2e83f",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-c944a5bbad6": {
-  "text": "Keine",
-  "status": "draft",
+  "text": "Leer.",
+  "status": "reviewed",
   "src": "944a5bba",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-c94f85995c7": {
   "text": "Mary",
-  "status": "draft",
+  "status": "reviewed",
   "src": "94f85995",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-c9af8e15abd": {
   "text": "KOS-MOS",
-  "status": "draft",
+  "status": "reviewed",
   "src": "9af8e15a",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-c9f8a2389a2": {
   "text": "Nutzer",
-  "status": "draft",
+  "status": "reviewed",
   "src": "9f8a2389",
-  "by": "claude",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-ca3a009f75b": {
   "text": "AG-03",
-  "status": "draft",
+  "status": "reviewed",
   "src": "a3a009f7",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-ca43d1d8e0b": {
   "text": "AG-06",
-  "status": "draft",
+  "status": "reviewed",
   "src": "a43d1d8e",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-ca61b25f31f": {
   "text": "Bunnie",
-  "status": "draft",
+  "status": "reviewed",
   "src": "a61b25f3",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-cadf4d2c02a": {
   "text": "BIC-15",
-  "status": "draft",
+  "status": "reviewed",
   "src": "adf4d2c0",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-cae79ea1e9c": {
   "text": "An",
-  "status": "draft",
+  "status": "reviewed",
   "src": "ae79ea1e",
-  "by": "claude",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-cb2047d8f1a": {
   "text": "VX-9000",
-  "status": "draft",
+  "status": "reviewed",
   "src": "b2047d8f",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-cb23b4b8d68": {
   "text": "chaos",
-  "status": "draft",
+  "status": "reviewed",
   "src": "b23b4b8d",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-cbb5ce96d40": {
   "text": "BIC-13",
-  "status": "draft",
+  "status": "reviewed",
   "src": "bb5ce96d",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-cbce8cf9905": {
   "text": "Ausw.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "bce8cf99",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-cbe320b06f4": {
   "text": "Vital.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "be320b06",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-cbe4f7df242": {
   "text": "GES",
-  "status": "draft",
+  "status": "reviewed",
   "src": "be4f7df2",
-  "by": "claude",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-cc6b34d6529": {
   "text": "BIC-14",
-  "status": "draft",
+  "status": "reviewed",
   "src": "c6b34d65",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-cc952563cdc": {
   "text": "Ziggurat 8",
-  "status": "draft",
+  "status": "reviewed",
   "src": "c952563c",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-ccbb28256d3": {
   "text": "EABW",
-  "status": "draft",
+  "status": "reviewed",
   "src": "cbb28256",
-  "by": "claude",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-cd3ed197776": {
   "text": "ukn_g",
-  "status": "draft",
+  "status": "reviewed",
   "src": "d3ed1977",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-cdd089532dc": {
   "text": "Kampfteam",
-  "status": "draft",
+  "status": "reviewed",
   "src": "dd089532",
-  "by": "claude",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-ce37d5a956d": {
   "text": "BIC-16",
-  "status": "draft",
+  "status": "reviewed",
   "src": "e37d5a95",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-ce443046c7d": {
   "text": "Soldat",
-  "status": "draft",
+  "status": "reviewed",
   "src": "e443046c",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-ce48c0e902b": {
   "text": "VX-10000",
-  "status": "draft",
+  "status": "reviewed",
   "src": "e48c0e90",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-ce80acdab58": {
   "text": "AUS",
-  "status": "draft",
+  "status": "reviewed",
   "src": "e80acdab",
-  "by": "claude",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-cec0fb3e965": {
   "text": "VX-20000",
-  "status": "draft",
+  "status": "reviewed",
   "src": "ec0fb3e9",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-cee21da627b": {
   "text": "MOMO",
-  "status": "draft",
+  "status": "reviewed",
   "src": "ee21da62",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-cf87fdb0122": {
   "text": "AG-01",
-  "status": "draft",
+  "status": "reviewed",
   "src": "f87fdb01",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-cfefa4146b6": {
   "text": "Virgil",
-  "status": "draft",
+  "status": "reviewed",
   "src": "fefa4146",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  }
 }

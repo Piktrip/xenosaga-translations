@@ -1,422 +1,422 @@
 {
  "ep1-d013806b190": {
   "text": "KOS-MOS-Simulator\nIm Gebäude, Ebene 1",
-  "status": "draft",
+  "status": "reviewed",
   "src": "7e277088",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-d0e75b40fa3": {
   "text": "Woglinde\nGang zu Shions Kabine",
-  "status": "draft",
+  "status": "reviewed",
   "src": "afd697e6",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-d0f022a6115": {
   "text": "Roboterteil: rechtes Bein",
-  "status": "draft",
+  "status": "reviewed",
   "src": "a63d47f4",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-d13ae538abc": {
   "text": "Proto-Merkabah\nKontrollraum",
-  "status": "draft",
+  "status": "reviewed",
   "src": "dfa94d33",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-d14fc46e2e2": {
   "text": "Konfusion bei B/G-Gegnern",
-  "status": "draft",
+  "status": "reviewed",
   "src": "8030942a",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-d184bbb5f39": {
   "text": "Blockt kritische Treffer",
-  "status": "draft",
+  "status": "reviewed",
   "src": "2b4e446b",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-d1a794cbf47": {
   "text": "Elsa\nKorridor, 2. UG",
-  "status": "draft",
+  "status": "reviewed",
   "src": "fd773c7e",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-d1b260c5cf9": {
   "text": "Unbezwingbarer Flügelangriff. Im Kampf rufbar.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "88d6f11d",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-d1da967d226": {
   "text": "Superschwerer Panzer. Im Kampf rufbar.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "7e4a5cd9",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-d1ef5490333": {
   "text": "Blitzschaden -20 %",
-  "status": "draft",
+  "status": "reviewed",
   "src": "f6561789",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-d24d1535afd": {
   "text": "Encephalon\nAm U-Bahn-Schalter",
-  "status": "draft",
+  "status": "reviewed",
   "src": "b42166b7",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-d2563fb1848": {
   "text": "Temposchuhe",
-  "status": "draft",
+  "status": "reviewed",
   "src": "e50e70ce",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-d2b148660e6": {
-  "text": "Vielseitig einsetzbares Schrottteil.",
-  "status": "draft",
+  "text": "Schrottteil, wohl vielseitig einsetzbar.",
+  "status": "reviewed",
   "src": "825f4af5",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-d2d7e658359": {
   "text": "Kathedralenschiff\nForschungslabor, Ebene 3",
-  "status": "draft",
+  "status": "reviewed",
   "src": "280b3117",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-d33cd2c0091": {
   "text": "Stim DX",
-  "status": "draft",
+  "status": "reviewed",
   "src": "a8aad02c",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-d35bfb6c1c3": {
   "text": "Traumaplatte",
-  "status": "draft",
+  "status": "reviewed",
   "src": "db797e96",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-d3b9bdf92d8": {
   "text": "Proto-Merkabah\nForschungslabor, Ebene 43",
-  "status": "draft",
+  "status": "reviewed",
   "src": "71473494",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-d3d8a67e0d3": {
   "text": "Kelbim Dragon",
-  "status": "draft",
+  "status": "reviewed",
   "src": "02451922",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-d49d2e36bcd": {
   "text": "Mantel・Blitz",
-  "status": "draft",
+  "status": "reviewed",
   "src": "a252cc69",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-d49e09d5e97": {
   "text": "Dockkolonie\nKeller des Schrottladens",
-  "status": "draft",
+  "status": "reviewed",
   "src": "e269da06",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-d4ef5f414a3": {
   "text": "Roboterteil: rechter Arm",
-  "status": "draft",
+  "status": "reviewed",
   "src": "13d5edd9",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-d52041d3da1": {
   "text": "Throni Blade",
-  "status": "draft",
+  "status": "reviewed",
   "src": "ab50cbdf",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-d5679375342": {
   "text": "Roboterteil: Kopf",
-  "status": "draft",
+  "status": "reviewed",
   "src": "3dde9868",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-d56913cb9b6": {
   "text": "W-Hammerstab",
-  "status": "draft",
+  "status": "reviewed",
   "src": "6912339e",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-d6a9b91105f": {
-  "text": "Encephalon\nU-Bahn-Ausgang am Park",
-  "status": "draft",
+  "text": "Encephalon\nBeim Park-U-Bahn-Ausgang",
+  "status": "reviewed",
   "src": "4639a04b",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-d6b89bfbd04": {
   "text": "Eisschaden -20 %",
-  "status": "draft",
+  "status": "reviewed",
   "src": "94fa60e3",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-d719ab3ea0c": {
   "text": "U-TIC-Schlachtschiff\nSoldatenquartier",
-  "status": "draft",
+  "status": "reviewed",
   "src": "e3b22598",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-d75f5ebba01": {
-  "text": "Schrottteil, wohl Teil eines Satzes.",
-  "status": "draft",
+  "text": "Schrottteil. Gehört wohl zu einem Set.",
+  "status": "reviewed",
   "src": "5a6d53db",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-d7743ff6216": {
   "text": "Roboterteil: Rumpf",
-  "status": "draft",
+  "status": "reviewed",
   "src": "95805daa",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-d7878e1af9e": {
   "text": "Tempo +25 %",
-  "status": "draft",
+  "status": "reviewed",
   "src": "71d1de73",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-d805a04bba8": {
   "text": "Lied der Nephilim\nZweiter Turm, Ebene 3",
-  "status": "draft",
+  "status": "reviewed",
   "src": "76249923",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-d8595521994": {
   "text": "Kathedralenschiff\nAbteilungslager, Ebene 1",
-  "status": "draft",
+  "status": "reviewed",
   "src": "179863c1",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-d8842839346": {
   "text": "Pleroma\nWeg zum Schrein, Ebene 2",
-  "status": "draft",
+  "status": "reviewed",
   "src": "bd186593",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-d8f9c2ebea1": {
   "text": "Verbindungsteil. Im Kampf nicht rufbar.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "c4d5f0a9",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-d9258aadb9e": {
   "text": "Doppelsprenger",
-  "status": "draft",
+  "status": "reviewed",
   "src": "32d3a263",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-d9352c958a9": {
   "text": "Chance auf seltene Objekte +10 %",
-  "status": "draft",
+  "status": "reviewed",
   "src": "850049a1",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-d971dbc9844": {
   "text": "Konterchance +10 %",
-  "status": "draft",
+  "status": "reviewed",
   "src": "6630ad2f",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-d97eea84c42": {
   "text": "Engelsring",
-  "status": "draft",
+  "status": "reviewed",
   "src": "0ef32de0",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-d9fb7822461": {
   "text": "Schrottteil, das an einen Drachen erinnert.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "e6192106",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-da09625a6aa": {
   "text": "Dominion Tank",
-  "status": "draft",
+  "status": "reviewed",
   "src": "b21e874b",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-da2c7502035": {
   "text": "Halbe EP-Kosten",
-  "status": "draft",
+  "status": "reviewed",
   "src": "02531e85",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-da7086119d6": {
   "text": "Woglinde\nGang zum Funkraum",
-  "status": "draft",
+  "status": "reviewed",
   "src": "599fd147",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-da72ec6a7ce": {
   "text": "Mantel・Eis",
-  "status": "draft",
+  "status": "reviewed",
   "src": "05fe14a0",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-dac9af5d757": {
   "text": "Stiftung\nReinigung, Ebene 1",
-  "status": "draft",
+  "status": "reviewed",
   "src": "220c10df",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-dae55643474": {
   "text": "Boost +1 zu Kampfbeginn",
-  "status": "draft",
+  "status": "reviewed",
   "src": "28d607fa",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-db40a7b7e13": {
   "text": "Diebesring",
-  "status": "draft",
+  "status": "reviewed",
   "src": "a17bf717",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-db4c0443e83": {
   "text": "Seraphim Bird",
-  "status": "draft",
+  "status": "reviewed",
   "src": "26918850",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-dbdec948b95": {
   "text": "Roboterteil: linker Arm",
-  "status": "draft",
+  "status": "reviewed",
   "src": "ed23a092",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-dbdef017793": {
   "text": "Phys.-ANG +50 %",
-  "status": "draft",
+  "status": "reviewed",
   "src": "9b2e618b",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-dc998b85697": {
   "text": "BLOOD9",
-  "status": "draft",
+  "status": "reviewed",
   "src": "2967dd58",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-dcab6511ccb": {
   "text": "□○○, △○○: 2x Technikangriff",
-  "status": "draft",
+  "status": "reviewed",
   "src": "c66f1cb4",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-dce5862e25c": {
   "text": "Stiftung\nDach der Herberge",
-  "status": "draft",
+  "status": "reviewed",
   "src": "e551ff16",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-dd29751e785": {
   "text": "Boostpack",
-  "status": "draft",
+  "status": "reviewed",
   "src": "b9c6d1ee",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-dd37117a2ef": {
-  "text": "Legendäre Pistole, gilt als beste Feuerwaffe.",
-  "status": "draft",
+  "text": "Legendäre Pistole. Gilt als die beste ihrer Art.",
+  "status": "reviewed",
   "src": "f773048e",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-dd5db09d3b2": {
   "text": "Roboterteil: linkes Bein",
-  "status": "draft",
+  "status": "reviewed",
   "src": "1d92a178",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-ddde759aeeb": {
   "text": "Stahlklingenangriff. Im Kampf rufbar.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "92c97f69",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-df1dcbe8f73": {
   "text": "Woglinde\nGegenüber Feldwebel Swaine",
-  "status": "draft",
+  "status": "reviewed",
   "src": "63ef684f",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-df2a387aa83": {
   "text": "Elsa\nKatapultdeck",
-  "status": "draft",
+  "status": "reviewed",
   "src": "a2e055e9",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-dfef3c022f3": {
   "text": "Samuraiherz",
-  "status": "draft",
+  "status": "reviewed",
   "src": "51cc9bb5",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-dfef3e52825": {
   "text": "Schrottteil. Könnte nützlich sein.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "4e9aca20",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  }
 }

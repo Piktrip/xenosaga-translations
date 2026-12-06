@@ -1,23 +1,23 @@
 {
  "ep1-u050505c9ca": {
   "text": "Hyperraum",
-  "status": "draft",
+  "status": "reviewed",
   "src": "050505c9",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-u95ab89492b": {
-  "text": " Er ist röhrenförmig und ähnelt vermutlich dem,\n was man gemeinhin als Wurmloch bezeichnet.",
-  "status": "draft",
+  "text": " Er ist röhrenförmig und seiner Beschaffenheit nach\n vermutlich mit einem Wurmloch vergleichbar.",
+  "status": "reviewed",
   "src": "a0f76c9d",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-uab57aab3fe": {
-  "text": " Ein alternativer Raum, den Schiffe bei einem\n Torsprung durchqueren.",
-  "status": "draft",
+  "text": " Ein vom Normalraum getrennter Bereich, den Schiffe\n bei einem Torsprung durchqueren.",
+  "status": "reviewed",
   "src": "a5b9de86",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  }
 }

@@ -1,23 +1,23 @@
 {
  "ep1-1f74e7fedd": {
-  "text": "Ich mag die Figur schon seit meiner Kindheit. Auf den ersten Blick ist sie richtig niedlich, aber das ist nicht alles, was ihren Reiz ausmacht.",
-  "status": "draft",
+  "text": "Die Figur mag ich schon, seit ich klein bin. Sie sieht auf den ersten Blick einfach nur niedlich aus, aber irgendwas hat sie noch.",
+  "status": "reviewed",
   "src": "1f74e7fe",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-24e5ba0689": {
   "text": "Am Boden liegt die Statue des Parkmaskottchens.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "24e5ba06",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-637bfe36aa": {
   "text": "So oft ich sie auch sehe: Sie bleibt mir unheimlich.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "637bfe36",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  }
 }

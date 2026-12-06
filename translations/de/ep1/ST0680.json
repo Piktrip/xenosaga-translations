@@ -1,23 +1,23 @@
 {
  "ep1-24412036bf": {
   "text": "Der Lastenaufzug ist nur für den Frachttransport zugelassen.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "24412036",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-b9e3e334e0": {
-  "text": "Zu Deck 1 fahren?",
-  "status": "draft",
+  "text": "Auf Deck 1 fahren?",
+  "status": "reviewed",
   "src": "b9e3e334",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-bc934a49c7": {
-  "text": "Schutzprogramm gegen Eindringlinge aktiv. Besatzung: Betroffene Sektoren nicht betreten.",
-  "status": "draft",
+  "text": "Schutzprogramm gegen Eindringlinge aktiv. Besatzung: Betreten Sie die betroffenen Sektoren nicht.",
+  "status": "reviewed",
   "src": "bc934a49",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  }
 }

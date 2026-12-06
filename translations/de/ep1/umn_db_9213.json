@@ -1,23 +1,23 @@
 {
  "ep1-u0a12183021": {
   "text": " Jede Säule hat einen begrenzten Wirkungsbereich.\n Außerhalb davon ist kein Torsprung möglich.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "60fb3271",
-  "by": "claude",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-u3cf8bdc44b": {
   "text": " In bestimmten Abständen liegen im Hyperraum Relaispunkte\n des U.M.N.-Transportnetzes, die Transfersäulen. Sie\n verbinden alle Transporttore der Galaxis miteinander,\n ähnlich den Verbindungen in einem neuronalen Netz.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "bc7875b2",
-  "by": "claude",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-u4b21fdce14": {
   "text": "U.M.N.-Transfersäule",
-  "status": "draft",
+  "status": "reviewed",
   "src": "4b21fdce",
-  "by": "claude",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  }
 }

@@ -1,23 +1,23 @@
 {
  "ep1-u267a949e27": {
-  "text": " Der Ingenieur und Mathematiker Richard Buckminster\n Fuller erfand die geodätische Kuppel und ließ sie\n 1951 patentieren. Sie sollte effizienten Wohnraum\n mit geringerem Ressourcenaufwand schaffen.",
-  "status": "draft",
+  "text": " Der Ingenieur und Mathematiker Richard Buckminster\n Fuller erfand die geodätische Kuppel und ließ sie\n 1951 patentieren. Ziel war eine effiziente,\n ressourcenschonende Bauweise für Wohnhäuser.",
+  "status": "reviewed",
   "src": "9026b9e8",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-u868370efe8": {
   "text": "Geodätische Struktur",
-  "status": "draft",
+  "status": "reviewed",
   "src": "868370ef",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-ufed0b4f738": {
-  "text": " So nennt man auch die grafische Darstellung einer\n Grundstruktur des U.M.N., weil sie der Form einer\n geodätischen Kuppel ähnelt.",
-  "status": "draft",
+  "text": " Der Begriff bezeichnet hier die grafische Darstellung\n einer Grundstruktur des U.M.N. Sie ähnelt in ihrer Form\n einer geodätischen Kuppel.",
+  "status": "reviewed",
   "src": "315bc6a5",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  }
 }

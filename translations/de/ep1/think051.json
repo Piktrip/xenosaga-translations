@@ -1,9 +1,9 @@
 {
  "ep1-tdd6fb3dde9": {
-  "text": "　Zermalmender Hieb　　P/S\nPhys.-ABW-Malus",
-  "status": "draft",
+  "text": "　Zermalmender Hieb　　P/S\nPhysische Abwehr sinkt",
+  "status": "reviewed",
   "src": "4864e4ca",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  }
 }

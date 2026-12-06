@@ -1,23 +1,23 @@
 {
  "ep1-u5a7e430793": {
   "text": "  {0C808080}Diesmal investiere ich in{0C308080}\n  Tesla Instruments{0C808080}.{0D00}{15020400}",
-  "status": "draft",
+  "status": "reviewed",
   "src": "44aa45bb",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-ucb6b3fa4bf": {
   "text": "{0D02}Ich investiere in Tesla",
-  "status": "draft",
+  "status": "reviewed",
   "src": "56143829",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-uda158fd570": {
   "text": "{0C545448}{15020401}  Wenn Tesla jetzt Bauteile an Hyams\n  liefert, muss die Firma bei integrierten\n  Schaltkreisen technisch mithalten können.\n  Und ihr großer Marktanteil ist auch\n  nicht zu unterschätzen.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "ecbccee5",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  }
 }

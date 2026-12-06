@@ -1,30 +1,30 @@
 {
  "ep1-t132d7549fc": {
   "text": "　Bereitschaftsmodus\n",
-  "status": "draft",
+  "status": "reviewed",
   "src": "1be96d02",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-t6c6e6df579": {
   "text": "　 Laserstoß　　E/B\n",
-  "status": "draft",
+  "status": "reviewed",
   "src": "d63e6608",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-tcb14f6a76b": {
-  "text": "　 Leistung erhöht \n　Äther-ANG fokussiert",
-  "status": "draft",
+  "text": "　 Leistung erhöht \n　　Setzt auf Ätherangriffe",
+  "status": "reviewed",
   "src": "cffee826",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-td2c191067e": {
   "text": "　Streuschuss　　E/B\n",
-  "status": "draft",
+  "status": "reviewed",
   "src": "9f5c612d",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  }
 }

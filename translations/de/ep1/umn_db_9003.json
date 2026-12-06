@@ -1,23 +1,23 @@
 {
  "ep1-u1f202e4b21": {
   "text": "Klinik für akute Neurosen",
-  "status": "draft",
+  "status": "reviewed",
   "src": "1f202e4b",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-u2d34e9a548": {
   "text": " In dieser Klinik auf Alt-Miltia wurde Shions Mutter\n behandelt.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "e7554c76",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-u82ba7cd998": {
-  "text": " Auf welche Erkrankungen oder Beschwerden die Klinik\n spezialisiert ist, ist nicht bekannt.",
-  "status": "draft",
+  "text": " Welche Erkrankungen oder Beschwerden zum\n Fachgebiet der Klinik gehören, ist nicht bekannt.",
+  "status": "reviewed",
   "src": "3273dfdb",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  }
 }

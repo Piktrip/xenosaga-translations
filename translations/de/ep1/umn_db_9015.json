@@ -1,23 +1,23 @@
 {
  "ep1-u67b03f6644": {
   "text": "Automatikmodus",
-  "status": "draft",
+  "status": "reviewed",
   "src": "67b03f66",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-u6aeaa644c3": {
   "text": " Betriebsmodus, in dem das System selbstständig\n Entscheidungen trifft.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "ab93a74f",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-uf38589f504": {
-  "text": " Hier bezeichnet der Begriff die Fähigkeit von\n KOS-MOS, ihre Sensordaten auszuwerten, daraus\n eigene Schlüsse zu ziehen und entsprechend zu\n handeln.",
-  "status": "draft",
+  "text": " In diesem Modus kann KOS-MOS ihre Sensordaten\n selbst auswerten, daraus eigene Schlüsse ziehen\n und entsprechend handeln.",
+  "status": "reviewed",
   "src": "5911b6c6",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  }
 }

@@ -1,23 +1,23 @@
 {
  "ep1-c41e2115ef3": {
   "text": "{0B}{0D03}{0C208020}△{0C808080}{1903}: Szene überspringen{1902}",
-  "status": "draft",
+  "status": "reviewed",
   "src": "849ba5d4",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-c8cd9e83537": {
   "text": "{0B}{0D03}{1903}START: Fortsetzen{1902}",
-  "status": "draft",
+  "status": "reviewed",
   "src": "a8c6cdcd",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-cd40ff11b47": {
   "text": "{0B}{0D03}{1903}PAUSE{1902}",
-  "status": "draft",
+  "status": "reviewed",
   "src": "ff9d9a29",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  }
 }

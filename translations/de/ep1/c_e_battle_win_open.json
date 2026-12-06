@@ -1,170 +1,170 @@
 {
  "ep1-c041a5dec48": {
   "text": "Format",
-  "status": "draft",
+  "status": "reviewed",
   "src": "041a5dec",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-c0eb5ed506e": {
   "text": "Information",
-  "status": "draft",
+  "status": "reviewed",
   "src": "0eb5ed50",
-  "by": "claude",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-c1efbe9e1d9": {
   "text": "{01}E.Pkt",
-  "status": "draft",
+  "status": "reviewed",
   "src": "462730ff",
-  "by": "claude",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-c2fbb70bae3": {
   "text": "Ht",
-  "status": "draft",
+  "status": "reviewed",
   "src": "2fbb70ba",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-c3159a84ad3": {
   "text": "Slot 1",
-  "status": "draft",
+  "status": "reviewed",
   "src": "3159a84a",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-c414fda3383": {
   "text": "Festplatte",
-  "status": "draft",
+  "status": "reviewed",
   "src": "414fda33",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-c462676e2aa": {
-  "text": "Rar. Objekt: ",
-  "status": "draft",
+  "text": "Seltn. Obj.: ",
+  "status": "reviewed",
   "src": "462676e2",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-c4e927c990f": {
   "text": "Sp",
-  "status": "draft",
+  "status": "reviewed",
   "src": "4e927c99",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-c5b5e14cff0": {
   "text": "{01}T.Pkt",
-  "status": "draft",
+  "status": "reviewed",
   "src": "61e4679a",
-  "by": "claude",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-c618d8f6402": {
   "text": "Schwäche: ",
-  "status": "draft",
+  "status": "reviewed",
   "src": "618d8f64",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-c62c7fcf46e": {
   "text": "Analyse",
-  "status": "draft",
+  "status": "reviewed",
   "src": "62c7fcf4",
-  "by": "claude",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-c82d63c48aa": {
   "text": "{01}S.Pkt",
-  "status": "draft",
+  "status": "reviewed",
   "src": "bcf84b69",
-  "by": "claude",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-c89eb77e154": {
   "text": "Slot 2",
-  "status": "draft",
+  "status": "reviewed",
   "src": "89eb77e1",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-ca820ff8590": {
   "text": "Pr",
-  "status": "draft",
+  "status": "reviewed",
   "src": "a820ff85",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-cb623ff5b64": {
   "text": "Ar",
-  "status": "draft",
+  "status": "reviewed",
   "src": "b623ff5b",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-cbc2fd12a9a": {
   "text": "{01}Geld",
-  "status": "draft",
+  "status": "reviewed",
   "src": "ababb5ff",
-  "by": "claude",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-cc4a3ac9919": {
   "text": "Sl",
-  "status": "draft",
+  "status": "reviewed",
   "src": "c4a3ac99",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-ccfc4b3f0ce": {
   "text": "Cu",
-  "status": "draft",
+  "status": "reviewed",
   "src": "cfc4b3f0",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-cd878f95ac9": {
   "text": "Obj.: ",
-  "status": "draft",
+  "status": "reviewed",
   "src": "d878f95a",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-cdb7327caef": {
   "text": "{01}HP",
-  "status": "draft",
+  "status": "reviewed",
   "src": "5ef5b6c3",
-  "by": "claude",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-cddcb77ff76": {
   "text": "Laden",
-  "status": "draft",
+  "status": "reviewed",
   "src": "ddcb77ff",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-ce186525769": {
   "text": "{01}Erf",
-  "status": "draft",
+  "status": "reviewed",
   "src": "a7800ed7",
-  "by": "claude",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-cebda43c02a": {
   "text": "Abbruch",
-  "status": "draft",
+  "status": "reviewed",
   "src": "ebda43c0",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-cefc007a393": {
   "text": "Speich.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "efc007a3",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  }
 }

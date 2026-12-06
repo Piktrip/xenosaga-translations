@@ -1,233 +1,233 @@
 {
  "ep1-1112c96347": {
-  "text": "Allen?! He, was machst du da?",
-  "status": "draft",
+  "text": "Allen?! Sag mal, was machst du da?",
+  "status": "reviewed",
   "src": "1112c963",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-117c929999": {
   "text": "Ich bin müde. Machen wir für heute Schluss?",
-  "status": "draft",
+  "status": "reviewed",
   "src": "117c9299",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-3adf555337": {
   "text": "Ch-Chefin!",
-  "status": "draft",
+  "status": "reviewed",
   "src": "3adf5553",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-3ed2ae9bd0": {
-  "text": "Doch, rein technisch … schon.",
-  "status": "draft",
+  "text": "Doch, streng genommen … bin ich das.",
+  "status": "reviewed",
   "src": "3ed2ae9b",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-3fa1ddea67": {
-  "text": "Allen, rein technisch bist du ein Mann. Da musst du schon ein bisschen aufpassen.",
-  "status": "draft",
+  "text": "Allen, du bist ja streng genommen ein Mann. Da musst du schon ein bisschen aufpassen.",
+  "status": "reviewed",
   "src": "3fa1ddea",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-45c59c59c4": {
   "text": "(Ich hab auf dich gewartet, Chefin!)",
-  "status": "draft",
+  "status": "reviewed",
   "src": "45c59c59",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-6e2ea275ff": {
   "text": "Tut mir leid, MOMO.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "6e2ea275",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-72b60f30cb": {
-  "text": "Ach, du hast dich bloß in der Tür geirrt, oder? Allen, du bist manchmal echt zerstreut.",
-  "status": "draft",
+  "text": "Ach, du hast dich nur in der Tür geirrt, stimmt’s? Allen, du bist manchmal echt zerstreut.",
+  "status": "reviewed",
   "src": "72b60f30",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-82bc637b39": {
   "text": "Ja, ich bin etwas müde\nNein, ich muss ihnen noch alles zeigen",
-  "status": "draft",
+  "status": "reviewed",
   "src": "82bc637b",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-8a2590b779": {
   "text": "Standort: Kabine 2“",
-  "status": "draft",
+  "status": "reviewed",
   "src": "8a2590b7",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-8bb8bf291e": {
-  "text": "Die Riesenkabine darf ich ganz allein nutzen!",
-  "status": "draft",
+  "text": "Stell dir vor, die ganze Riesenkabine ist nur für mich!",
+  "status": "reviewed",
   "src": "8bb8bf29",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-8c2e38f42a": {
-  "text": "(Du bist jetzt mit der Chefin allein. Jetzt kannst du ihr ungestört sagen, was du für sie empfindest!)",
-  "status": "draft",
+  "text": "(Jetzt bist du mit der Chefin allein. Du kannst ihr in Ruhe sagen, was du für sie empfindest!)",
+  "status": "reviewed",
   "src": "8c2e38f4",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-94c2d3fe37": {
   "text": "Tut mir wirklich leid, aber ich hab grad zu tun. Können wir später reden?",
-  "status": "draft",
+  "status": "reviewed",
   "src": "94c2d3fe",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-9b535b5849": {
   "text": "Äh, ähm … Ch-ch-Chefin …",
-  "status": "draft",
+  "status": "reviewed",
   "src": "9b535b58",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-9ff29d58ff": {
   "text": "Sei froh, dass es mein Zimmer ist. Stell dir vor, du wärst bei einer anderen Frau reingeplatzt. Da kämst du nicht so leicht davon.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "9ff29d58",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-a65d2e663b": {
   "text": "(Los, Allen! Na los!!)",
-  "status": "draft",
+  "status": "reviewed",
   "src": "a65d2e66",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-a7ec695d1f": {
-  "text": "Ja, ich hoffe auch, dass wir uns gut verstehen!",
-  "status": "draft",
+  "text": "Ja, das hoffe ich auch!",
+  "status": "reviewed",
   "src": "a7ec695d",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-aa080fdbd0": {
   "text": "Ja. Der Kapitän wollte wohl Rücksicht nehmen, weil ich eine Frau bin.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "aa080fdb",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-add0d6d679": {
-  "text": "Ach so, gut …",
-  "status": "draft",
+  "text": "Oh, na gut …",
+  "status": "reviewed",
   "src": "add0d6d6",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-b3cb4882d4": {
   "text": "Na los, geh lieber schnell. Wenn jemand merkt, dass du hier warst, gibt’s Gerede.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "b3cb4882",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-bb73fb5f48": {
   "text": "Was? Bist du etwa kein Mann?",
-  "status": "draft",
+  "status": "reviewed",
   "src": "bb73fb5f",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-c1d3d4ae3b": {
   "text": "(Los, Allen!)",
-  "status": "draft",
+  "status": "reviewed",
   "src": "c1d3d4ae",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-c696b36d36": {
-  "text": "Äh, also, Chefin … es ist so, ich …",
-  "status": "draft",
+  "text": "Äh, also, Chefin … die Sache ist die, ich …",
+  "status": "reviewed",
   "src": "c696b36d",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-c7b3026c6a": {
   "text": "Das ist Kabine 2.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "c7b3026c",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-cd79818500": {
   "text": "Lange aufzubleiben ist auch schlecht für meine Haut!",
-  "status": "draft",
+  "status": "reviewed",
   "src": "cd798185",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-cd8995b400": {
   "text": "Das war der Kapitän? Aber warum? Mit allen zusammen macht’s doch mehr Spaß.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "cd8995b4",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-d75732e7f1": {
   "text": "Ganz für dich allein, Shion?",
-  "status": "draft",
+  "status": "reviewed",
   "src": "d75732e7",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-da0db55b3b": {
   "text": "(Wenn ich ihr nur sagen könnte, was ich fühle!)",
-  "status": "draft",
+  "status": "reviewed",
   "src": "da0db55b",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-de74daa01d": {
-  "text": "(Andere Frauen sind mir egal … Solange ich bei dir sein kann.)",
-  "status": "draft",
+  "text": "(Andere Frauen sind mir egal … solange ich bei dir sein kann.)",
+  "status": "reviewed",
   "src": "de74daa0",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-deb0a37903": {
-  "text": "Äh, w-was? Wie meinst du „rein technisch“ …?",
-  "status": "draft",
+  "text": "Äh, w-was? Ähm, was heißt „streng genommen“ …?",
+  "status": "reviewed",
   "src": "deb0a379",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-dffca47c00": {
-  "text": "Hehe, stimmt. Ehrlich gesagt war ich ein bisschen einsam. Aber ab heute bist du ja bei mir. Dann bin ich nicht mehr so allein. Ich hoffe, wir verstehen uns gut als Mitbewohnerinnen, MOMO.",
-  "status": "draft",
+  "text": "Hehe, stimmt. Ehrlich gesagt war ich ein bisschen einsam. Aber ab heute bist du ja bei mir. Dann bin ich nicht mehr so allein. Ich hoffe, wir kommen gut miteinander aus, MOMO.",
+  "status": "reviewed",
   "src": "dffca47c",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-f5316572de": {
   "text": "Das hier ist die Frauenkabine, weißt du?",
-  "status": "draft",
+  "status": "reviewed",
   "src": "f5316572",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-f5d88c2f2e": {
   "text": "(Nein, das ist es nicht.)",
-  "status": "draft",
+  "status": "reviewed",
   "src": "f5d88c2f",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  }
 }

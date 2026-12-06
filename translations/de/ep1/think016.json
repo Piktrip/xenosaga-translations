@@ -1,30 +1,30 @@
 {
  "ep1-t07426483e0": {
   "text": "　In Bereitschaft\n",
-  "status": "draft",
+  "status": "reviewed",
   "src": "c320b566",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-t18523fb623": {
   "text": "　In Bereitschaft\n",
-  "status": "draft",
+  "status": "reviewed",
   "src": "fa4e9fe1",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-tefda32d913": {
   "text": "　Taktische Positionierung\n",
-  "status": "draft",
+  "status": "reviewed",
   "src": "6517e5df",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-tffa6368c13": {
-  "text": "　Strahl-Schnellfeuer　　E/B\n",
-  "status": "draft",
+  "text": "　Schnellfeuerstrahler　　E/B\n",
+  "status": "reviewed",
   "src": "2082beb4",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  }
 }

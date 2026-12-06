@@ -1,23 +1,23 @@
 {
  "ep1-u1787f1671c": {
   "text": " Der Schöpfer und alles Leben, das er erschaffen hat.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "c34ba855",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-u2355799970": {
   "text": " Gott und Mensch.\n Mensch und Realianer.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "040af949",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-ub4c3274e82": {
   "text": "Schöpfer und Schöpfung",
-  "status": "draft",
+  "status": "reviewed",
   "src": "b4c3274e",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  }
 }

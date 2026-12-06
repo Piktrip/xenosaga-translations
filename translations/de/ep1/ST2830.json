@@ -1,16 +1,16 @@
 {
  "ep1-58e6f2b220": {
   "text": "Da ist ein Loch. Runterspringen?",
-  "status": "draft",
+  "status": "reviewed",
   "src": "58e6f2b2",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-808df3ae92": {
   "text": "Da oben ist etwas im Weg. Weiter rauf geht’s nicht.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "808df3ae",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  }
 }

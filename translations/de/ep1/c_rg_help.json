@@ -1,16 +1,16 @@
 {
  "ep1-c2fb9f5bed7": {
   "text": "bg_grad",
-  "status": "draft",
+  "status": "reviewed",
   "src": "2fb9f5be",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-c865a1ac95e": {
   "text": "bg_ctrlr",
-  "status": "draft",
+  "status": "reviewed",
   "src": "865a1ac9",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  }
 }

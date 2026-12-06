@@ -1,16 +1,16 @@
 {
  "ep1-uc8a95c3839": {
-  "text": " Bezeichnet sonst das Einlegen neuer Munition in eine\n Schusswaffe. Hier ist damit das Aufladen der Energiequelle\n gemeint.",
-  "status": "draft",
+  "text": " Gemeint ist normalerweise das Nachfüllen von Munition\n bei einer Schusswaffe. Hier bezeichnet der Begriff das\n Aufladen der Energiequelle.",
+  "status": "reviewed",
   "src": "c6110c13",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-ud6e6e57654": {
   "text": "Nachladen",
-  "status": "draft",
+  "status": "reviewed",
   "src": "d6e6e576",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  }
 }

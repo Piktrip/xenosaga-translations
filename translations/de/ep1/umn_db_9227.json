@@ -1,37 +1,37 @@
 {
  "ep1-u38cfa6613a": {
   "text": "  „Du versteifst dich sonst so auf deine Logik und\n  deine Vorurteile. Ich hatte schon Angst, du wirst\n  noch einer von Wells’ Marsianern.“ ",
-  "status": "draft",
+  "status": "reviewed",
   "src": "a80efbc9",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-u3a4f8fa8e4": {
-  "text": " Im Spiel spielt Shion damit auf Allens Sturheit an:",
-  "status": "draft",
+  "text": " Im Spiel nimmt Shion damit Allens Sturheit aufs Korn:",
+  "status": "reviewed",
   "src": "2aadb5f9",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-u618cc322d5": {
   "text": " Die krakenartigen Marsianer, die H. G. Wells erfand.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "5b77ca2e",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-u8ac0489d10": {
   "text": "Wells’ Marsianer",
-  "status": "draft",
+  "status": "reviewed",
   "src": "8ac0489d",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-ua3ecf9333d": {
-  "text": " Wie dem auch sei, Shion scheint zu glauben, dass\n Wells’ Marsianer ziemliche Dickschädel sind.",
-  "status": "draft",
+  "text": " Wie dem auch sei, Shion scheint zu glauben, dass Wells’\n Marsianer ziemlich harte Schädel haben.",
+  "status": "reviewed",
   "src": "2b4d455a",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  }
 }

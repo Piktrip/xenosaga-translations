@@ -1,23 +1,23 @@
 {
  "ep1-u50b78c2e0f": {
   "text": "Isolierbereich",
-  "status": "draft",
+  "status": "reviewed",
   "src": "50b78c2e",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-ud80949cfcf": {
   "text": " Ein abgeschirmter Bereich an Bord der Durandal,\n in dem der Zohar unter Quarantäne gehalten wird.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "cbecc1fe",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-uf1eb5af43e": {
-  "text": " Zohar-Emulatoren senden Energie auf einer bestimmten\n Wellenlänge aus, die Gnosis anlockt. Alle geborgenen\n Emulatoren lagern daher in einem Spezialschutzbehälter.",
-  "status": "draft",
+  "text": " Zohar-Emulatoren strahlen Energie in einer Wellenlänge\n ab, die die Gnosis anlockt. Alle geborgenen Emulatoren\n lagern daher in einem speziellen Schutzbehälter.",
+  "status": "reviewed",
   "src": "283f86ea",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  }
 }

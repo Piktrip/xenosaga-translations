@@ -1,23 +1,23 @@
 {
  "ep1-u7a55eb6b80": {
-  "text": " Da er Befehle von Wilhelms Berater entgegennahm, muss\n er in irgendeiner Verbindung zu Wilhelm stehen.",
-  "status": "draft",
+  "text": " Er nahm Befehle von Wilhelms Berater entgegen. Das\n deutet auf eine Verbindung zu Wilhelm hin.",
+  "status": "reviewed",
   "src": "1e2a58af",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-u7e1aaa27a2": {
-  "text": " Wie der Mann, den KOS-MOS erschossen hat, plötzlich\n wieder vor Shion stehen kann, ist unklar. Fest steht\n jedoch, dass ihm etwas widerfahren ist und er nun\n übermenschliche Kräfte besitzt.",
-  "status": "draft",
+  "text": " Wie der Mann, den KOS-MOS erschossen hat, wieder\n vor Shion stehen kann, ist unklar. Fest steht aber,\n dass ihm etwas widerfahren ist und er jetzt\n übermenschliche Kräfte besitzt.",
+  "status": "reviewed",
   "src": "fb48071e",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-u9446628190": {
-  "text": "Leutnant Virgil (2)",
-  "status": "draft",
+  "text": "Oberleutnant Virgil (2)",
+  "status": "reviewed",
   "src": "44d4714a",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  }
 }

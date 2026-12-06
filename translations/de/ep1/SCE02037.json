@@ -1,44 +1,44 @@
 {
  "ep1-3cbd2cfac3": {
   "text": "Drinnen alle Feinde bekämpfen.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "3cbd2cfa",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-5da635fc92": {
   "text": "Unser Ziel ist\nder feindliche Zentralrechner.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "5da635fc",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-7faadb1af3": {
-  "text": "Alle Einheiten, vorrücken.",
-  "status": "draft",
+  "text": "Alle Mann, vorrücken.",
+  "status": "reviewed",
   "src": "7faadb1a",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-d0ad79519e": {
-  "text": "Na, gehen wir auf die Brücke,\nKleiner Meister? Bereit?",
-  "status": "draft",
+  "text": "Na, wollen wir auf die Brücke,\nKleiner Meister? Bereit?",
+  "status": "reviewed",
   "src": "d0ad7951",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-d32f1ba870": {
-  "text": "Nutzen Sie alle verfügbaren Terminals\nund setzen Sie die Sicherungen außer Kraft.",
-  "status": "draft",
+  "text": "Nutzen Sie alle verfügbaren Terminals\nund setzen Sie die Schutzsysteme außer Kraft.",
+  "status": "reviewed",
   "src": "d32f1ba8",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-e0f0c87209": {
-  "text": "Bringen wir’s hinter uns und fahren heim.",
-  "status": "draft",
+  "text": "Bringen wir’s hinter uns. Dann ab nach Hause.",
+  "status": "reviewed",
   "src": "e0f0c872",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  }
 }

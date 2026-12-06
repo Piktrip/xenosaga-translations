@@ -1,58 +1,58 @@
 {
  "ep1-u20dbdabcc2": {
-  "text": "{0D02}An den entscheidenden Punkten der Scheinroute saßen \nbestimmt Warnmelder.{1F}Aber ich hätte nie gedacht, dass mein Tarnmodus so \nleicht zu durchschauen wäre …{0D00}{1F}",
-  "status": "draft",
+  "text": "{0D02}An den entscheidenden Stellen der Scheinroute waren\nbestimmt Warnmelder installiert.{1F}Ich hätte nie gedacht, dass sich der Tarnmodus, den\nich programmiert hab, so leicht durchschauen lässt …{0D00}{1F}",
+  "status": "reviewed",
   "src": "dcb84185",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-u23657ea477": {
-  "text": "{0D02}Lass dich davon nicht runterziehen. Mal sehen, was \nVector N.S.S. zustande bringt.{1F}(Shion ist bestimmt richtig enttäuscht …){0D00}{1F}",
-  "status": "draft",
+  "text": "{0D02}Lass dich davon nicht runterziehen. Mal sehen, was\nVector N.S.S. zustande bringt.{1F}(Shion ist bestimmt richtig enttäuscht …){0D00}{1F}",
+  "status": "reviewed",
   "src": "e545eff0",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-u29dcbf4642": {
-  "text": "{0D02}Ich fand ihn ziemlich beeindruckend. Und einen\nSchreck hast du ihm damit bestimmt eingejagt.{1F}Immerhin sind wir die ganze Scheinroute abgegangen.\nDa hatte sich vorher noch niemand \ndurchgehackt.{0D00}{1F}",
-  "status": "draft",
+  "text": "{0D02}Ich fand deinen Tarnmodus ziemlich beeindruckend.\nUnd einen Schreck hat er ihm sicher auch eingejagt.{1F}Immerhin sind wir die ganze Scheinroute entlang.\nVor uns hatte sich da noch keiner durchgehackt.{0D00}{1F}",
+  "status": "reviewed",
   "src": "28bcdd5a",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-u40e7d7ee04": {
   "text": "{0D02}… Die haben uns ganz schön zum Narren gehalten.{0D00}{1F}",
-  "status": "draft",
+  "status": "reviewed",
   "src": "8da0daf8",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-u410087eb2c": {
   "text": "{0D02}… Ja.{0D00}{1F}",
-  "status": "draft",
+  "status": "reviewed",
   "src": "c0c199a6",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-u4ca00bda3d": {
-  "text": "{0D02}Lässt sich nicht ändern. Mehr war unter diesen \nUmständen nicht drin.{1F}Ich finde, wir haben uns gut geschlagen.{0D00}{1F}",
-  "status": "draft",
+  "text": "{0D02}Lässt sich nicht ändern. Mehr war unter diesen\nUmständen nicht drin.{1F}Ich finde, wir haben uns gut geschlagen.{0D00}{1F}",
+  "status": "reviewed",
   "src": "9a8c2c71",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-u5ac9a6361f": {
-  "text": "{0D02}Stimmt schon.{1F}Aber am Ende hat der Eindringling gewonnen,\nweil er entkommen ist.{1F}Was bringt uns das, wenn er nicht gefasst wird?{0D00}{1F}",
-  "status": "draft",
+  "text": "{0D02}Stimmt schon.{1F}Aber am Ende hat er gewonnen. Er ist uns entwischt.{1F}Was bringt das alles, wenn wir ihn nicht schnappen?{0D00}{1F}",
+  "status": "reviewed",
   "src": "7d1f9f7d",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-uebe9930bb7": {
-  "text": "{0D02}Die KI, die uns reingelegt hat, sitzt bestimmt an\nder Schnittstelle des Eindringlings und lernt dort,\nwie er vorgeht.{1F}Bei Bedarf ahmt die KI seine Verhaltensmuster nach\nund gibt sich als der Eindringling aus.{1F}Während wir ganz auf die KI konzentriert sind, \nmacht er sich aus dem Staub.{0D00}{1F}",
-  "status": "draft",
+  "text": "{0D02}Die KI, die uns reingelegt hat, ist ihm bestimmt\nvorgeschaltet und lernt dabei, wie er\nvorgeht.{1F}Bei Bedarf macht sie es ihm nach und gibt sich als\nder Eindringling aus.{1F}Während wir nur auf die KI achten, macht er sich\naus dem Staub.{0D00}{1F}",
+  "status": "reviewed",
   "src": "3eef9f4b",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  }
 }

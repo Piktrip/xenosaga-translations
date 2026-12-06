@@ -1,23 +1,23 @@
 {
  "ep1-u1aa1d0418c": {
   "text": " Margulis setzte sie ein, weil er damit rechnete, dass\n die Kukai-Stiftung den Vorfall um die Woglinde\n untersuchen würde.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "02ee9edb",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-u1b178d9c90": {
   "text": " Diese Flotte griff Jr. und seine Begleiter an.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "cba0fdd4",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-ub7cb087206": {
   "text": "474. Spezialoperationsflotte",
-  "status": "draft",
+  "status": "reviewed",
   "src": "7cf46825",
-  "by": "claude",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  }
 }

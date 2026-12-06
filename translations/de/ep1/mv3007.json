@@ -1,296 +1,296 @@
 {
  "ep1-m02d12a4bed": {
   "text": "Was kann ich für dich tun?",
-  "status": "draft",
+  "status": "reviewed",
   "src": "6da90593",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-m0977463760": {
-  "text": "Von dort sehen wir große Torsprünge.",
-  "status": "draft",
+  "text": "Von dort aus können wir Torsprünge\ngrößeren Ausmaßes orten.",
+  "status": "reviewed",
   "src": "df1dbae5",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-m0b82b35e8a": {
-  "text": "Ich muss mich erst an Gaignun gewöhnen.",
-  "status": "draft",
+  "text": "Ich muss mich erst daran gewöhnen,\ndich Gaignun zu nennen.",
+  "status": "reviewed",
   "src": "dadacc7f",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-m17956447c0": {
   "text": "Ach …?",
-  "status": "draft",
+  "status": "reviewed",
   "src": "6a401161",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-m1796f62427": {
-  "text": "Das solltest du wissen.",
-  "status": "draft",
+  "text": "Ich dachte, du solltest es wissen.",
+  "status": "reviewed",
   "src": "143f873d",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-m20730748a2": {
-  "text": "Stimmt … Und wir haben",
-  "status": "draft",
+  "text": "Stimmt … Und noch etwas.",
+  "status": "reviewed",
   "src": "110a09e2",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-m2939d9de81": {
   "text": "Ein Emulator.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "d733198b",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-m357c8b53e0": {
   "text": "Wie kam sie denn zu euch?",
-  "status": "draft",
+  "status": "reviewed",
   "src": "e69f8f21",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-m35f82b64b0": {
-  "text": "mit deinen Kräften herbeiführen?",
-  "status": "draft",
+  "text": "Ist das auch eine deiner besonderen Gaben?",
+  "status": "reviewed",
   "src": "c6a0050d",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-m3b74daba17": {
   "text": "Wenn sie keine Emulatoren mehr haben,",
-  "status": "draft",
+  "status": "reviewed",
   "src": "41aeb54b",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-m3e270dd2c2": {
-  "text": "Herr Abgeordneter Helmer,\nbeschäftigt wie immer.",
-  "status": "draft",
+  "text": "Herr Abgeordneter Helmer. Du hast\nwie immer alle Hände voll zu tun.",
+  "status": "reviewed",
   "src": "33c5d140",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-m46df1fc42b": {
-  "text": "Und dann …",
-  "status": "draft",
+  "text": "Ganz zu schweigen von …",
+  "status": "reviewed",
   "src": "dd38038f",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-m4b33ffeb77": {
-  "text": "Bis auf das Original.",
-  "status": "draft",
+  "text": "Bis auf das Original natürlich.",
+  "status": "reviewed",
   "src": "98f5b4e5",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-m4c6ced185a": {
-  "text": "Wir sind unterwegs zu dir\nund haben ungewöhnliche Fracht an Bord.",
-  "status": "draft",
+  "text": "Wir sind auf dem Weg zu dir\nund haben ungewöhnliche Fracht an Bord.",
+  "status": "reviewed",
   "src": "37358d09",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-m57fea287a5": {
-  "text": "Er hat ohne Zweifel\nden Planeten ausgelöscht.",
-  "status": "draft",
+  "text": "Er ist zweifellos für das Verschwinden\ndes Planeten verantwortlich.",
+  "status": "reviewed",
   "src": "4b8dda52",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-m59aa0d221a": {
-  "text": "Wir erwarten euch.",
-  "status": "draft",
+  "text": "Wir bereiten eure Ankunft vor.",
+  "status": "reviewed",
   "src": "6f8c750b",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-m5cb995697b": {
   "text": "Der zwölfte …",
-  "status": "draft",
+  "status": "reviewed",
   "src": "e0246661",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-m6823c6e48f": {
   "text": "Diesen Namen höre ich nicht gern.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "25f30298",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-m6ed0029609": {
   "text": "Ich freu mich aufs Wiedersehen.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "6b9fff84",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-m75b93b3023": {
   "text": "Verstanden.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "8e574a0f",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-m8211bc7150": {
   "text": "Der Einzige, der sie bauen konnte,\nlebt nicht mehr.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "4ea4ab73",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-m85fa1da91a": {
-  "text": "Falls sie keine mehr gebaut haben,\nsind das alle.",
-  "status": "draft",
+  "text": "Falls sie keine weiteren gebaut haben,\nhaben wir sie jetzt alle.",
+  "status": "reviewed",
   "src": "fea340cb",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-m8efd0d623c": {
-  "text": "Sicher dich besser ab.",
-  "status": "draft",
+  "text": "Triff lieber noch ein paar\nVorsichtsmaßnahmen.",
+  "status": "reviewed",
   "src": "269e2379",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-m90ff484b78": {
   "text": "Einer unserer Passagierfrachter\nhat sie vor 76 Stunden gerettet.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "940fba56",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-m91dacbab77": {
-  "text": "Laut U-TIC-Akten stimmt’s.",
-  "status": "draft",
+  "text": "Das deckt sich mit den U-TIC-Akten.",
+  "status": "reviewed",
   "src": "b31a014f",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-m9efbfa2c6f": {
   "text": "Der Föderationskreuzer Woglinde.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "3a01abf0",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-ma533c3c264": {
   "text": "Ach, Nigredo. Wie läuft’s bei dir?",
-  "status": "draft",
+  "status": "reviewed",
   "src": "7bbce6d2",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-mb37d5b8350": {
   "text": "Ich hör mich bei der Verwaltung\ndes U.M.N. um.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "e2373c78",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-mbec5992775": {
   "text": "Genau.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "fbc63d40",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-mc1dffd2ba5": {
   "text": "ist ihr Ziel wohl der Original-Zohar,\nversiegelt auf Alt-Miltia.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "dd9c3f3c",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-mc3ce42077d": {
-  "text": "Jedenfalls macht mir die\nU-TIC-Organisation Sorgen.",
-  "status": "draft",
+  "text": "Was die U-TIC-Organisation vorhat,\nmacht mir jedenfalls Sorgen.",
+  "status": "reviewed",
   "src": "9b742775",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-mc5b717f435": {
   "text": "Sehr gute Idee.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "324f01a9",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-mc8305ea4c2": {
-  "text": "Kannst du solche Zufälle",
-  "status": "draft",
+  "text": "Ziehst du solche Zufälle etwa an?",
+  "status": "reviewed",
   "src": "12c3048c",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-mcce8dce6a6": {
-  "text": "den 100er-Prototyp vom\nUnterausschuss für Kontaktfragen.",
-  "status": "draft",
+  "text": "Wir haben den Prototyp der 100er-Serie\nvom Unterausschuss für Kontaktfragen.",
+  "status": "reviewed",
   "src": "631b41ff",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-md114be1e5a": {
-  "text": "Die Quelle war unerwartet …",
-  "status": "draft",
+  "text": "Wir haben sie geborgen. Woher sie\nstammt, dürfte dich überraschen …",
+  "status": "reviewed",
   "src": "fae57299",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-md1ee5793dd": {
-  "text": "Ich kenne ihr Endziel nicht,",
-  "status": "draft",
+  "text": "Ich weiß nicht, was sie letztlich vorhaben,",
+  "status": "reviewed",
   "src": "8ac22c78",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-md5b3a934f8": {
   "text": "Kein Zufall, sondern Wahrscheinlichkeit …\nwie ein gewisser Bekannter sagen würde.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "3bbb0aef",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-mda1bd8f248": {
   "text": "Um keinen Preis.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "08c3136b",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-mdf3776b024": {
   "text": "U-DO …",
-  "status": "draft",
+  "status": "reviewed",
   "src": "2d36cddf",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-me526023a6c": {
-  "text": "aber das Ding darf nicht wieder erwachen.",
-  "status": "draft",
+  "text": "aber wir dürfen nicht zulassen,\ndass dieses Ding wieder erwacht.",
+  "status": "reviewed",
   "src": "4bce0882",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-meae0ee06e3": {
   "text": "Verzeih.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "c7235b18",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-mf80ae1a4a0": {
   "text": "Das ist ausgeschlossen …",
-  "status": "draft",
+  "status": "reviewed",
   "src": "b3d56113",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  }
 }

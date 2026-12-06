@@ -1,23 +1,23 @@
 {
  "ep1-u4119e11e39": {
   "text": " Netzwerkprotokoll, das über den VR-2000 KOS-MOS’\n Wahrnehmung mit der des Bedieners verbindet.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "001bbb20",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-ucc631e615e": {
   "text": "Dummyprotokoll",
-  "status": "draft",
+  "status": "reviewed",
   "src": "cc631e61",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-ue4bc272d06": {
   "text": " KOS-MOS arbeitet autark und braucht keine externen\n Datenströme. Das Protokoll kommt daher nur zum Einsatz,\n wenn KOS-MOS abgeschaltet ist.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "c4fd2b8e",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  }
 }

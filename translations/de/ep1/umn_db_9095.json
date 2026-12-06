@@ -1,24 +1,24 @@
 {
  "ep1-u19ac6764e9": {
   "text": " Zwei Personen tauschen Gedanken aus, während sie\n über ein Gerät physisch miteinander verbunden sind.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "60df03ca",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-u1a2d28be2f": {
   "text": " Dazu koppelt man sich meist über ein implantiertes\n Steuergerät an das Netzwerk des U.M.N.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "8a08c2c5",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-ud1c79ee309": {
   "text": "Gedankenvernetzung",
-  "status": "draft",
+  "status": "reviewed",
   "src": "d1c79ee3",
   "note": "Aus dem Dialogverb „sich vernetzen“ (SCE02038) gebildet, damit der Begriff von „Verbindung“ (Interconnection) unterscheidbar bleibt.",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  }
 }

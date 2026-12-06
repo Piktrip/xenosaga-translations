@@ -1,58 +1,58 @@
 {
  "ep1-u0d688ff92f": {
-  "text": "{0D02}Der ältere Bruder und die jüngere Schwester des\nSchlangenbeschwörers, die geheimen Konstrukte\nvon damals, Panspelmia … oder FNM. Hier vereinen sich{1F}die angeblich „besten Optionen“ für die Zukunft der KI.{0D00}{1F}",
-  "status": "draft",
+  "text": "{0D02}Lev und seine kleine Schwester, beide „Schlangenbeschwörer“,\ndie geheimen Konstrukte von damals, Panspelmia … oder FNM.\nHier laufen sie zusammen,{1F}die angeblich „besten Wege“ in die Zukunft der KI.{0D00}{1F}",
+  "status": "reviewed",
   "src": "bdfa2ac4",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-u2bf586989a": {
   "text": "{0D02}Ich sehe das genauso wie FNM. Und du, Shion?{0D00}{1F}",
-  "status": "draft",
+  "status": "reviewed",
   "src": "d30b2005",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-u60367c4b15": {
-  "text": "{0D02}Ja. Seit ich weiß, dass FNM eine weiterentwickelte\nKI ist, ist mir klar: Du lebst noch.{1F}Darauf solltest du, glaube ich, vertrauen.{0D00}{1F}",
-  "status": "draft",
+  "text": "{0D02}Ja. Als ich erfuhr, dass FNM eine weiterentwickelte\nKI ist, wurde mir klar: Du lebst noch.{1F}Darauf kannst du dich, glaube ich, verlassen.{0D00}{1F}",
+  "status": "reviewed",
   "src": "f75c14fd",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-u867a186263": {
-  "text": "{0D02}Ich bete, dass wir den Preis für dieses \n„Glück“ nicht umsonst zahlen.{0D00}{1F}",
-  "status": "draft",
+  "text": "{0D02}Ich bete, dass der Preis für dieses „Glück“ \nnicht umsonst gezahlt wird.{0D00}{1F}",
+  "status": "reviewed",
   "src": "c9a5a0e3",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-u8dce9599a7": {
   "text": "{0D02}Ich bin hin- und hergerissen. Aber auf lange\nSicht hat er vielleicht recht.{0D00}{1F}",
-  "status": "draft",
+  "status": "reviewed",
   "src": "bb93e5af",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-uc6125fcc14": {
   "text": "{0D02}Stimmt. Trotzdem ist die Geschichte unglaublich.{0D00}{1F}",
-  "status": "draft",
+  "status": "reviewed",
   "src": "9f3e78ad",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-ud9cee6ef2e": {
-  "text": "{0D02}… Du hast also herausgefunden, wer ich bin.{0D00}{1F}",
-  "status": "draft",
+  "text": "{0D02}… Du weißt jetzt also, wer ich wirklich bin.{0D00}{1F}",
+  "status": "reviewed",
   "src": "ed9b0c4a",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-ue80aaeef66": {
-  "text": "{0D02}Für uns weiterentwickelte KI ist das wohl nötig, \ndamit auch künftige Generationen glücklich \nwerden können.{0D00}{1F}",
-  "status": "draft",
+  "text": "{0D02}Wir als weiterentwickelte KI brauchen das wohl, \num den Generationen nach uns ein glückliches \nLeben zu sichern.{0D00}{1F}",
+  "status": "reviewed",
   "src": "4aa808c9",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  }
 }

@@ -1,485 +1,485 @@
 {
  "ep1-c08e764df78": {
   "text": "Formatiere PS2-Speicherkarte in Slot ",
-  "status": "draft",
+  "status": "reviewed",
   "src": "08e764df",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-c0b183eb4e1": {
   "text": "Spielstand überschreiben?",
-  "status": "draft",
+  "status": "reviewed",
   "src": "0b183eb4",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-c0e7b3a4c9d": {
   "text": "Die Höchstzahl an Ordnern ist erreicht.\nEs lassen sich keine weiteren\nOrdner anlegen. {1F}",
-  "status": "draft",
+  "status": "reviewed",
   "src": "305819e8",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-c0e95537d57": {
-  "text": "Speichere Spielstand.",
-  "status": "draft",
+  "text": "Lege Spielstand an.",
+  "status": "reviewed",
   "src": "0e95537d",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-c13929b26d9": {
   "text": "Figurenwaffen",
-  "status": "draft",
+  "status": "reviewed",
   "src": "13929b26",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-c1fd4577a63": {
   "text": "Die PS2-Speicherkarte in Slot\n",
-  "status": "draft",
+  "status": "reviewed",
   "src": "1fd4577a",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-c2073de72eb": {
   "text": "Daten defekt",
-  "status": "draft",
+  "status": "reviewed",
   "src": "2073de72",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-c23dbeb703f": {
   "text": "Kein Xenosaga-Spielstand vorhanden. {1F}",
-  "status": "draft",
+  "status": "reviewed",
   "src": "5605d578",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-c280ef7e7d6": {
   "text": "Formatiere …",
-  "status": "draft",
+  "status": "reviewed",
   "src": "280ef7e7",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-c319224669a": {
   "text": "Speicherkartenslot 2",
-  "status": "draft",
+  "status": "reviewed",
   "src": "31922466",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-c31bfe3a3b0": {
   "text": "PS2-Speicherkarte in Slot ",
-  "status": "draft",
+  "status": "reviewed",
   "src": "31bfe3a3",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-c32a529e92d": {
   "text": "PS2-Speicherkarte in Slot 1 oder 2 stecken.\nMit {1E01} weiter. {1F}",
-  "status": "draft",
+  "status": "reviewed",
   "src": "c74d827e",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-c32d329165a": {
   "text": "Schreibfehler {1F}",
-  "status": "draft",
+  "status": "reviewed",
   "src": "ceaf8fc6",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-c39dc2f1920": {
-  "text": ".\nPS2-Karte nicht entnehmen. Nicht ausschalten oder neu starten.",
-  "status": "draft",
+  "text": ".\nPS2-Speicherkarte nicht entnehmen. Nicht ausschalten, kein Reset.",
+  "status": "reviewed",
   "src": "39dc2f19",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-c3abd93c710": {
   "text": "Nach Nummer",
-  "status": "draft",
+  "status": "reviewed",
   "src": "3abd93c7",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-c3b3fa58d3c": {
   "text": "Lade von PS2-Speicherkarte in Slot ",
-  "status": "draft",
+  "status": "reviewed",
   "src": "3b3fa58d",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-c3cb7ea0f12": {
   "text": "Neu",
-  "status": "draft",
+  "status": "reviewed",
   "src": "3cb7ea0f",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-c44d25b5d1b": {
   "text": "Obj.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "44d25b5d",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-c462158309f": {
   "text": "Geladen! {1F}",
-  "status": "draft",
+  "status": "reviewed",
   "src": "8f58b69c",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-c4d68ea9c13": {
   "text": "Gespeichert! {1F}",
-  "status": "draft",
+  "status": "reviewed",
   "src": "d94cbeb7",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-c51f5c6eb77": {
   "text": "A.G.W.S.-Zubehör",
-  "status": "draft",
+  "status": "reviewed",
   "src": "51f5c6eb",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-c52ced3966b": {
   "text": "Spezialobjekte",
-  "status": "draft",
+  "status": "reviewed",
   "src": "52ced396",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-c59f91b30db": {
   "text": "Speicherkartenslot 1",
-  "status": "draft",
+  "status": "reviewed",
   "src": "59f91b30",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-c5c2cea68e3": {
   "text": "Nicht laden.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "5c2cea68",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-c5c958865f5": {
   "text": "Karte formatiert! {1F}",
-  "status": "draft",
+  "status": "reviewed",
   "src": "76199704",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-c60438ca18a": {
   "text": "Keine Festplatte angeschlossen.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "60438ca1",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-c65b8002eaf": {
   "text": "Sortieren: ",
-  "status": "draft",
+  "status": "reviewed",
   "src": "65b8002e",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-c66f7bdc415": {
   "text": "Zu wenig freier Platz zum\nSpeichern. {1F}",
-  "status": "draft",
+  "status": "reviewed",
   "src": "4dc5c922",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-c6bcc946964": {
   "text": ".\nKonsole nicht ausschalten.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "6bcc9469",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-c7122cca42a": {
   "text": "Speichern: Kartenslot wählen.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "7122cca4",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-c73b0901bd1": {
   "text": "Kein Xenosaga-Spielstand auf der\nPS2-Speicherkarte in Slot ",
-  "status": "draft",
+  "status": "reviewed",
   "src": "73b0901b",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-c75876c4e63": {
   "text": "Höchstzahl an Spielständen auf der\nFestplatte erreicht.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "75876c4e",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-c77dfd2135f": {
   "text": "Abbruch",
-  "status": "draft",
+  "status": "reviewed",
   "src": "77dfd213",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-c7b0d28d160": {
   "text": "Speichere auf PS2-Speicherkarte in Slot ",
-  "status": "draft",
+  "status": "reviewed",
   "src": "7b0d28d1",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-c8598222918": {
   "text": "Wahl",
-  "status": "draft",
+  "status": "reviewed",
   "src": "85982229",
-  "by": "claude",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-c87b0d2a504": {
   "text": " ist unformatiert. {1F}",
-  "status": "draft",
+  "status": "reviewed",
   "src": "1d19f4c0",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-c887c65f055": {
   "text": "Ladefehler. Spielstand defekt. {1F}",
-  "status": "draft",
+  "status": "reviewed",
   "src": "7f75d7ad",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-c8cd87e4882": {
   "text": "Zu wenig Platz zum\nSpeichern. {1F}",
-  "status": "draft",
+  "status": "reviewed",
   "src": "44964d35",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-c90236d1af1": {
   "text": "Ja\nN.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "90236d1a",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-c9731d4d6a1": {
   "text": "Keine PS2-Speicherkarte in Slot ",
-  "status": "draft",
+  "status": "reviewed",
   "src": "9731d4d6",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-c9d175a12f4": {
   "text": "Spielstand defekt. Überschreiben nicht möglich. {1F}",
-  "status": "draft",
+  "status": "reviewed",
   "src": "0a54dc53",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-ca879fd9779": {
   "text": "Speicherort wählen.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "a879fd97",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-ca8d3db12a8": {
   "text": "Spielstand zum Laden wählen.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "a8d3db12",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-cae51d50549": {
   "text": "Figurenzubehör",
-  "status": "draft",
+  "status": "reviewed",
   "src": "ae51d505",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-cae7e887517": {
   "text": "Speich. …",
-  "status": "draft",
+  "status": "reviewed",
   "src": "ae7e8875",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-caf1fd8fb55": {
-  "text": "Spielstand von der PS2-Speicherkarte laden.\nSlot ",
-  "status": "draft",
+  "text": "Spielstand laden von PS2-Speicherkarte in\nSlot ",
+  "status": "reviewed",
   "src": "af1fd8fb",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-cb04ba49f84": {
   "text": "Lade …",
-  "status": "draft",
+  "status": "reviewed",
   "src": "b04ba49f",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-cb22a079673": {
-  "text": "Segmentdatei",
-  "status": "draft",
+  "text": "Segmentakte",
+  "status": "reviewed",
   "src": "b22a0796",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-cb238dc231b": {
   "text": "Ladefehler. Kein Spielstand vorhanden. {1F}",
-  "status": "draft",
+  "status": "reviewed",
   "src": "5eb1c799",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-cb5dd9e4418": {
   "text": "Laden: Kartenslot wählen.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "b5dd9e44",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-cb8b9f1367a": {
   "text": "Nr.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "b8b9f136",
-  "by": "claude",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-cbe75b3bf5a": {
-  "text": "PS2-Speicherkarte formatieren in Slot ",
-  "status": "draft",
+  "text": "Formatieren: PS2-Speicherkarte in Slot ",
+  "status": "reviewed",
   "src": "be75b3bf",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-cc8a759bf14": {
   "text": "Prüfe PS2-Speicherkarte in Slot ",
-  "status": "draft",
+  "status": "reviewed",
   "src": "c8a759bf",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-ccb83a21c03": {
   "text": "Shion:Lv",
-  "status": "draft",
+  "status": "reviewed",
   "src": "cb83a21c",
-  "by": "claude",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-ccf9cfc7de3": {
-  "text": "A.G.W.S.-Muni.",
-  "status": "draft",
+  "text": "A.G.W.S.-Mun.",
+  "status": "reviewed",
   "src": "cf9cfc7d",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-cd44fa1f1d5": {
   "text": "Figurenmunition",
-  "status": "draft",
+  "status": "reviewed",
   "src": "d44fa1f1",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-cd7a39dc6d8": {
   "text": "Nach Kategorie",
-  "status": "draft",
+  "status": "reviewed",
   "src": "d7a39dc6",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-ce1873d8d7b": {
-  "text": ". Xenosaga braucht zum Speichern \n165 KB freien Platz. {1F}",
-  "status": "draft",
+  "text": ". Xenosaga braucht zum Speichern\n165 KB freien Platz. {1F}",
+  "status": "reviewed",
   "src": "b0363d73",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-ce1fe14315e": {
   "text": "A.G.W.S.-Waffen",
-  "status": "draft",
+  "status": "reviewed",
   "src": "e1fe1431",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-ce90ab8ea8f": {
-  "text": "Formatierung fehlg. {1F}",
-  "status": "draft",
+  "text": "Formatierfehler. {1F}",
+  "status": "reviewed",
   "src": "f2c756e4",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-cea9c489302": {
   "text": "Nicht speichern",
-  "status": "draft",
+  "status": "reviewed",
   "src": "ea9c4893",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-ceb4caa978e": {
   "text": "{01}Zeit",
-  "status": "draft",
+  "status": "reviewed",
   "src": "d41e09a1",
-  "by": "claude",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-cec005d0c69": {
-  "text": "Neue Daten auf der PS2-Speicherkarte in\nSlot ",
-  "status": "draft",
+  "text": "Neuer Spielstand auf der PS2-Speicherkarte in\nSlot ",
+  "status": "reviewed",
   "src": "ec005d0c",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-cede6bf3934": {
-  "text": "Spielstand von der PS2-Speicherkarte laden. \nSlot ",
-  "status": "draft",
+  "text": "Spielstand laden von PS2-Speicherkarte in \nSlot ",
+  "status": "reviewed",
   "src": "ede6bf39",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-cedec14532b": {
   "text": "Festplatte: Höchstzahl an Spielständen\nist erreicht. Es lassen sich keine\nweiteren anlegen. {1F}",
-  "status": "draft",
+  "status": "reviewed",
   "src": "4133fb56",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-cef6b4f48d2": {
   "text": "Ladefehler. {1F}",
-  "status": "draft",
+  "status": "reviewed",
   "src": "7fe19c2a",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-cf0dc9a3401": {
   "text": "Alphabetisch",
-  "status": "draft",
+  "status": "reviewed",
   "src": "f0dc9a34",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-cfa1e76ddbb": {
   "text": "In Ordnung?",
-  "status": "draft",
+  "status": "reviewed",
   "src": "fa1e76dd",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-cfe09aef1f1": {
   "text": "Nicht genug Platz auf PS2-Speicherkarte in \nSlot ",
-  "status": "draft",
+  "status": "reviewed",
   "src": "fe09aef1",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  }
 }

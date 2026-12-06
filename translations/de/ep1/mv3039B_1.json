@@ -1,51 +1,51 @@
 {
  "ep1-m58734d3eff": {
   "text": "Und wenn du da bist,",
-  "status": "draft",
+  "status": "reviewed",
   "src": "12992cad",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-m5e7066db0f": {
   "text": "Dann … kannst du\nein Mensch werden …",
-  "status": "draft",
+  "status": "reviewed",
   "src": "766ee161",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-m6d3c72e2e8": {
   "text": "Papa …",
-  "status": "draft",
+  "status": "reviewed",
   "src": "9bc5473c",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-ma9ce39327a": {
   "text": "Bald …",
-  "status": "draft",
+  "status": "reviewed",
   "src": "584605b9",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-mb1a64c5b75": {
   "text": "Bald kommst du\nauf diese Welt …",
-  "status": "draft",
+  "status": "reviewed",
   "src": "4d3a0906",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-mb304a53114": {
   "text": "musst du viel Gutes tun …",
-  "status": "draft",
+  "status": "reviewed",
   "src": "f542a940",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-mc4e10a3440": {
-  "text": "Dann kannst du\nmeine Sakura werden …",
-  "status": "draft",
+  "text": "Du kannst meine Sakura werden …",
+  "status": "reviewed",
   "src": "f4bc1323",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  }
 }

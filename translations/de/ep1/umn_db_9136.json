@@ -1,37 +1,37 @@
 {
  "ep1-u141a968067": {
   "text": "Miyuki",
-  "status": "draft",
+  "status": "reviewed",
   "src": "141a9680",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-u92c2558c17": {
-  "text": " Die jüngere Kollegin von Shion ist ganz vernarrt in\n Mechanik. Sie meldet zum Spaß Patente an und tüftelt\n ständig an neuen Erfindungen, für die Shion und die\n anderen als Versuchskaninchen herhalten müssen.",
-  "status": "draft",
+  "text": " Shions jüngere Kollegin ist ganz vernarrt in Mechanik.\n Sie meldet zum Spaß Patente an und tüftelt ständig\n an neuen Erfindungen, für die Shion und die anderen\n als Versuchskaninchen herhalten müssen.",
+  "status": "reviewed",
   "src": "1fb9dd85",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-ua379c5d503": {
-  "text": " Ihr voller Name lautet Miyuki Itsumi. Auf ihre Weise\n bleibt sie ihren Zielen sehr treu.",
-  "status": "draft",
+  "text": " Ihr voller Name lautet Miyuki Itsumi. Ihre Ziele\n verfolgt sie jedenfalls mit Beharrlichkeit.",
+  "status": "reviewed",
   "src": "db1082e0",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-ud1f36aca14": {
-  "text": " Systemprogrammiererin, Erste F&E-Abteilung, Vector.",
-  "status": "draft",
+  "text": " Systemprogrammiererin bei Vector (Erste F&E-Abteilung).",
+  "status": "reviewed",
   "src": "de30a6ec",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-uf364fd0cb8": {
-  "text": " Als ihre Vorgesetzte muss sich Shion ständig mit\n ihren Anträgen auf Kostengenehmigung herumschlagen.",
-  "status": "draft",
+  "text": " Miyuki überhäuft ihre Vorgesetzte Shion mit Anträgen\n auf Genehmigung ihrer Ausgaben.",
+  "status": "reviewed",
   "src": "63786120",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  }
 }

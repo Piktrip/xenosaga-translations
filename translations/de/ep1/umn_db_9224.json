@@ -1,37 +1,37 @@
 {
  "ep1-u0204c76ac3": {
-  "text": " Die Aufzeichnungen im Unterbewusstsein von KOS-MOS\n zählen zu Vectors bestgehüteten Geheimnissen. Wie Allen\n in der Geschichte erklärt, verstößt jede unerlaubte Kopie\n eindeutig gegen die Firmenvorschriften.",
-  "status": "draft",
+  "text": " Die Aufzeichnungen im Unterbewusstsein von KOS-MOS\n unterliegen bei Vector der höchsten Geheimhaltungsstufe.\n Allen erklärt in der Geschichte, dass jede unerlaubte\n Kopie eindeutig gegen die Firmenvorschriften verstößt.",
+  "status": "reviewed",
   "src": "5f2dd13e",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-u3454c032a7": {
-  "text": " Shion hielt die Lage jedoch für einen Notfall und\n beschloss, ohne vorherige Genehmigung auf eigene\n Verantwortung zu handeln.",
-  "status": "draft",
+  "text": " Shion stufte die Lage jedoch als Notfall ein und\n handelte ohne vorherige Genehmigung auf eigene\n Verantwortung.",
+  "status": "reviewed",
   "src": "a9dddd77",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-u5d4cf08bd9": {
-  "text": " Die Kopie soll aber den Verdacht gegen die Stiftung,\n an der Vector maßgeblich beteiligt ist, und gegen die\n Regierung von Zweit-Miltia ausräumen. Unter diesen\n Umständen wäre es also sehr unwahrscheinlich, dass die\n Genehmigung verweigert würde.",
-  "status": "draft",
+  "text": " Die Kopie soll aber den Verdacht gegen die Stiftung,\n zu deren Hauptinvestoren Vector zählt, und gegen die\n Regierung von Zweit-Miltia ausräumen. Unter diesen\n Umständen wäre es also sehr unwahrscheinlich, dass die\n Genehmigung verweigert würde.",
+  "status": "reviewed",
   "src": "796d06ae",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-u7261b9b2f4": {
-  "text": " Man müsste die Aufzeichnungen lediglich sichten und\n alles schwärzen, was nicht an die Öffentlichkeit gelangen\n soll. Das gilt nicht als Verfälschung der Aufzeichnungen.",
-  "status": "draft",
+  "text": " Man müsste die Aufzeichnungen lediglich filtern und\n alles schwärzen, was nicht an die Öffentlichkeit gelangen\n soll. Das gilt nicht als Verfälschung der Aufzeichnungen.",
+  "status": "reviewed",
   "src": "93730e1d",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-u84c09de2ca": {
   "text": "… Verstoß gegen die Vorschriften",
-  "status": "draft",
+  "status": "reviewed",
   "src": "84c09de2",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  }
 }

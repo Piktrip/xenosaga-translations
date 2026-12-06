@@ -1,16 +1,16 @@
 {
  "ep1-585b087d3c": {
   "text": " Station Miltia-Park“",
-  "status": "draft",
+  "status": "reviewed",
   "src": "585b087d",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-5fe9790fb6": {
   "text": "„U-Bahn-Linie Nordstadt\n",
-  "status": "draft",
+  "status": "reviewed",
   "src": "5fe9790f",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  }
 }

@@ -1,23 +1,23 @@
 {
  "ep1-u30a067fb8b": {
   "text": " Im Spiel bezeichnet der Begriff den von Kevin\n entworfenen Prototyp von KOS-MOS.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "45623e28",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-u43c498c588": {
-  "text": " In der Psychologie C. G. Jungs ein Bild aus dem\n kollektiven Unbewussten: eine ererbte Erinnerung,\n die sich im Geist als universelles Symbol zeigt und\n in Träumen und Mythen wiederkehrt.",
-  "status": "draft",
+  "text": " In der Psychologie C. G. Jungs ein Bild aus dem\n kollektiven Unbewussten: eine ererbte Erinnerung,\n die sich im Geist als universelles Symbol zeigt und\n in Träumen und Mythen erkennen lässt.",
+  "status": "reviewed",
   "src": "d3ae8a90",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-u4524fa75e1": {
   "text": "Archetyp",
-  "status": "draft",
+  "status": "reviewed",
   "src": "4524fa75",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  }
 }

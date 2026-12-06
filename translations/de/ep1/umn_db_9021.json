@@ -1,23 +1,23 @@
 {
  "ep1-u2a7596e1e7": {
   "text": "Blackbox",
-  "status": "draft",
+  "status": "reviewed",
   "src": "2a7596e1",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-u97b8e1e2c6": {
   "text": " Im Spiel sind damit die zentralen Komponenten von\n KOS-MOS und die zugehörige Software gemeint.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "c6e119a4",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-ub1c6ff7078": {
   "text": " Bezeichnung für Objekte mit unbekanntem Inhalt.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "2c01ded3",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  }
 }

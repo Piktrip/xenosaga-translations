@@ -1,23 +1,23 @@
 {
  "ep1-t32aa042962": {
-  "text": "　Pistolen-Dreifachschuss\n",
-  "status": "draft",
+  "text": "　Pistolendreifachschuss\n",
+  "status": "reviewed",
   "src": "4d88c8f9",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-tb48453b01b": {
   "text": "　Wählen Sie zuerst „A.G.W.S.“ im Menü.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "923558ab",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-tf71dd6bd90": {
   "text": "　Shion und MOMO können hier ein A.G.W.S. steuern.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "3b2405e7",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  }
 }

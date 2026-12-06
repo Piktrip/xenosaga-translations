@@ -1,51 +1,51 @@
 {
  "ep1-t171d03d7d9": {
-  "text": "　Mehr Konter gegen Ätherangriffe\n　Konter-Boost 80 %",
-  "status": "draft",
+  "text": "　Konterchance gegen Äther steigt\n　Konter-Boost 80 %",
+  "status": "reviewed",
   "src": "bbd8864b",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-t3345c62c70": {
   "text": "　Reagiert auf den Ätherangriff!",
-  "status": "draft",
+  "status": "reviewed",
   "src": "4c98c412",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-t42d6814ed4": {
-  "text": "　Mehr Konter gegen Ätherangriffe\n　Konter-Boost 100 %",
-  "status": "draft",
+  "text": "　Konterchance gegen Äther steigt\n　Konter-Boost 100 %",
+  "status": "reviewed",
   "src": "851d00c0",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-t693c98c61e": {
-  "text": "　Mehr Konter gegen Ätherangriffe\n　Konter-Boost 40 %",
-  "status": "draft",
+  "text": "　Konterchance gegen Äther steigt\n　Konter-Boost 40 %",
+  "status": "reviewed",
   "src": "8bb43454",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-t6c8413d205": {
-  "text": "　Säurehand　　P\n　Phys.-ABW-Malus",
-  "status": "draft",
+  "text": "　Säurehand　　P\n　　Physische Abwehr sinkt",
+  "status": "reviewed",
   "src": "06848a80",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-td3d611a622": {
-  "text": "　Mehr Konter gegen Ätherangriffe\n　Konter-Boost 60 %",
-  "status": "draft",
+  "text": "　Konterchance gegen Äther steigt\n　Konter-Boost 60 %",
+  "status": "reviewed",
   "src": "f87e1db8",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-td9926e60d8": {
-  "text": "　Mehr Konter gegen Ätherangriffe\n　Konter-Boost 20 %",
-  "status": "draft",
+  "text": "　Konterchance gegen Äther steigt\n　Konter-Boost 20 %",
+  "status": "reviewed",
   "src": "19339216",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  }
 }

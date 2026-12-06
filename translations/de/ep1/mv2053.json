@@ -1,93 +1,93 @@
 {
  "ep1-m2a1d216ed4": {
   "text": "Fregattenkapitän Margulis.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "d89910ff",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-m3367e0dbdb": {
   "text": "Nein …",
-  "status": "draft",
+  "status": "reviewed",
   "src": "c03f1e53",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-m3c879758e9": {
   "text": "Bereuen Sie Ihre Entscheidung?",
-  "status": "draft",
+  "status": "reviewed",
   "src": "c9ea4f84",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-m46baa9426e": {
-  "text": "Warum dieser Auftrag?",
-  "status": "draft",
+  "text": "Warum haben Sie mir\ndiesen Auftrag gegeben?",
+  "status": "reviewed",
   "src": "71a1ac49",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-m91eafebf12": {
-  "text": "Ob Sie Erfolg haben oder nicht,\ndie Bürger trifft es so oder so.",
-  "status": "draft",
+  "text": "Die Bevölkerung wird es zu spüren bekommen,\nob Sie Erfolg haben oder nicht.",
+  "status": "reviewed",
   "src": "29e63e61",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-m9524ce2dba": {
   "text": "Gut gesagt, Cherenkov.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "77112733",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-ma992eb9ef4": {
   "text": "Ich wollte Ihre Loyalität\nzur Organisation prüfen …",
-  "status": "draft",
+  "status": "reviewed",
   "src": "c02f59e3",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-mac8def81b6": {
-  "text": "Sie sind mir gleichgültig.\nDer Organisation auch. Und allen anderen …",
-  "status": "draft",
+  "text": "Sie sind mir gleichgültig.\nUnserer Organisation auch. Und allen anderen …",
+  "status": "reviewed",
   "src": "4715b768",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-mbef5d47ca2": {
-  "text": "Das Zohar-Kopplungsexperiment\nist vorbereitet.",
-  "status": "draft",
+  "text": "Die Vorbereitungen für das\nZohar-Kopplungsexperiment sind abgeschlossen.",
+  "status": "reviewed",
   "src": "fabeddaa",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-md06682711a": {
   "text": "Phase eins beginnt in 60 Minuten.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "b2e0f5ac",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-md7e7398114": {
   "text": "Weiter nichts.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "86e73efd",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-me5c78add9e": {
   "text": "Gut.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "bdc919c5",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-me7f269d89a": {
   "text": "Fregattenkapitän …",
-  "status": "draft",
+  "status": "reviewed",
   "src": "b56794cc",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  }
 }

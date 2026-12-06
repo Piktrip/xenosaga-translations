@@ -1,30 +1,30 @@
 {
  "ep1-u53fad8f050": {
-  "text": " Marine und Marineinfanterie bilden gemeinsam die\n Raumstreitmacht der Föderation. Die Unterschiede\n zwischen den Waffengattungen wurden weitgehend\n abgebaut, doch manche Einheiten pflegen ihre Traditionen.",
-  "status": "draft",
+  "text": " Die Föderation vereinte Marine und Marineinfanterie\n zur Raumstreitmacht. Die Unterschiede zwischen den\n Teilstreitkräften wurden weitgehend abgebaut. Manche\n Einheiten pflegen aber noch einzelne Traditionen.",
+  "status": "reviewed",
   "src": "2f306caa",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-u8735593cca": {
   "text": " Die bewaffnete Flotte der Galaktischen Föderation.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "6cc073ed",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-ua47449398a": {
-  "text": " Die Flotten im regulären Raumeinsatz bestehen aus\n Verbänden der Marineinfanterie und der Marine.\n Gelegentlich kommt eine Spezialoperationsflotte\n hinzu.",
-  "status": "draft",
+  "text": " Die Flotten im regulären Raumeinsatz bestehen aus\n Verbänden der Marineinfanterie und der Marine.\n Gelegentlich kommt die Spezialoperationsflotte hinzu.",
+  "status": "reviewed",
   "src": "7a761d7c",
-  "by": "claude",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-ucae3a18551": {
   "text": "Föderationsflotte",
-  "status": "draft",
+  "status": "reviewed",
   "src": "cae3a185",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  }
 }

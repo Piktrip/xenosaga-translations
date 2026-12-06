@@ -1,39 +1,39 @@
 {
  "ep1-067d91faf1": {
   "text": "MOMO.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "067d91fa",
   "note": "Absichtlich quellgleich: unveränderte Anrede mit Eigenname.",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-0ea84884ba": {
   "text": "Stimmt … was nicht?",
-  "status": "draft",
+  "status": "reviewed",
   "src": "0ea84884",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-2dd4c88b18": {
   "text": "Sobald wir die Verfolger los sind, \nwill ich wieder auf Rückkurs gehen.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "2dd4c88b",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-51eb866ff7": {
   "text": "Such eine Handelssäule und bring uns\nmit einem Kurzsprung hier raus.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "51eb866f",
   "note": "Handelssäule folgt der bestehenden Säulen-Terminologie; Kurzsprung bezeichnet hier das kurze Ausweichmanöver.",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-da2af95826": {
-  "text": "Nein, es ist nichts.",
-  "status": "draft",
+  "text": "Nein, nichts.",
+  "status": "reviewed",
   "src": "da2af958",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  }
 }

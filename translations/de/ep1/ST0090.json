@@ -1,100 +1,100 @@
 {
  "ep1-00f3b33964": {
   "text": "Hm? Was ist? Wollen Sie was von mir?",
-  "status": "draft",
+  "status": "reviewed",
   "src": "00f3b339",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-02960be788": {
   "text": "„Mähler“, sagen Sie …?",
-  "status": "draft",
+  "status": "reviewed",
   "src": "02960be7",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-1040f2b5d0": {
   "text": "(Der arme Realianer.)",
-  "status": "draft",
+  "status": "reviewed",
   "src": "1040f2b5",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-183bec6079": {
   "text": "Ähm … Meinen Sie nicht eher „Juwel“?",
-  "status": "draft",
+  "status": "reviewed",
   "src": "183bec60",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-1b074042e1": {
   "text": "Sie meinen wohl „Meilen“, oder?",
-  "status": "draft",
+  "status": "reviewed",
   "src": "1b074042",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-384f675784": {
   "text": "M-moment, heißt es so?",
-  "status": "draft",
+  "status": "reviewed",
   "src": "384f6757",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-4d0be671d6": {
-  "text": "Hoppla. Komisch. Als ich’s dem Realianer beigebracht hab, hatte ich’s doch richtig. Ganz sicher.",
-  "status": "draft",
+  "text": "Hoppla. Komisch. Ich schwör, dem Realianer hab ich’s richtig beigebracht.",
+  "status": "reviewed",
   "src": "4d0be671",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-53a60cf320": {
   "text": "„Auch Homer nickt mal ein“?",
-  "status": "draft",
+  "status": "reviewed",
   "src": "53a60cf3",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-68b5846c68": {
-  "text": "Wer hätte gedacht, dass sich eine so schöne Frau in so ein Chaos verirrt? Sie sind wirklich „Müll auf dem Misthaufen“!",
-  "status": "draft",
+  "text": "Eine so schöne Frau, hier in diesem Saustall? Wer hätte das gedacht! Sie sind wirklich „Müll auf dem Misthaufen“!",
+  "status": "reviewed",
   "src": "68b5846c",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-76f0f5147f": {
   "text": "Genau, „Müll“!",
-  "status": "draft",
+  "status": "reviewed",
   "src": "76f0f514",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-8237c30f47": {
   "text": "Ach, das kann man auch sagen! Na ja. „Auch Homer knickt mal ein.“ Fehler machen wir alle.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "8237c30f",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-f37d86c5a4": {
   "text": "Ja, „Mähler“!",
-  "status": "draft",
+  "status": "reviewed",
   "src": "f37d86c5",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-f914fe9f7f": {
-  "text": "Da sehen wir uns wieder! Was für ein Glück, einer so schönen Frau gleich zweimal zu begegnen. Wir sind wohl füreinander bestimmt. „Das Schicksal führt zusammen, wen tausend Mähler trennen.“",
-  "status": "draft",
+  "text": "Da sehen wir uns wieder! Was für ein Glück, einer so schönen Frau gleich zweimal zu begegnen. Wir sind wohl füreinander bestimmt. Es heißt ja: „Das Schicksal führt zusammen, wen tausend Mähler trennen.“",
+  "status": "reviewed",
   "src": "f914fe9f",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-fb8a70a321": {
   "text": "Ähm … Nennen Sie mich gerade „Müll“?",
-  "status": "draft",
+  "status": "reviewed",
   "src": "fb8a70a3",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  }
 }

@@ -1,37 +1,37 @@
 {
  "ep1-u079d86d964": {
-  "text": " Ein Krieg, von dem in dieser Episode oft die Rede ist.",
-  "status": "draft",
+  "text": " Ein Krieg, den diese Episode immer wieder erwähnt.",
+  "status": "reviewed",
   "src": "499c7f24",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-u2f1d943db8": {
   "text": "Miltianischer Konflikt",
-  "status": "draft",
+  "status": "reviewed",
   "src": "2f1d943d",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-ubf3fcbc3c1": {
   "text": " Was sich damals genau auf Miltia zutrug, ist eine\n Geschichte für ein andermal.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "7c69247d",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-uee349abc5b": {
-  "text": " Der Krieg trägt diesen Namen, weil die heftigsten\n Kämpfe auf Miltia stattfanden, dem Planeten, auf dem\n Shion geboren wurde.",
-  "status": "draft",
+  "text": " Der Krieg heißt so, weil die erbittertsten Kämpfe auf\n Miltia stattfanden. Dort wurde auch Shion geboren.",
+  "status": "reviewed",
   "src": "f6a86dc4",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-uf82143a9d4": {
-  "text": " Die Kämpfe begannen vor 14 Jahren und zogen\n schließlich die gesamte Föderation mit hinein.",
-  "status": "draft",
+  "text": " Die ersten Kämpfe brachen vor 14 Jahren aus. Am Ende\n war die gesamte Föderation in den Krieg verwickelt.",
+  "status": "reviewed",
   "src": "f71da43b",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  }
 }

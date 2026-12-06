@@ -1,16 +1,16 @@
 {
  "ep1-9e2aca3c66": {
   "text": "Da liegt etwas auf dem Boden. Mitnehmen?",
-  "status": "draft",
+  "status": "reviewed",
   "src": "9e2aca3c",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-d94cdee8e5": {
-  "text": "„Bohrpass“ erhalten!",
-  "status": "draft",
+  "text": "Bohrpass erhalten!",
+  "status": "reviewed",
   "src": "d94cdee8",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  }
 }

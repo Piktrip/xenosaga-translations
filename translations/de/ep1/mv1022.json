@@ -1,331 +1,331 @@
 {
  "ep1-m021d11b966": {
   "text": "Das …\nDas kann nicht sein …",
-  "status": "draft",
+  "status": "reviewed",
   "src": "ee46cd06",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-m064bf4edcf": {
-  "text": "Derzeit gilt Notfallstufe 3.",
-  "status": "draft",
+  "text": "Derzeit gilt Alarmstufe 3.",
+  "status": "reviewed",
   "src": "bca3e354",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-m103e16231a": {
-  "text": "Werte steigen!\nEs tritt in den Normalraum!",
-  "status": "draft",
+  "text": "Die Messwerte steigen!\nEs dringt in den Normalraum ein!",
+  "status": "reviewed",
   "src": "db17f332",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-m10b3a53aaf": {
-  "text": "Kapitän!\n-- Kapitän!",
-  "status": "draft",
+  "text": "Kapitän!\n– Kapitän!",
+  "status": "reviewed",
   "src": "0f6c1e85",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-m1f6521cb7d": {
   "text": "Verdammt!\nSie fährt von selbst hoch!",
-  "status": "draft",
+  "status": "reviewed",
   "src": "1193400b",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-m239906eb78": {
   "text": "Massive Raumverzerrung voraus!",
-  "status": "draft",
+  "status": "reviewed",
   "src": "3ee0d5ad",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-m26c79546f1": {
   "text": "Was ist denn jetzt?!",
-  "status": "draft",
+  "status": "reviewed",
   "src": "7754c57d",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-m271c8ca049": {
   "text": "Ein Hack?! Geht das überhaupt?!",
-  "status": "draft",
+  "status": "reviewed",
   "src": "e1859b3e",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-m28b94becea": {
-  "text": "Was zum Teufel ist hier los?!",
-  "status": "draft",
+  "text": "Hey! Was zum Teufel ist hier los?!",
+  "status": "reviewed",
   "src": "35a1570d",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-m294091b3dd": {
-  "text": "Es ging so schnell.\nWir prüfen das gerade!",
-  "status": "draft",
+  "text": "Das ging alles so schnell.\nWir prüfen das gerade!",
+  "status": "reviewed",
   "src": "6f96e88a",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-m2ce7212ffa": {
   "text": "Keine Ahnung!",
-  "status": "draft",
+  "status": "reviewed",
   "src": "0ec7afe3",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-m32c3d17384": {
   "text": "Das ist unmöglich!",
-  "status": "draft",
+  "status": "reviewed",
   "src": "63e36ab8",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-m34e693c2da": {
   "text": "Moment, das geht gar nicht.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "c396161e",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-m3ae0968110": {
   "text": "… nicht schon wieder …!",
-  "status": "draft",
+  "status": "reviewed",
   "src": "81c4c2c3",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-m3d7eb7cebf": {
-  "text": "DEFCON 1. Virgil, mit Ihrem Trupp\nin Sektor D antreten.",
-  "status": "draft",
+  "text": "Wir gehen auf DEFCON 1. Virgil,\nmit Ihrem Trupp in Sektor D antreten.",
+  "status": "reviewed",
   "src": "12ea764a",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-m4096cc7eeb": {
   "text": "Mal sehen, was sie als Schutzschilde taugen.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "a2790a39",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-m42135433ac": {
   "text": "Ohne A.G.W.S. in den Kampf.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "922582db",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-m47b0ddc69e": {
   "text": "Wieso so plötzlich …?!",
-  "status": "draft",
+  "status": "reviewed",
   "src": "a4388172",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-m489b1e3d7b": {
-  "text": "Massive Gravitationsschwankungen!\nAnomalien in der Raumzeit!",
-  "status": "draft",
+  "text": "Massive Gravitationsschwankungen!\nAnomalien an der Raumzeitoberfläche!",
+  "status": "reviewed",
   "src": "b617e83b",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-m4ffe8a0ad3": {
-  "text": "… Ach, kommt schon!\nWarum ausgerechnet jetzt?",
-  "status": "draft",
+  "text": "… Ach, komm schon!\nWarum ausgerechnet jetzt?",
+  "status": "reviewed",
   "src": "5685feb8",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-m50529f5f40": {
   "text": "KOS-MOS auf Warnstufe 1!\nDie Halterungen sind gelöst!",
-  "status": "draft",
+  "status": "reviewed",
   "src": "032c8c0c",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-m571c8357b4": {
-  "text": "Was zur …? Wie eine Flutwelle!",
-  "status": "draft",
+  "text": "Was zum …? Wie eine Flutwelle!",
+  "status": "reviewed",
   "src": "02e2815a",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-m60df725924": {
-  "text": "Unmöglich! Das widerspricht\nder Physik!",
-  "status": "draft",
+  "text": "Unmöglich! Das widerspricht\nallen Naturgesetzen!",
+  "status": "reviewed",
   "src": "42f76622",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-m78cf537c2c": {
-  "text": "Lassen Sie keinen Feind\nin den Reaktorraum.",
-  "status": "draft",
+  "text": "Halten Sie den Feind\nvom Reaktorraum fern.",
+  "status": "reviewed",
   "src": "ae517d64",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-m7bb74f2d55": {
   "text": "Es passiert wirklich …",
-  "status": "draft",
+  "status": "reviewed",
   "src": "0046bbc3",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-m7dd6e646ca": {
   "text": "Oh nein! Was ist jetzt los?!",
-  "status": "draft",
+  "status": "reviewed",
   "src": "2769f200",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-m7e33961415": {
-  "text": "Countdown?! Wie kann das sein?",
-  "status": "draft",
+  "text": "Countdown?! Wie kann das sein?!",
+  "status": "reviewed",
   "src": "65559cef",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-m82f5882ca7": {
   "text": "Genau wie beim letzten Mal …",
-  "status": "draft",
+  "status": "reviewed",
   "src": "aaf2c1a0",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-m85523b9e2b": {
   "text": "Die Amplitude …!",
-  "status": "draft",
+  "status": "reviewed",
   "src": "56134fd3",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-m8886a964b9": {
   "text": "Keine klaren Messwerte!\nDas Ding ist riesig!",
-  "status": "draft",
+  "status": "reviewed",
   "src": "38d25697",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-m8b38f1c900": {
-  "text": "Das Objekt …\nEs wirkt irgendwie auf das U.M.N. ein!",
-  "status": "draft",
+  "text": "Das Objekt … Es interagiert\nirgendwie mit dem U.M.N.!",
+  "status": "reviewed",
   "src": "0f728bbf",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-m8baca22c17": {
   "text": "Masse wird berechnet …\nDie Werte widersprechen sich!",
-  "status": "draft",
+  "status": "reviewed",
   "src": "8d69a2e7",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-m905d04920b": {
   "text": "Die geodätische Struktur des U.M.N.\nwird durchbrochen!",
-  "status": "draft",
+  "status": "reviewed",
   "src": "ae0555cc",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-m913712d2a8": {
   "text": "Unmöglich!",
-  "status": "draft",
+  "status": "reviewed",
   "src": "4f9ae6ea",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-m9b562c1da0": {
-  "text": "Toraustritt einer großen Masse!",
-  "status": "draft",
+  "text": "Toraustritt einer gewaltigen Masse!",
+  "status": "reviewed",
   "src": "c5e6e344",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-m9ebaac66e2": {
-  "text": "KOS-MOS darf erst hochfahren,\nwenn ich den Startcode",
-  "status": "draft",
+  "text": "KOS-MOS kann doch erst hochfahren,\nwenn ich den Aktivierungscode",
+  "status": "reviewed",
   "src": "a5362c0a",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-ma5a3d687cc": {
-  "text": "Klasse C: Bitte versuchen Sie es später.",
-  "status": "draft",
+  "text": "Klasse C: Bitte rufen Sie später wieder an.",
+  "status": "reviewed",
   "src": "5a67a5bb",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-mb462ae254b": {
   "text": "Was für tapfere kleine Soldaten …\nMir kommen die Tränen …",
-  "status": "draft",
+  "status": "reviewed",
   "src": "7a1b0863",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-mb67021657c": {
-  "text": "an diesem Terminal eingebe …\nDafür ist die Sperre doch da …",
-  "status": "draft",
+  "text": "an diesem Terminal eingebe …\nDafür haben wir die Sperre eingebaut …",
+  "status": "reviewed",
   "src": "1738f533",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-mb8f4254396": {
   "text": "Gnosis!",
-  "status": "draft",
+  "status": "reviewed",
   "src": "ccd88842",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-mb9338d5a8b": {
-  "text": "Der Countdown läuft schon!",
-  "status": "draft",
+  "text": "Der Countdown läuft auch schon!",
+  "status": "reviewed",
   "src": "cf878ca3",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-md158105e72": {
   "text": "Hat jemand KOS-MOS aktiviert …?",
-  "status": "draft",
+  "status": "reviewed",
   "src": "a02cf0ec",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-mdb24225c5d": {
   "text": "Wir sind noch außerhalb\nder Säulenzone! Das …",
-  "status": "draft",
+  "status": "reviewed",
   "src": "2aa50b4c",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-me3562df4fc": {
   "text": "Kapitän!",
-  "status": "draft",
+  "status": "reviewed",
   "src": "d7061ea0",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-me49b815060": {
   "text": "Was zum …?!",
-  "status": "draft",
+  "status": "reviewed",
   "src": "2e51563c",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-mf47f3149a9": {
-  "text": "Diese Leitung ist\nKlasse A und B vorbehalten.",
-  "status": "draft",
+  "text": "Diese Leitung ist den Nutzern\nder Klassen A und B vorbehalten.",
+  "status": "reviewed",
   "src": "b47220a1",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-mf4c2c7659a": {
   "text": "Direkt voraus! Da ist es!",
-  "status": "draft",
+  "status": "reviewed",
   "src": "0000e52e",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  }
 }

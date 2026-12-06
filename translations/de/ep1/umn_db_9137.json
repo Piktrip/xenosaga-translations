@@ -1,23 +1,23 @@
 {
  "ep1-u3cb3610b02": {
-  "text": " Das ungewöhnliche Institut verbindet Neurowissenschaft\n mit Phänomenologie. Abgesehen davon, dass Vector\n Industries es förderte, ist kaum etwas über das\n Institut bekannt.",
-  "status": "draft",
+  "text": " Das Institut verbindet Neurowissenschaften mit\n Phänomenologie – eine ungewöhnliche Kombination.\n Ansonsten ist kaum mehr bekannt, als dass Vector\n Industries das Institut förderte.",
+  "status": "reviewed",
   "src": "fe4ca64a",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-udcbfcc2964": {
   "text": " An diesem Institut war Joachim Mizrahi leitender\n Wissenschaftler, bevor die U-TIC-Organisation\n gegründet wurde.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "0b24dc09",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-ufe3679d10a": {
   "text": "Mizrahi-Zentrum für Hirnforschung",
-  "status": "draft",
+  "status": "reviewed",
   "src": "fe3679d1",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  }
 }

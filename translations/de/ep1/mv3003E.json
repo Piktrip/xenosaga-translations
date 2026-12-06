@@ -1,9 +1,9 @@
 {
  "ep1-mba4bf63497": {
   "text": "Nein …\nDas kann nicht sein …",
-  "status": "draft",
+  "status": "reviewed",
   "src": "0c5f622a",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  }
 }

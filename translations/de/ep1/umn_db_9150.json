@@ -1,23 +1,23 @@
 {
  "ep1-ub70fbe5830": {
   "text": " Auch als Miltia bekannt.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "918f3ec1",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-uda1606eee6": {
-  "text": " Ein Gebiet der Galaxis, das seit dem Miltianischen\n Konflikt vor 14 Jahren abgeriegelt ist.",
-  "status": "draft",
+  "text": " Ein Gebiet der Galaxis, seit dem Miltianischen\n Konflikt vor 14 Jahren abgeriegelt.",
+  "status": "reviewed",
   "src": "087a30ef",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-uf3260ce3a9": {
   "text": "Alt-Miltia",
-  "status": "draft",
+  "status": "reviewed",
   "src": "f3260ce3",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  }
 }

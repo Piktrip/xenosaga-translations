@@ -1,16 +1,16 @@
 {
  "ep1-u4609918cd5": {
   "text": "{0D02}Klingt nach Spaß!{1F}Ich mag Videospiele.{0D00}{1F}",
-  "status": "draft",
+  "status": "reviewed",
   "src": "0717d691",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-u8a1787d413": {
-  "text": "{0D02}Das ist bestimmt die interessante E-Mail, die mir\nvorhin angekündigt wurde!{0D00}{1F}",
-  "status": "draft",
+  "text": "{0D02}Das ist bestimmt die spannende E-Mail, die mir\nvorhin jemand angekündigt hat!{0D00}{1F}",
+  "status": "reviewed",
   "src": "6589a592",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  }
 }

@@ -1,717 +1,717 @@
 {
  "ep1-c00c9f7c64b": {
   "text": "{0B}{1903}{0D00}Sie können noch 1-mal",
-  "status": "draft",
+  "status": "reviewed",
   "src": "f9335ab1",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-c0158e065f3": {
   "text": "{0B}{1903}{0D00}Karten zum Ablegen:",
-  "status": "draft",
+  "status": "reviewed",
   "src": "555d0245",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-c017719d5b6": {
   "text": "{0B}{1903}{0D00}Der Texteffekt ist erloschen.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "19595586",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-c0972ea5f19": {
   "text": "{0B}{1903}{0D00} ATK verdoppeln: Karte wählen.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "722c7534",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-c09792a3a95": {
   "text": "{0B}{1903}{0D00} Shion auf Stufe 10 wählen.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "9cdffb6b",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-c0d08682a57": {
   "text": "{0B}{1903}{0D00}Diese Karte ablegen?",
-  "status": "draft",
+  "status": "reviewed",
   "src": "112b14f6",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-c0da6bd6df3": {
-  "text": "{0B}{1903}{0D00} 1P: Ereigniskarte oder Texteffekt nutzen.",
-  "status": "draft",
+  "text": "{0B}{1903}{0D00} 1P darf Ereigniskarte oder Texteffekt nutzen.",
+  "status": "reviewed",
   "src": "7cd06a22",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-c138fe95f1f": {
   "text": "{0B}{1903}{0D00}pro Zug.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "2293ae62",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-c148164e581": {
   "text": "{0B}{1903}{0D00}eine aufs Feld.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "d2358aed",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-c1cdb7a478a": {
   "text": "{0B}{1903}{0D00} Karte zum Ablegen wählen.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "9ae485f6",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-c1d99038460": {
   "text": "{0B}{1903}{0D00}Karteneffekt nutzen?",
-  "status": "draft",
+  "status": "reviewed",
   "src": "e09e54e0",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-c1e5f50ed31": {
   "text": "{0B}{1903}{0D00}spielbar.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "e041a13d",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-c1f673778c7": {
   "text": "{0B}{1903}{0D00} Der Kampf beginnt.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "d33ce7af",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-c1fc6dc967e": {
-  "text": "{0B}{1903}{0D00} Karte zum Stilllegen wählen.",
-  "status": "draft",
+  "text": "{0B}{1903}{0D00} Karte zum Deaktivieren wählen.",
+  "status": "reviewed",
   "src": "fcfc1e37",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-c21f2f1d80a": {
   "text": "{0B}{1903}{0D00}keine spielbare Karte.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "7255c63e",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-c29c48af41b": {
   "text": "{0B}{1903}{0D00}Ereignis geblockt.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "198e9da3",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-c2d96627892": {
   "text": "{0B}{1903}{0D00} 1P darf Ereigniskarte spielen.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "24a63685",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-c30da16e844": {
   "text": "{0B}{1903}{0D00} Handkarte zum Ablegen wählen.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "84e2ef20",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-c320a4d7295": {
   "text": "{0B}{1903}{0D00}Karten zum Ablegen: ２",
-  "status": "draft",
+  "status": "reviewed",
   "src": "e014bf52",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-c33f4720bc9": {
   "text": "{1903}{0C404080}Karten tauschen",
-  "status": "draft",
+  "status": "reviewed",
   "src": "4d4b9348",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-c382eb8eaeb": {
-  "text": "{0B}{1903}{0D00} Karte für Rückzug in Bereitschaft wählen.",
-  "status": "draft",
+  "text": "{0B}{1903}{0D00} Karte wählen, die zurück in Bereitschaft soll.",
+  "status": "reviewed",
   "src": "33165250",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-c387a78b72e": {
-  "text": "{0B}{1903}{0D00} Karte für die Hand wählen.",
-  "status": "draft",
+  "text": "{0B}{1903}{0D00} Karte wählen, die auf die Hand kommt.",
+  "status": "reviewed",
   "src": "8115d7c9",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-c3a01a0c691": {
-  "text": "{0B}{1903}{0D00} Karte zum Ersetzen wählen.",
-  "status": "draft",
+  "text": "{0B}{1903}{0D00} Karte wählen, die ersetzt werden soll.",
+  "status": "reviewed",
   "src": "73d50d2e",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-c3b962d3226": {
   "text": "{0B}{1903}{0D00}Kartenbewegung gesperrt",
-  "status": "draft",
+  "status": "reviewed",
   "src": "774d3fc8",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-c3eb69f96bb": {
   "text": "{0B}{1903}{0D00}Karte wurde abgelegt.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "49ad058c",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-c3f0d2edc43": {
   "text": "{1903}{0C404080}Phasenende",
-  "status": "draft",
+  "status": "reviewed",
   "src": "6dab3907",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-c411be88db8": {
   "text": "{0B}{1903}{0D00} 1P zieht eine Karte.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "80b41880",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-c4cbf11a4c8": {
   "text": "{1903}{0C404080}Ereignisblock",
-  "status": "draft",
+  "status": "reviewed",
   "src": "a2786764",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-c4de1701594": {
   "text": "{0B}{1903}{0D00}Von dieser Karte darf nur",
-  "status": "draft",
+  "status": "reviewed",
   "src": "580ae5db",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-c4e5db477a9": {
   "text": "{0B}{1903}{0D00} 2P kann eine Handkarte tauschen.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "2b52f7e3",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-c51b78ec534": {
   "text": "{0B}{1903}{0D00}Karten zum Ablegen: １",
-  "status": "draft",
+  "status": "reviewed",
   "src": "aba5ea50",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-c54bf1afed8": {
   "text": "{0B}{1903}{0D00}Kampfphase entfällt",
-  "status": "draft",
+  "status": "reviewed",
   "src": "e53c8b3e",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-c557ae2f3d8": {
-  "text": "{0B}{1903}{0D00} 2P: Ereigniskarte oder Texteffekt nutzen.",
-  "status": "draft",
+  "text": "{0B}{1903}{0D00} 2P darf Ereigniskarte oder Texteffekt nutzen.",
+  "status": "reviewed",
   "src": "e6b34fb3",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-c55f1cc1b73": {
-  "text": "{0B}{1903}{0D00}gerade gesperrt.",
-  "status": "draft",
+  "text": "{0B}{1903}{0D00}nicht verfügbar.",
+  "status": "reviewed",
   "src": "ccd65bee",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-c59fd2f8ee0": {
   "text": "{0B}{1903}{0D00}Keine Karte spielbar.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "ebdf698d",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-c5a8302c30d": {
   "text": "{0B}{1903}{0D00}In dieser Phase haben Sie",
-  "status": "draft",
+  "status": "reviewed",
   "src": "3447c223",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-c5a85c57ccb": {
   "text": "{0B}{1903}{0D00}Phase endet.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "79e19ba3",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-c5d8c581fdf": {
   "text": "{0B}{1903}{0D00}In dieser Phase darf die",
-  "status": "draft",
+  "status": "reviewed",
   "src": "0fe3d90d",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-c633d4621e7": {
   "text": "{0B}{1903}{0D00}Karte inaktiv ist.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "868ad39d",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-c670ad4af6a": {
   "text": "　{0C804040}○ {0B}{1903}{0D00}Behalten　{0C404080}× {0B}{1903}{0D00}Tauschen",
-  "status": "draft",
+  "status": "reviewed",
   "src": "06bd3def",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-c6b3b164be2": {
   "text": "{0B}{1903}{0D00}Karte nicht aufs Feld.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "deaf459d",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-c72e4cf3ff0": {
   "text": "{1903}{0C804040}Befehlsfehler",
-  "status": "draft",
+  "status": "reviewed",
   "src": "bbe66c8b",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-c73baa0e951": {
-  "text": "{0B}{1903}{0D00} HP auffüllen: Karte wählen.",
-  "status": "draft",
+  "text": "{0B}{1903}{0D00} Karte wählen, die HP zurückbekommt.",
+  "status": "reviewed",
   "src": "31ddbc6d",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-c7469d5970a": {
-  "text": "{0B}{1903}{0D00} Karte zurück auf die Hand nehmen.",
-  "status": "draft",
+  "text": "{0B}{1903}{0D00} Karte wählen, die zurück auf die Hand soll.",
+  "status": "reviewed",
   "src": "8855622c",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-c765a96390c": {
-  "text": "{0B}{1903}{0D00}Dieser Texteffekt ist",
-  "status": "draft",
+  "text": "{0B}{1903}{0D00}Der Texteffekt ist gerade",
+  "status": "reviewed",
   "src": "9b8b10dc",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-c76f7956fc7": {
   "text": "{0B}{1903}{0D00} 2P kann Kampfkarten auf dem Feld verschieben.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "0730f171",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-c788631934c": {
-  "text": "{0B}{1903}{0D00}Kein Texteffekt, solange die",
-  "status": "draft",
+  "text": "{0B}{1903}{0D00}Texteffekt nicht nutzbar, wenn die",
+  "status": "reviewed",
   "src": "0fbc51e6",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-c7a29370606": {
   "text": "{1903}{0C404080}Texteffekt nutzen",
-  "status": "draft",
+  "status": "reviewed",
   "src": "241a3795",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-c7af7c5e4b7": {
   "text": "{0B}{1903}{0D00}Ja, Karte wählen: {0D04}{0C804040}○ {0B}{1903}{0D00}Nein: {0D04}{0C404080}×",
-  "status": "draft",
+  "status": "reviewed",
   "src": "357828c5",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-c7f557c59b4": {
   "text": "{1903}{0C804040}Zugfehler",
-  "status": "draft",
+  "status": "reviewed",
   "src": "fe3fe86b",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-c85cd801885": {
-  "text": "{0B}{1903}{0D00} 1P: Kampf-/Situationskarte ausspielen.",
-  "status": "draft",
+  "text": "{0B}{1903}{0D00} 1P darf Kampf-/Situationskarte spielen.",
+  "status": "reviewed",
   "src": "a53b45ad",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-c8c3f215619": {
   "text": "{0B}{1903}{0D00}für diese Karte.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "3c7c9699",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-c8c7f018050": {
   "text": "{1903}{0C804040}Setzfehler",
-  "status": "draft",
+  "status": "reviewed",
   "src": "c9b0817a",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-c9090d3a3f2": {
   "text": "{0B}{1903}{0D00}Geblockt. Block kontern?",
-  "status": "draft",
+  "status": "reviewed",
   "src": "5092399e",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-c95ee7e8968": {
-  "text": "{0B}{1903}{0D00}in dieser Phase.",
-  "status": "draft",
+  "text": "{0B}{1903}{0D00}nicht spielbar.",
+  "status": "reviewed",
   "src": "0cd48106",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-c989f12c7e5": {
   "text": "{0B}{1903}{0D00} Angriffsziel wählen.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "f2144651",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-c994c198496": {
   "text": "{0B}{1903}{0D00} 2P darf Ereigniskarte spielen.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "10855bbe",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-c9b4319db88": {
-  "text": "{0B}{1903}{0D00} 2P: Kampf-/Situationskarte ausspielen.",
-  "status": "draft",
+  "text": "{0B}{1903}{0D00} 2P darf Kampf-/Situationskarte spielen.",
+  "status": "reviewed",
   "src": "461a8d89",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-c9c170435b2": {
   "text": "{0B}{1903}{0D00} Waffenkarte zum Ablegen wählen.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "3f04815e",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-ca0c07ee18a": {
   "text": "{0B}{1903}{0D00}Diese Karte?",
-  "status": "draft",
+  "status": "reviewed",
   "src": "58f48d72",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-ca44875476c": {
   "text": "{0B}{1903}{0D00}Es sind noch Karten",
-  "status": "draft",
+  "status": "reviewed",
   "src": "7b74a238",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-ca77e47142a": {
-  "text": "{0B}{1903}{0D00} Inaktive Karte zum Reaktivieren wählen.",
-  "status": "draft",
+  "text": "{0B}{1903}{0D00} Karte zum Reaktivieren wählen.",
+  "status": "reviewed",
   "src": "622026ab",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-ca7c30f585b": {
   "text": "{0B}{1903}{0D00} 1P kann Kampfkarten auf dem Feld verschieben.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "7375a68f",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-caa13e71985": {
   "text": "{0B}{1903}{0D00}Gegnerische Ereigniskarte",
-  "status": "draft",
+  "status": "reviewed",
   "src": "f2467c62",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-caca16ee2f7": {
   "text": "{0B}{1903}{0D00}Ereignis wirksam.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "9d24d464",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-cad8ad6d259": {
-  "text": "{0B}{1903}{0D00}sind nicht erfüllt.",
-  "status": "draft",
+  "text": "{0B}{1903}{0D00}Einsatz nicht erfüllt.",
+  "status": "reviewed",
   "src": "1645799b",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-cae552315a0": {
   "text": "{0B}{1903}{0D00} 2P zieht eine Karte.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "3c0bffad",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-cb0cd7ea73f": {
   "text": "{0B}{1903}{0D00}Nur eine solche Kampfkarte",
-  "status": "draft",
+  "status": "reviewed",
   "src": "71ddc4c4",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-cb42687b2d5": {
   "text": "{0B}{1903}{0D00}Situationskarte liegt schon",
-  "status": "draft",
+  "status": "reviewed",
   "src": "04510851",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-cb4ffe3aee7": {
   "text": "　　　　　　　　　{0C804040}○ {0B}{1903}{0D00}Okay",
-  "status": "draft",
+  "status": "reviewed",
   "src": "be5cb572",
   "note": "Übliche deutsche Bestätigung. Die Einrückung bleibt unverändert.",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-cb7d8018bdb": {
-  "text": "{0B}{1903}{0D00}Texteffekt wird aktiviert.",
-  "status": "draft",
+  "text": "{0B}{1903}{0D00}Texteffekt wird angewandt.",
+  "status": "reviewed",
   "src": "010f9f0e",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-cbc75226cab": {
   "text": "{1903}{0C404080}Karte wählen",
-  "status": "draft",
+  "status": "reviewed",
   "src": "6c87d064",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-cbfdda8b3d8": {
-  "text": "{0B}{1903}{0D00}Karte nicht spielbar",
-  "status": "draft",
+  "text": "{0B}{1903}{0D00}Karte in dieser Phase",
+  "status": "reviewed",
   "src": "200c1dd4",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-cc071dfa609": {
   "text": "{0B}{1903}{0D00}Karteneffekt ist jetzt nutzbar.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "e81041d2",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-cc08279b4f5": {
   "text": "{0B}{1903}{0D00}Texteffekt nicht nutzbar",
-  "status": "draft",
+  "status": "reviewed",
   "src": "d37717d2",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-cc4b152c5c2": {
-  "text": "{0B}{1903}{0D00}Die Kartenbedingungen",
-  "status": "draft",
+  "text": "{0B}{1903}{0D00}Voraussetzungen für den",
+  "status": "reviewed",
   "src": "29b568ff",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-cc549563b5b": {
   "text": "{1903}{0C404080}Effekt nutzen",
-  "status": "draft",
+  "status": "reviewed",
   "src": "279d0cca",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-cc55b53d21f": {
   "text": "{0C804080}Glückwunsch!",
-  "status": "draft",
+  "status": "reviewed",
   "src": "57863df8",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-cc730007e20": {
-  "text": "{0B}{1903}{0D01}P siegt.",
-  "status": "draft",
+  "text": "{0B}{1903}{0D01}P gewinnt",
+  "status": "reviewed",
   "src": "8fd96bb9",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-cc7bc8fff6b": {
   "text": "{0B}{1903}{0D00}Nur auf dem Kampffeld",
-  "status": "draft",
+  "status": "reviewed",
   "src": "988ca4f6",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-cc80d79398c": {
   "text": "{0B}{1903}{0D00}Phase beenden?",
-  "status": "draft",
+  "status": "reviewed",
   "src": "25559fd5",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-ccd6e5fe2e8": {
-  "text": "{0B}{1903}{0D02}P siegt.",
-  "status": "draft",
+  "text": "{0B}{1903}{0D02}P gewinnt",
+  "status": "reviewed",
   "src": "1976b3bc",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-ccedc8145d3": {
-  "text": "{0B}{1903}{0D00}durch Karteneffekt.",
-  "status": "draft",
+  "text": "{0B}{1903}{0D00}durch einen Karteneffekt.",
+  "status": "reviewed",
   "src": "d5d4325a",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-cd090c4bdaf": {
   "text": "{1903}{0C804040}Phasenfehler",
-  "status": "draft",
+  "status": "reviewed",
   "src": "0e63df95",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-cd242aa907a": {
   "text": "{0B}{1903}{0D00}Sie können noch 3-mal",
-  "status": "draft",
+  "status": "reviewed",
   "src": "e08189b8",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-cd3d2f61045": {
   "text": "{0B}{1903}{0D00}Kampfkarte liegt schon",
-  "status": "draft",
+  "status": "reviewed",
   "src": "2dd53730",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-cd74bf9e264": {
   "text": "{0B}{1903}{0D00} 1P kann eine Handkarte tauschen.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "383ec787",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-cd903d8f2f4": {
   "text": "{0B}{1903}{0D00}Das Ereignis wurde geblockt.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "048b97ba",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-cda1c16c6f2": {
   "text": "　　{0C804040}○ {0B}{1903}{0D00}Ja　{0D00}{0C404080}× {0B}{1903}{0D00}Nein",
-  "status": "draft",
+  "status": "reviewed",
   "src": "20b5b1b6",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-cde2b238bde": {
   "text": "{0B}{1903}{0D00}Wohin mit der Karte?",
-  "status": "draft",
+  "status": "reviewed",
   "src": "510760fe",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-cead4164285": {
   "text": "{0B}{1903}{0D00}blocken?",
-  "status": "draft",
+  "status": "reviewed",
   "src": "82b15561",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-cebecd6903f": {
   "text": "{0B}{1903}{0D00}Phasenende.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "62665e83",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-ceec476c758": {
   "text": "{0B}{1903}{0D00}auf dem Feld.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "5452b674",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-cef90469bdd": {
   "text": "{0B}{1903}{0D00}Sie können noch 2-mal",
-  "status": "draft",
+  "status": "reviewed",
   "src": "b711f19c",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-cf26b2020c0": {
   "text": "{0B}{1903}{0D00}Ereignis blocken?",
-  "status": "draft",
+  "status": "reviewed",
   "src": "6802ebd6",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-cf271b541f9": {
   "text": "{0B}{1903}{0D00}Hand behalten?",
-  "status": "draft",
+  "status": "reviewed",
   "src": "5927a559",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-cf275304370": {
   "text": "{0B}{1903}{0D00}kann man Karten tauschen.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "3621ef2f",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-cf4d6f1248c": {
   "text": "{0B}{1903}{0D00}Ihre Starthand tauschen.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "e7c8158a",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-cf4e0597306": {
   "text": "{0B}{1903}{0D00}Diese Karte auf die Hand nehmen?",
-  "status": "draft",
+  "status": "reviewed",
   "src": "69c4ac5b",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-cf7f8bee656": {
   "text": "{1903}{0C804040}Fehler: Setzen/Nutzen",
-  "status": "draft",
+  "status": "reviewed",
   "src": "e4f9957e",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-cfb1a911ea8": {
   "text": "{0B}{1903}{0D00}dieser Art pro Zug.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "90498d48",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-cfb9f7ecbce": {
   "text": "{0B}{1903}{0D00}Nur eine Situationskarte",
-  "status": "draft",
+  "status": "reviewed",
   "src": "e1257dbf",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  }
 }

@@ -1,16 +1,16 @@
 {
  "ep1-u0f0037069a": {
-  "text": "… ständig aufpassen, was ich denke",
-  "status": "draft",
+  "text": "… ständig darauf achten, was ich denke",
+  "status": "reviewed",
   "src": "0f003706",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-ue725fb1516": {
-  "text": " Wenn Telepathen sich in Gedanken unterhalten, müssen\n sie eine mentale Barriere aufrechterhalten. Sonst\n geben sie ungewollt unbewusste Gedanken preis.",
-  "status": "draft",
+  "text": " Bei einem Gedankengespräch müssen Telepathen\n eine mentale Barriere aufrechterhalten, damit sie\n einander nicht ungewollt unbewusste Gedanken verraten.",
+  "status": "reviewed",
   "src": "61df032c",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  }
 }

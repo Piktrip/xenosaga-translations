@@ -1,79 +1,79 @@
 {
  "ep1-3de6a76228": {
   "text": "Nein, Holgar …",
-  "status": "draft",
+  "status": "reviewed",
   "src": "3de6a762",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-53372e7045": {
-  "text": "Ich nehme ihn mit\nIch lasse ihn liegen",
-  "status": "draft",
+  "text": "Ich nehme es mit\nIch lasse es liegen",
+  "status": "reviewed",
   "src": "53372e70",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-5510c73229": {
   "text": "…? Da glänzt was …",
-  "status": "draft",
+  "status": "reviewed",
   "src": "5510c732",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-628ce01888": {
   "text": "Halten Sie durch!!",
-  "status": "draft",
+  "status": "reviewed",
   "src": "628ce018",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-7c2acf7315": {
   "text": "Holgar …",
-  "status": "draft",
+  "status": "reviewed",
   "src": "7c2acf73",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-7c63806cb3": {
   "text": "Hier ist es g-gefährlich … Raus hier, schnell …",
-  "status": "draft",
+  "status": "reviewed",
   "src": "7c63806c",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-8985ad96cc": {
   "text": "Bohrpass erhalten!",
-  "status": "draft",
+  "status": "reviewed",
   "src": "8985ad96",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-ae1ee5c42c": {
   "text": "Holgar! Halten Sie durch!!",
-  "status": "draft",
+  "status": "reviewed",
   "src": "ae1ee5c4",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-c74008f146": {
   "text": "Lass mich … schnell … du musst … lau…",
-  "status": "draft",
+  "status": "reviewed",
   "src": "c74008f1",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-dbc3c984b6": {
-  "text": "Lass mich … schnell … stirb … nicht … Shion …",
-  "status": "draft",
+  "text": "Lass mich … schnell … stirb du … nicht … Shi-on …",
+  "status": "reviewed",
   "src": "dbc3c984",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-f2ad6ed3a3": {
   "text": "Ach, du bist’s … S-Shion. Hier ist es g-gefährlich … Raus hier … schnell …",
-  "status": "draft",
+  "status": "reviewed",
   "src": "f2ad6ed3",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  }
 }

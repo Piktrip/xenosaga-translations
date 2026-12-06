@@ -1,16 +1,16 @@
 {
  "ep1-t26f38a2e0b": {
   "text": "　Temposchwert　　S\n　　Tempo 25",
-  "status": "draft",
+  "status": "reviewed",
   "src": "3fc90af9",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-t5f20269872": {
-  "text": "　Kraftschwert　　S\n　　Phys.-ANG steigt",
-  "status": "draft",
+  "text": "　Kraftschwert　　S\n　　Physischer Angriff steigt",
+  "status": "reviewed",
   "src": "d04945ac",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  }
 }

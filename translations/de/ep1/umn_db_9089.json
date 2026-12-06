@@ -1,30 +1,30 @@
 {
  "ep1-u39a7e24349": {
-  "text": " Die Gnosis unterliegen zwar nicht unseren\n physikalischen Gesetzen, lassen sich dadurch aber\n in der physischen Welt wirksam bekämpfen.",
-  "status": "draft",
+  "text": " Die Gnosis unterliegen zwar nicht unseren\n physikalischen Gesetzen, lassen sich dadurch aber\n mit physischen Mitteln wirksam bekämpfen.",
+  "status": "reviewed",
   "src": "44df07d2",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-u7a5ec83479": {
   "text": "Hilbert-Effekt",
-  "status": "draft",
+  "status": "reviewed",
   "src": "7a5ec834",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-uc8606ea15a": {
-  "text": " Ein Gerät, das einen begrenzten Bereich erzeugt,\n genauer einen Wahrnehmungsraum. Dieser kann sich\n mit dem imaginären Raum überschneiden.",
-  "status": "draft",
+  "text": " Ein Gerät, das einen begrenzten Wahrnehmungsraum\n erzeugt und so eine Überschneidung mit dem imaginären\n Raum ermöglicht.",
+  "status": "reviewed",
   "src": "2c933f6f",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-udb45267f06": {
   "text": " Bestimmte Wellenenergien gibt es sowohl im Bereich\n der reellen als auch in dem der imaginären Zahlen.\n Das Gerät „übersetzt“ sie in eine „gemeinsame Sprache“.\n So kann die physische Welt mit dem imaginären Raum\n (der Welt auf Planck-Skalen) wechselwirken.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "a6c39bec",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  }
 }

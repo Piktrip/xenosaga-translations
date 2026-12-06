@@ -1,31 +1,31 @@
 {
  "ep1-u07020cdc02": {
-  "text": " Wesen, das in Nephilims Zukunftsvision für Shion als\n gewaltige Schockwelle aus Alt-Miltia erscheint.",
-  "status": "draft",
+  "text": " Nephilim zeigt Shion eine Zukunftsvision. Darin erscheint\n dieses Wesen als gewaltige Schockwelle aus Alt-Miltia.",
+  "status": "reviewed",
   "src": "41c3774e",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-u4915315762": {
-  "text": " Aus den Aussagen von Gaignun, Helmer und Wilhelm geht\n klar hervor, dass U-DO mit dem damaligen Vorfall vor 14\n Jahren zusammenhängt.",
-  "status": "draft",
+  "text": " Aus den Aussagen von Gaignun, Helmer und Wilhelm geht\n klar hervor, dass U-DO mit dem Vorfall vor 14 Jahren\n zusammenhängt.",
+  "status": "reviewed",
   "src": "df038f4a",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-ua02494dd63": {
   "text": " Laut Nephilim ist die Welle ein lebendes Bewusstsein. Ob das\n stimmt, wird sich erst noch zeigen …",
-  "status": "draft",
+  "status": "reviewed",
   "src": "eb3c564a",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-uaea0b6f114": {
   "text": "U-DO",
-  "status": "draft",
+  "status": "reviewed",
   "src": "aea0b6f1",
   "note": "Unveränderte Bezeichnung wie in den anderen Einträgen.",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  }
 }

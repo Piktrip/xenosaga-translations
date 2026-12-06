@@ -1,30 +1,30 @@
 {
  "ep1-u3b8e220eb3": {
   "text": " Die Versammlung des Exekutivausschusses legt\n die wichtigsten politischen Leitlinien der Föderation fest.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "55b32339",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-u79c6c6d80b": {
-  "text": " In dieser Versammlung der Galaktischen Föderation\n kommen Vertreter von fast einer halben Million\n autonomer Staaten zusammen. Der Sitzungssaal\n liegt auf dem Hauptstadtplaneten Fünftes Jerusalem.\n Viele Vertreter nehmen lieber per U.M.N. teil,\n über eine Verbindung mit Überlichtgeschwindigkeit (FTL).",
-  "status": "draft",
+  "text": " In dieser Versammlung der Galaktischen Föderation\n kommen Vertreter von fast einer halben Million\n autonomer Staaten zusammen. Der Sitzungssaal\n liegt auf dem Hauptstadtplaneten Fünftes Jerusalem.\n Viele Vertreter ziehen es jedoch vor, sich per U.M.N.\n mit Überlichtgeschwindigkeit (FTL) zuzuschalten.",
+  "status": "reviewed",
   "src": "b74804e7",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-u90a17841b3": {
   "text": " Je nach Thema finden unterschiedliche Tagungen statt.\n Über die Lage auf Miltia wird regelmäßig beraten.\n Daran nehmen die Vertreter aller autonomen\n Staaten teil.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "d8beea6f",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-ua5fd142853": {
   "text": "Versammlung der Föderation",
-  "status": "draft",
+  "status": "reviewed",
   "src": "a5fd1428",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  }
 }

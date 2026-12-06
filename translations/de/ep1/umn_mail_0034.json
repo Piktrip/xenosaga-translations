@@ -1,117 +1,117 @@
 {
  "ep1-u04d198e693": {
   "text": "   ┃Anlage    │{0C308080}   2.000G{0C808080}     ┃",
-  "status": "draft",
+  "status": "reviewed",
   "src": "4836d081",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-u0638e890ba": {
   "text": "{0C545448}  Mercedes Technologies ging aus der D.C.R.G.\n  (Dispersion Computing Research Group) der\n  Universität Dobson hervor. Den Grundstein\n  für den heutigen Erfolg legte eine\n  Finanzierung durch Vector Com. Die D.C.R.G.\n  ist für ihre Pionierarbeit in der Middleware\n  bekannt. Dank dieser Technik tauschen\n  Imaginärrechner heute über gemeinsame\n  Anwendungen mit einem Großrechner Daten aus.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "ada6f5fd",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-u25b1678716": {
   "text": "┃{0C308080} 2. Mercedes Technologies {0C808080}              ┃",
-  "status": "draft",
+  "status": "reviewed",
   "src": "f1c01115",
   "note": "Firmenname und Tabellenform unverändert.",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-u27af115b3e": {
   "text": "  {0C808080}Vector Com. arbeitet derzeit mit Venture\n  Link an einer Software zur Steuerung des\n  Rigel-Teilchenbeschleunigers.{0C545448}",
-  "status": "draft",
+  "status": "reviewed",
   "src": "334d6f3d",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-u3262b83b8c": {
-  "text": "{15020401}{0C545448}  Wir informieren Sie über den Investmentfonds\n  {0C808080}UM-Fonds{0C545448}, den Sie über {0C308080}Sugiyama Securities{0C545448}\n  zeichnen können.",
-  "status": "draft",
+  "text": "{15020401}{0C545448}  Hier finden Sie Informationen zum\n  {0C808080}UM-Fonds{0C545448}, einem Anlageangebot von {0C308080}Sugiyama\n  Securities{0C545448}.",
+  "status": "reviewed",
   "src": "2ed26f59",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-u3360e81aa3": {
   "text": "{0C545448}  Vector Com. ging als eigenständige Firma\n  aus der Computersparte von Vector Industries\n  hervor.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "f30238a8",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-u467d45f43f": {
   "text": "  Der Rechnercluster „Beta-9000GX“ von ACM\n  übertrifft Vectors „Mercury“ in der Praxis.\n  Hyams Heavy Industries vertreibt solche\n  Geräte auch als OEM-Produkte. Sie kommen\n  außerdem bei der Entwicklung der A.G.W.S.\n  der AG-Reihe von Hyams zum Einsatz.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "fb8a0716",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-u53810eb61a": {
   "text": "┃{0C308080} 1. ACM {0C808080}                                ┃",
-  "status": "draft",
+  "status": "reviewed",
   "src": "4353439d",
   "note": "Firmenname und Tabellenform unverändert.",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-u7873dd841d": {
   "text": "┃{0C308080} 3. Vector Com. {0C808080}                        ┃",
-  "status": "draft",
+  "status": "reviewed",
   "src": "46521f79",
   "note": "Firmenname und Tabellenform unverändert.",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-u7e7c92b29e": {
-  "text": "  Vector Com. ist das größte Unternehmen,\n  das wir Ihnen diesmal zur Anlage empfehlen.\n  Der Computerhersteller bietet eine breite\n  Produktpalette, vom kleinen Handgerät bis\n  zum Imaginärcluster. Bemerkenswert ist auch\n  der Marktanteil von 63 % beim Verkauf von\n  Portern. ",
-  "status": "draft",
+  "text": "  Vector Com. ist das größte Unternehmen,\n  das wir Ihnen diesmal zur Anlage empfehlen.\n  Der Computerhersteller bietet alles vom\n  kleinen Handgerät bis zu Clustern aus\n  Imaginärrechnern. Bemerkenswert ist auch\n  der Marktanteil von 63 % beim Verkauf von\n  Portern. ",
+  "status": "reviewed",
   "src": "3311b64c",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-u80c6c7d6d9": {
-  "text": "@*{0C808080}  Der Anlagebetrag bleibt gleich, egal,\n  für welches Unternehmen Sie sich\n  entscheiden.{0C808080}",
-  "status": "draft",
+  "text": "@*{0C808080}  Der Anlagebetrag ist für alle Unternehmen\n  gleich.{0C808080}",
+  "status": "reviewed",
   "src": "cecb447b",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-u997c43033f": {
   "text": "  {0C808080}ACM entwickelt derzeit den Nachfolger\n  des Beta-9000GX.{0C545448}",
-  "status": "draft",
+  "status": "reviewed",
   "src": "c14d14a7",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-u9ef1c27612": {
   "text": "  Aus dieser Forschung ging auch „OB Tech“\n  hervor, der Verkaufsschlager von Mercedes\n  Technologies.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "555684d7",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-ud1fb6d4ed2": {
   "text": "  {0C808080}Über tausend Unternehmen im ganzen All\n  nutzen OB Tech, obwohl es anders aufgebaut\n  ist als das U.M.N.{0C545448}",
-  "status": "draft",
+  "status": "reviewed",
   "src": "59e93eaa",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-udeebd48d02": {
   "text": "{0C545448}  Bekanntlich gründeten die führenden Köpfe\n  hinter Vector Com. später ACM\n  (Advanced Cluster Machines).{0C545448}",
-  "status": "draft",
+  "status": "reviewed",
   "src": "8c720545",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-uef31d153e6": {
-  "text": "{0D02}Anlagehinweis – IT",
-  "status": "draft",
+  "text": "{0D02}Anlagehinweis – UM-Fonds",
+  "status": "reviewed",
   "src": "e6db8f1d",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  }
 }

@@ -1,471 +1,471 @@
 {
  "ep1-m01d620562e": {
   "text": "KOS-MOS! KOS-MOS!\nWas machst du da?! Komm zurück!",
-  "status": "draft",
+  "status": "reviewed",
   "src": "7e1fddbf",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-m029303b508": {
-  "text": "Das hab ich jetzt von U-TIC.",
-  "status": "draft",
+  "text": "Das hab ich davon, dass ich mich\nmit U-TIC angelegt hab.",
+  "status": "reviewed",
   "src": "710f1969",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-m0333e8bf61": {
-  "text": "Das sind zu viele für dich!",
-  "status": "draft",
+  "text": "Es sind zu viele,\num sie alle zu vernichten!",
+  "status": "reviewed",
   "src": "3713b3b7",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-m064c1b13af": {
   "text": "Volle Fahrt! Häng sie ab!",
-  "status": "draft",
+  "status": "reviewed",
   "src": "8650e295",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-m06f3987642": {
   "text": "Suche Transfektionspfad …",
-  "status": "draft",
+  "status": "reviewed",
   "src": "af0f8532",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-m08c651dffa": {
-  "text": "werde ich dann … ganz?",
-  "status": "draft",
+  "text": "bin ich dann … vollständig?",
+  "status": "reviewed",
   "src": "1b973c87",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-m0b8b1f1b4a": {
-  "text": "Dafür bist du nicht ausgerüstet!",
-  "status": "draft",
+  "text": "Für so viele bist du nicht ausgerüstet!",
+  "status": "reviewed",
   "src": "4e0ed8bd",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-m0d4f04cc1c": {
   "text": "Sie sind hinter uns her!",
-  "status": "draft",
+  "status": "reviewed",
   "src": "963a5efe",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-m17cd150463": {
   "text": "Mist!",
-  "status": "draft",
+  "status": "reviewed",
   "src": "b273753a",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-m17f33a86a4": {
   "text": "Hä?",
-  "status": "draft",
+  "status": "reviewed",
   "src": "73fef01e",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-m1c0700051c": {
   "text": "Shion …",
-  "status": "draft",
+  "status": "reviewed",
   "src": "01fe1226",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-m1c811a5c30": {
-  "text": "Der Kampf geht los.",
-  "status": "draft",
+  "text": "Klingt, als hätte der Kampf angefangen.",
+  "status": "reviewed",
   "src": "e362437b",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-m1fd113341b": {
-  "text": "KOS-MOS!",
-  "status": "draft",
+  "text": "Das ist KOS-MOS!",
+  "status": "reviewed",
   "src": "cad838ef",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-m26d5051415": {
-  "text": "Fliehen ist klüger\nals kämpfen.",
-  "status": "draft",
+  "text": "Es wäre klüger, zu fliehen,\nstatt zu kämpfen.",
+  "status": "reviewed",
   "src": "62398108",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-m27baa62e16": {
   "text": "Kaum … Die sind\nviel schneller als wir.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "6c426805",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-m292d286957": {
-  "text": "Was hat sie …",
-  "status": "draft",
+  "text": "Was macht sie da …?",
+  "status": "reviewed",
   "src": "bcede6e6",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-m2f42bacbd6": {
   "text": "Anziehungshemmer über\nNebenleitung stabilisieren!",
-  "status": "draft",
+  "status": "reviewed",
   "src": "fa940b14",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-m390441e2b9": {
-  "text": "Permutationen in der Variante!",
-  "status": "draft",
+  "text": "In der Variante treten\nPermutationsphänomene auf!",
+  "status": "reviewed",
   "src": "fe48b819",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-m4268fd71da": {
-  "text": "Beim Toraustritt\nwaren es schon so viele.",
-  "status": "draft",
+  "text": "Schon bei unserem Transfer hierher\nwaren es so viele.",
+  "status": "reviewed",
   "src": "5eb17045",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-m4724a2d2e0": {
   "text": "Hauptleitung zum\nQuarantänehangar kappen!",
-  "status": "draft",
+  "status": "reviewed",
   "src": "efe699d8",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-m58a8c60731": {
-  "text": "Eindringling im\nZentralrechner Pieta!",
-  "status": "draft",
+  "text": "Eindringling im\nZentralrechner „Pieta“!",
+  "status": "reviewed",
   "src": "d49893b0",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-m59b0b6c5ee": {
-  "text": "Auf den Schirm.",
-  "status": "draft",
+  "text": "Ich schalte das Bild auf den Monitor.",
+  "status": "reviewed",
   "src": "4b9a3326",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-m5a7a5e6ef4": {
   "text": "Kennung stimmt, Kleiner Meister.\nDas ist die Elsa.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "5c87f5a4",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-m5ac788456c": {
   "text": "Wenn ich Schmerz empfinde …",
-  "status": "draft",
+  "status": "reviewed",
   "src": "addb2684",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-m5b35f56abd": {
-  "text": "Ja. Die Zohars erhalten\nAnfragen von außen!",
-  "status": "draft",
+  "text": "Doch. Die Zohars erhalten\nAnfragen von außen!",
+  "status": "reviewed",
   "src": "928a1d7d",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-m5eb8589577": {
-  "text": "Mann … Gut für die,\ndass wir vorbeikamen.",
-  "status": "draft",
+  "text": "Mann … Die haben Schwein,\ndass wir hier vorbeikommen.",
+  "status": "reviewed",
   "src": "8b85383b",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-m629993ded0": {
   "text": "Kapitän!",
-  "status": "draft",
+  "status": "reviewed",
   "src": "ea134a2d",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-m670f1b2beb": {
   "text": "Hauptleitung getrennt!\nAlle Signale blockiert!",
-  "status": "draft",
+  "status": "reviewed",
   "src": "6a753738",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-m67e969c166": {
   "text": "Sonst wär’s ein Kinderspiel …",
-  "status": "draft",
+  "status": "reviewed",
   "src": "b77670a8",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-m70627da3fc": {
   "text": "Jawohl!",
-  "status": "draft",
+  "status": "reviewed",
   "src": "feb5dfc4",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-m87f13bfaef": {
   "text": "Schießt der Elsa den Weg frei.\nVernichtet den Feind!",
-  "status": "draft",
+  "status": "reviewed",
   "src": "7ee4f30d",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-m8bb5dc2685": {
-  "text": "Sie kreisen uns ein.",
-  "status": "draft",
+  "text": "Sie kreisen uns von allen Seiten ein.",
+  "status": "reviewed",
   "src": "2d551de5",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-m8dbc375bf0": {
   "text": "Was zum …?!",
-  "status": "draft",
+  "status": "reviewed",
   "src": "db9ffa53",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-m8edba499a5": {
-  "text": "Die Luft ist zu dünn!",
-  "status": "draft",
+  "text": "Die Luft ist zu dünn.\nIhre Stimme trägt nicht bis hierher!",
+  "status": "reviewed",
   "src": "bd1211d5",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-m8f0d374ad7": {
-  "text": "Kleiner Meister! Noch ein\nVerband jagt die Elsa!",
-  "status": "draft",
+  "text": "Kleiner Meister! Noch ein\nFeindverband verfolgt die Elsa!",
+  "status": "reviewed",
   "src": "65fd5bb6",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-m9c440f5d9b": {
-  "text": "Bald ist der Zentralrechner\nübernommen!",
-  "status": "draft",
+  "text": "Wenn das so weitergeht, bringen sie\nden Zentralrechner unter ihre Kontrolle!",
+  "status": "reviewed",
   "src": "0ed018af",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-ma0413aa4a4": {
-  "text": "Mann … Das sind Massen!",
-  "status": "draft",
+  "text": "Mann … Sind das viele!",
+  "status": "reviewed",
   "src": "4682159e",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-ma8c57be6aa": {
-  "text": "Die lassen uns nicht weg.",
-  "status": "draft",
+  "text": "Die lassen uns wohl nicht ziehen, was?",
+  "status": "reviewed",
   "src": "4a6e187f",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-ma9a896f818": {
   "text": "In Mama? Woher?!",
-  "status": "draft",
+  "status": "reviewed",
   "src": "a84ec700",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-maa8071fb34": {
-  "text": "Zohar-Emulator-Wellen\nnicht mehr zu dämpfen!",
-  "status": "draft",
+  "text": "Die Wellen der Zohar-Emulatoren\nlassen sich nicht mehr unterdrücken!",
+  "status": "reviewed",
   "src": "8f3be6e2",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-mad4be50da6": {
   "text": "Was? Ich höre dich nicht!",
-  "status": "draft",
+  "status": "reviewed",
   "src": "4c1c8e14",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-mb382065f62": {
   "text": "KOS-MOS!",
-  "status": "draft",
+  "status": "reviewed",
   "src": "149a61a3",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-mb494d30016": {
-  "text": "Was machen die hier?\nAch, egal.",
-  "status": "draft",
+  "text": "Was zum Teufel machen die hier?\nAch, egal.",
+  "status": "reviewed",
   "src": "0aef09b2",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-mb718b01088": {
-  "text": "Die Zohars?!",
-  "status": "draft",
+  "text": "Doch nicht etwa die Zohars?",
+  "status": "reviewed",
   "src": "e7ac07c7",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-mb7622fcc33": {
-  "text": "Alles okay?!",
-  "status": "draft",
+  "text": "He! Alles okay?!",
+  "status": "reviewed",
   "src": "7e032b70",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-mb987abd95c": {
-  "text": "Das wird nichts.\nDas sind zu viele.",
-  "status": "draft",
+  "text": "Das wird nichts.\nWir erwischen die nie alle.",
+  "status": "reviewed",
   "src": "9c817b16",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-mbbefc09313": {
-  "text": "Kleiner Meister, Feindverband\nnähert sich auf fünf Uhr.",
-  "status": "draft",
+  "text": "Kleiner Meister,\nFeindverband auf fünf Uhr im Anflug.",
+  "status": "reviewed",
   "src": "70f6accf",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-mc28bb0d529": {
-  "text": "Die Durandal bremst sie nicht.",
-  "status": "draft",
+  "text": "Die Geschütze der Durandal\nbremsen sie nicht.",
+  "status": "reviewed",
   "src": "14396855",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-mc4921afd6a": {
-  "text": "Tony, hängst du sie ab?",
-  "status": "draft",
+  "text": "Tony! Kannst du sie abhängen?",
+  "status": "reviewed",
   "src": "ffbbbcba",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-mc65bcdbd7e": {
   "text": "Ganz genau!",
-  "status": "draft",
+  "status": "reviewed",
   "src": "a299173e",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-mc9b2b931d5": {
   "text": "Luke 17 ist offen …?",
-  "status": "draft",
+  "status": "reviewed",
   "src": "60d137ec",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-mcdc6187cde": {
-  "text": "Paradigmenkontamination nimmt zu!",
-  "status": "draft",
+  "text": "Die Paradigmenkontamination breitet sich aus!",
+  "status": "reviewed",
   "src": "32fe8a88",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-md0a8e30738": {
-  "text": "Wir hätten nachladen sollen …",
-  "status": "draft",
+  "text": "Wir hätten früher Nachschub\nan Bord nehmen sollen …",
+  "status": "reviewed",
   "src": "0079ee46",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-md86dfeb8cb": {
-  "text": "Gefunden! Das Signal kommt\nvom Quarantänehangar!",
-  "status": "draft",
+  "text": "Pfad zurückverfolgt! Die Quelle\nliegt im Quarantänehangar!",
+  "status": "reviewed",
   "src": "2f296079",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-mdd8fbbb547": {
-  "text": "Feuer auf die Gnosis!",
-  "status": "draft",
+  "text": "Alle Geschütze auf die Gnosis richten.",
+  "status": "reviewed",
   "src": "19df267f",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-me041f6f6f6": {
-  "text": "Ob wir sie mit einem\nTorsprung loswerden?",
-  "status": "draft",
+  "text": "Selbst mit einem Torsprung\nwerden wir sie vielleicht nicht los.",
+  "status": "reviewed",
   "src": "85d6750c",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-me1338054c0": {
-  "text": "Verdammt … Gerade jetzt?!",
-  "status": "draft",
+  "text": "Verdammt … Ausgerechnet jetzt\nspielen sie verrückt?!",
+  "status": "reviewed",
   "src": "1c0c0a75",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-me98e929a58": {
-  "text": "Geht das gut?",
-  "status": "draft",
+  "text": "Ob wir da heil rauskommen?",
+  "status": "reviewed",
   "src": "4422fd2e",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-mee054d48a4": {
-  "text": "So kämpfen die sonst nie.",
-  "status": "draft",
+  "text": "Ich hab noch nie gesehen,\ndass die so kämpfen.",
+  "status": "reviewed",
   "src": "afec2d82",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-meff9a29d03": {
   "text": "Die Durandal?!",
-  "status": "draft",
+  "status": "reviewed",
   "src": "2ad1acad",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-meffd3c17a4": {
   "text": "Sie haben eine ganze\nFöderationsflotte zerstört.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "ec92cd50",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-mf127126c5c": {
-  "text": "Anziehungshemmer auf 300 %!",
-  "status": "draft",
+  "text": "Anziehungshemmer bei 300 % Leistung.",
+  "status": "reviewed",
   "src": "8128a151",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-mf50c801782": {
-  "text": "War da noch wer?!",
-  "status": "draft",
+  "text": "War da unten noch jemand?!",
+  "status": "reviewed",
   "src": "aeae59ba",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-mf7e2bc6bf8": {
   "text": "Der Quarantänehangar …",
-  "status": "draft",
+  "status": "reviewed",
   "src": "d5e0635c",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-mfb34ea6bc3": {
   "text": "Was jetzt?",
-  "status": "draft",
+  "status": "reviewed",
   "src": "19c29821",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-mfd898c34d8": {
-  "text": "Sie stimmen ihre Angriffe ab …",
-  "status": "draft",
+  "text": "Ihre Angriffe sind aufeinander abgestimmt …",
+  "status": "reviewed",
   "src": "689b0e9b",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-mfdb06fb14c": {
   "text": "Was jetzt?!",
-  "status": "draft",
+  "status": "reviewed",
   "src": "32382503",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  }
 }

@@ -1,16 +1,16 @@
 {
  "ep1-u721c2829e9": {
   "text": "Zweistufiger Schutz",
-  "status": "draft",
+  "status": "reviewed",
   "src": "721c2829",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-u8ab8351f64": {
   "text": " Steht in Verbindung mit dem zentralen Nervensystem\n der Realianer. Näheres ist bislang nicht bekannt.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "5a1613d9",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  }
 }

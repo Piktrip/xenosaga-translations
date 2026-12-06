@@ -1,30 +1,30 @@
 {
  "ep1-u5bec9d0cda": {
-  "text": " Amt der Person, die den Exekutivausschuss leitet.",
-  "status": "draft",
+  "text": " Titel der Person, die den Exekutivausschuss leitet.",
+  "status": "reviewed",
   "src": "6b00bc87",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-u711cef3d4c": {
   "text": "Vorsitzender des Exekutivausschusses",
-  "status": "draft",
+  "status": "reviewed",
   "src": "711cef3d",
-  "by": "claude",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-ua028889757": {
-  "text": " Das Recht der Föderation räumt diesem Amt enormen\n Einfluss auf die gesamte Politik der Föderation ein.\n Daher muss die ganze Föderationsregierung über die\n Besetzung abstimmen. Es entscheidet die Mehrheit.",
-  "status": "draft",
+  "text": " Nach Föderationsrecht hat die Person in diesem Amt\n enormen Einfluss auf die gesamte Politik der Föderation.\n Deshalb wird sie von der gesamten Föderationsregierung\n mit Stimmenmehrheit gewählt.",
+  "status": "reviewed",
   "src": "1a7cc808",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-ubca419ee77": {
   "text": " Wilhelm, der Vorstandsvorsitzende von Vector Industries,\n hatte dieses Amt bis vor einigen Jahren inne.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "0723c836",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  }
 }

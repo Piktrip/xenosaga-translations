@@ -1,16 +1,16 @@
 {
  "ep1-u8403180eec": {
   "text": "Putzkäfer",
-  "status": "draft",
+  "status": "reviewed",
   "src": "8403180e",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-uac533fc8de": {
-  "text": " Ein weiteres technisches Vermächtnis des verstorbenen\n Joachim Mizrahi. Diese Nanomaschinen halten die\n Umgebungsbedingungen in geschlossenen Räumen stabil.",
-  "status": "draft",
+  "text": " Ein weiteres technisches Vermächtnis des verstorbenen\n Joachim Mizrahi. Die Nanomaschinen sorgen in\n geschlossenen Räumen für gleichbleibend gute Bedingungen.",
+  "status": "reviewed",
   "src": "3524bd97",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  }
 }

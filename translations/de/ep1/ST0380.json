@@ -1,86 +1,86 @@
 {
  "ep1-12f04d4d31": {
   "text": "Ich will weiter, aber ",
-  "status": "draft",
+  "status": "reviewed",
   "src": "12f04d4d",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-1f11d4b757": {
   "text": "Schauplatztest\n",
-  "status": "draft",
+  "status": "reviewed",
   "src": "1f11d4b7",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-3ae3c9e8ef": {
-  "text": "Verdammt!! Ausgerechnet da hab ich was vergessen!!",
-  "status": "draft",
+  "text": "Verdammt! Dass ich ausgerechnet da was liegen lasse!",
+  "status": "reviewed",
   "src": "3ae3c9e8",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-47915377b8": {
   "text": "Luftschleuse wird geöffnet.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "47915377",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-47e10fc608": {
-  "text": "Wenn ich das Monster aufhalten könnte, käme ich wieder an mein Zeug ran.",
-  "status": "draft",
+  "text": "Wenn ich das Monster aufhalten könnte, käme ich wieder dran.",
+  "status": "reviewed",
   "src": "47e10fc6",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-4dd6245a73": {
-  "text": "Öffnen der Luftschleuse abgebrochen.",
-  "status": "draft",
+  "text": "Öffnen der Schleuse abgebrochen.",
+  "status": "reviewed",
   "src": "4dd6245a",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-592692bced": {
-  "text": "Verriegelung der Luftschleuse abgebrochen.",
-  "status": "draft",
+  "text": "Verriegelung abgebrochen.",
+  "status": "reviewed",
   "src": "592692bc",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-6c3a98e14d": {
   "text": "Da ist ein Schalter. Drücken?\n",
-  "status": "draft",
+  "status": "reviewed",
   "src": "6c3a98e1",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-8e07c1a1e2": {
   "text": "Man braucht einen Schlüssel ",
-  "status": "draft",
+  "status": "reviewed",
   "src": "8e07c1a1",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-a0f903e934": {
   "text": "da steht ein Wagen im Weg. ",
-  "status": "draft",
+  "status": "reviewed",
   "src": "a0f903e9",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-c8a335afa4": {
   "text": "Luftschleuse wird verriegelt.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "c8a335af",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-f25b6ed3d4": {
   "text": "für den Nebenweg. ",
-  "status": "draft",
+  "status": "reviewed",
   "src": "f25b6ed3",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  }
 }

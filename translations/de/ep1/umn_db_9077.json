@@ -1,38 +1,38 @@
 {
  "ep1-u08e4728743": {
-  "text": " Eine Biowaffe, deren Lebensenergie eine Wellenlänge\n hat, die die von U-DO neutralisiert. Alle 669 U.R.T.V.\n stammen aus derselben Embryonenkultur. Ihre besonderen\n Fähigkeiten verdanken sie gezielt ausgelösten Mutationen.\n Deshalb unterscheiden sie sich trotz gemeinsamer Herkunft\n in ihrer Haar- oder Augenfarbe.",
-  "status": "draft",
+  "text": " Eine Biowaffe, deren Lebensenergie die von U-DO\n durch ihre Wellenlänge neutralisiert. Alle 669 U.R.T.V.\n stammen aus derselben Embryonenkultur. Ihre besonderen\n Fähigkeiten verdanken sie gezielt ausgelösten Mutationen.\n Deshalb unterscheiden sie sich trotz gemeinsamer Herkunft\n in ihrer Haar- oder Augenfarbe.",
+  "status": "reviewed",
   "src": "b6751aee",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-ud1ab149193": {
   "text": "Gaignun Kukai (2)",
-  "status": "draft",
+  "status": "reviewed",
   "src": "d1ab1491",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-ude57dd3533": {
   "text": " U.R.T.V.-Einheit Nr. 669.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "e633a8e2",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-ude728317d2": {
   "text": " Jr. kann das Wachstum (die Zeit) steuern. Albedo kann\n seinen Körper regenerieren. Gaignun verständigt sich\n mit Jr. per Telepathie. Mit seiner Stimme kann er\n Menschen hypnotisieren und so manipulieren.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "4430b087",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-ueddbec3ce7": {
-  "text": " „Kukai“ war eine fiktive Person, die die Regierung\n von Zweit-Miltia erfand, um ihre Mittel für\n Sondereinsätze zu bündeln. Nach dem Miltianischen\n Konflikt rettete Helmer Gaignun und Jr. Sie nahmen\n den Namen Kukai an, um die Gründung der Kukai-Stiftung\n zu rechtfertigen und sie ins Leben zu rufen.",
-  "status": "draft",
+  "text": " Die Regierung von Zweit-Miltia schuf die fiktive\n Identität „Kukai“, um Geld für Sondereinsätze zu\n bündeln. Nach dem Miltianischen Konflikt rettete\n Helmer Gaignun und Jr. Die beiden nahmen den Namen\n Kukai an, um die Gründung der Kukai-Stiftung zu\n ermöglichen und zu legitimieren.",
+  "status": "reviewed",
   "src": "66fed5ec",
   "note": "„Gaignan“ in der Vorlage als Tippfehler für Gaignun behandelt.",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  }
 }

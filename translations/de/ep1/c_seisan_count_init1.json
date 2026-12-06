@@ -1,51 +1,51 @@
 {
  "ep1-c0caa4040a6": {
   "text": "Wahl: ",
-  "status": "draft",
+  "status": "reviewed",
   "src": "0caa4040",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-c0f830bc25e": {
   "text": "Kart.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "0f830bc2",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-c55de887092": {
   "text": "Shop",
-  "status": "draft",
+  "status": "reviewed",
   "src": "55de8870",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-c7ceca51fca": {
   "text": "Kf.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "7ceca51f",
-  "by": "claude",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-c9ec4bac46c": {
   "text": " verk.{1F}",
-  "status": "draft",
+  "status": "reviewed",
   "src": "b6a3ea56",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-cfa3cf2ad51": {
   "text": "Vk.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "fa3cf2ad",
-  "by": "claude",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-cfb25bb8123": {
   "text": "Ende",
-  "status": "draft",
+  "status": "reviewed",
   "src": "fb25bb81",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  }
 }

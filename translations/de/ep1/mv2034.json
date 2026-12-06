@@ -1,184 +1,184 @@
 {
  "ep1-m062289fd01": {
   "text": "Die hauen schon ab.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "ca49e97c",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-m074b73922b": {
-  "text": "Alle Waffen auf Zebra.\nSicherungen gelöst.",
-  "status": "draft",
+  "text": "Alle Waffen auf Stufe Zebra.\nSperren aufgehoben.",
+  "status": "reviewed",
   "src": "ca6f8f04",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-m0c46b47a66": {
-  "text": "Hochgeschwindigkeitskanone gekoppelt.",
-  "status": "draft",
+  "text": "Verbindung zur\nHochgeschwindigkeitskanone steht.",
+  "status": "reviewed",
   "src": "f42d9737",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-m1657717452": {
-  "text": "Sie sollen uns in Ruhe lassen.",
-  "status": "draft",
+  "text": "Die könnten uns doch einfach\nin Ruhe lassen.",
+  "status": "reviewed",
   "src": "17ce4560",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-m1aadc1569f": {
-  "text": "100er-Serie: Nebenkanal\nder Hochgeschwindigkeitskanone öffnen!",
-  "status": "draft",
+  "text": "100er-Serie, alle per Nebenkanal an\ndie Hochgeschwindigkeitskanone koppeln!",
+  "status": "reviewed",
   "src": "9906f261",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-m258c0f95ca": {
   "text": "Ein gewöhnliches Angriffsschiff.\nKennung unbekannt.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "253f8288",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-m442a1d2d43": {
   "text": "Das feindliche Mutterschiff\nzieht sich zurück.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "61e3ca12",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-m45c9a3de9b": {
-  "text": "Kleiner Meister, sieh nur!",
-  "status": "draft",
+  "text": "Ha! Sieh dir das an, Kleiner Meister!",
+  "status": "reviewed",
   "src": "b598281c",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-m5835fcd4e0": {
-  "text": "Geht aber nicht, oder?",
-  "status": "draft",
+  "text": "Aber das können wir wohl nicht, was?",
+  "status": "reviewed",
   "src": "ef9e5eed",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-m5bbaa3781c": {
-  "text": "Ihr wisst ja, was er\nmit „Schubs“ meint!",
-  "status": "draft",
+  "text": "Und wenn er „kleinen Schubs“ sagt,\nwissen wir ja, was das heißt!",
+  "status": "reviewed",
   "src": "ef15c6e2",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-m5c46dfe11b": {
   "text": "Wie ist die Lage?",
-  "status": "draft",
+  "status": "reviewed",
   "src": "66462775",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-m5ee9899dc1": {
-  "text": "Kurs und Tempo angepasst.\nFeuerbereit!",
-  "status": "draft",
+  "text": "Kurs und Geschwindigkeit angepasst.\nFeuerbereit!",
+  "status": "reviewed",
   "src": "b24f41f5",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-m780cc53f59": {
   "text": "Die geben wohl nie auf, was?",
-  "status": "draft",
+  "status": "reviewed",
   "src": "5b54b9cd",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-m7c9c6450da": {
   "text": "Erbitte Befehle.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "b724d4e8",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-m851ca75356": {
   "text": "Der Schild hält noch!",
-  "status": "draft",
+  "status": "reviewed",
   "src": "695c7f84",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-m8f0bda043a": {
-  "text": "Kurs, Tempo angleichen!",
-  "status": "draft",
+  "text": "Kurs und Geschwindigkeit angleichen!",
+  "status": "reviewed",
   "src": "6715abcb",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-ma8b8b45631": {
   "text": "Zweite Angriffswelle!\nEinschlag in 10 Sekunden!",
-  "status": "draft",
+  "status": "reviewed",
   "src": "e6aaf194",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-mb930ad3284": {
   "text": "Alle Schilde aktivieren!",
-  "status": "draft",
+  "status": "reviewed",
   "src": "53c48e7b",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-mbcc75d1265": {
-  "text": "Shelley, gib ihnen einen Schubs.",
-  "status": "draft",
+  "text": "Shelley,\ngib ihnen einen kleinen Schubs.",
+  "status": "reviewed",
   "src": "03af267e",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-mcfdf15b5db": {
   "text": "Mann … Wir wollten hier\nnur nachsehen.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "76cf07bd",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-md485432d49": {
-  "text": "Wir würden sie gern laufen lassen …",
-  "status": "draft",
+  "text": "Wenn wir sie doch einfach\nlaufen lassen könnten …",
+  "status": "reviewed",
   "src": "eb2f47d8",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-mde58b94d14": {
-  "text": "Photonentorpedo an Backbord!\nEinschlag sofort!",
-  "status": "draft",
+  "text": "Feindlicher Photonentorpedo an Backbord!\nEinschlag steht unmittelbar bevor!",
+  "status": "reviewed",
   "src": "6fb09d67",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-me0a6f03d6f": {
-  "text": "Backbord durchbrechen!\nBereit zum Gefecht!",
-  "status": "draft",
+  "text": "Ihre Backbordwand durchbrechen!\nFertigmachen zum Gefecht!",
+  "status": "reviewed",
   "src": "25609dc9",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-me14229d6bd": {
   "text": "Auf Rammgeschwindigkeit!",
-  "status": "draft",
+  "status": "reviewed",
   "src": "7343d2d9",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-mea18dcae2b": {
   "text": "Friss das!",
-  "status": "draft",
+  "status": "reviewed",
   "src": "bc3b3234",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-mef2a07a7ee": {
-  "text": "Willkommen, Kleiner Meister.",
-  "status": "draft",
+  "text": "Willkommen zurück, Kleiner Meister.",
+  "status": "reviewed",
   "src": "4e255cec",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  }
 }

@@ -1,24 +1,24 @@
 {
  "ep1-u3bc61554ec": {
   "text": "Atalya",
-  "status": "draft",
+  "status": "reviewed",
   "src": "3bc61554",
   "note": "Eigenname unverändert.",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-u6ba0fedd3a": {
   "text": " Mitgliedsplanet der Galaktischen Föderation.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "ab64e79a",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-uf9185cdd8a": {
   "text": " Atalya liegt nahe der Unglücksstelle der Woglinde\n und dient als Relaisstation für die Transfersäule\n nach Senir.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "73a8a3c4",
-  "by": "claude",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  }
 }

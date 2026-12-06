@@ -1,30 +1,30 @@
 {
  "ep1-17449cdb58": {
-  "text": "Ein Wappen mit einem umgedrehten Kreuz und einer Ulme. Wohl das Symbol einer alten Religion.",
-  "status": "draft",
+  "text": "Ein Emblem mit einem Kreuz auf dem Kopf und einer Ulme. Wohl das Symbol einer uralten Religion.",
+  "status": "reviewed",
   "src": "17449cdb",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-3b833f0d30": {
   "text": "Früher pilgerte man zu diesem Asteroiden. Jetzt ist er verlassen. Das ideale Versteck für die U-TIC-Organisation.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "3b833f0d",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-bc1da7c4a6": {
-  "text": "Ein umgedrehtes Kreuz mit einer Ulme …",
-  "status": "draft",
+  "text": "Ein Kreuz auf dem Kopf und eine Ulme …",
+  "status": "reviewed",
   "src": "bc1da7c4",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-d620379fa0": {
-  "text": "Ein erhabenes, machtvolles Wappen. Hier soll mal die Kathedrale einer alten Religion gewesen sein.",
-  "status": "draft",
+  "text": "Ein erhabenes, machtvolles Emblem. Hier steht wohl die alte Kathedrale einer uralten Religion.",
+  "status": "reviewed",
   "src": "d620379f",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  }
 }

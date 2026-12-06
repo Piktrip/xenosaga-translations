@@ -1,23 +1,23 @@
 {
  "ep1-u0c3ca9558f": {
   "text": " Gerät, das die Funktionen des Zohar-Emulators hemmt.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "8c51ed65",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-ubd909456b8": {
-  "text": " In der Biochemie ist ein Hemmer (Inhibitor) ein Stoff,\n der die Wirkung eines Enzyms blockiert.",
-  "status": "draft",
+  "text": " In der Biochemie ist ein Inhibitor ein Hemmstoff,\n der die Aktivität von Enzymen blockiert.",
+  "status": "reviewed",
   "src": "a3da96b9",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-uf9fd8f821a": {
   "text": "Anziehungshemmer",
-  "status": "draft",
+  "status": "reviewed",
   "src": "f9fd8f82",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  }
 }

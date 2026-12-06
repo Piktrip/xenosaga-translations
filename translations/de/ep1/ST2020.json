@@ -1,142 +1,142 @@
 {
  "ep1-141e063073": {
-  "text": "Mit Donner … verbinde ich nichts Gutes …",
-  "status": "draft",
+  "text": "Ich hab … keine guten Erinnerungen an Donner …",
+  "status": "reviewed",
   "src": "141e0630",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-24ac3d5787": {
   "text": "Einen Fisch gefangen, der dir bekannt vorkommt.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "24ac3d57",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-25dbe00b16": {
-  "text": "Ach, ist wirklich nichts. Mir geht’s gut.",
-  "status": "draft",
+  "text": "Ach, das ist wirklich nichts. Mir geht’s bestens.",
+  "status": "reviewed",
   "src": "25dbe00b",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-2c37e0c2b0": {
   "text": "Angeln?",
-  "status": "draft",
+  "status": "reviewed",
   "src": "2c37e0c2",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-442213d515": {
   "text": "Also, ich geh zurück auf die Elsa und seh nach KOS-MOS.\n",
-  "status": "draft",
+  "status": "reviewed",
   "src": "442213d5",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-5561f894a8": {
   "text": "Gut, wenn du meinst. Aber übernimm dich lieber nicht.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "5561f894",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-74caf5d805": {
   "text": "Nichts …",
-  "status": "draft",
+  "status": "reviewed",
   "src": "74caf5d8",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-84e8a646ad": {
-  "text": "Mit dem /[color(0x329bbe)]Fischfinder/[color(0x808080)] kannst du Fische fangen.",
-  "status": "draft",
+  "text": "Mit dem /[color(0x329bbe)]Fischfinder/[color(0x808080)] lassen sich Fische fangen.",
+  "status": "reviewed",
   "src": "84e8a646",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-9cbe455516": {
   "text": "Kleinen Fisch gefangen!",
-  "status": "draft",
+  "status": "reviewed",
   "src": "9cbe4555",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-a3afe34aa0": {
   "text": "Großen Fisch gefangen!",
-  "status": "draft",
+  "status": "reviewed",
   "src": "a3afe34a",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-aa101ed20d": {
-  "text": "Ja … Tut mir leid, dass ich vorhin so durchgedreht bin.",
-  "status": "draft",
+  "text": "Ja … Ich hab vorhin die Fassung verloren. Tut mir leid.",
+  "status": "reviewed",
   "src": "aa101ed2",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-caeb9525aa": {
   "text": "Ist was los?",
-  "status": "draft",
+  "status": "reviewed",
   "src": "caeb9525",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-dac8893f0f": {
   "text": "Übernimm dich bitte nicht.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "dac8893f",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-dbd654c585": {
-  "text": "Klar, das sagst du so. Aber eigentlich bist du doch hier, weil du mitspielen willst, oder?",
-  "status": "draft",
+  "text": "Jaja, schon klar. Dabei bist du doch nur hier, weil du mitspielen willst, oder?",
+  "status": "reviewed",
   "src": "dbd654c5",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-e9ad361186": {
   "text": "Nein, ich wollte nur sehen, wie es dir geht …",
-  "status": "draft",
+  "status": "reviewed",
   "src": "e9ad3611",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-ed6a6e514b": {
-  "text": "Ich bin etwas müde. Ich ruh mich vielleicht im Hotel im Stadtsektor 27 aus. Danach komm ich zur Elsa. Kümmer dich bis dahin bitte um KOS-MOS.",
-  "status": "draft",
+  "text": "Ich bin etwas müde. Vielleicht ruh ich mich in einem Hotel in Stadtsektor 27 aus. Danach komm ich zur Elsa. Kümmer dich bis dahin bitte um KOS-MOS.",
+  "status": "reviewed",
   "src": "ed6a6e51",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-f3ed2206c5": {
   "text": "Ja, ich weiß.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "f3ed2206",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-f3ed709c6e": {
   "text": "Alles in Ordnung? Du siehst nicht gut aus.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "f3ed709c",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-f6f2ced503": {
   "text": "Ähm, Chefin?",
-  "status": "draft",
+  "status": "reviewed",
   "src": "f6f2ced5",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-ff016dda39": {
-  "text": "Kommst du wirklich klar, Chefin …?",
-  "status": "draft",
+  "text": "Kommst du wirklich klar? Chefin …",
+  "status": "reviewed",
   "src": "ff016dda",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  }
 }

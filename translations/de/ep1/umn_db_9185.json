@@ -1,24 +1,24 @@
 {
  "ep1-u177bb7030d": {
   "text": "Seraphim Sisters",
-  "status": "draft",
+  "status": "reviewed",
   "src": "177bb703",
   "note": "Bandname beibehalten, wie im belegten Dialog.",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-u658f4b5517": {
   "text": " Ihr Name lässt auf ein weibliches Gesangsduo schließen.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "217601b4",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-ud79ce153f6": {
   "text": " Matthews schwärmt für sie.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "30f497d4",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  }
 }

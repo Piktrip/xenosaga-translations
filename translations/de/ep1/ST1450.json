@@ -1,44 +1,44 @@
 {
  "ep1-55bc788d80": {
   "text": " Ebene 2  Friseur       BARBER PAPA\n",
-  "status": "draft",
+  "status": "reviewed",
   "src": "55bc788d",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-62c3add280": {
   "text": "„Energieministerium der Föderation – Forschungslabor für Raumzeitanomalien“",
-  "status": "draft",
+  "status": "reviewed",
   "src": "62c3add2",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-7b905d8201": {
   "text": " Ebene 2  Blumenladen   COSTMARY",
-  "status": "draft",
+  "status": "reviewed",
   "src": "7b905d82",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-8229bf3692": {
   "text": "„Kaufhaus Ariadne\n",
-  "status": "draft",
+  "status": "reviewed",
   "src": "8229bf36",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-d095e54de3": {
   "text": " Ebene 1  Restaurant   DUCK\n",
-  "status": "draft",
+  "status": "reviewed",
   "src": "d095e54d",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-f90585445c": {
   "text": " Boutique               JUN“",
-  "status": "draft",
+  "status": "reviewed",
   "src": "f9058544",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  }
 }

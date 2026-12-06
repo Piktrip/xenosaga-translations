@@ -1,58 +1,58 @@
 {
  "ep1-16fef724f7": {
   "text": "Da liegt ein Schlüssel. Mitnehmen?",
-  "status": "draft",
+  "status": "reviewed",
   "src": "16fef724",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-2b9fc4c710": {
-  "text": "Sieht aus, als wäre er schon tot …",
-  "status": "draft",
+  "text": "Scheint bloß eine Leiche zu sein …",
+  "status": "reviewed",
   "src": "2b9fc4c7",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-2c170f9527": {
-  "text": "Die Tür ist jetzt offen.",
-  "status": "draft",
+  "text": "Die Tür ist aufgegangen.",
+  "status": "reviewed",
   "src": "2c170f95",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-88fe947399": {
   "text": "Aaaah! Bleib weg! Hau ab!!",
-  "status": "draft",
+  "status": "reviewed",
   "src": "88fe9473",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-9bdcd7e4a1": {
-  "text": "Ich will noch nicht sterben! Wie heißt es so schön? „Wer langsam geht, kommt auch ans Ziel“, oder?!",
-  "status": "draft",
+  "text": "Ich will noch nicht sterben! Wie heißt es so schön? „Eile mit Weile“, oder?!",
+  "status": "reviewed",
   "src": "9bdcd7e4",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-a4f199e721": {
   "text": "Er ist tot …",
-  "status": "draft",
+  "status": "reviewed",
   "src": "a4f199e7",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-c5464d4d4b": {
   "text": "Mitnehmen\nLiegen lassen",
-  "status": "draft",
+  "status": "reviewed",
   "src": "c5464d4d",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-e389af99f9": {
   "text": "Abgeschlossen.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "e389af99",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  }
 }

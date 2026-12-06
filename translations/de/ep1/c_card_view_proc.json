@@ -1,61 +1,61 @@
 {
  "ep1-c11b3eb38f9": {
   "text": "{1903}{0D00}Auf:",
-  "status": "draft",
+  "status": "reviewed",
   "src": "10084c9f",
   "note": "Kurzes Präfix vor dem separat positionierten Packnamen und Fragezeichen.",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-c27c77c71c2": {
   "text": "　　　　　　　　　　{0C804040}○ {0B}{1903}{0D00}Okay",
-  "status": "draft",
+  "status": "reviewed",
   "src": "82a4008b",
   "note": "Übliche deutsche Bestätigung. Die Einrückung bleibt unverändert.",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-c3fce7656f6": {
-  "text": "{0B}{1903}{0D00} Karten für ",
-  "status": "draft",
+  "text": "{0B}{1903}{0D00} verkauft für ",
+  "status": "reviewed",
   "src": "393f263b",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-c63ba8ded6c": {
   "text": "{1903}{0D00}Auf: ",
-  "status": "draft",
+  "status": "reviewed",
   "src": "401b6bff",
   "note": "Dasselbe Präfix wie im Auswahlzustand. Abschließendes Leerzeichen wie im Original.",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-c6591b2b42a": {
   "text": "{0B}{1903}{0D00}Maximal 3 Exemplare pro Karte.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "68e6f89c",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-c8977a24be4": {
   "text": "{1903}{0D00}Entpacken beenden?",
-  "status": "draft",
+  "status": "reviewed",
   "src": "44f6e236",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-ce0b41f209b": {
-  "text": "{0B}{1903}{0D00}Keine Kartenpacks zum Entpacken.",
-  "status": "draft",
+  "text": "{0B}{1903}{0D00}Keine Kartenpacks zum Öffnen.",
+  "status": "reviewed",
   "src": "99c33921",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-ce22d5868e0": {
-  "text": "{0B}{1903}{0D00}Anzahl Packs: ",
-  "status": "draft",
+  "text": "{0B}{1903}{0D00}Kartenpacks: ",
+  "status": "reviewed",
   "src": "3c9fb202",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  }
 }

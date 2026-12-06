@@ -1,23 +1,23 @@
 {
  "ep1-u653a4a93be": {
   "text": "Verlorenes Jerusalem",
-  "status": "draft",
+  "status": "reviewed",
   "src": "653a4a93",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-u8ee8a53638": {
   "text": " Heute weiß man nicht einmal mehr, wo sie liegt.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "d64c1430",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-ua002a6c0b1": {
   "text": " Die Erde, die Heimatwelt der Menschheit, ging vor\n Jahrtausenden verloren.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "a70abf95",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  }
 }

@@ -1,44 +1,44 @@
 {
  "ep1-32e299c50c": {
   "text": "MOMO, du schläfst hier bei mir.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "32e299c5",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-443b7ed085": {
   "text": "Ähm, kann Ziggy nicht auch hierbleiben? Ich möchte bei ihm sein.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "443b7ed0",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-78965274e1": {
   "text": "Danke, das ist nett von dir.\n",
-  "status": "draft",
+  "status": "reviewed",
   "src": "78965274",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-ab40033e42": {
-  "text": "Äh, ich verstehe dich ja … aber ich hab meine Gründe. Ziggy wäre das, ähm, sicher auch nicht recht.",
-  "status": "draft",
+  "text": "Äh, ich verstehe dich ja … aber ich hab meine Gründe. Für Ziggy wäre das, ähm, sicher auch nicht so einfach.",
+  "status": "reviewed",
   "src": "ab40033e",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-bb1f9207e8": {
-  "text": "Mein Körper besteht zwar zu 98 % aus Maschinenteilen, aber ich bin immer noch ein Mann. Ein Zimmer zu teilen gäbe Probleme. Deine Gründe gehen vor.",
-  "status": "draft",
+  "text": "Ich bin zu 98 % Maschine, aber streng genommen noch ein Mann. Ein Zimmer zu teilen gäbe sicher Probleme. Deine Gründe gehen vor.",
+  "status": "reviewed",
   "src": "bb1f9207",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-bee7319359": {
   "text": "Stimmt doch, oder?!",
-  "status": "draft",
+  "status": "reviewed",
   "src": "bee73193",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  }
 }

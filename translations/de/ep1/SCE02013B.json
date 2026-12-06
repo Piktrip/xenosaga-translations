@@ -1,289 +1,289 @@
 {
  "ep1-04f8f39532": {
-  "text": "Oh, ähm …\nSie waren nicht auf Ihrem Zimmer …",
-  "status": "draft",
+  "text": "Oh, ähm …\nSie waren nicht in Ihrer Kabine …",
+  "status": "reviewed",
   "src": "04f8f395",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-11f2837f42": {
   "text": "Ein … Soldat?",
-  "status": "draft",
+  "status": "reviewed",
   "src": "11f2837f",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-20b54c2bae": {
   "text": "Der Einsatzverband der Woglinde\nwurde in aller Eile zusammengestellt.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "20b54c2b",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-211d8e22dc": {
   "text": "Nur so … aus Neugier.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "211d8e22",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-2604293a85": {
   "text": "Ich kenne da jemanden\nmit einer ähnlichen Angewohnheit.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "2604293a",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-2e7fce5951": {
   "text": "Aber …",
-  "status": "draft",
+  "status": "reviewed",
   "src": "2e7fce59",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-333f017146": {
   "text": "Bevor wir die Woglinde verließen …\nWie hieß er noch?",
-  "status": "draft",
+  "status": "reviewed",
   "src": "333f0171",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-37ebaa5f60": {
   "text": "Finden Sie das nicht gefährlich?",
-  "status": "draft",
+  "status": "reviewed",
   "src": "37ebaa5f",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-3a9353b0ba": {
-  "text": "Logik, Vernunft …\nSo was kann tödlich sein.",
-  "status": "draft",
+  "text": "Logik, Vernunft …\nBeides kann töten.",
+  "status": "reviewed",
   "src": "3a9353b0",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-47633dbdd2": {
-  "text": "Leutnant Virgil?\nDer Kampfalgorithmus dieses Androiden\nhat ihn getötet, nicht wahr?",
-  "status": "draft",
+  "text": "Leutnant Virgil?\nEr kam wegen ihres Kampfalgorithmus\nums Leben, nicht wahr?",
+  "status": "reviewed",
   "src": "47633dbd",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-4dfc40e051": {
   "text": "Das passiert ständig.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "4dfc40e0",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-533d74a4b5": {
   "text": "Ich mache Ihnen keinen Vorwurf.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "533d74a4",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-5eaec6d916": {
-  "text": "Zumindest inzwischen …",
-  "status": "draft",
+  "text": "Heute jedenfalls …",
+  "status": "reviewed",
   "src": "5eaec6d9",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-604a08f329": {
   "text": "… Ja.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "604a08f3",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-6492a25467": {
   "text": "Irgendwie wirkten Sie … anders …\nals die anderen an Bord.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "6492a254",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-752fe12c53": {
   "text": "dachte, Sie hätten\nvielleicht etwas Hunger …",
-  "status": "draft",
+  "status": "reviewed",
   "src": "752fe12c",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-7924b7c400": {
-  "text": "Außerdem bin ich Soldat.\nIch gehe dahin, wo man mich hinschickt.",
-  "status": "draft",
+  "text": "Außerdem bin ich Soldat.\nIch gehe dorthin, wo man mich einteilt.",
+  "status": "reviewed",
   "src": "7924b7c4",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-82d675c71a": {
-  "text": "Verstehe. Na ja,\nSie sind eben Soldat.",
-  "status": "draft",
+  "text": "Verstehe. Na ja,\nSie sind ja Soldat.",
+  "status": "reviewed",
   "src": "82d675c7",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-82f8ca659d": {
-  "text": "egal, wie sie aussieht,\nsie ist und bleibt eine Waffe.",
-  "status": "draft",
+  "text": "wie sie auch aussieht,\nsie ist und bleibt eine Waffe.",
+  "status": "reviewed",
   "src": "82f8ca65",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-95d4b5f5b3": {
   "text": "… Ich habe sie mir angesehen.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "95d4b5f5",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-9d26908245": {
-  "text": "Ach, die … das, das ist eine üble Angewohnheit.",
-  "status": "draft",
+  "text": "Ach, die … Das ist … eine üble Angewohnheit.",
+  "status": "reviewed",
   "src": "9d269082",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-a36a0a181c": {
   "text": "Sie war für mich immer wie\neine Tochter … oder vielleicht\neher wie eine Freundin …",
-  "status": "draft",
+  "status": "reviewed",
   "src": "a36a0a18",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-a53677f124": {
   "text": "Ich bezweifle, dass wir den Leutnant\nin der Situation überhaupt noch\nhätten retten können.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "a53677f1",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-abc1a527ba": {
   "text": "Sieht gar nicht danach aus.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "abc1a527",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-aeb99a0e4d": {
   "text": "Danke …\ndass Sie mich aufmuntern wollen.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "aeb99a0e",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-afdd37f267": {
   "text": "Ja … im Wesentlichen.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "afdd37f2",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-b54858bf4d": {
   "text": "… aber …",
-  "status": "draft",
+  "status": "reviewed",
   "src": "b54858bf",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-bfe9a0fcac": {
   "text": "KOS-MOS?\nMit der Pistole in der Hand?",
-  "status": "draft",
+  "status": "reviewed",
   "src": "bfe9a0fc",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-c09be948d1": {
   "text": "Sie …",
-  "status": "draft",
+  "status": "reviewed",
   "src": "c09be948",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-c7c78d110d": {
-  "text": "Sie haben doch die Grundstruktur\nihrer Logik programmiert, oder?",
-  "status": "draft",
+  "text": "Sie haben doch das Grundgerüst\nihrer Logik programmiert, oder?",
+  "status": "reviewed",
   "src": "c7c78d11",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-d215dedb1d": {
   "text": "Hm?\nAch, so bin ich nun mal.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "d215dedb",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-d9b4acee22": {
   "text": "Ich …",
-  "status": "draft",
+  "status": "reviewed",
   "src": "d9b4acee",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-dce48b65fb": {
-  "text": "Ich hätte … nie gedacht,\ndass sie so etwas tun würde.",
-  "status": "draft",
+  "text": "Ich hätte … nie gedacht,\ndass sie je so etwas tun würde.",
+  "status": "reviewed",
   "src": "dce48b65",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-dea7cd2bb3": {
   "text": "Was haben Sie da gemacht?",
-  "status": "draft",
+  "status": "reviewed",
   "src": "dea7cd2b",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-e291b63110": {
-  "text": "Äh, ja …\nDas ist sicher gefährlich …",
-  "status": "draft",
+  "text": "Äh, ja …\nDas ist allerdings gefährlich …",
+  "status": "reviewed",
   "src": "e291b631",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-ea06510f2e": {
   "text": "Was war eigentlich Ihre Aufgabe\nauf der Woglinde?",
-  "status": "draft",
+  "status": "reviewed",
   "src": "ea06510f",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-ec991ce7c2": {
-  "text": "Der läuft ständig mit einem Schwert rum\nund hat dabei immer so ein\nseltsames Grinsen im Gesicht.",
-  "status": "draft",
+  "text": "Der läuft ständig mit einem Schwert rum\nund hat dabei so ein seltsames Grinsen\nim Gesicht.",
+  "status": "reviewed",
   "src": "ec991ce7",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-ef27cb1fce": {
   "text": "Warum … warum fragen Sie?",
-  "status": "draft",
+  "status": "reviewed",
   "src": "ef27cb1f",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-f5d5dd402d": {
-  "text": "Mir ist aufgefallen, wie manierlich Sie essen …",
-  "status": "draft",
+  "text": "Sie haben wirklich gute Tischmanieren …",
+  "status": "reviewed",
   "src": "f5d5dd40",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-fbb8cf60a7": {
   "text": "Das ist also der Android, der es\nmit den Gnosis aufnehmen kann …",
-  "status": "draft",
+  "status": "reviewed",
   "src": "fbb8cf60",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-ff61694746": {
   "text": "Da haben Sie wohl recht …",
-  "status": "draft",
+  "status": "reviewed",
   "src": "ff616947",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  }
 }

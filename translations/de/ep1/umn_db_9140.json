@@ -1,16 +1,16 @@
 {
  "ep1-u01d42c7746": {
-  "text": " Der Ausdruck deutet an, dass Genome, also\n Erbinformationen, irgendwie alle Hindernisse umgehen,\n um an die nächste Generation zu gelangen.",
-  "status": "draft",
+  "text": " Die Wendung deutet an, dass Genome, also\n Erbinformationen, irgendwie alle Hürden überwinden\n und sich so weitervererben.",
+  "status": "reviewed",
   "src": "ea6dd927",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-u1aaa774ab9": {
   "text": "… Mutationen in Genomen",
-  "status": "draft",
+  "status": "reviewed",
   "src": "1aaa774a",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  }
 }

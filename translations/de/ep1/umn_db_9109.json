@@ -1,23 +1,23 @@
 {
  "ep1-u27b125ce05": {
-  "text": "KOS-MOS: Hauptausrüstung aus der Zweiten Abteilung",
-  "status": "draft",
+  "text": "KOS-MOS: Hauptausrüstung der Zweiten Abteilung",
+  "status": "reviewed",
   "src": "27b125ce",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-u66c7b8321a": {
-  "text": " Die Militärführung wurde angesichts der schleppenden\n Entwicklung ungeduldig. Allen gab Shion eine Liste\n mit der Ausrüstung aus der Zweiten Abteilung, um\n die Bedenken der Militärführung zu zerstreuen.",
-  "status": "draft",
+  "text": " Der Militärführung ging die Entwicklung zu langsam.\n Um ihre Bedenken zu zerstreuen, gab Allen Shion eine\n Liste der Ausrüstung, die die Zweite Abteilung\n bereitgestellt hatte.",
+  "status": "reviewed",
   "src": "c0008770",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-uafb4da67fa": {
-  "text": " Die Ausrüstung, die KOS-MOS bei Einsatzbereitschaft\n erhalten sollte.",
-  "status": "draft",
+  "text": " Die für den Einsatz von KOS-MOS vorgesehene\n Ausrüstung.",
+  "status": "reviewed",
   "src": "0c7bfd94",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  }
 }

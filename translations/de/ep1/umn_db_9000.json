@@ -1,37 +1,37 @@
 {
  "ep1-u17708f93f3": {
   "text": " Die Bezeichnung steht für Bereiche mit den\n strengsten Zugangsbeschränkungen.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "8cf91d0e",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-u2980e03085": {
-  "text": " KOS-MOS ist eine der bestgehüteten Komponenten des\n Projekts Zohar und fällt daher in diese Klasse.",
-  "status": "draft",
+  "text": " KOS-MOS gehört zu den Komponenten des Zohar-Projekts\n mit der höchsten Geheimhaltungsstufe und fällt daher\n in diese Klasse.",
+  "status": "reviewed",
   "src": "d2246eb8",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-u527cd5983c": {
   "text": "Verschlüsselung der Klasse AAA",
-  "status": "draft",
+  "status": "reviewed",
   "src": "527cd598",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-ub3caa33166": {
   "text": " Gesprochen: „Triple-A-Klasse …“",
-  "status": "draft",
+  "status": "reviewed",
   "src": "72f6ab68",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-ubc1161c317": {
-  "text": " Wie wichtig KOS-MOS für das Projekt ist, zeigt Jr.s\n Bemerkung: Sonst seien nur „der Zentralrechner der\n Föderationsregierung oder das Betriebssystem des\n U.M.N.“ so streng geschützt.",
-  "status": "draft",
+  "text": " Wie wichtig KOS-MOS für das Projekt ist, zeigt eine\n Bemerkung von Jr. Ihm zufolge seien sonst nur „der\n Zentralrechner der Föderationsregierung oder das\n Betriebssystem des U.M.N.“ so streng geschützt.",
+  "status": "reviewed",
   "src": "b6478d8f",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  }
 }

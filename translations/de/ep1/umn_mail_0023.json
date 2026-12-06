@@ -1,58 +1,58 @@
 {
  "ep1-u95f7efb7e1": {
   "text": "   {0B}{0D00}{1903}Simons & Blancchino{0C544848}\n ╋ {0B}{0D00}{1903}Nathanian{0C544848}                            ╋\n   {0B}{0D00}{1903}Costume General{0C544848}\n ╋ {0B}{0D00}{1903}Mestel{0C544848}                               ╋\n   {0B}{0D00}{1903}AFV{0C544848}\n ╋ {0B}{0D00}{1903}Hiro Kurino{0C544848}                          ╋\n   {0B}{0D00}{1903}Hazel & Mujik{0C544848}\n ╋ {0B}{0D00}{1903}Clara Sun{0C544848}                            ╋\n   {0B}{0D00}{1903}Thriman & Elvis{0C544848}",
-  "status": "draft",
+  "status": "reviewed",
   "src": "23531428",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-u9753b2930d": {
   "text": "{0D02}Neu: Herbst- und Wintermode 4767",
-  "status": "draft",
+  "status": "reviewed",
   "src": "01e8a023",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-u9d87114990": {
   "text": "{15020401}  Sehr geehrte Frau Uzuki,",
-  "status": "draft",
+  "status": "reviewed",
   "src": "1d1df056",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-u9ea39e193c": {
-  "text": "     ┃{0B}{0D00}{1903}Made in Galaxy präsentiert    {0C544848}┃\n     ┃{0B}{0D00}{1903}ab 1. September 4767 die neue {0C544848}┃\n     ┃{0B}{0D00}{1903}Herbst- und Winterkollektion. {0C544848}┃",
-  "status": "draft",
+  "text": "     ┃{0B}{0D00}{1903}ab 1. September 4767 gibt es  {0C544848}┃\n     ┃{0B}{0D00}{1903}bei Made in Galaxy die neue   {0C544848}┃\n     ┃{0B}{0D00}{1903}Herbst- und Winterkollektion. {0C544848}┃",
+  "status": "reviewed",
   "src": "a4956a22",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-ua006f55be5": {
   "text": "       ┃{0B}{0D00}{1903}       Prêt-à-Porter{0C544848}      ┃",
-  "status": "draft",
+  "status": "reviewed",
   "src": "1ec41d66",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-ub43bef8f4c": {
   "text": "Boutique MIG{0D00}",
-  "status": "draft",
+  "status": "reviewed",
   "src": "1ff277b6",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-ucc987451eb": {
   "text": "     ┃{0B}{0D00}{1903}Wir freuen uns auf Ihren      {0C544848}┃\n     ┃{0B}{0D00}{1903}Besuch in unserem Onlineshop! {0C544848}┃",
-  "status": "draft",
+  "status": "reviewed",
   "src": "77e3aeb4",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-ufb31c967aa": {
-  "text": " ┃{0B}{0D00}{1903}Ab diesem Herbst führen wir   {0C544848}┃\n ┃{0B}{0D00}{1903}bei uns auch die Marken,      {0C544848}┃\n ┃{0B}{0D00}{1903}die Sie so gern mögen und     {0C544848}┃\n ┃{0B}{0D00}{1903}bisher bei der Boutique       {0C544848}┃\n ┃{0B}{0D00}{1903}„Confetti“ gekauft haben.     {0C544848}┃",
-  "status": "draft",
+  "text": " ┃{0B}{0D00}{1903}Ab diesem Herbst finden Sie   {0C544848}┃\n ┃{0B}{0D00}{1903}bei uns auch die Marken, die  {0C544848}┃\n ┃{0B}{0D00}{1903}Sie lieben und bisher in der  {0C544848}┃\n ┃{0B}{0D00}{1903}Boutique „Confetti“ gekauft   {0C544848}┃\n ┃{0B}{0D00}{1903}haben.                        {0C544848}┃",
+  "status": "reviewed",
   "src": "26d4e7d8",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  }
 }

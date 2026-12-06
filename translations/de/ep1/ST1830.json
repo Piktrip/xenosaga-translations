@@ -1,107 +1,107 @@
 {
  "ep1-171cc6e1de": {
-  "text": "Ich würde sie lieber nicht allein lassen.",
-  "status": "draft",
+  "text": "Ich hätte kein gutes Gefühl, sie allein zu lassen.",
+  "status": "reviewed",
   "src": "171cc6e1",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-21d0d5eed2": {
   "text": "Zutritt nur mit Erlaubnis von Herrn Gaignun oder vom Kleinen Meister.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "21d0d5ee",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-40d7f37f2a": {
-  "text": "Hinter der Tür liegt ein Lager für streng geheime Dinge.",
-  "status": "draft",
+  "text": "Hinter der Tür lagern wichtige Geheimsachen.",
+  "status": "reviewed",
   "src": "40d7f37f",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-469ff10920": {
   "text": "Ach, Sie sind VIP?! Verzeihung!",
-  "status": "draft",
+  "status": "reviewed",
   "src": "469ff109",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-4dbd18bf15": {
   "text": "Kleiner Meister, was ist denn da drin?",
-  "status": "draft",
+  "status": "reviewed",
   "src": "4dbd18bf",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-50b78c2e0f": {
   "text": "Isolierbereich",
-  "status": "draft",
+  "status": "reviewed",
   "src": "50b78c2e",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-5688a2229e": {
   "text": "Sie sind mit dem Kleinen Meister befreundet?",
-  "status": "draft",
+  "status": "reviewed",
   "src": "5688a222",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-689da01cfd": {
   "text": "Sie sind VIP, nicht wahr? Gehen Sie ruhig durch.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "689da01c",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-7b2dc47aaf": {
   "text": "Dock\nWohnbereich\nBrücke\nHangar\nPark\nAbbrechen",
-  "status": "draft",
+  "status": "reviewed",
   "src": "7b2dc47a",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-8095b5c0b3": {
-  "text": "Bislang keine besonderen Vorkommnisse!",
-  "status": "draft",
+  "text": "Bislang alles ruhig, Kleiner Meister!",
+  "status": "reviewed",
   "src": "8095b5c0",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-cae705bc8d": {
   "text": "Sie wirkte etwas traurig.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "cae705bc",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-d1d483d9b1": {
   "text": "„Station Isolierbereich“",
-  "status": "draft",
+  "status": "reviewed",
   "src": "d1d483d9",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-f71d0079a1": {
-  "text": "Das Mädchen, das bei Ihnen war, ist eben in den Zug.",
-  "status": "draft",
+  "text": "Ihre junge Begleiterin ist eben mit dem Zug weg.",
+  "status": "reviewed",
   "src": "f71d0079",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-fb16483545": {
   "text": "Ehrlich gesagt lässt mir das keine Ruhe. Ich kann mich kaum auf meinen Wachdienst konzentrieren.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "fb164835",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-feb338f956": {
   "text": "Ah, Kleiner Meister.\n",
-  "status": "draft",
+  "status": "reviewed",
   "src": "feb338f9",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  }
 }

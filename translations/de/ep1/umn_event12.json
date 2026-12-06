@@ -1,44 +1,44 @@
 {
  "ep1-u0ebfbd0052": {
   "text": "{0D02}Vielleicht auch nicht.{0D00}{1F}",
-  "status": "draft",
+  "status": "reviewed",
   "src": "ea4485c5",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-u1f23d08eb3": {
   "text": "{0D02}Du hast es geschafft! Endlich hast du ihn!{0D00}{1F}",
-  "status": "draft",
+  "status": "reviewed",
   "src": "c0703946",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-u30976ae607": {
-  "text": "{0D02}Jedenfalls ist der Fall Schlangenbeschwörer\njetzt abgeschlossen.{1F}Wir müssen uns nicht länger damit aufhalten.{0D00}{1F}",
-  "status": "draft",
+  "text": "{0D02}Wie auch immer, der Fall des Schlangenbeschwörers ist abgeschlossen.{1F}Wir müssen nicht weiter darüber grübeln.{0D00}{1F}",
+  "status": "reviewed",
   "src": "dc3dee6a",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-u3228462e94": {
   "text": "{0D02}Wer weiß. Vielleicht liegt es ihm einfach im Blut. \nOder er glaubt, dass er es so im Leben\nzu etwas bringt …{1F}Vielleicht erfahren wir bei den nächsten \nVernehmungen mehr.{0D00}{1F}",
-  "status": "draft",
+  "status": "reviewed",
   "src": "128792f5",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-uc0903bfe89": {
-  "text": "{0D02}Lev Vandevorst, Hacker-Ass „Schlangenbeschwörer“.{1F}Warum setzt er sein Talent nicht für etwas\nBesseres ein?{0D00}{1F}",
-  "status": "draft",
+  "text": "{0D02}Lev Vandevorst, der geniale Hacker alias „Schlangenbeschwörer“.{1F}Warum setzt er sein Talent nicht für etwas\nBesseres ein?{0D00}{1F}",
+  "status": "reviewed",
   "src": "3b457337",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-uf87cff4b65": {
   "text": "{0D02}Du hast recht.{1F}Ich würde die ganze Sache gern vergessen.{0D00}{1F}",
-  "status": "draft",
+  "status": "reviewed",
   "src": "9c2a8e48",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  }
 }

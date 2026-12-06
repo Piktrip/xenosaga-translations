@@ -1,65 +1,65 @@
 {
  "ep1-u0b87f590b4": {
   "text": "{0D02}Hier ist ein Foto",
-  "status": "draft",
+  "status": "reviewed",
   "src": "033a67b8",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-u796c74015f": {
   "text": "  Tschüss!{0D00}{15020400}",
-  "status": "draft",
+  "status": "reviewed",
   "src": "8e490312",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-u7b1df64801": {
   "text": "                        @*Siehst du da was\n                        links oben auf dem\n                        Foto?",
-  "status": "draft",
+  "status": "reviewed",
   "src": "e647643b",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-u9301bea1e7": {
   "text": "                        Ich glaub, der\n                        {0C808080}Geist mag dich\n                        richtig gern, Shion.{0C545448}",
-  "status": "draft",
+  "status": "reviewed",
   "src": "e2ae4eb8",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-ua85bfb8283": {
   "text": "Pink Bug",
-  "status": "draft",
+  "status": "reviewed",
   "src": "a85bfb82",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-ua988574f43": {
-  "text": "{0C545448}{15020401}  Hey, Shion! Wie geht’s dir?\n  Ich schick dir ein Foto von dir.",
-  "status": "draft",
+  "text": "{0C545448}{15020401}  Hey, Shion! Wie geht’s dir?\n  Ich schick dir ein Foto. Da bist du drauf!",
+  "status": "reviewed",
   "src": "16dde279",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-uc7d2c2f986": {
   "text": "  Na dann, mach’s gut!",
-  "status": "draft",
+  "status": "reviewed",
   "src": "794d9f9b",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-ude1f31974f": {
-  "text": "  Aber keine Sorge. {0C808080}Er sieht aus wie ein\n  netter Geist.{0C545448}",
-  "status": "draft",
+  "text": "  Aber keine Sorge. {0C808080}Der Geist sieht ganz\n  freundlich aus.{0C545448}",
+  "status": "reviewed",
   "src": "3acd3b71",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-uecc65c513f": {
-  "text": "                        Er ist bestimmt zum\n                        Geist geworden und\n                        bis hierher gereist.",
-  "status": "draft",
+  "text": "                        Er ist bestimmt zum\n                        Geist geworden und den\n                        ganzen Weg hergekommen.",
+  "status": "reviewed",
   "src": "ae8b23b6",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  }
 }

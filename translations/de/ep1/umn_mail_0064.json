@@ -1,16 +1,16 @@
 {
  "ep1-u133f0a4350": {
   "text": "{0D02}Durandal",
-  "status": "draft",
+  "status": "reviewed",
   "src": "521aaeab",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-uaef8543bda": {
-  "text": "@*{15020407}{0C545448}  Raz Vandevorst, du bist auf der\n  {0C782A2A}Durandal{0C545448}.",
-  "status": "draft",
+  "text": "@*{15020407}{0C545448}  Raz Vandevorst, du bist an Bord der\n  {0C782A2A}Durandal{0C545448}.",
+  "status": "reviewed",
   "src": "f59b40fe",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  }
 }

@@ -1,9 +1,9 @@
 {
  "ep1-t90fd3ef5b1": {
   "text": "　Energieladung\n　　Geringe Heilung",
-  "status": "draft",
+  "status": "reviewed",
   "src": "6e63452c",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  }
 }

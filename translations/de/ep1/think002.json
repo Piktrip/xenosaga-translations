@@ -1,16 +1,16 @@
 {
  "ep1-t26816b898d": {
   "text": "　Strahl　　E/B\n",
-  "status": "draft",
+  "status": "reviewed",
   "src": "dfce55fc",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-t6769778fce": {
   "text": "　Schockblitz　　E/L\n",
-  "status": "draft",
+  "status": "reviewed",
   "src": "30e6d1d0",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  }
 }

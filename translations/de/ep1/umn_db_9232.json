@@ -1,31 +1,31 @@
 {
  "ep1-u3ca52f5732": {
   "text": " Mit Inkrafttreten des Artenschutzgesetzes endete auch\n diese Praxis. Damit ist Version 8.0 die letzte der\n Ziggurat-Baureihe.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "146ed065",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-u4109792769": {
-  "text": " Seit es Realianertechnologie gibt, werden keine neuen\n Cyborgs mehr entwickelt. Bestehende Modelle wurden\n aber weiterhin nachgerüstet.",
-  "status": "draft",
+  "text": " Mit dem Aufkommen der Realianertechnologie stellte man\n die Entwicklung neuer Cyborgs ein. Bestehende Modelle\n wurden aber weiterhin nachgerüstet.",
+  "status": "reviewed",
   "src": "cbb6152a",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-u4417d4dab5": {
   "text": " Cyborg von Ziggurat Industries, Version 8.0.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "1c87529d",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-uc952563cdc": {
   "text": "Ziggurat 8",
-  "status": "draft",
+  "status": "reviewed",
   "src": "c952563c",
   "note": "Modellbezeichnung gemäß Glossar unverändert.",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  }
 }

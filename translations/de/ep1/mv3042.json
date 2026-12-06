@@ -1,660 +1,660 @@
 {
  "ep1-m003274b739": {
-  "text": "Irrelevant!\nIhr Verrat ist längst bekannt!",
-  "status": "draft",
+  "text": "Spielt keine Rolle!\nIhr Verrat ist längst bekannt!",
+  "status": "reviewed",
   "src": "d3b48e6b",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-m04488b5d94": {
-  "text": "D.S.S.S mit Zentralrechner verbunden.\nStarte Rundumscan.",
-  "status": "draft",
+  "text": "Der D.S.S.S.-Bypass zum Zentralrechner steht.\nIch starte den Rundumscan.",
+  "status": "reviewed",
   "src": "91645a0d",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-m04ea4503e8": {
   "text": "Floßhilde ebenso.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "6c9fb2b0",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-m05df09ec7b": {
   "text": "Verstehe …",
-  "status": "draft",
+  "status": "reviewed",
   "src": "fd141e42",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-m07df71980c": {
   "text": "Weißt du überhaupt, was das ist?",
-  "status": "draft",
+  "status": "reviewed",
   "src": "3da647eb",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-m086b545c5d": {
   "text": "um sich zu verbergen.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "d9a338da",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-m0c6ff3e50c": {
-  "text": "Was ist mit MOMO?",
-  "status": "draft",
+  "text": "Gibt es eine Spur von MOMO?",
+  "status": "reviewed",
   "src": "cac4bf88",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-m0e91bf8743": {
   "text": "Na klar!",
-  "status": "draft",
+  "status": "reviewed",
   "src": "7d6b194f",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-m12a00f8e5e": {
-  "text": "Miyuki? Wo bist du denn …?",
-  "status": "draft",
+  "text": "Miyuki? Woher rufst du an …?",
+  "status": "reviewed",
   "src": "fbde5adc",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-m14402d8999": {
   "text": "Chefin!",
-  "status": "draft",
+  "status": "reviewed",
   "src": "a2c446ae",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-m17353c00f4": {
-  "text": "Das klären wir jetzt!",
-  "status": "draft",
+  "text": "Wir machen dem jetzt ein Ende!",
+  "status": "reviewed",
   "src": "0dca211a",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-m1a46394301": {
   "text": "Zweite Abteilung? Was …",
-  "status": "draft",
+  "status": "reviewed",
   "src": "0adbafcb",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-m1f50154761": {
   "text": "Wellgunde: Koordinaten korrigiert.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "c93c6226",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-m2119efcff5": {
   "text": "Ich weiß, aber …",
-  "status": "draft",
+  "status": "reviewed",
   "src": "211e1ecb",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-m226696b94e": {
   "text": "Miyuki … Die Patrone ist eine Waffe!",
-  "status": "draft",
+  "status": "reviewed",
   "src": "6a0ed051",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-m2585b1886c": {
   "text": "Vorbereitungen abgeschlossen.\nFeuer frei.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "bf249187",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-m2fcf409a50": {
-  "text": "Transferzeit auf\n4,8 mal 10 hoch −38 gesetzt.",
-  "status": "draft",
+  "text": "Die Transferzeit ist auf\n4,8 mal 10 hoch −38 gesetzt.",
+  "status": "reviewed",
   "src": "5b9b434f",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-m32c01da43d": {
-  "text": "Wir können die Quelle orten.\nDazu koppeln wir",
-  "status": "draft",
+  "text": "Jedenfalls können wir die Quelle orten.\nDafür koppeln wir",
+  "status": "reviewed",
   "src": "34f2d238",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-m338008d541": {
-  "text": "Das Lied hat Miltia zerstört\nund die Gnosis gerufen.",
-  "status": "draft",
+  "text": "Das Lied hat Miltia zerstört\nund die Gnosis herbeigerufen.",
+  "status": "reviewed",
   "src": "d81db31d",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-m3608c5e072": {
   "text": "Wir müssen uns entscheiden, Shion.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "c0d04f07",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-m3e8d120c7c": {
   "text": "Shion … Das ist das Lied der Nephilim.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "327fb519",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-m3f8d2da2f0": {
   "text": "Sie ist also einsatzbereit …",
-  "status": "draft",
+  "status": "reviewed",
   "src": "b5b5a028",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-m4049a2ba3a": {
   "text": "Das Lied der Nephilim?",
-  "status": "draft",
+  "status": "reviewed",
   "src": "3feddb1f",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-m42e51bb1ee": {
   "text": "Hä? Ja, aber …",
-  "status": "draft",
+  "status": "reviewed",
   "src": "37f0702a",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-m45ea7acc43": {
   "text": "KOS-MOS, Phasentransferkanone abfeuern!",
-  "status": "draft",
+  "status": "reviewed",
   "src": "4096f42e",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-m49fbe0e11b": {
   "text": "Miyuki? Ist das nicht …?!",
-  "status": "draft",
+  "status": "reviewed",
   "src": "1a0e9fcd",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-m4a62c140f6": {
   "text": "… Gut.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "501b84c0",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-m4b4fefc067": {
   "text": "Außer Kontrolle …?",
-  "status": "draft",
+  "status": "reviewed",
   "src": "23247487",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-m4fee51ca83": {
-  "text": "Da ist es! Schusslinie?",
-  "status": "draft",
+  "text": "Das ist es!\nIst deine Schusslinie frei?",
+  "status": "reviewed",
   "src": "b89e7878",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-m504a4c6348": {
   "text": "Die dürfte nicht hier sein …!",
-  "status": "draft",
+  "status": "reviewed",
   "src": "82b2381c",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-m51a1e79796": {
-  "text": "Ja. Die von der Beobachtung meinen,\nwas immer das ist,",
-  "status": "draft",
+  "text": "Ja. Die von der Beobachtung sagen:",
+  "status": "reviewed",
   "src": "e140596c",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-m525e6c1bfd": {
-  "text": "Nur örtlich, ja,",
-  "status": "draft",
+  "text": "Der ist zwar lokal begrenzt,",
+  "status": "reviewed",
   "src": "b6854828",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-m56404435e5": {
   "text": "Ein Kraftfeld?",
-  "status": "draft",
+  "status": "reviewed",
   "src": "99fe4f3b",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-m57b53c22f1": {
-  "text": "Schusslinie frei. Erwarte Befehl.",
-  "status": "draft",
+  "text": "Die Schusslinie ist frei.\nIch warte auf Ihren Befehl.",
+  "status": "reviewed",
   "src": "598b11fc",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-m5bf3e0075c": {
   "text": "Juhu! Cool, oder?\nHast du die Rheintochter gesehen?",
-  "status": "draft",
+  "status": "reviewed",
   "src": "b08cf01e",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-m5c5e3c8109": {
   "text": "Die Quelle muss weg,\nehe uns die Gnosis überrennen!",
-  "status": "draft",
+  "status": "reviewed",
   "src": "7e23a642",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-m5e583ef9c1": {
   "text": "Rheintochter im Normalbetrieb.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "42295a42",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-m60b6e038fa": {
-  "text": "Mal sehen, was geht.",
-  "status": "draft",
+  "text": "Mal sehen, was wir tun können.",
+  "status": "reviewed",
   "src": "5f8d2522",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-m68cbff1c75": {
-  "text": "Woglinde II, Wellgunde, Floßhilde:\nAlle Systeme geprüft.",
-  "status": "draft",
+  "text": "Woglinde II, Wellgunde, Floßhilde:\nAlle Systeme in Ordnung.",
+  "status": "reviewed",
   "src": "1b40e3d2",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-m6c1e1aa8c9": {
   "text": "Aber …",
-  "status": "draft",
+  "status": "reviewed",
   "src": "2e7fce59",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-m6dec920d6a": {
   "text": "Ziel: Kukai-Stiftung!",
-  "status": "draft",
+  "status": "reviewed",
   "src": "7ceb7d51",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-m73e43a26d6": {
-  "text": "ohne die Flotte der Föderation\noder die Kukai-Stiftung zu gefährden.",
-  "status": "draft",
+  "text": "ohne dass die Föderationsflotte\noder die Kukai-Stiftung Schaden nimmt.",
+  "status": "reviewed",
   "src": "a771db84",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-m77be3ca141": {
-  "text": "Ist die PT-Patrone dafür gedacht?",
-  "status": "draft",
+  "text": "Deshalb hast du mir die PT-Patrone gegeben?",
+  "status": "reviewed",
   "src": "f0fefaac",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-m7887ee3e20": {
   "text": "Sonst hätte ich das Prachtstück\nnie in Aktion gesehen.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "3a6aae44",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-m7b9f57a6de": {
-  "text": "Zweite Angriffswelle in 30 s.",
-  "status": "draft",
+  "text": "Zweite Angriffswelle in 30 Sekunden.",
+  "status": "reviewed",
   "src": "458e5fd0",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-m7e3ec56761": {
-  "text": "Hier in der Nähe konzentriert sich\neine Art Kraftfeld.",
-  "status": "draft",
+  "text": "Hier in der Nähe ist so was wie\nein gebündeltes Kraftfeld.",
+  "status": "reviewed",
   "src": "2151094d",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-m7f65604367": {
   "text": "Was ist, KOS-MOS?",
-  "status": "draft",
+  "status": "reviewed",
   "src": "613f6265",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-m80b8d63248": {
-  "text": "es ist auf jeden Fall künstlich.",
-  "status": "draft",
+  "text": "Was es auch ist, es ist definitiv künstlich.",
+  "status": "reviewed",
   "src": "33b86e90",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-m828771b50c": {
   "text": "Die Rheintochter …",
-  "status": "draft",
+  "status": "reviewed",
   "src": "4dd8dedd",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-m86116d827e": {
   "text": "Erzähl ich dir später.\nIst KOS-MOS bei dir?",
-  "status": "draft",
+  "status": "reviewed",
   "src": "c3b7ee22",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-m87b2de56c4": {
   "text": "Wer so was in bewohntem Gebiet einsetzt,\nmuss verrückt sein.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "ded505e9",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-m87bdd4846c": {
   "text": "Bestätigt.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "35a93d90",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-m8828482b8a": {
-  "text": "Wir suchen noch, haben sie aber\nnicht geortet.",
-  "status": "draft",
+  "text": "Der Scan läuft noch.\nWir haben sie noch nicht geortet.",
+  "status": "reviewed",
   "src": "549a4e75",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-m8e1af1df8c": {
   "text": "Was ist das?",
-  "status": "draft",
+  "status": "reviewed",
   "src": "89511a76",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-m9ceb832023": {
   "text": "Die Dämmerung …?!",
-  "status": "draft",
+  "status": "reviewed",
   "src": "17bcdb1c",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-ma449546dd4": {
-  "text": "Lade Patrone.",
-  "status": "draft",
+  "text": "Ich lade die Patrone.",
+  "status": "reviewed",
   "src": "57c76873",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-ma5c0b406f0": {
-  "text": "Sie sendet einen schwachen Säulenimpuls.",
-  "status": "draft",
+  "text": "Sie sendet gerade einen\nschwachen Säulenimpuls aus.",
+  "status": "reviewed",
   "src": "de5bf371",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-ma620db8b70": {
-  "text": "Wir brauchen nur die Kraftfeldquelle.",
-  "status": "draft",
+  "text": "Wir brauchen nur die Position\nder Kraftfeldquelle.",
+  "status": "reviewed",
   "src": "594f8150",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-ma62f7571f9": {
   "text": "Unmöglich …!",
-  "status": "draft",
+  "status": "reviewed",
   "src": "8134c944",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-ma6f94c9d9a": {
-  "text": "sehen wir, was uns erwartet.",
-  "status": "draft",
+  "text": "sehen wir, womit wir es zu tun haben.",
+  "status": "reviewed",
   "src": "2cee4c31",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-maa6b34f552": {
-  "text": "Ihr Phasentransfer vernichtet\nalles in der Umgebung.",
-  "status": "draft",
+  "text": "Sie löst einen Phasentransfer aus,\nder alles in der Umgebung vernichtet.",
+  "status": "reviewed",
   "src": "b76e6ffa",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-mafd411621a": {
   "text": "Das Schlimmste, was aus\nJoachim Mizrahis Forschung hervorging.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "7edd02e6",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-mb1e57c41a9": {
   "text": "Hör zu, KOS-MOS.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "6a11a96d",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-mb4881156f9": {
   "text": "Ganz sicher.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "b61e930e",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-mb6944e7688": {
   "text": "Ich mein …",
-  "status": "draft",
+  "status": "reviewed",
   "src": "326ad8f2",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-mb72a6461ae": {
-  "text": "Im Raum ringsum müsste es aber\nein, zwei Falten geben.",
-  "status": "draft",
+  "text": "Im Raum ringsum müsste es aber\nein, zwei Verwerfungen geben.",
+  "status": "reviewed",
   "src": "a822f3ac",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-mbb0faab967": {
   "text": "Was war das?!",
-  "status": "draft",
+  "status": "reviewed",
   "src": "ab7b49ef",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-mc0022d8e4f": {
-  "text": "Bestätigt.\nTransfermasse auf 0,11 MPT gesetzt.",
-  "status": "draft",
+  "text": "Bestätigt. Ich setze die Transfermasse\nauf 0,11 MPT.",
+  "status": "reviewed",
   "src": "72c15803",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-mc00ee396b9": {
-  "text": "Auch die Rheintochter\nkann nicht ewig feuern.",
-  "status": "draft",
+  "text": "Auch die Rheintochter kann\nnicht unbegrenzt feuern.",
+  "status": "reviewed",
   "src": "a4c517cf",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-mc0cfca1482": {
   "text": "… Würd ich gern behaupten.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "34c8ef3d",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-mc32ea08ee0": {
   "text": "Zweite Angriffswelle vorbereitet.\nAlle Schiffe in Formation.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "25b398e3",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-mc4c4742348": {
   "text": "Shion …",
-  "status": "draft",
+  "status": "reviewed",
   "src": "01fe1226",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-mcac7bb78b9": {
-  "text": "den Zentralrechner der Dämmerung\nmit dem D.S.S.S-Sensor von KOS-MOS.",
-  "status": "draft",
+  "text": "den Zentralrechner der Dämmerung\nmit dem D.S.S.S.-Sensor von KOS-MOS.",
+  "status": "reviewed",
   "src": "d7e50663",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-mccdc35e938": {
-  "text": "Wir müssen los!",
-  "status": "draft",
+  "text": "Wir müssen handeln!",
+  "status": "reviewed",
   "src": "fdbfe2c5",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-mcdf274089d": {
   "text": "Kapitän!",
-  "status": "draft",
+  "status": "reviewed",
   "src": "ea134a2d",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-md43d0db80f": {
-  "text": "aber damit könntest du\neinen ganzen Stern verdampfen.",
-  "status": "draft",
+  "text": "aber wenn du wolltest, könntest du\ndamit einen ganzen Stern verdampfen.",
+  "status": "reviewed",
   "src": "afb1c8a1",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-md8ebf8b27e": {
-  "text": "Transfermasse so klein wie möglich.",
-  "status": "draft",
+  "text": "Versuch, die Phasentransfermasse\nso klein wie möglich zu halten.",
+  "status": "reviewed",
   "src": "e80fd065",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-mdba54b7459": {
   "text": "Noch einen Angriff der Gnosis\nhalten wir nicht aus.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "e2ebdbea",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-me2b8ff545c": {
   "text": "Verzerrung in Richtung 8-0-1-8\nnahe der U.M.N.-Struktur erkannt.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "5e6d4756",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-me2dc3653c2": {
   "text": "Gut, ich schick’s dir.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "d0147967",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-me46a321d5a": {
-  "text": "Zum Glück hab ich die Versetzung\nin die Zweite Abteilung beantragt!",
-  "status": "draft",
+  "text": "Bin ich froh, dass ich die Versetzung\nin die Zweite Abteilung beantragt hab!",
+  "status": "reviewed",
   "src": "628473cc",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-me7c7c7a760": {
-  "text": "Wenn wir die aufreißen,",
-  "status": "draft",
+  "text": "Wir dachten, wenn wir die aufreißen,",
+  "status": "reviewed",
   "src": "eef43e29",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-me8deca44f6": {
   "text": "Verstanden.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "c5c00ccf",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-me95fd894f5": {
-  "text": "Eine meiner vielen Funktionen.",
-  "status": "draft",
+  "text": "Das ist eine meiner vielen Funktionen.",
+  "status": "reviewed",
   "src": "dae9a7c9",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-meaada4f00e": {
-  "text": "Begrenze ich die Transfermasse,\nkann ich die Waffe einsetzen,",
-  "status": "draft",
+  "text": "Wenn ich die Phasentransfermasse\nbegrenze, kann ich das Gerät aktivieren,",
+  "status": "reviewed",
   "src": "9c937355",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-mecc1623b33": {
   "text": "Das kannst du?",
-  "status": "draft",
+  "status": "reviewed",
   "src": "3b048ef3",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-mee46bd4786": {
   "text": "Alle Schiffe, Feuer auf …",
-  "status": "draft",
+  "status": "reviewed",
   "src": "d50ea99c",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-meece2cac78": {
-  "text": "Kein Angriffsbefehl\nvom Flottenkommando!",
-  "status": "draft",
+  "text": "Wir haben noch keinen Angriffsbefehl\nvom Flottenkommando!",
+  "status": "reviewed",
   "src": "98aa9f54",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-mf21f3047ea": {
   "text": "Aber ich bin ja neu in der Abteilung.\nSo genau weiß ich’s nicht.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "1c387989",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-mf29c2d88d2": {
   "text": "Höchstwahrscheinlich\nzieht es die Gnosis an.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "0d65dfb1",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-mf4c9bf400f": {
-  "text": "MOMO fehlt auch noch.",
-  "status": "draft",
+  "text": "Wir haben MOMO immer noch nicht gefunden.",
+  "status": "reviewed",
   "src": "bd792bc9",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-mfa5f922f94": {
-  "text": "Der Feind setzt offenbar\neine Art Tarnvorrichtung ein,",
-  "status": "draft",
+  "text": "Der Feind setzt offenbar gerade\neine Art Tarnvorrichtung ein,",
+  "status": "reviewed",
   "src": "6c1d4309",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-mfb8e58733a": {
-  "text": "Shelley, sind die EM-Schilde bereit?",
-  "status": "draft",
+  "text": "Shelley, sind die Schilde gegen\nelektromagnetische Felder bereit?",
+  "status": "reviewed",
   "src": "8eb5927e",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-mffdd98cc8c": {
-  "text": "Wir müssen es stoppen,\nehe uns alles entgleitet.",
-  "status": "draft",
+  "text": "Wir müssen es stoppen,\nehe alles außer Kontrolle gerät.",
+  "status": "reviewed",
   "src": "9d7525cd",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  }
 }

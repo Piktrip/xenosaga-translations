@@ -1,16 +1,16 @@
 {
  "ep1-u26a8fab0ed": {
-  "text": " Fähigkeit, sich allein in Gedanken zu verständigen.",
-  "status": "draft",
+  "text": " Fähigkeit zur Verständigung allein durch die Übertragung\n von Gedanken.",
+  "status": "reviewed",
   "src": "57fb2b39",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-udec7356b34": {
   "text": "Telepathie",
-  "status": "draft",
+  "status": "reviewed",
   "src": "dec7356b",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  }
 }

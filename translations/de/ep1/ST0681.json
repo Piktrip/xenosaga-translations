@@ -1,65 +1,65 @@
 {
  "ep1-07170074f3": {
   "text": "Mit dem Elektromagnetboden könnten wir die Gegner etwas bremsen!",
-  "status": "draft",
+  "status": "reviewed",
   "src": "07170074",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-0cdfcf12f8": {
-  "text": "Schutzprogramm gegen Eindringlinge aktiv. Räumen Sie die betroffenen Sektoren sofort.",
-  "status": "draft",
+  "text": "Schutzprogramm gegen Eindringlinge aktiv. Besatzung: Verlassen Sie die betroffenen Sektoren sofort.",
+  "status": "reviewed",
   "src": "0cdfcf12",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-3eae2c25f5": {
   "text": "Ich wiederhole: Verlassen Sie die betroffenen Sektoren sofort.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "3eae2c25",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-563cae34a5": {
-  "text": "Vorrang hat die Ausschaltung des Mutterschiffs, das den Hangar angegriffen hat. Unter diesen Umständen würde ein Kampf gegen die Auto-Techs hier 2.143,15 Sekunden kosten.",
-  "status": "draft",
+  "text": "Vorrang hat die Ausschaltung des Mutterschiffs, das den Hangar angegriffen hat. Kämpfen wir jetzt hier gegen die Auto-Techs, verlieren wir 2.143,15 Sekunden.",
+  "status": "reviewed",
   "src": "563cae34",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-5c93aa77c2": {
   "text": "Wir müssen schnell was tun!!",
-  "status": "draft",
+  "status": "reviewed",
   "src": "5c93aa77",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-87ae309293": {
   "text": "Dafür ist das Programm also da. Gut gemacht, Kapitän.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "87ae3092",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-be0df0944a": {
   "text": "Das ist unsere Chance. Wir müssen sofort zum Hangar …",
-  "status": "draft",
+  "status": "reviewed",
   "src": "be0df094",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-d6514dba4a": {
   "text": "Das Eindringen feindlicher Auto-Techs wurde verhindert. Ich gehe zum Primärziel über: Vernichtung des Mutterschiffs.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "d6514dba",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-f695bd9259": {
   "text": "Der Feind ist im Hangar …",
-  "status": "draft",
+  "status": "reviewed",
   "src": "f695bd92",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  }
 }

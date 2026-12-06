@@ -1,72 +1,72 @@
 {
  "ep1-12107aa745": {
   "text": "Auf dem Markt gelten sie wohl als Antiquitäten. Allein für die Bücher hier soll man locker einen großen Kreuzer kriegen.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "12107aa7",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-37c06d7748": {
   "text": "Kleiner Meister! Danke für alles, was du für uns tust.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "37c06d77",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-3d7a231911": {
   "text": "Ach, verrat das bitte niemandem.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "3d7a2319",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-81d8cb426b": {
   "text": "Schau! Dank dir ist das Regal fast voll.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "81d8cb42",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-84620ad86f": {
   "text": "Aber Bücher sind zum Lesen da. Ich geb sie nie her.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "84620ad8",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-875f962eaa": {
   "text": "Springen?\n",
-  "status": "draft",
+  "status": "reviewed",
   "src": "875f962e",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-8a9d6b96c1": {
-  "text": "Der Chef sagt immer, man lernt sein Handwerk durchs Zuschauen. Aber zeigen will er mir nichts. Deshalb guck ich ihm von hier aus heimlich bei der Arbeit zu.",
-  "status": "draft",
+  "text": "Der Chef sagt immer, man lernt sein Handwerk durchs Zuschauen. Aber beibringen will er mir nichts. Deshalb guck ich ihm von hier aus heimlich bei der Arbeit zu.",
+  "status": "reviewed",
   "src": "8a9d6b96",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-9c82d4142a": {
-  "text": "Ich hab gerade Pause. Bitte stören Sie mich nicht ausgerechnet jetzt! Wenn die Bücher im Regal nicht ordentlich stehen, kann ich nicht stillsitzen.\nIch räum jeden Tag auf.",
-  "status": "draft",
+  "text": "Ich hab gerade Pause. Lassen Sie mir doch meine Ruhe! Wenn die Bücher im Regal nicht ordentlich stehen, kann ich nicht stillsitzen.\nIch räum jeden Tag auf.",
+  "status": "reviewed",
   "src": "9c82d414",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-ba9dfb19af": {
   "text": "Die Bücher sind vom Kleinen Meister.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "ba9dfb19",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-bb0eb2b389": {
-  "text": "Mann, der Chef hält uns hier wie Sklaven. Aber selber setzt er keinen Fuß vor die Tür. Zu schüchtern, sagt er. Na toll!",
-  "status": "draft",
+  "text": "Mann, der Chef lässt uns hier schuften wie Sklaven. Aber selber setzt er keinen Fuß vor die Tür. Zu schüchtern, sagt er. Na toll!",
+  "status": "reviewed",
   "src": "bb0eb2b3",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  }
 }

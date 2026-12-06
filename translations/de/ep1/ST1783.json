@@ -1,16 +1,16 @@
 {
  "ep1-05521dd744": {
-  "text": "Kümmer dich nur darum, Zweit-Miltia zu retten.",
-  "status": "draft",
+  "text": "Konzentrier dich ganz darauf, Zweit-Miltia zu retten.",
+  "status": "reviewed",
   "src": "05521dd7",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-caffa516bd": {
   "text": "Du legst doch dieses Riesending lahm, oder? Gib alles!",
-  "status": "draft",
+  "status": "reviewed",
   "src": "caffa516",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  }
 }

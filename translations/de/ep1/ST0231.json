@@ -1,16 +1,16 @@
 {
  "ep1-7b781d3c24": {
   "text": "Mal sehen … Wenn mehrere Ziele zur Auswahl stehen, kann ich mit L1/R1 zwischen ihnen wechseln.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "7b781d3c",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-ae19d70d64": {
   "text": "Medikit erhalten!\n",
-  "status": "draft",
+  "status": "reviewed",
   "src": "ae19d70d",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  }
 }

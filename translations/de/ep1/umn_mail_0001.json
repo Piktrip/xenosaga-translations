@@ -1,74 +1,74 @@
 {
  "ep1-u2689d707bd": {
   "text": "{15020407}{0D02}{0C545448}  Hallo Shion, ",
-  "status": "draft",
+  "status": "reviewed",
   "src": "b950de6f",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-u4bf08360c7": {
-  "text": "  Na, wie geht’s? Danke für die {0C308080}M.W.S.-Daten\n {0C545448}（{0C808080}die Waffe, die du im Kampf links trugst{0C545448}）\n  aus unseren Tests mit KOS-MOS im\n  Encephalon.  ",
-  "status": "draft",
+  "text": "  Na, wie geht’s? Danke für die {0C308080}M.W.S.-Daten\n {0C545448}（{0C808080}die Waffe, die du im Kampf links benutzt\n  hast{0C545448}） aus unseren Tests mit KOS-MOS im\n  Encephalon.  ",
+  "status": "reviewed",
   "src": "669d7a6d",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-u5a81bd84fd": {
-  "text": "  Dank dir bin ich mit meinen genialen\n  Plänen einen Schritt weiter! Jetzt fehlt\n  nur noch … ein Test unter Realbedingungen!",
-  "status": "draft",
+  "text": "  Dank dir bin ich mit meinen genialen\n  Plänen einen Schritt weiter! Jetzt fehlt\n  nur noch … ein Praxistest!",
+  "status": "reviewed",
   "src": "40731b2e",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-u62f5820141": {
-  "text": "  Hol es bitte ab, sobald es da ist.",
-  "status": "draft",
+  "text": "  Hol es auch wirklich ab, sobald es da ist.",
+  "status": "reviewed",
   "src": "582b2764",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-u9622299fb4": {
-  "text": "  ★P.S.\n    Ich hab 3 Kilo abgenommen! Sag ich doch:\n    Die Apfeldiät funktioniert wirklich!{0D00}{15020400}",
-  "status": "draft",
+  "text": "  ★P. S.\n    Ich hab 3 Kilo abgenommen! Sag ich doch:\n    Die Apfeldiät funktioniert wirklich!{0D00}{15020400}",
+  "status": "reviewed",
   "src": "d15f08c0",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-ua2ab1a1b40": {
   "text": "  Wenn die {0C308080}Gnosis {0C545448}jetzt angreifen, sind die\n  so was von erledigt! Der Test ist ein\n  kleines Ausdauertraining. Vielleicht\n  purzeln dabei sogar ein paar Pfunde.\n  So schlägst du zwei Fliegen mit einer\n  Klappe!",
-  "status": "draft",
+  "status": "reviewed",
   "src": "826c6d06",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-ubadb04ed87": {
   "text": "{0D02}Wie geht’s dir?",
-  "status": "draft",
+  "status": "reviewed",
   "src": "46a7d202",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-udca3bf7db1": {
   "text": "  -Miyuki",
-  "status": "draft",
+  "status": "reviewed",
   "src": "2332930d",
   "note": "Signatur unverändert.",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-ue5ede2db56": {
   "text": "Miyuki Itsumi",
-  "status": "draft",
+  "status": "reviewed",
   "src": "e5ede2db",
   "note": "Eigenname unverändert.",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-uff8d00d937": {
   "text": "  {0C808080}Darum hab ich dir ein echtes M.W.S.\n  geschickt.{0C545448} Es müsste bald bei dir sein.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "452153b4",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  }
 }

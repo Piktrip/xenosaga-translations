@@ -1,30 +1,30 @@
 {
  "ep1-u31bc559754": {
   "text": " Er wollte Miltia mit seiner Flotte einkesseln und\n die verbrieften Rechte des Planeten an sich reißen.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "008ee13b",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-ud06baef6e8": {
-  "text": " Deckname für einen Befehl von Margulis.",
-  "status": "draft",
+  "text": " Deckname für einen Befehl, den Margulis erteilte.",
+  "status": "reviewed",
   "src": "b021956a",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-ud8a93dc4ee": {
   "text": "Plan 401",
-  "status": "draft",
+  "status": "reviewed",
   "src": "d8a93dc4",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-uf17ebf4600": {
-  "text": " Offenbar sah der Plan vor, die Streitkräfte der\n Föderation politisch unter Kontrolle zu bringen,\n statt die Flotte der U-TIC-Organisation einzusetzen.",
-  "status": "draft",
+  "text": " Offenbar wollte Margulis die Streitkräfte der Föderation\n mit politischen Mitteln unter seine Kontrolle bringen,\n statt die Flotte der U-TIC-Organisation einzusetzen.",
+  "status": "reviewed",
   "src": "c30e8f78",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  }
 }

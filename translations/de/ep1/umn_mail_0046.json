@@ -1,30 +1,30 @@
 {
  "ep1-u049f31d083": {
   "text": " ┃Dividende: {0C308080}8.000G {0C808080}                    ┃",
-  "status": "draft",
+  "status": "reviewed",
   "src": "779cbc9b",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-u3b43f5e3a3": {
-  "text": "{0C545448}{0C308080}{15020401}  Mercedes Technologies {0C545448}hat für seine\n  Middleware „OB Tech“ eine ganze Reihe\n  neuer Zulieferer gewonnen. Der Umsatz\n  stieg deshalb im Vergleich zum\n  Vorjahresquartal um 24 %.",
-  "status": "draft",
+  "text": "{0C545448}{0C308080}{15020401}  Mercedes Technologies {0C545448}hat für seine\n  Middleware „OB Tech“ mehrere neue\n  Zulieferer gewonnen. Der Quartalsumsatz\n  liegt damit um 24 % über dem des\n  Vorjahresquartals.",
+  "status": "reviewed",
   "src": "4fbd6517",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-u7630bb6750": {
-  "text": "{0C808080}  Außerdem steht der Liefervertrag mit dem\n  großen Beratungsunternehmen Amzel AG.\n  Mercedes hat nun beschlossen, eine\n  Dividende auszuschütten.{0C545448}",
-  "status": "draft",
+  "text": "{0C808080}  Mercedes beliefert künftig auch die Amzel\n  AG. Der Vertrag mit dem großen\n  Beratungsunternehmen ist abgeschlossen.\n  Mercedes hat nun beschlossen, eine\n  Dividende auszuschütten.{0C545448}",
+  "status": "reviewed",
   "src": "b937aab9",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-uc6001fc949": {
   "text": "{0D02}Dividende von Mercedes",
-  "status": "draft",
+  "status": "reviewed",
   "src": "602c6303",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  }
 }

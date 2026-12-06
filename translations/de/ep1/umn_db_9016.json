@@ -1,23 +1,23 @@
 {
  "ep1-u2153a58767": {
   "text": "Autonomer Staat",
-  "status": "draft",
+  "status": "reviewed",
   "src": "2153a587",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-u2d67d62287": {
   "text": " Die Galaktische Föderation umfasst rund eine halbe\n Million autonomer Staaten mit eigenen Regierungen.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "69379cb9",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-u7bb974c433": {
   "text": " Die autonomen Staaten sind nach Planetensystemen\n gegliedert. Jeder Staat hat eigene Verwaltungs- und\n Polizeibehörden, doch die Gesetze der Föderation\n haben überall Vorrang.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "6481be54",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  }
 }

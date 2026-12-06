@@ -1,37 +1,37 @@
 {
  "ep1-u662ebec08d": {
   "text": " Ihr Geburtsname lautet Niwashiro.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "26f0e986",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-u84eb6ee529": {
-  "text": " Besorgt über die Zunahme von Gnosis-Phänomenen,\n gründete sie 4754 T.C. den S.O.C.E. Heute ist sie\n MOMOs gesetzliche Vormundin. MOMO gehört zu den\n Beobachtungseinheiten der 100er-Serie, die sie mit\n ihrem verstorbenen Mann Joachim entwickelt hat.",
-  "status": "draft",
+  "text": " Aus Sorge über die Zunahme von Gnosis-Phänomenen\n gründete sie 4754 T.C. den S.O.C.E. Sie ist heute\n MOMOs gesetzliche Vormundin. MOMO gehört zu den\n Beobachtungseinheiten der 100er-Serie, die sie mit\n ihrem verstorbenen Mann Joachim entwickelt hat.",
+  "status": "reviewed",
   "src": "1eba7786",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-u882e4126c2": {
-  "text": " Führendes Mitglied im Unterausschuss für Kontaktfragen\n (S.O.C.E.) der Galaktischen Föderation und Witwe\n des verstorbenen Joachim Mizrahi.",
-  "status": "draft",
+  "text": " Führendes Mitglied im Unterausschuss für Kontaktfragen\n (S.O.C.E.) der Galaktischen Föderation und Witwe\n von Joachim Mizrahi.",
+  "status": "reviewed",
   "src": "72e61716",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-uac2c40d26e": {
   "text": "Juli Mizrahi",
-  "status": "draft",
+  "status": "reviewed",
   "src": "ac2c40d2",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-ufc4ff228bd": {
   "text": " GEBOREN: 4723 T.C.\n ALTER:   44 Jahre",
-  "status": "draft",
+  "status": "reviewed",
   "src": "d2675a25",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  }
 }

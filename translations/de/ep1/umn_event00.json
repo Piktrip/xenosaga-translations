@@ -1,90 +1,90 @@
 {
  "ep1-u37a96b5f00": {
   "text": "SPARC {1F}",
-  "status": "draft",
+  "status": "reviewed",
   "src": "b49e7757",
   "note": "Prozessortyp bzw. Prozessorfamilie, unverändert.",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-u3b01754d17": {
   "text": "ULTRASPARC {1F}",
-  "status": "draft",
+  "status": "reviewed",
   "src": "b65fd110",
   "note": "Prozessortyp bzw. Prozessorfamilie, unverändert.",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-u52adb5fc03": {
   "text": "SUPERSPARC {1F}",
-  "status": "draft",
+  "status": "reviewed",
   "src": "37412c3c",
   "note": "Prozessortyp bzw. Prozessorfamilie, unverändert.",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-u649a6365af": {
   "text": "MicroSPARC {1F}",
-  "status": "draft",
+  "status": "reviewed",
   "src": "46a12ef2",
   "note": "Prozessortyp bzw. Prozessorfamilie, unverändert.",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-u7c4a8e27e8": {
   "text": "MC68040 {1F}",
-  "status": "draft",
+  "status": "reviewed",
   "src": "7bc6c4f6",
   "note": "Prozessortyp bzw. Prozessorfamilie, unverändert.",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-u7e001de77c": {
   "text": "MC68010 {1F}",
-  "status": "draft",
+  "status": "reviewed",
   "src": "abb5fcb1",
   "note": "Prozessortyp bzw. Prozessorfamilie, unverändert.",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-u8262d9fe23": {
   "text": "HYPERSPARC {1F}",
-  "status": "draft",
+  "status": "reviewed",
   "src": "ebb0683d",
   "note": "Prozessortyp bzw. Prozessorfamilie, unverändert.",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-u88c93329cd": {
   "text": "MC68060 {1F}",
-  "status": "draft",
+  "status": "reviewed",
   "src": "be80d612",
   "note": "Prozessortyp bzw. Prozessorfamilie, unverändert.",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-u9fd6116917": {
   "text": "MC68000 {1F}",
-  "status": "draft",
+  "status": "reviewed",
   "src": "6e10de98",
   "note": "Prozessortyp bzw. Prozessorfamilie, unverändert.",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-uac6e05a39c": {
   "text": "{1E01}{1E02}MC68030 {1F}",
-  "status": "draft",
+  "status": "reviewed",
   "src": "09cab17c",
   "note": "Prozessortyp bzw. Prozessorfamilie, unverändert.",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-ucf2ffa34a3": {
   "text": "MC68020 {1F}",
-  "status": "draft",
+  "status": "reviewed",
   "src": "22e4bd84",
   "note": "Prozessortyp bzw. Prozessorfamilie, unverändert.",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  }
 }

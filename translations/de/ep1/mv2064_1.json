@@ -1,30 +1,30 @@
 {
  "ep1-m1361a6282e": {
-  "text": "Ihr erzählt mir nachher, was los war.",
-  "status": "draft",
+  "text": "Ihr erzählt mir nachher, was hier los ist.",
+  "status": "reviewed",
   "src": "2b8d9ebf",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-m6fc057e644": {
-  "text": "Danke euch.",
-  "status": "draft",
+  "text": "Danke für die Hilfe.",
+  "status": "reviewed",
   "src": "ff23097e",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-mbbf912352b": {
   "text": "Klar, Kleiner Meister.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "cdef680d",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-mec93c91e6a": {
   "text": "… Verstanden?",
-  "status": "draft",
+  "status": "reviewed",
   "src": "cd2e046c",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  }
 }

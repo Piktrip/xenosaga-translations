@@ -1,107 +1,107 @@
 {
  "ep1-0f48ad1ebb": {
   "text": "Ob ich ihn ablenken kann?",
-  "status": "draft",
+  "status": "reviewed",
   "src": "0f48ad1e",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-2cb4404b12": {
-  "text": "Wenn ich Angriffe wie „Rückwurf“ abwehre, passiert das auch nicht. Mach dir um mich keine Sorgen. Pass auf dich auf.",
-  "status": "draft",
+  "text": "Wenn ich bei Angriffen wie „Rückwurf“ in Deckung gehe, passiert das auch nicht. Mach dir um mich keine Sorgen. Pass auf dich auf.",
+  "status": "reviewed",
   "src": "2cb4404b",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-2cde2426aa": {
-  "text": "Hm, das A.G.W.S. sieht gefährlich aus. Wenn möglich, gehe ich dem Kampf aus dem Weg.",
-  "status": "draft",
+  "text": "Hm, das A.G.W.S. sieht gefährlich aus. Lieber nicht kämpfen, wenn es sich vermeiden lässt.",
+  "status": "reviewed",
   "src": "2cde2426",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-38908d92c9": {
   "text": "Wir müssen uns beeilen. Los!",
-  "status": "draft",
+  "status": "reviewed",
   "src": "38908d92",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-3a429dc567": {
-  "text": "Die Soldaten kommen wohl immer von dort vorn. Der Generalschlüssel ist sicher im Überwachungsraum.",
-  "status": "draft",
+  "text": "Die Soldaten kommen wohl immer von dort vorn, aus dem Überwachungsraum. Da liegt wohl der Generalschlüssel.",
+  "status": "reviewed",
   "src": "3a429dc5",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-42622b2d2c": {
-  "text": "Abgeschlossen. Du brauchst den Generalschlüssel.",
-  "status": "draft",
+  "text": "Verschlossen. Nur mit Generalschlüssel.",
+  "status": "reviewed",
   "src": "42622b2d",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-426cb13ee6": {
   "text": "„←Schreinruinen\n",
-  "status": "draft",
+  "status": "reviewed",
   "src": "8c992362",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-5b18823f3b": {
   "text": "Schalter für den Kran. Drücken?",
-  "status": "draft",
+  "status": "reviewed",
   "src": "5b18823f",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-798dc9bee8": {
-  "text": " →Einzelhaft/Überwachungsraum“",
-  "status": "draft",
+  "text": " →Einzelhaftzellen/Überwachungsraum“",
+  "status": "reviewed",
   "src": "4775412d",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-7a547f6e31": {
   "text": "Ein Grabstein. Er stammt wohl aus der Zeit, als diese Basis noch ein Heiligtum war.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "7a547f6e",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-ac94cd21cb": {
-  "text": "Der Generalschlüssel muss hier irgendwo sein.",
-  "status": "draft",
+  "text": "Der Generalschlüssel müsste hier irgendwo sein.",
+  "status": "reviewed",
   "src": "ac94cd21",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-ad7861c12f": {
   "text": "Wenn es zum Kampf kommt, helfe ich dir aus der hinteren Reihe. Vorn will ich dir nicht im Weg stehen.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "ad7861c1",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-b7d291aa9a": {
   "text": "/[label(Soldat)]",
-  "status": "draft",
+  "status": "reviewed",
   "src": "b7d291aa",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-dcbff30ac6": {
-  "text": "Wenn ich direkt hinter dir stehe, können dich Angriffe wie „Rückwurf“ nicht in die hintere Reihe drängen.",
-  "status": "draft",
+  "text": "Und wenn ich direkt hinter dir stehe, können dich Angriffe wie „Rückwurf“ nicht in die hintere Reihe drängen.",
+  "status": "reviewed",
   "src": "dcbff30a",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-dccbc235ed": {
   "text": "Mit dem Generalschlüssel geöffnet.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "dccbc235",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  }
 }

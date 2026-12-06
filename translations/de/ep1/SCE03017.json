@@ -1,108 +1,108 @@
 {
  "ep1-12a95f9d26": {
-  "text": "Ja. Das war der letzte Tag,\nden du mit deinem Vater verbracht hast.",
-  "status": "draft",
+  "text": "Ja. Das war der letzte Tag,\nden Sie mit Ihrem Vater verbracht haben.",
+  "status": "reviewed",
   "src": "12a95f9d",
   "note": "Nephilim → Shion mit du, konsistent mit den anschließenden Szenen SCE03019 und SCE03021.",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-139b2256dc": {
   "text": "Geh nicht …",
-  "status": "draft",
+  "status": "reviewed",
   "src": "139b2256",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-13b6498e6d": {
   "text": "… zu Mama?",
-  "status": "draft",
+  "status": "reviewed",
   "src": "13b6498e",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-1a2aead7cc": {
   "text": "… Na gut.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "1a2aead7",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-40b1d57e57": {
   "text": "Papa!",
-  "status": "draft",
+  "status": "reviewed",
   "src": "40b1d57e",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-4ff515ed7f": {
   "text": "Papa …?",
-  "status": "draft",
+  "status": "reviewed",
   "src": "4ff515ed",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-57aef6389e": {
-  "text": "Ich habe lange auf dich gewartet …",
-  "status": "draft",
+  "text": "Ich habe lange auf Sie gewartet …",
+  "status": "reviewed",
   "src": "57aef638",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-89dc073aa4": {
-  "text": "Wir besuchen sie morgen,",
-  "status": "draft",
+  "text": "Morgen besuchen wir sie,",
+  "status": "reviewed",
   "src": "89dc073a",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-a876c76384": {
   "text": "ja?",
-  "status": "draft",
+  "status": "reviewed",
   "src": "a876c763",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-af975bbf22": {
   "text": "Komm, Shion … wir gehen nach Hause.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "af975bbf",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-b49596584d": {
   "text": "Wir haben viel zu besprechen.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "b4959658",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-ca86c25574": {
   "text": "Gehen wir nicht …",
-  "status": "draft",
+  "status": "reviewed",
   "src": "ca86c255",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-cf14aa8b58": {
   "text": "Nein … heute nicht …",
-  "status": "draft",
+  "status": "reviewed",
   "src": "cf14aa8b",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-d47f633653": {
   "text": "Du darfst nicht gehen …",
-  "status": "draft",
+  "status": "reviewed",
   "src": "d47f6336",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-f241ee78c8": {
   "text": "Warte …",
-  "status": "draft",
+  "status": "reviewed",
   "src": "f241ee78",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  }
 }

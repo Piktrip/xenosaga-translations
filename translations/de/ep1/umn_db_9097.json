@@ -1,23 +1,23 @@
 {
  "ep1-u4747f2e4b1": {
   "text": " L. Frank Baum, {15020507}Der Zauberer von Oz{15020500}\n (1900)",
-  "status": "draft",
+  "status": "reviewed",
   "src": "bb7deab7",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-ub875732a0b": {
-  "text": " „Es war sehr dunkel, und der Wind heulte schaurig\n um sie herum …“",
-  "status": "draft",
+  "text": " „Es war stockfinster, und der Wind heulte\n um sie herum …“",
+  "status": "reviewed",
   "src": "1e3a077c",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-uf7c4f41352": {
-  "text": "Es war sehr dunkel, und der Wind …",
-  "status": "draft",
+  "text": "Es war stockfinster, und der Wind …",
+  "status": "reviewed",
   "src": "f7c4f413",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  }
 }

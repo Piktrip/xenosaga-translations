@@ -1,44 +1,44 @@
 {
  "ep1-013d7b0854": {
-  "text": "An diesem Punkt gibt es Spuren\neiner Raumzeitanomalie.",
-  "status": "draft",
+  "text": "Genau dort finden sich Spuren\neiner Raumzeitanomalie.",
+  "status": "reviewed",
   "src": "013d7b08",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-2b67dc8b23": {
-  "text": "Wir vermuten daher,\ndass die Gnosis dort waren.",
-  "status": "draft",
+  "text": "Die Gnosis könnten also dort gewesen sein.",
+  "status": "reviewed",
   "src": "2b67dc8b",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-80f2e0d6bd": {
-  "text": "aber bei Punkt 2100-783 verlor ich ihn.",
-  "status": "draft",
+  "text": "aber bei Punkt 2100-783 brach die Spur ab.",
+  "status": "reviewed",
   "src": "80f2e0d6",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-a39837c985": {
   "text": "Und das U.M.N.?",
-  "status": "draft",
+  "status": "reviewed",
   "src": "a39837c9",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-b00c38f0ea": {
-  "text": "Im Hyperraum konnte ich\nseinen Flug verfolgen,",
-  "status": "draft",
+  "text": "Ich konnte ihn auf seinem\nWeg durch den Hyperraum orten,",
+  "status": "reviewed",
   "src": "b00c38f0",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-fa021fdf45": {
   "text": "Das S.M.S.-Ortungssignal von\nFregattenkapitän Cherenkov ist verschwunden.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "fa021fdf",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  }
 }

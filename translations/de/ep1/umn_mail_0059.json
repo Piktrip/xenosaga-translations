@@ -1,101 +1,101 @@
 {
  "ep1-u1bd0f1147a": {
-  "text": "  @*Für Ihre hervorragende Arbeit{0C808080} habe ich\n  eine kleine Belohnung vorbereitet.",
-  "status": "draft",
+  "text": "  @*Für Ihre vorbildliche Arbeit{0C808080} habe ich\n  eine kleine Belohnung vorbereiten lassen.",
+  "status": "reviewed",
   "src": "c9fc2f77",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-u2252c83707": {
   "text": "  Ich wünsche Ihnen eine gute Reise.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "4a98f34a",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-u5e68698378": {
   "text": "  @*{0C808080}Ohne das {0C782A2A}Entschlüsselungs-Plug-in{0C808080} von\n  Vector Com. nützt es allerdings nichts.\n  {0C545448}Bitte besorgen Sie sich dieses separat.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "40e4c752",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-u60e1d44005": {
   "text": "  Der Eindringling war gerade auf der Flucht,\n  als wir den Rechner überprüften. Auf dem\n  Frachtschiff suchten wir da noch nicht.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "7941b715",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-u62c5602bab": {
-  "text": "  Ich werde ihn weiter verhören, um mehr\n  über die Organisation zu erfahren. {0C808080}Dank\n  Ihnen und Ihrer KI konnten wir Lev,\n  den Eindringling, festnehmen. Außerdem\n  wurde niemand von der Kampf-KI verletzt.{0C545448}",
-  "status": "draft",
+  "text": "  Ich werde ihn weiter verhören, um mehr\n  über die Organisation zu erfahren. {0C808080}Dank\n  Ihnen und Ihrer KI konnten wir den\n  Eindringling Lev festnehmen und\n  Verletzungen durch die Kampf-KI verhindern.{0C545448}",
+  "status": "reviewed",
   "src": "212d2fb7",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-u638a929e55": {
-  "text": "  P. S.\n  Lev nannte die KI, an der er arbeitete,\n  Hydra, nach dem neunköpfigen Drachen\n  aus der griechischen Mythologie.",
-  "status": "draft",
+  "text": "  P. S.\n  Lev nannte die KI, an der er arbeitete,\n  Hydra. So heißt der neunköpfige Drache\n  aus der griechischen Mythologie.",
+  "status": "reviewed",
   "src": "1e39f69c",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-u83f52c8ecb": {
   "text": "  So leistungsfähig, wie die KI im Einsatz\n  war, hat die Allianz das kaum aus einer\n  Laune heraus in Auftrag gegeben.\n  Wahrscheinlich kam der Auftrag von einer\n  Einzelperson.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "af1251fa",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-uaa401899b5": {
-  "text": "{15020407}{0C545448}  Wie Sie vermutet hatten, versteckte sich\n  {0C808080}der Eindringling auf dem {0C782A2A}Frachtschiff{0C808080}, das\n  bei Lutz vor Anker lag. {0C545448}Sein KI-Double\n  lief ständig auf einem Rechner auf Lutz.\n  Offenbar war es darauf vorbereitet,\n  jederzeit mit ihm die Rollen zu tauschen.{0C545448}",
-  "status": "draft",
+  "text": "{15020407}{0C545448}  Wie Sie vermutet hatten, versteckte sich\n  {0C808080}der Eindringling an Bord des {0C782A2A}Frachters{0C808080}, der\n  bei Lutz vor Anker lag. {0C545448}Sein KI-Double\n  war fest auf einem Rechner auf Lutz\n  installiert. Offenbar konnte es jederzeit\n  mit dem Eindringling die Rollen tauschen.{0C545448}",
+  "status": "reviewed",
   "src": "cf9992e9",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-ubc732b20aa": {
   "text": "{0D02}Wir haben den Eindringling gefasst",
-  "status": "draft",
+  "status": "reviewed",
   "src": "daf03f69",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-uc4d9ac951b": {
-  "text": "  Wären wir zu spät gekommen, hätte der\n  Schlangenbeschwörer weiter nach Belieben\n  gewütet. Er wäre jetzt wohl so mächtig wie\n  das Ungeheuer aus der Sage. Hydra hätte\n  womöglich sogar das U.M.N. ins Chaos\n  gestürzt.",
-  "status": "draft",
+  "text": "  Wären wir zu spät gekommen, hätte der\n  Schlangenbeschwörer freie Hand behalten.\n  Er wäre jetzt wohl so mächtig wie das\n  Ungeheuer aus der Sage. Hydra hätte das\n  U.M.N. womöglich sogar ins völlige Chaos\n  gestürzt.",
+  "status": "reviewed",
   "src": "f11551f5",
   "note": "„chaos“ ist hier das gewöhnliche Substantiv, nicht der Figurenname.",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-uc5d938aa8f": {
-  "text": "{0C545448}  Die {0C782A2A}Entschlüsselungserweiterung{0C545448} bietet\n  mehr Funktionen als das von Vector Com.\n  entwickelte Entschlüsselungs-Plug-in.\n  Sie kann auch komplexere Codes knacken.",
-  "status": "draft",
+  "text": "{0C545448}  Die {0C782A2A}Entschlüsselungserweiterung{0C545448} ist\n  leistungsfähiger als das von Vector Com.\n  entwickelte Entschlüsselungs-Plug-in.\n  Sie kann auch komplexere Codes knacken.",
+  "status": "reviewed",
   "src": "5cb1b96a",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-ud4bddede9b": {
-  "text": "  {0C808080}Der Eindringling nennt sich\n  {0C782A2A}Schlangenbeschwörer{0C808080}. Der Hacker ist\n  erstklassig und heißt in Wirklichkeit\n  {0C782A2A}Lev Vandevorst{0C808080}. {0C545448}Den Auftrag soll er von\n  der Allianz für ein offenes U.M.N. haben.\n  Diese radikale Gruppe fordert ein offenes\n  U.M.N. und greift die Netzinfrastruktur\n  von Behörden und Regierungsstellen an.",
-  "status": "draft",
+  "text": "  {0C808080}Der Eindringling ist ein erstklassiger\n  Hacker, der sich {0C782A2A}Schlangenbeschwörer{0C808080} nennt.\n  Sein richtiger Name ist {0C782A2A}Lev Vandevorst{0C808080}.\n  {0C545448}Den Auftrag soll er von der Allianz für\n  ein offenes U.M.N. haben. Die radikale\n  Gruppe fordert ein offenes U.M.N. und\n  greift bei Behörden und Regierungsstellen\n  die Infrastruktur des U.M.N. an.",
+  "status": "reviewed",
   "src": "d06acffb",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-ue6bad5a1cb": {
   "text": "  Diesem Pack geht es bloß um die Angriffe.\n  Für sie ist das ein Spiel. Die Forderung\n  nach einem offenen U.M.N. ist nur Fassade.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "d18fb398",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-ufcd2674f9e": {
   "text": "  Dieses Plug-in ist eine Sonderanfertigung\n  nur für die Belegschaft von Vector N.S.S.\n  Ein Verkauf ist nicht vorgesehen, daher\n  {0C808080}lässt sich kein Marktwert angeben.{0C545448}",
-  "status": "draft",
+  "status": "reviewed",
   "src": "7ea44e77",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  }
 }

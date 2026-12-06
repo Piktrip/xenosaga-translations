@@ -1,191 +1,191 @@
 {
  "ep1-1230e84959": {
-  "text": "Ihr macht wohl Witze! Was weiß ich von so einem Nichtsnutz! Und wenn, würd ich’s euch nicht sagen. Der liegt eh tot in irgendeiner Gasse. ",
-  "status": "draft",
+  "text": "Das soll wohl ein Witz sein! Von so einem Nichtsnutz weiß ich nichts. Und wenn doch, würd ich’s euch nicht sagen. Der liegt bestimmt tot in irgendeiner Gasse. ",
+  "status": "reviewed",
   "src": "1230e849",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-13784f7212": {
   "text": "Ganz schön gefährlich, oder? Die Opfer sind wohl schwer verletzt. Angeblich treibt sich hier auch ein Soldat rum … Ich fühl mich draußen nicht mehr sicher.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "13784f72",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-1ebfd31d5f": {
   "text": "Oh, dich hab ich hier noch nie gesehen. Kann ich dir helfen? Fregattenkapitän Cherenkov? Du suchst also einen Soldaten? Bist du bescheuert?! Einen Soldaten, hier in der Kolonie? Du spinnst doch!",
-  "status": "draft",
+  "status": "reviewed",
   "src": "1ebfd31d",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-218e27f46b": {
-  "text": "Wenn mir alles zu viel wird, komm ich auch hierher. Sobald ich die Gesichter hier sehe, denk ich: Ich muss weitermachen! ",
-  "status": "draft",
+  "text": "Wenn mir alles zu viel wird, komm ich auch hierher. Ein Blick in ihre Gesichter, und ich weiß: Ich darf nicht aufgeben! ",
+  "status": "reviewed",
   "src": "218e27f4",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-286a6d77f6": {
-  "text": "O Mann, schon wieder …",
-  "status": "draft",
+  "text": "Ach Mann, schon wieder …",
+  "status": "reviewed",
   "src": "286a6d77",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-32037ee914": {
-  "text": "Ähm, könnten Sie auch zur Seite gehen? Sie stehen im Weg.",
-  "status": "draft",
+  "text": "Ähm, könntest du auch kurz zur Seite gehen? Du stehst mir im Weg.",
+  "status": "reviewed",
   "src": "32037ee9",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-32f81ac714": {
-  "text": "Gebt ihr nie auf? Ich hab doch gesagt, ich weiß nichts! Euer Fregattenkapitän liegt wohl tot im Graben. Soldaten sterben hier keinen schönen Tod!",
-  "status": "draft",
+  "text": "Gebt ihr nie auf? Ich hab doch gesagt, ich weiß nichts! Euer Fregattenkapitän liegt wohl tot in irgendeinem Graben. Hier kommt kein Soldat zu einem würdigen Ende!",
+  "status": "reviewed",
   "src": "32f81ac7",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-35b05af099": {
   "text": "Wegen der Kämpfe gegen die Gnosis legen hier in letzter Zeit mehr Raumschiffe an. ",
-  "status": "draft",
+  "status": "reviewed",
   "src": "35b05af0",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-4acc726a25": {
   "text": "Was? Ihr seid immer noch hier? ",
-  "status": "draft",
+  "status": "reviewed",
   "src": "4acc726a",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-5ba6e96240": {
   "text": "Was?! Ihr sucht einen Soldaten? ",
-  "status": "draft",
+  "status": "reviewed",
   "src": "5ba6e962",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-6fa2e221f0": {
-  "text": "Was? Ob ich hier einen Fregattenkapitän gesehen hab? Hier redet man nicht übers Militär! Wisst ihr denn gar nichts? Die kamen her und machten wahllos alles kaputt. Nur weil hier eine Aufzuchtstation für Realianer war.",
-  "status": "draft",
+  "text": "Was? Ob ich hier einen Fregattenkapitän gesehen hab? He, wenn ihr übers Militär reden wollt, seid ihr hier falsch! Wisst ihr denn gar nichts? Die kamen her und machten wahllos alles kaputt. Bloß weil hier eine Aufzuchtstation für Realianer war.",
+  "status": "reviewed",
   "src": "6fa2e221",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-74fbac3082": {
-  "text": "Plötzlich guckte der Ladenbesitzer ganz böse und wollte wissen, von wem ich das hab und ob ich Geld hab. Da kriegte ich Angst und bin weggerannt.",
-  "status": "draft",
+  "text": "Der Händler hat plötzlich finster geguckt. Er wollte wissen, wer mir davon erzählt hat und ob ich Geld hab. Da bin ich vor Angst abgehauen.",
+  "status": "reviewed",
   "src": "74fbac30",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-7a49d08edd": {
-  "text": "Oh, hallo! Touristen? Ha, als ob! Kein Tourist kommt an einen Ort, den die Regierung aufgegeben hat. Zu sehen gibt’s hier eh nichts. ",
-  "status": "draft",
+  "text": "Oh, hallo! Touristen? He, wer’s glaubt. Welcher Tourist kommt schon hierher, wenn selbst die Regierung den Laden aufgegeben hat? Zu sehen gibt’s hier eh nichts. ",
+  "status": "reviewed",
   "src": "7a49d08e",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-7c4d6293f8": {
-  "text": "Andererseits hab ich genau deshalb was auf dem Tisch.",
-  "status": "draft",
+  "text": "Andererseits hab ich genau deshalb was zu beißen.",
+  "status": "reviewed",
   "src": "7c4d6293",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-9993d25079": {
-  "text": "Ähm, nehmen Sie’s ihr nicht übel. Marineinfanteristen töteten im Miltianischen Konflikt ihre Familie. ",
-  "status": "draft",
+  "text": "Ähm, machen Sie sich nichts draus. Im Miltianischen Konflikt haben Marineinfanteristen ihre Familie getötet. ",
+  "status": "reviewed",
   "src": "9993d250",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-a16d1a70f8": {
   "text": "Was? Der Täter? ",
-  "status": "draft",
+  "status": "reviewed",
   "src": "a16d1a70",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-a1fd4bb97f": {
   "text": "Hier hassen alle die Föderationsregierung oder sind zumindest unzufrieden mit ihr.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "a1fd4bb9",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-c130a3d576": {
-  "text": "Die Föderation ließ alle, die mit der Anlage zu tun hatten, als Verräter abführen. Nach dem Krieg forderten wir Entschädigung. Angeblich war nur eine\neigenmächtige Einheit schuld. Damit war’s das. ",
-  "status": "draft",
+  "text": "Die Föderation ließ alle abführen, die mit der Anlage zu tun hatten. Alle galten als Verräter. Nach dem Krieg forderten wir Entschädigung. Angeblich war nur\neine eigenmächtige Einheit schuld. Damit war’s das. ",
+  "status": "reviewed",
   "src": "c130a3d5",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-c3d4bd5963": {
-  "text": "He, warst du schon in dem dubiosen Laden für Ersatzteile? Der Händler ist irgendwie seltsam. Ist mir ja peinlich, aber ich hab ihn eben nach „○○○“ gefragt. ",
-  "status": "draft",
+  "text": "He, warst du schon in dem dubiosen Ersatzteilladen? Der Händler ist irgendwie seltsam. Ist mir ja peinlich, aber ich hab ihn eben nach „○○○“ gefragt. ",
+  "status": "reviewed",
   "src": "77b3aedb",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-cbe73114c5": {
-  "text": "Luty aus der Klinik sagt kein einziges Wort! ",
-  "status": "draft",
+  "text": "Luty in der Klinik will kein Wort sagen! ",
+  "status": "reviewed",
   "src": "cbe73114",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-cc82adeef8": {
   "text": "Ist mir eigentlich egal, aber wie lange bleibt die Frau wohl noch da? ",
-  "status": "draft",
+  "status": "reviewed",
   "src": "cc82adee",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-d67782099d": {
   "text": "Die Leute hier sind entweder vor 14 Jahren vor dem Miltianischen Konflikt geflohen oder erst kürzlich vor dem Gnosis-Phänomen. ",
-  "status": "draft",
+  "status": "reviewed",
   "src": "d6778209",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-dd2d4de780": {
   "text": "Was? Hast du ein Problem? Lass mich in Ruhe. Ich will allein sein.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "dd2d4de7",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-dee264dfcd": {
-  "text": "Nach dem Konflikt auf Miltia haben uns Beamte und Militär wie Dreck behandelt und hier draußen im Stich gelassen. Hier hasst jeder die Regierungsbeamten. Wenn ihr sagt, ihr seid mit einem Soldaten befreundet, passt bloß auf!",
-  "status": "draft",
+  "text": "Nach dem Konflikt auf Miltia haben uns Beamte und Soldaten wie Dreck behandelt und hier draußen im Stich gelassen. Hier hasst jeder die Regierungsbeamten. Wenn du erzählst, dass du mit einem Soldaten befreundet bist, sieh dich vor!",
+  "status": "reviewed",
   "src": "dee264df",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-eb6366ac28": {
-  "text": " Gefährliche Zeiten, in denen wir leben …",
-  "status": "draft",
+  "text": " Gefährliche Zeiten sind das …",
+  "status": "reviewed",
   "src": "eb6366ac",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-fabb3dfe4c": {
   "text": "Was ist los? Warum so ein langes Gesicht? Schau dir die Leute hier an. ",
-  "status": "draft",
+  "status": "reviewed",
   "src": "fabb3dfe",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-fd4a301bd5": {
-  "text": "Militär und Beamte sind der letzte Abschaum. Die haben den Krieg angefangen und uns mit reingezogen. ",
-  "status": "draft",
+  "text": "Soldaten und Beamte sind der letzte Abschaum. Die haben den Krieg ganz allein angefangen und uns dann mit reingezogen. ",
+  "status": "reviewed",
   "src": "fd4a301b",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  }
 }

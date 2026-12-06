@@ -1,23 +1,23 @@
 {
  "ep1-u16f6d1560e": {
   "text": "{0D02}Neue Karte hinzugefügt (3)",
-  "status": "draft",
+  "status": "reviewed",
   "src": "9a27b62c",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-u227ec8b788": {
   "text": " ┃           {0C308080}Neue Karte{0C808080}             ┃",
-  "status": "draft",
+  "status": "reviewed",
   "src": "a6ccbb65",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-u48517b64a8": {
   "text": " ┃          ● Encephalon           ┃",
-  "status": "draft",
+  "status": "reviewed",
   "src": "ef1e2d2d",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  }
 }

@@ -1,331 +1,331 @@
 {
  "ep1-m00b9032f9d": {
   "text": "Nein, Kapitän! Warten Sie!",
-  "status": "draft",
+  "status": "reviewed",
   "src": "05b25bcd",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-m0bb3174c10": {
-  "text": "Wir fliegen. Jetzt!",
-  "status": "draft",
+  "text": "Wir hauen ab. Jetzt!",
+  "status": "reviewed",
   "src": "fa48dfbc",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-m0db5f2731d": {
-  "text": "Vertrauen Sie mir!",
-  "status": "draft",
+  "text": "Vertrauen Sie mir! Schnell!",
+  "status": "reviewed",
   "src": "87d40a01",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-m1117e9f29f": {
-  "text": "Wenn sich das Ding zerlegt,\nsind wir doch in Gefahr …?",
-  "status": "draft",
+  "text": "Wenn sich die Sektionen schon lösen,\nsind wir dann nicht in Gefahr …?",
+  "status": "reviewed",
   "src": "bed19a9d",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-m122dbc0f10": {
   "text": "KOS-MOS ist noch drin.\nWir warten auf sie!",
-  "status": "draft",
+  "status": "reviewed",
   "src": "bb855260",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-m13acb4f2db": {
   "text": "Waaas?!",
-  "status": "draft",
+  "status": "reviewed",
   "src": "9a2f268b",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-m2540c63e25": {
   "text": "Die Proto-Merkabah tritt gleich\nwieder in die Atmosphäre ein.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "53c99fa1",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-m27e1176f45": {
-  "text": "Startklar? Wir starten nicht gleich?",
-  "status": "draft",
+  "text": "Startklar? Wir heben nicht sofort ab?",
+  "status": "reviewed",
   "src": "d087263a",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-m29f0eba901": {
-  "text": "Willst du da rein?!",
-  "status": "draft",
+  "text": "Willst du da mit reingeraten?!",
+  "status": "reviewed",
   "src": "c4d8200d",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-m2dbb12f055": {
-  "text": "Wo bleibt sie … Los doch …",
-  "status": "draft",
+  "text": "Wo bleibt sie bloß?\nKomm schon, komm schon …",
+  "status": "reviewed",
   "src": "14c8b6e8",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-m34c7ba4e4b": {
   "text": "Keine Angst, Shion …",
-  "status": "draft",
+  "status": "reviewed",
   "src": "27a24847",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-m3a3da4aeea": {
   "text": "Kleiner Meister?! Warum bebt alles?!",
-  "status": "draft",
+  "status": "reviewed",
   "src": "fe54ded2",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-m3a92745371": {
-  "text": "Beeil dich …",
-  "status": "draft",
+  "text": "Komm schnell zurück …",
+  "status": "reviewed",
   "src": "c02e0ed3",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-m3e01debd76": {
   "text": "Hä? Tony?!",
-  "status": "draft",
+  "status": "reviewed",
   "src": "113e7803",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-m46329440f9": {
   "text": "KOS-MOS … Bitte …",
-  "status": "draft",
+  "status": "reviewed",
   "src": "022637c0",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-m487627857e": {
   "text": "Alles wird gut …\nSieh mit dem Herzen …",
-  "status": "draft",
+  "status": "reviewed",
   "src": "885617e4",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-m536f4ec1de": {
-  "text": "Sie können nicht …!",
-  "status": "draft",
+  "text": "Das können Sie nicht …!",
+  "status": "reviewed",
   "src": "2a1f9e2c",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-m60683e85c5": {
-  "text": "Kapitän! Da oben!",
-  "status": "draft",
+  "text": "Käpt'n! Da oben!",
+  "status": "reviewed",
   "src": "e8382e2d",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-m61034369a6": {
-  "text": "Wir haben alle Nebensektionen\nabgetrennt. Daher das Beben.",
-  "status": "draft",
+  "text": "Wir haben alle Nebensektionen\nabgetrennt. Deshalb bebt es.",
+  "status": "reviewed",
   "src": "7cf6eddc",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-m64bef6480f": {
-  "text": "Was heißt hier los?",
-  "status": "draft",
+  "text": "Was heißt hier schnell?",
+  "status": "reviewed",
   "src": "f31c355b",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-m7a35a62e08": {
   "text": "Was zum Teufel ist los?",
-  "status": "draft",
+  "status": "reviewed",
   "src": "6aa397fe",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-m7c9d9fa33a": {
   "text": "Bitte drehen Sie um, Kapitän!\nKOS-MOS ist noch drin!",
-  "status": "draft",
+  "status": "reviewed",
   "src": "18c54ff4",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-m8d6bac82d2": {
-  "text": "Kapitän! Wir müssen hier weg!",
-  "status": "draft",
+  "text": "Käpt'n! Wir können hier\nnicht mehr lange bleiben!",
+  "status": "reviewed",
   "src": "9770f837",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-m9725fe866d": {
   "text": "Tun wir nichts,\nstürzt sie auf den Planeten …",
-  "status": "draft",
+  "status": "reviewed",
   "src": "8a009863",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-ma10fe509f1": {
   "text": "Tony!",
-  "status": "draft",
+  "status": "reviewed",
   "src": "52e7333a",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-ma1c49ed9ca": {
   "text": "Kapitän!",
-  "status": "draft",
+  "status": "reviewed",
   "src": "ea134a2d",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-ma4b2a39caf": {
-  "text": "Schnell! Hier stürzt alles ein!",
-  "status": "draft",
+  "text": "Schnell! Gleich stürzt hier alles ein!",
+  "status": "reviewed",
   "src": "b698f622",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-ma53ad87991": {
   "text": "Was?!",
-  "status": "draft",
+  "status": "reviewed",
   "src": "96ba6e1d",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-ma957a098ac": {
-  "text": "Schon gut!",
-  "status": "draft",
+  "text": "Schon gut, schon gut!",
+  "status": "reviewed",
   "src": "38676573",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-maa49ba5708": {
   "text": "Gott sei Dank …",
-  "status": "draft",
+  "status": "reviewed",
   "src": "7c358bab",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-maae26340c8": {
   "text": "Abheben!",
-  "status": "draft",
+  "status": "reviewed",
   "src": "892b53a7",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-mb5ab53f7cb": {
   "text": "Kleiner Meister!!",
-  "status": "draft",
+  "status": "reviewed",
   "src": "0cfe98e9",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-mbe5fa88ce9": {
   "text": "Shion! 400 Meter backbord, ja?!",
-  "status": "draft",
+  "status": "reviewed",
   "src": "704f1325",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-mc43cc7f496": {
   "text": "Die Wand! 400 Meter backbord!\nFliegen Sie näher ran!",
-  "status": "draft",
+  "status": "reviewed",
   "src": "bb2ae3c7",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-mc598852c49": {
   "text": "KOS-MOS … Ich sollte dich echt\nauf Diät setzen!",
-  "status": "draft",
+  "status": "reviewed",
   "src": "2ba699c5",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-mce8adbfdd9": {
   "text": "Ziggy?!",
-  "status": "draft",
+  "status": "reviewed",
   "src": "7a5bc567",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-mcfd2096569": {
   "text": "Ach was! Kleiner Meister!",
-  "status": "draft",
+  "status": "reviewed",
   "src": "1c7ca89f",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-md8a57f7d94": {
-  "text": "Kapitäään …!",
-  "status": "draft",
+  "text": "Käääpt'n …!",
+  "status": "reviewed",
   "src": "26bdd41c",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-md92d62ee76": {
   "text": "Mit dem Herzen … sehen …",
-  "status": "draft",
+  "status": "reviewed",
   "src": "8edd1469",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-mda8caf5bac": {
   "text": "Matthews!",
-  "status": "draft",
+  "status": "reviewed",
   "src": "8c64592a",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-mde4fc186d2": {
   "text": "Was?! Moment mal!",
-  "status": "draft",
+  "status": "reviewed",
   "src": "d961884d",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-me44678b99c": {
   "text": "Verdammt …",
-  "status": "draft",
+  "status": "reviewed",
   "src": "33467ac5",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-me5aac386a0": {
   "text": "Weiß ich! Aber wenn ich sage,\nwir warten, dann warten wir!",
-  "status": "draft",
+  "status": "reviewed",
   "src": "a200996c",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-me78fe7978d": {
   "text": "Details später!\nMacht euch sofort startklar!",
-  "status": "draft",
+  "status": "reviewed",
   "src": "6dc9eaf5",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-med29e013a2": {
   "text": "KOS-MOS!",
-  "status": "draft",
+  "status": "reviewed",
   "src": "149a61a3",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-mf4262459af": {
   "text": "Spinnst du?!",
-  "status": "draft",
+  "status": "reviewed",
   "src": "2bb00c02",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  },
  "ep1-mf47b15d18e": {
   "text": "Das war knapp …",
-  "status": "draft",
+  "status": "reviewed",
   "src": "81861b93",
-  "by": "codex-gpt-6.2-sol",
+  "by": "codex-review-gpt-6.2-sol",
   "date": "2026-12-06"
  }
 }

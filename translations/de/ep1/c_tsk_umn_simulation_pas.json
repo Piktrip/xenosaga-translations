@@ -1,65 +1,65 @@
 {
  "ep1-c114c4e8826": {
   "text": "Lied der Nephilim",
-  "status": "draft",
+  "status": "reviewed",
   "src": "114c4e88",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-c3471d5927f": {
   "text": "KOS-MOS-Simulator",
-  "status": "draft",
+  "status": "reviewed",
   "src": "3471d592",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-c50d4c4c320": {
   "text": "Kathedralensch.",
-  "status": "draft",
+  "status": "reviewed",
   "src": "50d4c4c3",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-c55b55e0f57": {
   "text": "U-TIC-Schlachtschiff",
-  "status": "draft",
+  "status": "reviewed",
   "src": "55b55e0f",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-c6ee0a210d7": {
   "text": "Umgebungssimulator",
-  "status": "draft",
+  "status": "reviewed",
   "src": "6ee0a210",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-c887ef3a38d": {
   "text": "Encephalon",
-  "status": "draft",
+  "status": "reviewed",
   "src": "887ef3a3",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-cc2719629f9": {
   "text": "Woglinde",
-  "status": "draft",
+  "status": "reviewed",
   "src": "c2719629",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-cd91fb187b7": {
-  "text": "Simuliere ",
-  "status": "draft",
+  "text": "Sim.: ",
+  "status": "reviewed",
   "src": "d91fb187",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-ce81c1720ad": {
   "text": "Pleroma",
-  "status": "draft",
+  "status": "reviewed",
   "src": "e81c1720",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  }
 }

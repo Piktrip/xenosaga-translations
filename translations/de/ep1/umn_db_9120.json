@@ -1,16 +1,16 @@
 {
  "ep1-u4aa5f4c7ad": {
   "text": "Lion’s Heart",
-  "status": "draft",
+  "status": "reviewed",
   "src": "4aa5f4c7",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  },
  "ep1-ud20e1cd903": {
-  "text": " Ein Auktionshaus für alte Kunstwerke und Waffen,\n die es über das U.M.N. bezieht.",
-  "status": "draft",
+  "text": " Ein Auktionshaus für antike Kunstwerke und Waffen,\n die es über das U.M.N. bezieht.",
+  "status": "reviewed",
   "src": "def9a447",
-  "by": "codex-gpt-6.2-sol",
-  "date": "2026-12-05"
+  "by": "codex-review-gpt-6.2-sol",
+  "date": "2026-12-06"
  }
 }
