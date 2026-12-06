@@ -68,3 +68,20 @@ oder in einen Ordner `lang/` neben dem AppImage, der Launcher bietet die Sprache
 
 Kein Code nötig: Sprache in `a2t.json` eintragen, `style/<code>.md` schreiben,
 Glossar-Ziele ergänzen, übersetzen, `a2t pack --lang <code>`.
+
+## Lizenz / License
+
+Die Übersetzungen, das Glossar, der Styleguide, die Recherche-Notizen und die selbst
+gezeichneten Zeichen stehen unter **Creative Commons Namensnennung – Weitergabe unter
+gleichen Bedingungen 4.0** (`CC-BY-SA-4.0`, siehe `LICENSE`): Du darfst sie nutzen, teilen und
+verändern, wenn du die Urheber nennst (siehe `a2t.json`, `authors`) und deine veränderte
+Fassung unter derselben Lizenz weitergibst. Das gilt auch für die Sprachpakete.
+
+Die Lizenz deckt nur, was dieses Projekt selbst geschaffen hat. Xenosaga, der Originaltext und
+die Marken gehören ihren Rechteinhabern; dies ist eine inoffizielle Fan-Übersetzung ohne
+Verbindung zu ihnen.
+
+The translations, glossary, style guide, research notes and the project's own glyphs are
+licensed under **CC BY-SA 4.0** (see `LICENSE`), the language packs too. This covers only what
+this project made. Xenosaga, its original text and its trademarks belong to their owners; this
+is an unofficial fan translation not affiliated with them.

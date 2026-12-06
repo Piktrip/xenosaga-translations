@@ -48,6 +48,8 @@
   "languages": {
     "de": {
       "name": "Deutsch",
+      "authors": ["Piktrip"],
+      "license": "CC-BY-SA-4.0",
       "style": "style/de.md",
       "substitutions": {
         "ß": "ss"
