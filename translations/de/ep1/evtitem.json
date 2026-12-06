@@ -1,0 +1,828 @@
+{
+ "ep1-d057596f175": {
+  "text": "Blumensamen",
+  "status": "draft",
+  "src": "b7c75145",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-d05dc03c674": {
+  "text": "PM-Karte L",
+  "status": "draft",
+  "src": "c8378fe8",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-d067407908f": {
+  "text": "Superkarottensaft (Bunnies Lieblingsgetränk).",
+  "status": "draft",
+  "src": "4a199dd1",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-d07929c1eca": {
+  "text": "Seltsam geformtes Stück Schrott. Sieht aus wie ein Drache.",
+  "status": "draft",
+  "src": "7b11e435",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-d08114b385f": {
+  "text": "Verlobungsring",
+  "status": "draft",
+  "src": "b2c0ac7b",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-d0ca61d5d4b": {
+  "text": "Startet an EVS-Platten das Kartenspiel. Enthält ein volles Deck.",
+  "status": "draft",
+  "src": "9aae8ba2",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-d121debfc12": {
+  "text": "Decoder für das Schloss an Segmentadresse Nr. 16.",
+  "status": "draft",
+  "src": "11954b5c",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-d122ebb6b9b": {
+  "text": "Decoder für das Schloss an Segmentadresse Nr. 14.",
+  "status": "draft",
+  "src": "1110ab75",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-d15068954b1": {
+  "text": "Decoder 8",
+  "status": "draft",
+  "src": "8255938d",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-d17c3f89751": {
+  "text": "Roboterteil: Rumpf",
+  "status": "draft",
+  "src": "95805daa",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-d1b225332c9": {
+  "text": "PM-Karte P",
+  "status": "draft",
+  "src": "16871929",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-d1c0873e353": {
+  "text": "PM-Karte F",
+  "status": "draft",
+  "src": "86c131ed",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-d1e7e79b9e4": {
+  "text": "Kabinenschlüssel",
+  "status": "draft",
+  "src": "87891fd4",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-d1f3471754d": {
+  "text": "Decoder 18",
+  "status": "draft",
+  "src": "54dbad91",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-d260ed6c321": {
+  "text": "Decoder für das Schloss an Segmentadresse Nr. 19.",
+  "status": "draft",
+  "src": "2e997e59",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-d275a20af7d": {
+  "text": "Decoder 10",
+  "status": "draft",
+  "src": "64d938d1",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-d27d10a7ea7": {
+  "text": "Roboterteil: rechtes Bein",
+  "status": "draft",
+  "src": "a63d47f4",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-d2a817b5040": {
+  "text": "M.W.S.",
+  "status": "draft",
+  "src": "0f4d4ef7",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-d2b073a187d": {
+  "text": "Nötig, um die Encephalon-Mission abzuschließen.",
+  "status": "draft",
+  "src": "3eae1246",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-d2b6c4892fa": {
+  "text": "Decoder für das Schloss an Segmentadresse Nr. 15.",
+  "status": "draft",
+  "src": "c85a2bdd",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-d2b8586f9aa": {
+  "text": "Decoder für das Schloss an Segmentadresse Nr. 8.",
+  "status": "draft",
+  "src": "fa82ccb3",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-d2ca704b94d": {
+  "text": "S. Karottensaft",
+  "status": "draft",
+  "src": "4e671006",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-d2e2d290d1e": {
+  "text": "Erweiterungspack 2 fürs Kartenspiel.",
+  "status": "draft",
+  "src": "2f234fbf",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-d2ea1a0d7b5": {
+  "text": "Decoder 2",
+  "status": "draft",
+  "src": "abdc80c6",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-d332cfa295e": {
+  "text": "Seltsam geformtes Stück Schrott. Gehört wohl zu einem Satz von Teilen.",
+  "status": "draft",
+  "src": "c87a0dbf",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-d34c337d494": {
+  "text": "Generalschlüssel",
+  "status": "draft",
+  "src": "15d812b8",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-d3a2c7a9654": {
+  "text": "Casinopass",
+  "status": "draft",
+  "src": "12baeb21",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-d3d51ddcd29": {
+  "text": "Mit diesem Objekt fangen Sie Fische mit bloßen Händen.",
+  "status": "draft",
+  "src": "88ab4d80",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-d3d70b62ebe": {
+  "text": "Schlüssel zu einer Gefängniszelle.",
+  "status": "draft",
+  "src": "b5b0aef7",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-d3e3b430b7c": {
+  "text": "Decoder 17",
+  "status": "draft",
+  "src": "5d40cc59",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-d4314982839": {
+  "text": "Werbekarte fürs Kartenspiel.",
+  "status": "draft",
+  "src": "6d696a32",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-d438bbedc99": {
+  "text": "Decoder für das Schloss an Segmentadresse Nr. 9.",
+  "status": "draft",
+  "src": "8a0068aa",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-d45915ce712": {
+  "text": "Waffenkammerschlüssel",
+  "status": "draft",
+  "src": "252fa869",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-d4cb15e362d": {
+  "text": "Decoder 15",
+  "status": "draft",
+  "src": "d17e71d0",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-d4cccbe0175": {
+  "text": "Seltsam geformtes Stück Schrott. Könnte nützlich sein.",
+  "status": "draft",
+  "src": "dd8be579",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-d4ea9a195eb": {
+  "text": "PM-Karte E",
+  "status": "draft",
+  "src": "664fa830",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-d50daa6ad0a": {
+  "text": "Decoder für das Schloss an Segmentadresse Nr. 13.",
+  "status": "draft",
+  "src": "d98d61c1",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-d552f9dcd95": {
+  "text": "Decoder 6",
+  "status": "draft",
+  "src": "920d96ca",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-d575667d186": {
+  "text": "PM-Karte Q",
+  "status": "draft",
+  "src": "2cc5f2b9",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-d5a396566ad": {
+  "text": "Pass fürs Kartenspiel",
+  "status": "draft",
+  "src": "3ffe84bf",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-d5aeb85ea0d": {
+  "text": "PM-Karte B",
+  "status": "draft",
+  "src": "ccbd674e",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-d5e28e03566": {
+  "text": "Markiert gefährliche Bereiche.",
+  "status": "draft",
+  "src": "7b6fe7e0",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-d5e6f6461ab": {
+  "text": "PM-Karte H",
+  "status": "draft",
+  "src": "5d443701",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-d6057936460": {
+  "text": "Roboterteil: linker Arm",
+  "status": "draft",
+  "src": "15d73796",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-d62665d018b": {
+  "text": "Decoder für das Schloss an Segmentadresse Nr. 12.",
+  "status": "draft",
+  "src": "91b33164",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-d6295a64862": {
+  "text": "Startet an EVS-Platten das Bohrspiel.",
+  "status": "draft",
+  "src": "f43039ec",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-d679f5e09e2": {
+  "text": "PM-Karte C",
+  "status": "draft",
+  "src": "c7c84e6c",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-d695b471087": {
+  "text": "Öffnet an EVS-Platten das Casino. Versuchen Sie Ihr Glück an Automaten und beim Poker.",
+  "status": "draft",
+  "src": "4c450063",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-d69bbbb6dd2": {
+  "text": "PM-Karte G",
+  "status": "draft",
+  "src": "e30ee3ef",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-d6cff47fef5": {
+  "text": "Decoder 12",
+  "status": "draft",
+  "src": "034de98b",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-d737a529573": {
+  "text": "PM-Karte I",
+  "status": "draft",
+  "src": "8816a6d6",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-d73edb4350b": {
+  "text": "Missionsschlüssel",
+  "status": "draft",
+  "src": "f16a1826",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-d745a619a6e": {
+  "text": "Decoder 1",
+  "status": "draft",
+  "src": "a795b6a2",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-d74fcd65f07": {
+  "text": "PM-Karte A",
+  "status": "draft",
+  "src": "479a968e",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-d750efd747d": {
+  "text": "Entriegelungsschlüssel",
+  "status": "draft",
+  "src": "b0ad655a",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-d75fc48bc1c": {
+  "text": "Kartenpack 2",
+  "status": "draft",
+  "src": "4df90d82",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-d76209bc2c8": {
+  "text": "Infos zu versteckten Lagerräumen. Mit der ○-Taste ansehen.",
+  "status": "draft",
+  "src": "e6d2f9e2",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-d762222095b": {
+  "text": "PM-Karte O",
+  "status": "draft",
+  "src": "ae93c7bd",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-d7a85b8a0d0": {
+  "text": "Decoder für das Schloss an Segmentadresse Nr. 6.",
+  "status": "draft",
+  "src": "3413a42e",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-d7d4f2d2832": {
+  "text": "PM-Karte J",
+  "status": "draft",
+  "src": "37845bcc",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-d7e544f13b7": {
+  "text": "Decoder 20",
+  "status": "draft",
+  "src": "26b2592f",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-d7ef849b63f": {
+  "text": "Fischfinder",
+  "status": "draft",
+  "src": "73140a2d",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-d84f751233b": {
+  "text": "Decoder für das Schloss an Segmentadresse Nr. 10.",
+  "status": "draft",
+  "src": "331910a7",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-d8c30b75f03": {
+  "text": "Decoder 11",
+  "status": "draft",
+  "src": "bc4b6cb1",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-d8da7a559a8": {
+  "text": "Decoder 16",
+  "status": "draft",
+  "src": "79755104",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-d92f20b6541": {
+  "text": "Schlüssel zur Waffenkammer der Durandal.",
+  "status": "draft",
+  "src": "db0f5a2a",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-d93f6f0fd86": {
+  "text": "Kampfpass",
+  "status": "draft",
+  "src": "1f8acef1",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-d94c62c66ed": {
+  "text": "Decoder 7",
+  "status": "draft",
+  "src": "fe15aa53",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-d94eca20a1c": {
+  "text": "PM-Karte N",
+  "status": "draft",
+  "src": "372c378c",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-d95906a1deb": {
+  "text": "Decoder für das Schloss an Segmentadresse Nr. 4.",
+  "status": "draft",
+  "src": "4ebbb6ff",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-d959afc3d71": {
+  "text": "Karte Nr. 3",
+  "status": "draft",
+  "src": "5cb9ba5a",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-d97a5ab4de9": {
+  "text": "Decoder für das Schloss an Segmentadresse Nr. 2.",
+  "status": "draft",
+  "src": "49f87a93",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-d97f0847a74": {
+  "text": "Erweiterungspack 1 fürs Kartenspiel. ",
+  "status": "draft",
+  "src": "8099a35b",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-d9905731c4a": {
+  "text": "Kartenpack 1",
+  "status": "draft",
+  "src": "6ca24d4a",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-d9b1b1a10d5": {
+  "text": "Decoder für das Schloss an Segmentadresse Nr. 1.",
+  "status": "draft",
+  "src": "5c52f462",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-d9b39f813cc": {
+  "text": "Decoder für das Schloss an Segmentadresse Nr. 7.",
+  "status": "draft",
+  "src": "90dd93a3",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-d9bd202707c": {
+  "text": "Schlüssel zum Mannschaftsquartier auf der Woglinde.",
+  "status": "draft",
+  "src": "55d5ded7",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-d9f38f10e5a": {
+  "text": "Schlüssel für seltene Preise.",
+  "status": "draft",
+  "src": "c34b412f",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-d9fab25a0e2": {
+  "text": "Decoder für das Schloss an Segmentadresse Nr. 20.",
+  "status": "draft",
+  "src": "b3ec73cc",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-da0a4f58ae5": {
+  "text": "Wartungsdaten",
+  "status": "draft",
+  "src": "f760af08",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-da433298177": {
+  "text": "Roboterteil: Kopf",
+  "status": "draft",
+  "src": "3dde9868",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-da4b4f51df3": {
+  "text": "Roboterteil: linkes Bein",
+  "status": "draft",
+  "src": "f8e449f5",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-da60d1a2de3": {
+  "text": "Roboterteil: rechter Arm",
+  "status": "draft",
+  "src": "99ebc146",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-dae9108d087": {
+  "text": "Entriegelt das elektronische Schloss im Korridor Nr. 5.",
+  "status": "draft",
+  "src": "68098f24",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-daea04de3f9": {
+  "text": "Bohrpass",
+  "status": "draft",
+  "src": "0a6bede4",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-db0bd4ea259": {
+  "text": "Ausrüstungsobjekt",
+  "status": "draft",
+  "src": "c576cc9c",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-db2da9cd525": {
+  "text": "Samen der Ariadne-Blume.",
+  "status": "draft",
+  "src": "8725160e",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-db6e07f5cfb": {
+  "text": "Miyuki entwarf und entwickelte diese tragbare Waffe. In ihr stecken viele weitere Waffen.",
+  "status": "draft",
+  "src": "e7fbfa12",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-db7dc7c96d9": {
+  "text": "Daten zur Regulierung des psychischen Zustands von Realianern.",
+  "status": "draft",
+  "src": "c4fee3c8",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-dbe68fcc45a": {
+  "text": "Starterset fürs Kartenspiel.",
+  "status": "draft",
+  "src": "cd1a6e14",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-dbee66ab3cf": {
+  "text": "Decoder für das Schloss an Segmentadresse Nr. 18.",
+  "status": "draft",
+  "src": "8be43f33",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-dc1b8bd7c91": {
+  "text": "Decoder 14",
+  "status": "draft",
+  "src": "726ed38b",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-dc671f9538a": {
+  "text": "Decoder 4",
+  "status": "draft",
+  "src": "fcc1e65e",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-dc94b66343e": {
+  "text": "Decoder für das Schloss an Segmentadresse Nr. 17.",
+  "status": "draft",
+  "src": "6158c5b1",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-dcb28284a89": {
+  "text": "Schlüsselkarte mit dem Entriegelungscode der Hubplattform.",
+  "status": "draft",
+  "src": "cfab1565",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-dd055c67664": {
+  "text": "Decoder 9",
+  "status": "draft",
+  "src": "66d84ff3",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-dd05dbc4f37": {
+  "text": "Starterset",
+  "status": "draft",
+  "src": "186b811a",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-dd24fd94070": {
+  "text": "Verdampfer-Plug-in fürs Connection Gear. Zerstört Hindernisse auf der Karte. ",
+  "status": "draft",
+  "src": "628b2fd6",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-dd599d4ebb7": {
+  "text": "Decoder 5",
+  "status": "draft",
+  "src": "60eda665",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-dd69b59ddfc": {
+  "text": "Platzhalterdaten für das Ausrüstungsobjekt.",
+  "status": "draft",
+  "src": "52f15a3e",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-dd9988957bf": {
+  "text": "Decoder für das Schloss an Segmentadresse Nr. 11.",
+  "status": "draft",
+  "src": "e6660083",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-ddc72cc707b": {
+  "text": "Decoder 19",
+  "status": "draft",
+  "src": "d928441a",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-dde0a31f4e0": {
+  "text": "Gefahrenkarte",
+  "status": "draft",
+  "src": "981d7abf",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-ddeb64eb654": {
+  "text": "Startet an EVS-Platten das A.G.W.S.-Minispiel.",
+  "status": "draft",
+  "src": "1d6ea5d2",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-ddf2b990ca5": {
+  "text": "Decoder für das Schloss an Segmentadresse Nr. 5.",
+  "status": "draft",
+  "src": "116a6918",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-de069823fe1": {
+  "text": "Bloß nicht verlieren, sonst …",
+  "status": "draft",
+  "src": "7fbe5b8f",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-de2021cb5b7": {
+  "text": "Decoder 13",
+  "status": "draft",
+  "src": "520ace7c",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-de6763cf4ec": {
+  "text": "PM-Karte M",
+  "status": "draft",
+  "src": "403dab1a",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-deabc846e54": {
+  "text": "Verdampfer-Plug-in",
+  "status": "draft",
+  "src": "8476555c",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-deb23d29684": {
+  "text": "Bohrschlüssel",
+  "status": "draft",
+  "src": "58470cc9",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-deb3be05b98": {
+  "text": "Schlüsselkarte mit der Nummer 3.",
+  "status": "draft",
+  "src": "40575351",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-dede545318c": {
+  "text": "Seltsam geformtes Stück Schrott. Scheint vielseitig einsetzbar zu sein.",
+  "status": "draft",
+  "src": "c615e676",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-deefe0bbb81": {
+  "text": "PM-Karte D",
+  "status": "draft",
+  "src": "95b808e4",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-def9accb36b": {
+  "text": "Decoder 3",
+  "status": "draft",
+  "src": "d030342d",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-def9bdcce2f": {
+  "text": "PM-Karte K",
+  "status": "draft",
+  "src": "28c0a1a6",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-df847c323d7": {
+  "text": "Decoder für das Schloss an Segmentadresse Nr. 3.",
+  "status": "draft",
+  "src": "1ebb41fe",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-df84eb188e3": {
+  "text": "Segmentakte",
+  "status": "draft",
+  "src": "b22a0796",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-dfec5ab9be5": {
+  "text": "U-TIC-Karte",
+  "status": "draft",
+  "src": "7af9d8cd",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ }
+}

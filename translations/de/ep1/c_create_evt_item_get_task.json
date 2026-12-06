@@ -1,0 +1,51 @@
+{
+ "ep1-c0a6524c714": {
+  "text": "%s%sx %s erhalten",
+  "status": "draft",
+  "src": "0a6524c7",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-c0bc9818b0d": {
+  "text": "%s%sx {0C329BBE}%s{0C808080} erhalten",
+  "status": "draft",
+  "src": "9e07be97",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-c4ecb0e7139": {
+  "text": "%sx %s erhalten",
+  "status": "draft",
+  "src": "4ecb0e71",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-cda51ca1351": {
+  "text": "%d G erhalten.",
+  "status": "draft",
+  "src": "da51ca13",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-cdfbe06e936": {
+  "text": "%sx {0C329BBE}%s{0C808080} erhalten",
+  "status": "draft",
+  "src": "2f2d63a5",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-cec3f36806d": {
+  "text": "{0C329BBE}%s{0C808080} erhalten.",
+  "status": "draft",
+  "src": "f2500055",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-cf2ecc63681": {
+  "text": "%s erhalten.",
+  "status": "draft",
+  "src": "f2ecc636",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ }
+}

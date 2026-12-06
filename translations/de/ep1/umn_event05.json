@@ -1,0 +1,30 @@
+{
+ "ep1-u3abebea63c": {
+  "text": "{0D02}Ja. Mit dem EVS (Umgebungssimulator) kann ich auch\nObjekte holen, die ich vergessen hab.{0D00}{1F}",
+  "status": "draft",
+  "src": "4938889c",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-u4434acf8c0": {
+  "text": "{0D02}Genau. Es gibt wohl ein paar {0C804040}Objekte, die sich zu\nsammeln lohnen{0C808080}. Deshalb ist es besser, auf der Karte\nauch mal einen Umweg zu nehmen.{1F}Selbst wenn du schon ein Ziel hast, lohnt es sich, \ndie Umgebung zu erkunden.{0D00}{1F}",
+  "status": "draft",
+  "src": "972c2d02",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-u5a96f172e1": {
+  "text": "{0D02}Das {0C804040}EVS (Umgebungssimulator){0C808080} ist echt praktisch.\nDu kannst Orte besuchen, an denen du schon warst.{0D00}{1F}",
+  "status": "draft",
+  "src": "ca28b831",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-ud8ee46c1cd": {
+  "text": "{0D02}Schön wär’s, wenn ich Zeit für solche Umwege\nhätte.{0D00}{1F}",
+  "status": "draft",
+  "src": "b316096b",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ }
+}

@@ -1,0 +1,149 @@
+{
+ "ep1-u1756fc5f0f": {
+  "text": "  {0C808080}※ Bei mehr als 150 T.Pkt der Figur.",
+  "status": "draft",
+  "src": "06d5fd75",
+  "by": "claude",
+  "date": "2026-12-05"
+ },
+ "ep1-u19ceb1481f": {
+  "text": "  {0C545448}Schauen wir uns {0C808080}(2) TEMPO{0C545448} an. Dieser\n  Wert bestimmt, wie schnell eine Figur\n  einen Technikangriff ausführt. Es gibt\n  zwei Stufen: {0C808080}[LW]{0C545448} und{0C808080} [HI]{0C545448}.",
+  "status": "draft",
+  "src": "b6432c36",
+  "by": "claude",
+  "date": "2026-12-05"
+ },
+ "ep1-u1aeb888bca": {
+  "text": " @*{0C782A2A}●{0C808080} Nehmen Sie im Kampf einen Gegner\n    nach dem anderen ins Visier. {0C545448}Verteilen\n    Sie Ihre Angriffe, dauert es länger.",
+  "status": "draft",
+  "src": "6ebb687f",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-u1d43997c7d": {
+  "text": "{0C404080}▼{0C808080}  Fällt Ihnen der Einstieg in den     {0C404080}▼{0C808080}\n{0C404080}▼{0C808080}  Kampf schwer? Hier ein paar Tipps.  {0C404080}▼{0C808080}",
+  "status": "draft",
+  "src": "fa587770",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-u2141187333": {
+  "text": " @*{0C782A2A}●{0C808080} Verstärken Sie Ihre Technikangriffe.{0C545448}\n    Bei Technikangriffen zählen vor allem\n    diese drei Werte.",
+  "status": "draft",
+  "src": "410a4d6a",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-u2cac6ce8c0": {
+  "text": "  LW-Technikangriffe brauchen zwei\n  Tastendrücke, HI-Technikangriffe nur\n  einen. Mit HI ist das TEMPO also\n  höher.",
+  "status": "draft",
+  "src": "2ff552a4",
+  "by": "claude",
+  "date": "2026-12-05"
+ },
+ "ep1-u4c6aee05e1": {
+  "text": "  {0C545448}Technikangriffe mit TEMPO auf HI\n  gehören auf den HI-Platz. {0C808080}Dort genügt\n  ein Tastendruck für den Angriff.{0C545448}",
+  "status": "draft",
+  "src": "11c0cf23",
+  "by": "claude",
+  "date": "2026-12-05"
+ },
+ "ep1-u54025df870": {
+  "text": "  {0C782A2A}※ Zusatz: {0C545448}T.Pkt gibt es für\n                 besiegte Gegner im Kampf.\n                 Je nach Gegner gibt es\n                 unterschiedlich viele.",
+  "status": "draft",
+  "src": "1128fcfc",
+  "by": "claude",
+  "date": "2026-12-05"
+ },
+ "ep1-u5a86345d2b": {
+  "text": "                        {0C808080} 1: Zwei Tastendrücke{0C545448}\n                         {0C808080}2: Technikangriff{0C545448}",
+  "status": "draft",
+  "src": "4a8209b2",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-u5f73f37530": {
+  "text": " @*{0C782A2A}●{0C808080} Speichern Sie oft. {0C545448}Wenn HP, EP und\n    Geld knapp sind, legen Sie einen\n    neuen Spielstand an.{0C808080}",
+  "status": "draft",
+  "src": "33c11794",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-u6240980d49": {
+  "text": "   {0C808080}  (1) TECH:   Stärke\n     (2) TEMPO:  Schnelligkeit\n     (3) WARTEN: Wartezeit nach\n                 einem Angriff{0C545448}",
+  "status": "draft",
+  "src": "1a9e7867",
+  "by": "claude",
+  "date": "2026-12-05"
+ },
+ "ep1-u653db3e60b": {
+  "text": "  @*Gerade am Anfang sind T.Pkt knapp.\n  Holen Sie das Beste aus Ihren Punkten\n  heraus, indem Sie damit {0C545448}TEMPO\n  erhöhen{0C545448}.",
+  "status": "draft",
+  "src": "10425888",
+  "by": "claude",
+  "date": "2026-12-05"
+ },
+ "ep1-u76efd5a79e": {
+  "text": "  {0C808080}Bei TEMPO auf LW sind Technikangriffe\n  nur {0C782A2A}einmal jeden zweiten Zug{0C808080} möglich.\n  Erhöhen Sie TEMPO auf HI, geht es\n  dagegen {0C782A2A}einmal pro Zug{0C808080}!{0C545448}",
+  "status": "draft",
+  "src": "aa5e74c1",
+  "by": "claude",
+  "date": "2026-12-05"
+ },
+ "ep1-u7c09e96e3f": {
+  "text": "{0D02}Wenn das Spiel zu schwierig wird",
+  "status": "draft",
+  "src": "218716b3",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-ua7c6c3fdbc": {
+  "text": "  Um Technikangriffe zu verstärken,\n  brauchen Ihre Figuren T.Pkt. Zu Beginn\n  des Spiels sammeln sie aber nur wenige.",
+  "status": "draft",
+  "src": "71161085",
+  "by": "claude",
+  "date": "2026-12-05"
+ },
+ "ep1-ucff6b50673": {
+  "text": "                             ←TEMPO lässt sich\n                               von LW auf HI\n                               erhöhen{0C545448}",
+  "status": "draft",
+  "src": "27d272f1",
+  "by": "claude",
+  "date": "2026-12-05"
+ },
+ "ep1-ud18eabb9a1": {
+  "text": " @*{0C782A2A}●{0C808080} Behalten Sie Ihre HP im Blick. {0C545448}Fallen\n    die HP einer Figur auf null, kann sie\n    nicht mehr mitkämpfen. Ihre Gruppe\n    kann dann seltener Schaden austeilen.\n    Heilen Sie Ihre Figuren deshalb mit\n    Heilobjekten und Äther. Füllen Sie HP\n    und EP vor anstehenden Kämpfen und\n    vor dem Aufbruch zu neuen Aufgaben\n    vollständig auf.",
+  "status": "draft",
+  "src": "65d4e997",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-ud9479ca721": {
+  "text": "                        {0C808080} 1: Ein Tastendruck{0C545448}\n                         {0C808080}2: Technikangriff{0C545448}",
+  "status": "draft",
+  "src": "0662bbed",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-uda7f26b5ad": {
+  "text": "  {0C782A2A}※ Hinweis: {0C545448}Technikangriffe mit TEMPO auf\n             HI passen auf LW- und HI-Plätze.",
+  "status": "draft",
+  "src": "d44f194c",
+  "by": "claude",
+  "date": "2026-12-05"
+ },
+ "ep1-uf35b856b20": {
+  "text": "  Wenn Sie TEMPO erhöhen, können Sie der\n  Gegnergruppe mit Technikangriffen\n  also mehr Schaden zufügen.",
+  "status": "draft",
+  "src": "79959451",
+  "by": "claude",
+  "date": "2026-12-05"
+ },
+ "ep1-uf7f49f2680": {
+  "text": "  Bei neuen Technikangriffen steht TEMPO\n  auf [LW]. LW-Angriffe können Sie nur\n  dem [LW-Platz] zuweisen. {0C808080}Um sie dort\n  auszuführen, müssen Sie die Taste\n  zweimal drücken. {0C545448}",
+  "status": "draft",
+  "src": "def2ced4",
+  "by": "claude",
+  "date": "2026-12-05"
+ }
+}

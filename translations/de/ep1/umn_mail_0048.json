@@ -1,0 +1,45 @@
+{
+ "ep1-u21f76393a3": {
+  "text": " ┃   ● Im Kathedralenschiff        ┃",
+  "status": "draft",
+  "src": "721ded81",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-u4ccd6a04b4": {
+  "text": " Vector Industries, Inc.\n Erste F&E-Abteilung / Kontakt: Ross",
+  "status": "draft",
+  "src": "ca5fa437",
+  "note": "„Industies“ als offensichtlichen Schreibfehler korrigiert. Der Glossarvorschlag „Kontakt (U-DO)“ gilt nicht für die Angabe einer Ansprechperson.",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-u65486983a9": {
+  "text": " ┃    {0C308080}       Neue Karte{0C808080}             ┃",
+  "status": "draft",
+  "src": "6482ebf0",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-u6ba9ac0b58": {
+  "text": "{15020401}  {0C545448}Es gibt eine neue Karte für das @*{0C782A2A}EVS\n  (Umgebungssimulator){0C545448}.{0C808080}",
+  "status": "draft",
+  "src": "41dc21c5",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-u6c47e2e52e": {
+  "text": "  Sobald weitere Karten verfügbar sind,\n  informieren wir Sie per E-Mail.{0C808080}",
+  "status": "draft",
+  "src": "82203611",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-u7eeb7afe69": {
+  "text": "{0D02}Neue Karte hinzugefügt (2)",
+  "status": "draft",
+  "src": "9e6ebeca",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ }
+}

@@ -1,0 +1,52 @@
+{
+ "ep1-u0c466a10ec": {
+  "text": "  Gleich nach dieser Ankündigung gaben\n  zahlreiche Rüstungsunternehmen bekannt,\n  dass sie die Preise für das vorhandene\n  A.G.W.S.-Zubehör durchweg senken wollen.\n  {0C808080}Die Marktpreise für A.G.W.S.-Zubehör\n  dürften dadurch insgesamt um 10 % {0C545448}sinken.",
+  "status": "draft",
+  "src": "38b06cbd",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-u0da94ae9d8": {
+  "text": "  {0C545448}Dieses Plug-in {0C808080}entschlüsselt E-Mails und\n  stellt den Originaltext wieder her{0C545448}.",
+  "status": "draft",
+  "src": "2b3746d4",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-u155026ff86": {
+  "text": "  Das Plug-in kommt voraussichtlich Anfang\n  4768 auf den Markt. Eine Lizenz soll\n  7,65 Millionen G kosten.",
+  "status": "draft",
+  "src": "6f43d3d6",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-u81d44da3e5": {
+  "text": "  Zudem hat Vector Com. die Entwicklung\n  eines kompakten Anschlusses für\n  Strahlenwaffen abgeschlossen. Damit hat\n  Vector Industries bei Strahlenwaffen\n  einen großen Vorsprung vor der Konkurrenz.",
+  "status": "draft",
+  "src": "db83e363",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-ub0ac13809a": {
+  "text": "{15020401}{0C308080}  Vector Com. {0C545448}hat eine Software entwickelt,\n  mit der sich Teilchenbeschleuniger\n  präziser denn je steuern lassen.",
+  "status": "draft",
+  "src": "3a2395bd",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-ucfdb3b678c": {
+  "text": "  Nach der Ankündigung stieg {0C808080}der Aktienkurs\n  von Vector Com. Das Unternehmen beschloss\n  deshalb, eine Dividende auszuschütten.{0C808080}",
+  "status": "draft",
+  "src": "a4dba472",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-ude104aac6f": {
+  "text": " ┃Plug-in: {0C308080}Entschlüsselungs-Plug-in{0C808080}     ┃",
+  "status": "draft",
+  "src": "19cdcad1",
+  "note": "Vorschlag für den noch unübersetzten, auch im Plug-in-Menü verwendeten Namen. Die Kurzfassung bleibt im Menü-Bytebudget.",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ }
+}

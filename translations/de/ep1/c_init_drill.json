@@ -1,0 +1,16 @@
+{
+ "ep1-c56456cf4e3": {
+  "text": "{0D00}{1903}Spielzeit{15020401}",
+  "status": "draft",
+  "src": "90f8731e",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-c92faa83e36": {
+  "text": "{0D00}{1903}Restzeit{15020401}",
+  "status": "draft",
+  "src": "1615200d",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ }
+}

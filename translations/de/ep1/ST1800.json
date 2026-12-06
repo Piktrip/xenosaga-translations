@@ -1,0 +1,621 @@
+{
+ "ep1-0045e85b01": {
+  "text": "Aber das stell ich dir in Rechnung!",
+  "status": "draft",
+  "src": "0045e85b",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-0089944d93": {
+  "text": "Fahrt zum Park.",
+  "status": "draft",
+  "src": "0089944d",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-109861ce65": {
+  "text": "Shuttleanleger zur Stiftung“",
+  "status": "draft",
+  "src": "109861ce",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-12dfebf056": {
+  "text": "Zielwahl abgebrochen.",
+  "status": "draft",
+  "src": "12dfebf0",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-13beeb0869": {
+  "text": "Ach, Kleiner Meister, er hat wohl kein Talent dafür. Es ist Zeitverschwendung, ihm noch mehr beizubringen.",
+  "status": "draft",
+  "src": "13beeb08",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-17b2ec2363": {
+  "text": "Auf so einem großen Schiff kann man sich leicht verlaufen! Wenn Sie nicht wissen, wo Sie sind, schauen Sie auf die Infotafeln!! ",
+  "status": "draft",
+  "src": "17b2ec23",
+  "note": "„Information“ ist hier Teil von „Information Boards“, kein Sprechername. Wie in ST0010: „Infotafeln“.",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-1c8f70bea8": {
+  "text": "Äh, ähm, hätten Sie Lust auf einen Kaffee?",
+  "status": "draft",
+  "src": "1c8f70be",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-1ed6ba5cfb": {
+  "text": "Verstanden. Wir freuen uns auf Ihren nächsten Besuch.",
+  "status": "draft",
+  "src": "1ed6ba5c",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-1fd785a0c2": {
+  "text": "Ich garantiere dir persönlich, dass es im Hotel der Stiftung bequem ist!!",
+  "status": "draft",
+  "src": "1fd785a0",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-29d3614fd2": {
+  "text": "Fahrt zur Brücke.",
+  "status": "draft",
+  "src": "29d3614f",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-2dde0dc63e": {
+  "text": "Fahrt zum Isolierbereich.",
+  "status": "draft",
+  "src": "2dde0dc6",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-2ee7450e4f": {
+  "text": "Wohnbereich\nBrücke\nHangar\nPark\nIsolierbereich\nAbbrechen",
+  "status": "draft",
+  "src": "2ee7450e",
+  "note": "„Wohnbereich“ wie in ST1710, ST1752 und ST1770. ST1805 und ST1820 verwenden die Variante „Wohngebiet“.",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-302d06e3a7": {
+  "text": "Möchten Sie zur Stiftung fliegen?",
+  "status": "draft",
+  "src": "302d06e3",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-33ca4ea7e8": {
+  "text": "Bitte wählen Sie Ihr Ziel.",
+  "status": "draft",
+  "src": "33ca4ea7",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-35466c3727": {
+  "text": "Hm? Ein kleines Mädchen? Hier hab ich keins gesehen.",
+  "status": "draft",
+  "src": "35466c37",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-3a36e4a1e3": {
+  "text": "Bequem, genau wie ich gesagt hab, oder?",
+  "status": "draft",
+  "src": "3a36e4a1",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-43b0a61a69": {
+  "text": "Wohnbereich? Ist das eine Art Code?",
+  "status": "draft",
+  "src": "43b0a61a",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-45270a03e4": {
+  "text": "Ach, er ist nicht kaputt oder so.",
+  "status": "draft",
+  "src": "45270a03",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-497f32cca5": {
+  "text": "Ach ja, ich hab gesehen, wie einer von Vector in ein Shuttle getaumelt ist.",
+  "status": "draft",
+  "src": "497f32cc",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-4bdc41ce94": {
+  "text": "Ach, jetzt fällt’s mir ein. Ich glaub, jemand hat im Park ein Mädchen gesehen, das er nicht kannte.",
+  "status": "draft",
+  "src": "4bdc41ce",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-53a7162d34": {
+  "text": "Fahrt zum Hangar.",
+  "status": "draft",
+  "src": "53a7162d",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-5b7893f77e": {
+  "text": "Sie wissen nicht, was ich meine?",
+  "status": "draft",
+  "src": "5b7893f7",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-5f083da915": {
+  "text": "Von der Durandal aus wird auch die Stiftung verwaltet.",
+  "status": "draft",
+  "src": "5f083da9",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-63f0d510c6": {
+  "text": "He, Moment! Dahinter ist ein Wartungsgang. Da ist es gefährlich. Sie dürfen nicht weiter!",
+  "status": "draft",
+  "src": "63f0d510",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-67a275d3a7": {
+  "text": "Da ist es gefährlich. Überlass die Arbeit bitte uns.",
+  "status": "draft",
+  "src": "67a275d3",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-6916f7d972": {
+  "text": "Fahrt zum Wohnbereich.",
+  "status": "draft",
+  "src": "6916f7d9",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-697e10215e": {
+  "text": "He! Wie war’s im Hotel der Stiftung?",
+  "status": "draft",
+  "src": "697e1021",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-698f092e91": {
+  "text": "Gaignuns Privatstrand …",
+  "status": "draft",
+  "src": "698f092e",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-69d55ffe40": {
+  "text": "also gehen Sie ihm lieber schnell nach.",
+  "status": "draft",
+  "src": "69d55ffe",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-6a40644f3a": {
+  "text": "Shion, warum so bedrückt? Komm, ab an den Strand! Ich zeig dir alles!",
+  "status": "draft",
+  "src": "6a40644f",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-6cc6622071": {
+  "text": "Die Zimmer auf der Durandal? Nicht übel. Aber ich war schon ewig nicht mehr im Hotel der Stiftung. Wollen wir hin?",
+  "status": "draft",
+  "src": "6cc66220",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-6cd3fb15d8": {
+  "text": "Danke für die Einladung, aber ich muss dem Ausschuss unsere Lage melden.",
+  "status": "draft",
+  "src": "6cd3fb15",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-6fc42d16da": {
+  "text": "Egal, wie oft ich schon gesehen habe, wie dieses Schiff anlegt, es beeindruckt mich jedes Mal!",
+  "status": "draft",
+  "src": "6fc42d16",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-71c1e1dd2f": {
+  "text": "So ein Riesenschiff zu bewegen ist sicher ein Kraftakt.",
+  "status": "draft",
+  "src": "71c1e1dd",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-738d55d6bc": {
+  "text": "Soll ich dich zur Dockkolonie bringen oder so?!",
+  "status": "draft",
+  "src": "738d55d6",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-792feb0749": {
+  "text": "So eine Gelegenheit bekommt ihr nicht oft. Los, amüsiert euch.",
+  "status": "draft",
+  "src": "792feb07",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-7e38914bd8": {
+  "text": "Verstanden. Wir wünschen einen schönen Aufenthalt …",
+  "status": "draft",
+  "src": "7e38914b",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-8063779035": {
+  "text": "Die Infotafel hilft mir nicht besonders weiter.",
+  "status": "draft",
+  "src": "80637790",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-80ec5c9594": {
+  "text": "„Station im Dockbereich\n",
+  "status": "draft",
+  "src": "80ec5c95",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-832d2f0c94": {
+  "text": "Ich mühe mich ab, aber Flirten kann ich nicht …",
+  "status": "draft",
+  "src": "832d2f0c",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-83cb27db36": {
+  "text": "So einen Anblick gibt’s sonst nirgends.",
+  "status": "draft",
+  "src": "83cb27db",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-89c30cfa63": {
+  "text": "Dieses Shuttle fliegt ausschließlich direkt zur Kukai-Stiftung.",
+  "status": "draft",
+  "src": "89c30cfa",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-8b30aa2424": {
+  "text": "Oh! Kleiner Meister.",
+  "status": "draft",
+  "src": "8b30aa24",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-9070cb06ec": {
+  "text": "Bitte warten Sie noch einen Moment, bis der Shuttleanleger zur Stiftung wieder geöffnet ist.",
+  "status": "draft",
+  "src": "9070cb06",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-92c00d8336": {
+  "text": "Wie fandest du’s, als sich die Durandal in einen riesigen Wolkenkratzer verwandelt hat?",
+  "status": "draft",
+  "src": "92c00d83",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-938abafa34": {
+  "text": "Kleiner Meister?! Dahinter ist ein Wartungsgang.",
+  "status": "draft",
+  "src": "938abafa",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-94f4562a25": {
+  "text": "Da sehen Sie sofort, wo Sie sind! Auf der Durandal steht an jeder Station so eine Tafel. Ziemlich praktisch!",
+  "status": "draft",
+  "src": "94f4562a",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-95a52a2eb0": {
+  "text": "Oh!!\n",
+  "status": "draft",
+  "src": "95a52a2e",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-9b280784d6": {
+  "text": "He! Zur Dockkolonie? Da bring ich dich hin!",
+  "status": "draft",
+  "src": "9b280784",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-9c538e7938": {
+  "text": "Wir freuen uns auf Ihren nächsten Besuch.",
+  "status": "draft",
+  "src": "9c538e79",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-9fbd75ea2e": {
+  "text": "Als ich zuletzt hier war, wurde da noch gebaut. Ich seh ihn also zum ersten Mal.",
+  "status": "draft",
+  "src": "9fbd75ea",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-a02f326350": {
+  "text": "Ich lass die Elsa noch hier liegen! Oder willst du woandershin?",
+  "status": "draft",
+  "src": "a02f3263",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-a619e399e3": {
+  "text": "Hm, das klingt nicht richtig.",
+  "status": "draft",
+  "src": "a619e399",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-ad1384e9c2": {
+  "text": "Wir durchfliegen gerade miltianischen Raum.",
+  "status": "draft",
+  "src": "ad1384e9",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-aedb39aea9": {
+  "text": "Ich wünsche Ihnen einen schönen Aufenthalt.",
+  "status": "draft",
+  "src": "aedb39ae",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-b2d3430d1a": {
+  "text": "Wie schaffst du’s, so jung zu bleiben? Verrätst du mir dein Geheimnis?",
+  "status": "draft",
+  "src": "b2d3430d",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-b63cd01794": {
+  "text": "Hey, Süße, wie wär’s mit ’nem Tee zu zweit?",
+  "status": "draft",
+  "src": "b63cd017",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-b911a79135": {
+  "text": "Zur regelmäßigen Datenaktualisierung kehre ich in das Wartungsmodul auf der Elsa zurück.",
+  "status": "draft",
+  "src": "b911a791",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-bc41ec0152": {
+  "text": "He! Du siehst ja furchtbar gelangweilt aus!",
+  "status": "draft",
+  "src": "bc41ec01",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-bf634d9759": {
+  "text": "Aber hören wir auf Jr. und vergessen mal für ’ne Weile unsere Sorgen.",
+  "status": "draft",
+  "src": "bf634d97",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-c1a6c8b4a0": {
+  "text": "Äh, meinst du, ich kann auch Mädchen anbaggern?",
+  "status": "draft",
+  "src": "c1a6c8b4",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-c21cd51282": {
+  "text": "Alles klar!!",
+  "status": "draft",
+  "src": "c21cd512",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-c4b4311fa0": {
+  "text": "Wir bitten um Verständnis. Der Shuttleanleger zur Stiftung ist derzeit geschlossen.",
+  "status": "draft",
+  "src": "c4b4311f",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-c4e9e2475f": {
+  "text": "In der Stiftung gibt’s viel zu erleben, mit all den Läden und Restaurants.",
+  "status": "draft",
+  "src": "c4e9e247",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-c9b489e754": {
+  "text": "Na, meinetwegen.",
+  "status": "draft",
+  "src": "c9b489e7",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-cc67969dae": {
+  "text": "Ich bin schon so gespannt, wie es da aussieht!!",
+  "status": "draft",
+  "src": "cc67969d",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-cd44d02c55": {
+  "text": "Wo wir schon mal bei der Stiftung sind, würde ich gern ins Hotel gehen.",
+  "status": "draft",
+  "src": "cd44d02c",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-cdac8b7b6c": {
+  "text": "Vielleicht teste ich doch das Hotel der Stiftung.",
+  "status": "draft",
+  "src": "cdac8b7b",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-d037bd4070": {
+  "text": "Das klingt irgendwie komisch.",
+  "status": "draft",
+  "src": "d037bd40",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-d0403b230e": {
+  "text": "Hm, das klingt einfach falsch! So viel Charme wie der Kleine Meister hab ich nicht.",
+  "status": "draft",
+  "src": "d0403b23",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-d1f2da078e": {
+  "text": "Gaignuns Privatstrand?",
+  "status": "draft",
+  "src": "d1f2da07",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-d6f547d4bd": {
+  "text": "Seit der Sache mit der Woglinde ist viel passiert. Ich versteh, dass du darüber nachgrübelst.",
+  "status": "draft",
+  "src": "d6f547d4",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-d71ce840b1": {
+  "text": "Der Kleine Meister bringt ihm wohl bei, wie man Mädchen anbaggert. Jetzt übt er.",
+  "status": "draft",
+  "src": "d71ce840",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-d81cedda96": {
+  "text": "Sie kennen das Schiff. Kleine Mädchen sind rar.",
+  "status": "draft",
+  "src": "d81cedda",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-d8296ffed2": {
+  "text": "Kleiner Meister, wozu sollen Realianer lernen, wie man Mädchen anbaggert?",
+  "status": "draft",
+  "src": "d8296ffe",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-de5f8b266f": {
+  "text": "Shion, zur regelmäßigen Datenaktualisierung kehre ich in das Wartungsmodul auf der Elsa zurück.",
+  "status": "draft",
+  "src": "de5f8b26",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-df48f70f73": {
+  "text": "Sobald wir bei der Stiftung anlegen, sehen Sie gleich, was ich meine.",
+  "status": "draft",
+  "src": "df48f70f",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-e21b97b70b": {
+  "text": "Ach, Kleiner Meister! Du bist es!",
+  "status": "draft",
+  "src": "e21b97b7",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-e2de68b01b": {
+  "text": "Meinst du, Realianer können gar keine Mädchen anbaggern?",
+  "status": "draft",
+  "src": "e2de68b0",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-e777368dca": {
+  "text": "O-oh, Kleiner Meister! Ich kann nicht! Nicht mehr!",
+  "status": "draft",
+  "src": "e777368d",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-e8b5cbf904": {
+  "text": "Dock",
+  "status": "draft",
+  "src": "e8b5cbf9",
+  "note": "Etablierte deutsche Übersetzung des nautischen Begriffs, siehe ST0510. So bewusst identisch.",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-ea1aefbedf": {
+  "text": "Verstehe … Vielleicht solltest du dich einfach noch ein bisschen umsehen.",
+  "status": "draft",
+  "src": "ea1aefbe",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-eb4766209a": {
+  "text": "Er sah aus, als wär er kurz vorm Sterben,",
+  "status": "draft",
+  "src": "eb476620",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-ebe5626335": {
+  "text": "War das nicht ein toller Anblick?",
+  "status": "draft",
+  "src": "ebe56263",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-ec1e336768": {
+  "text": "Das Hotel der Stiftung? Wollen wir es uns ansehen?",
+  "status": "draft",
+  "src": "ec1e3367",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-ee98900e70": {
+  "text": "Ich übe dauernd, aber ich werde nicht besser.",
+  "status": "draft",
+  "src": "ee98900e",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-f7e013eaf2": {
+  "text": "Das Hotel der Stiftung? Wo ich schon mal hier bin, könnte ich doch dort übernachten.",
+  "status": "draft",
+  "src": "f7e013ea",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-fad4bded53": {
+  "text": "Dann fliegen wir mal kurz zur Dockkolonie!",
+  "status": "draft",
+  "src": "fad4bded",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ }
+}

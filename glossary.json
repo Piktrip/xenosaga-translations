@@ -1,0 +1,6935 @@
+{
+ "terms": [
+  {
+   "term": "100-Series Realian",
+   "kind": "being",
+   "games": [],
+   "targets": {
+    "de": {
+     "text": "Realianer der 100er-Serie",
+     "status": "proposed",
+     "note": "Bereinigung 5.12.2026: deutsche Wortstellung statt '100er-Serie-Realian'",
+     "evidence": "own",
+     "forms": [
+      "Realianerin der 100er-Serie",
+      "Realianern der 100er-Serie",
+      "100er-Serie"
+     ]
+    }
+   }
+  },
+  {
+   "term": "117th Marine Division",
+   "kind": "org",
+   "games": [],
+   "targets": {
+    "de": {
+     "text": "117. Marineinfanteriedivision",
+     "status": "fixed",
+     "note": "Entscheidung 6.12.2026"
+    }
+   }
+  },
+  {
+   "term": "177th Marine Division",
+   "kind": "org",
+   "games": [],
+   "targets": {
+    "de": {
+     "text": "117. Marineinfanteriedivision",
+     "status": "fixed",
+     "note": "Entscheidung 6.12.2026: überall 117 (der Film blendet einmal 177th ein, die Dialoge sagen 117th)"
+    }
+   }
+  },
+  {
+   "term": "474th Special Operations Fleet",
+   "kind": "org",
+   "games": [],
+   "targets": {
+    "de": {
+     "text": "474. Spezialoperationsflotte",
+     "status": "fixed",
+     "note": "Entscheidung 5.12.2026"
+    }
+   }
+  },
+  {
+   "term": "A.G.W.S.",
+   "kind": "tech",
+   "games": [],
+   "targets": {
+    "de": {
+     "text": "A.G.W.S.",
+     "status": "proposed",
+     "note": "Akronym bleibt; Auflösung im Skript nicht verifiziert.",
+     "evidence": "own"
+    }
+   }
+  },
+  {
+   "term": "A.G.W.S. hangar",
+   "kind": "term",
+   "games": [
+    "ep1"
+   ],
+   "targets": {
+    "de": {
+     "text": "A.G.W.S.-Hangar",
+     "status": "proposed",
+     "note": "Agenten-Vorschlag aus den Übersetzungsnotizen, im Text einheitlich verwendet (5.12.2026)"
+    }
+   }
+  },
+  {
+   "term": "A.I.",
+   "kind": "term",
+   "games": [
+    "ep1"
+   ],
+   "targets": {
+    "de": {
+     "text": "KI",
+     "status": "proposed",
+     "note": "Agenten-Vorschlag aus den Übersetzungsnotizen, im Text einheitlich verwendet (5.12.2026)"
+    }
+   }
+  },
+  {
+   "term": "A.I. double",
+   "kind": "term",
+   "games": [
+    "ep1"
+   ],
+   "targets": {
+    "de": {
+     "text": "KI-Double",
+     "status": "proposed",
+     "note": "Agenten-Vorschlag aus den Übersetzungsnotizen, im Text einheitlich verwendet (5.12.2026)"
+    }
+   }
+  },
+  {
+   "term": "Abyss",
+   "kind": "place",
+   "games": [],
+   "targets": {
+    "de": {
+     "text": "Abyss",
+     "status": "fixed",
+     "note": "Entscheidung 5.12.2026: Eigenname (Doppel-Schwarzes-Loch bei Alt-Miltia), der Abyss. Bildlich 'an abyss' = Abgrund"
+    }
+   }
+  },
+  {
+   "term": "Accessories",
+   "kind": "gameplay",
+   "games": [],
+   "targets": {
+    "de": {
+     "text": "Zubehör",
+     "status": "fixed",
+     "note": "Entscheidung 5.12.2026. Großgeschrieben = Menübegriff; das Alltagswort (accessory) frei übersetzen",
+     "forms": [
+      "Zubeh."
+     ]
+    }
+   }
+  },
+  {
+   "term": "Accessory",
+   "kind": "gameplay",
+   "games": [],
+   "targets": {
+    "de": {
+     "text": "Zubehör",
+     "status": "fixed",
+     "note": "Entscheidung 5.12.2026: auch in Beschreibungen, nicht 'Accessoire'. Großgeschrieben = Menübegriff; das Alltagswort (accessory) frei übersetzen",
+     "forms": [
+      "Zubeh."
+     ]
+    }
+   }
+  },
+  {
+   "term": "Adjust Phase",
+   "kind": "term",
+   "games": [
+    "ep1"
+   ],
+   "targets": {
+    "de": {
+     "text": "Abwurfphase",
+     "status": "proposed",
+     "note": "Agenten-Vorschlag aus den Übersetzungsnotizen, im Text einheitlich verwendet (5.12.2026)"
+    }
+   }
+  },
+  {
+   "term": "AGL",
+   "kind": "ui",
+   "games": [],
+   "targets": {
+    "de": {
+     "text": "AGI",
+     "status": "fixed",
+     "note": "Agilität. Entscheidung 5.12.2026: deutsche Werte-Kürzel ohne Umlaut (Tag-Font kann kein Ä/Ö/Ü), E steht wie im Original für Äther; gilt auch für das A.G.W.S.",
+     "evidence": "own",
+     "forms": [
+      "Agi"
+     ]
+    }
+   }
+  },
+  {
+   "term": "Allen",
+   "kind": "name",
+   "games": [],
+   "targets": {
+    "de": {
+     "text": "Allen",
+     "status": "proposed",
+     "note": "Eigenname, Vorschlag: unverändert"
+    }
+   },
+   "note": "speaker label, 36 uses",
+   "seeded": true
+  },
+  {
+   "term": "Anti-Gnosis Humanoid Fighting System",
+   "kind": "term",
+   "games": [
+    "ep1"
+   ],
+   "targets": {
+    "de": {
+     "text": "humanoides Anti-Gnosis-Kampfsystem",
+     "status": "proposed",
+     "note": "Agenten-Vorschlag aus den Übersetzungsnotizen, im Text einheitlich verwendet (5.12.2026)"
+    }
+   }
+  },
+  {
+   "term": "anti-intruder program",
+   "kind": "term",
+   "games": [
+    "ep1"
+   ],
+   "targets": {
+    "de": {
+     "text": "Schutzprogramm gegen Eindringlinge",
+     "status": "proposed",
+     "note": "Agenten-Vorschlag aus den Übersetzungsnotizen, im Text einheitlich verwendet (5.12.2026)"
+    }
+   }
+  },
+  {
+   "term": "archetype",
+   "kind": "term",
+   "games": [
+    "ep1"
+   ],
+   "targets": {
+    "de": {
+     "text": "Archetyp",
+     "status": "proposed",
+     "note": "Agenten-Vorschlag aus den Übersetzungsnotizen, im Text einheitlich verwendet (5.12.2026)"
+    }
+   }
+  },
+  {
+   "term": "Ariadne",
+   "kind": "term",
+   "games": [],
+   "targets": {
+    "de": {
+     "text": "Ariadne",
+     "status": "proposed",
+     "note": "Bereinigung 5.12.2026: so von den Agenten verwendet"
+    }
+   }
+  },
+  {
+   "term": "Ariadne Flower",
+   "kind": "term",
+   "games": [
+    "ep1"
+   ],
+   "targets": {
+    "de": {
+     "text": "Ariadne-Blume",
+     "status": "proposed",
+     "note": "Agenten-Vorschlag aus den Übersetzungsnotizen, im Text einheitlich verwendet (5.12.2026)"
+    }
+   }
+  },
+  {
+   "term": "Armor Failure",
+   "kind": "term",
+   "games": [
+    "ep1"
+   ],
+   "targets": {
+    "de": {
+     "text": "Panzerdefekt",
+     "status": "proposed",
+     "note": "Agenten-Vorschlag aus den Übersetzungsnotizen, im Text einheitlich verwendet (5.12.2026)"
+    }
+   }
+  },
+  {
+   "term": "Armory Key",
+   "kind": "term",
+   "games": [
+    "ep1"
+   ],
+   "targets": {
+    "de": {
+     "text": "Waffenkammerschlüssel",
+     "status": "proposed",
+     "note": "Agenten-Vorschlag aus den Übersetzungsnotizen, im Text einheitlich verwendet (5.12.2026)"
+    }
+   }
+  },
+  {
+   "term": "Assistant Chief",
+   "kind": "title",
+   "games": [],
+   "targets": {
+    "de": {
+     "text": "Stellvertreter",
+     "forms": [
+      "stellvertretender Chefingenieur",
+      "Stellvertreters",
+      "Stellvertreterin"
+     ],
+     "status": "proposed",
+     "note": "Allens Stelle (Assistant Chief Engineer). So von den Agenten verwendet"
+    }
+   }
+  },
+  {
+   "term": "Assistant Scott",
+   "kind": "label",
+   "games": [],
+   "targets": {
+    "de": {
+     "text": "Assistent Scott",
+     "status": "proposed",
+     "note": "Bereinigung 5.12.2026: so von den Agenten verwendet"
+    }
+   },
+   "note": "speaker label, 3 uses"
+  },
+  {
+   "term": "Assistant Scott's Voice",
+   "kind": "label",
+   "games": [],
+   "targets": {
+    "de": {
+     "text": "Stimme von Assistent Scott",
+     "status": "proposed",
+     "note": "Bereinigung 5.12.2026: so von den Agenten verwendet"
+    }
+   },
+   "note": "speaker label, 1 uses"
+  },
+  {
+   "term": "Attack Points (AP)",
+   "kind": "term",
+   "games": [
+    "ep1"
+   ],
+   "targets": {
+    "de": {
+     "text": "Aktionspunkte",
+     "status": "proposed",
+     "note": "Agenten-Vorschlag aus den Übersetzungsnotizen, im Text einheitlich verwendet (5.12.2026)"
+    }
+   }
+  },
+  {
+   "term": "Attract Inhibitor",
+   "kind": "term",
+   "games": [
+    "ep1"
+   ],
+   "targets": {
+    "de": {
+     "text": "Anziehungshemmer",
+     "status": "proposed",
+     "note": "Agenten-Vorschlag aus den Übersetzungsnotizen, im Text einheitlich verwendet (5.12.2026)"
+    }
+   }
+  },
+  {
+   "term": "Auto-Tech",
+   "kind": "term",
+   "games": [
+    "ep1"
+   ],
+   "targets": {
+    "de": {
+     "text": "Auto-Tech",
+     "status": "proposed",
+     "note": "Agenten-Vorschlag aus den Übersetzungsnotizen, im Text einheitlich verwendet (5.12.2026)"
+    }
+   }
+  },
+  {
+   "term": "Auto-Techs",
+   "kind": "term",
+   "games": [
+    "ep1"
+   ],
+   "targets": {
+    "de": {
+     "text": "Auto-Techs",
+     "status": "proposed",
+     "note": "Agenten-Vorschlag aus den Übersetzungsnotizen, im Text einheitlich verwendet (5.12.2026)"
+    }
+   }
+  },
+  {
+   "term": "Autonomous Combat Terminal",
+   "kind": "term",
+   "games": [
+    "ep1"
+   ],
+   "targets": {
+    "de": {
+     "text": "autonomes Kampfterminal",
+     "status": "proposed",
+     "note": "Agenten-Vorschlag aus den Übersetzungsnotizen, im Text einheitlich verwendet (5.12.2026)"
+    }
+   }
+  },
+  {
+   "term": "Auxiliary",
+   "kind": "term",
+   "games": [
+    "ep1"
+   ],
+   "targets": {
+    "de": {
+     "text": "Extras",
+     "status": "proposed",
+     "note": "Agenten-Vorschlag aus den Übersetzungsnotizen, im Text einheitlich verwendet (5.12.2026)"
+    }
+   }
+  },
+  {
+   "term": "Axle",
+   "kind": "name",
+   "games": [],
+   "targets": {
+    "de": {
+     "text": "Axle",
+     "status": "proposed",
+     "note": "Eigenname, Vorschlag: unverändert"
+    }
+   },
+   "note": "speaker label, 2 uses",
+   "seeded": true
+  },
+  {
+   "term": "Back Toss",
+   "kind": "term",
+   "games": [
+    "ep1"
+   ],
+   "targets": {
+    "de": {
+     "text": "Rückwurf",
+     "status": "proposed",
+     "note": "Agenten-Vorschlag aus den Übersetzungsnotizen, im Text einheitlich verwendet (5.12.2026)"
+    }
+   }
+  },
+  {
+   "term": "Basil",
+   "kind": "name",
+   "games": [],
+   "targets": {
+    "de": {
+     "text": "Basil",
+     "status": "proposed",
+     "note": "Eigenname, Vorschlag: unverändert"
+    }
+   },
+   "note": "speaker label, 1 uses",
+   "seeded": true
+  },
+  {
+   "term": "battering ram / ram (Schiff)",
+   "kind": "term",
+   "games": [
+    "ep1"
+   ],
+   "targets": {
+    "de": {
+     "text": "Rammsporn",
+     "status": "proposed",
+     "note": "Agenten-Vorschlag aus den Übersetzungsnotizen, im Text einheitlich verwendet (5.12.2026)"
+    }
+   }
+  },
+  {
+   "term": "Battle Card",
+   "kind": "term",
+   "games": [
+    "ep1"
+   ],
+   "targets": {
+    "de": {
+     "text": "Kampfkarte",
+     "status": "proposed",
+     "note": "Agenten-Vorschlag aus den Übersetzungsnotizen, im Text einheitlich verwendet (5.12.2026)"
+    }
+   }
+  },
+  {
+   "term": "Battle Free Gate Vessel",
+   "kind": "term",
+   "games": [
+    "ep1"
+   ],
+   "targets": {
+    "de": {
+     "text": "Free-Gate-Kampfschiff",
+     "status": "proposed",
+     "note": "Agenten-Vorschlag aus den Übersetzungsnotizen, im Text einheitlich verwendet (5.12.2026)"
+    }
+   }
+  },
+  {
+   "term": "Battlefield",
+   "kind": "term",
+   "games": [
+    "ep1"
+   ],
+   "targets": {
+    "de": {
+     "text": "Kampffeld",
+     "status": "proposed",
+     "note": "Agenten-Vorschlag aus den Übersetzungsnotizen, im Text einheitlich verwendet (5.12.2026)"
+    }
+   }
+  },
+  {
+   "term": "Boost",
+   "kind": "gameplay",
+   "games": [],
+   "targets": {
+    "de": {
+     "text": "Boost",
+     "status": "proposed",
+     "note": "Anglizismus, im Spielkontext üblich.",
+     "evidence": "own"
+    }
+   }
+  },
+  {
+   "term": "bulkhead",
+   "kind": "term",
+   "games": [
+    "ep1"
+   ],
+   "targets": {
+    "de": {
+     "text": "Schott",
+     "status": "proposed",
+     "note": "Agenten-Vorschlag aus den Übersetzungsnotizen, im Text einheitlich verwendet (5.12.2026)"
+    }
+   }
+  },
+  {
+   "term": "Bunnie",
+   "kind": "name",
+   "games": [],
+   "targets": {
+    "de": {
+     "text": "Bunnie",
+     "status": "proposed",
+     "note": "Eigenname, Vorschlag: unverändert"
+    }
+   },
+   "note": "speaker label, 2 uses",
+   "seeded": true
+  },
+  {
+   "term": "Callahan",
+   "kind": "name",
+   "games": [],
+   "targets": {
+    "de": {
+     "text": "Callahan",
+     "status": "proposed",
+     "note": "Eigenname, Vorschlag: unverändert"
+    }
+   },
+   "note": "speaker label, 1 uses",
+   "seeded": true
+  },
+  {
+   "term": "Captain",
+   "kind": "title",
+   "games": [],
+   "targets": {
+    "de": {
+     "text": "Kapitän",
+     "status": "fixed",
+     "note": "Entscheidung 5.12.2026: Dienstgrade deutsch (Marine-Dienstgrade der Bundeswehr), siehe research/dienstgrade.md. Anrede „Kapitän“ / „Herr Kapitän“. Frachterkapitän Matthews (Elsa): Crew sagt umgangssprachlich „Käpt'n“.",
+     "evidence": "own",
+     "forms": [
+      "Kapitäns",
+      "Käpt'n"
+     ]
+    }
+   }
+  },
+  {
+   "term": "Card Box",
+   "kind": "term",
+   "games": [
+    "ep1"
+   ],
+   "targets": {
+    "de": {
+     "text": "Kartenbox",
+     "status": "proposed",
+     "note": "Agenten-Vorschlag aus den Übersetzungsnotizen, im Text einheitlich verwendet (5.12.2026)"
+    }
+   }
+  },
+  {
+   "term": "Card Game",
+   "kind": "term",
+   "games": [
+    "ep1"
+   ],
+   "targets": {
+    "de": {
+     "text": "Kartenspiel",
+     "status": "proposed",
+     "note": "Agenten-Vorschlag aus den Übersetzungsnotizen, im Text einheitlich verwendet (5.12.2026)"
+    }
+   }
+  },
+  {
+   "term": "Card No. 3",
+   "kind": "term",
+   "games": [
+    "ep1"
+   ],
+   "targets": {
+    "de": {
+     "text": "Karte Nr. 3",
+     "status": "proposed",
+     "note": "Agenten-Vorschlag aus den Übersetzungsnotizen, im Text einheitlich verwendet (5.12.2026)"
+    }
+   }
+  },
+  {
+   "term": "Card Pack",
+   "kind": "term",
+   "games": [
+    "ep1"
+   ],
+   "targets": {
+    "de": {
+     "text": "Kartenpack",
+     "status": "proposed",
+     "note": "Agenten-Vorschlag aus den Übersetzungsnotizen, im Text einheitlich verwendet (5.12.2026)"
+    }
+   }
+  },
+  {
+   "term": "Card Pack #…",
+   "kind": "term",
+   "games": [
+    "ep1"
+   ],
+   "targets": {
+    "de": {
+     "text": "Kartenpack …",
+     "status": "proposed",
+     "note": "Agenten-Vorschlag aus den Übersetzungsnotizen, im Text einheitlich verwendet (5.12.2026)"
+    }
+   }
+  },
+  {
+   "term": "Caspase",
+   "kind": "name",
+   "games": [],
+   "targets": {
+    "de": {
+     "text": "Caspase",
+     "status": "proposed",
+     "note": "Eigenname, Vorschlag: unverändert"
+    }
+   },
+   "note": "speaker label, 1 uses",
+   "seeded": true
+  },
+  {
+   "term": "catapult deck",
+   "kind": "term",
+   "games": [
+    "ep1"
+   ],
+   "targets": {
+    "de": {
+     "text": "Katapultdeck",
+     "status": "proposed",
+     "note": "Agenten-Vorschlag aus den Übersetzungsnotizen, im Text einheitlich verwendet (5.12.2026)"
+    }
+   }
+  },
+  {
+   "term": "Cathedral Ship",
+   "kind": "term",
+   "games": [
+    "ep1"
+   ],
+   "targets": {
+    "de": {
+     "text": "Kathedralenschiff",
+     "status": "proposed",
+     "note": "Agenten-Vorschlag aus den Übersetzungsnotizen, im Text einheitlich verwendet (5.12.2026)"
+    }
+   }
+  },
+  {
+   "term": "central elevator",
+   "kind": "term",
+   "games": [
+    "ep1"
+   ],
+   "targets": {
+    "de": {
+     "text": "zentraler Aufzug",
+     "status": "proposed",
+     "note": "Agenten-Vorschlag aus den Übersetzungsnotizen, im Text einheitlich verwendet (5.12.2026)"
+    }
+   }
+  },
+  {
+   "term": "chaos",
+   "kind": "name",
+   "games": [],
+   "targets": {
+    "de": {
+     "text": "chaos",
+     "status": "proposed",
+     "note": "Eigenname, Vorschlag: unverändert"
+    }
+   },
+   "note": "speaker label, 30 uses",
+   "seeded": true
+  },
+  {
+   "term": "Cherenkov",
+   "kind": "name",
+   "games": [],
+   "targets": {
+    "de": {
+     "text": "Cherenkov",
+     "status": "proposed",
+     "note": "Eigenname, Vorschlag: unverändert"
+    }
+   },
+   "note": "speaker label, 16 uses",
+   "seeded": true
+  },
+  {
+   "term": "Chief",
+   "kind": "title",
+   "games": [],
+   "targets": {
+    "de": {
+     "text": "Chefin",
+     "status": "fixed",
+     "note": "Entscheidung 5.12.2026. Nur als Anrede durch ihr Team (98x, Allen 45x): 'Chefin, haben Sie kurz Zeit?' / 'Ch… Chefin!'. Titel: 'Chief Uzuki' = Chefingenieurin Uzuki, 'Chief Engineer' = Chefingenieurin.",
+     "evidence": "own"
+    }
+   }
+  },
+  {
+   "term": "Chief Engineer",
+   "kind": "title",
+   "games": [],
+   "targets": {
+    "de": {
+     "text": "Chefingenieurin",
+     "status": "proposed",
+     "note": "Shions offizielle Stelle im KOS-MOS-Projekt (6x); 'Assistant Chief Engineer' = stellvertretende Chefingenieurin."
+    }
+   }
+  },
+  {
+   "term": "Chief Navigator",
+   "kind": "title",
+   "games": [],
+   "targets": {
+    "de": {
+     "text": "Erster Navigator",
+     "status": "proposed",
+     "note": "Entscheidung 5.12.2026: Dienstgrade deutsch (Marine-Dienstgrade der Bundeswehr), siehe research/dienstgrade.md. Dienststellung."
+    }
+   }
+  },
+  {
+   "term": "Chief Uzuki",
+   "kind": "title",
+   "games": [],
+   "targets": {
+    "de": {
+     "text": "Chefingenieurin Uzuki",
+     "forms": [
+      "Frau Uzuki"
+     ],
+     "status": "proposed",
+     "note": "Titel durch Soldaten, Crew, Bordansage (10x): förmlich, nicht 'Chefin Uzuki'. In knappen Zeilen auch 'Frau Uzuki'."
+    }
+   },
+   "note": "6 occurrences (seeded, check if it is a real term)",
+   "seeded": true
+  },
+  {
+   "term": "City Area",
+   "kind": "term",
+   "games": [
+    "ep1"
+   ],
+   "targets": {
+    "de": {
+     "text": "Stadtgebiet",
+     "status": "proposed",
+     "note": "Agenten-Vorschlag aus den Übersetzungsnotizen, im Text einheitlich verwendet (5.12.2026)"
+    }
+   }
+  },
+  {
+   "term": "City Sector",
+   "kind": "term",
+   "games": [
+    "ep1"
+   ],
+   "targets": {
+    "de": {
+     "text": "Stadtsektor",
+     "status": "proposed",
+     "note": "Agenten-Vorschlag aus den Übersetzungsnotizen, im Text einheitlich verwendet (5.12.2026)"
+    }
+   }
+  },
+  {
+   "term": "Co-evolution",
+   "kind": "term",
+   "games": [
+    "ep1"
+   ],
+   "targets": {
+    "de": {
+     "text": "Koevolution",
+     "status": "proposed",
+     "note": "Agenten-Vorschlag aus den Übersetzungsnotizen, im Text einheitlich verwendet (5.12.2026)"
+    }
+   }
+  },
+  {
+   "term": "co-generator",
+   "kind": "term",
+   "games": [
+    "ep1"
+   ],
+   "targets": {
+    "de": {
+     "text": "Kogenerator",
+     "status": "proposed",
+     "note": "Agenten-Vorschlag aus den Übersetzungsnotizen, im Text einheitlich verwendet (5.12.2026)"
+    }
+   }
+  },
+  {
+   "term": "Code Disarm (Key) Plug-in",
+   "kind": "term",
+   "games": [
+    "ep1"
+   ],
+   "targets": {
+    "de": {
+     "text": "Entschlüsselungs-Plug-in",
+     "status": "proposed",
+     "note": "Agenten-Vorschlag aus den Übersetzungsnotizen, im Text einheitlich verwendet (5.12.2026)"
+    }
+   }
+  },
+  {
+   "term": "Code Disarm Key Plug-in",
+   "kind": "term",
+   "games": [
+    "ep1"
+   ],
+   "targets": {
+    "de": {
+     "text": "Entschlüsselungs-Plug-in",
+     "status": "proposed",
+     "note": "Agenten-Vorschlag aus den Übersetzungsnotizen, im Text einheitlich verwendet (5.12.2026)"
+    }
+   }
+  },
+  {
+   "term": "Code Disarm Key Support Plug-in",
+   "kind": "term",
+   "games": [
+    "ep1"
+   ],
+   "targets": {
+    "de": {
+     "text": "Entschlüsselungserweiterung",
+     "status": "proposed",
+     "note": "Agenten-Vorschlag aus den Übersetzungsnotizen, im Text einheitlich verwendet (5.12.2026)"
+    }
+   }
+  },
+  {
+   "term": "Coins",
+   "kind": "term",
+   "games": [
+    "ep1"
+   ],
+   "targets": {
+    "de": {
+     "text": "Spielmünzen",
+     "status": "proposed",
+     "note": "Agenten-Vorschlag aus den Übersetzungsnotizen, im Text einheitlich verwendet (5.12.2026)"
+    }
+   }
+  },
+  {
+   "term": "column",
+   "kind": "tech",
+   "games": [],
+   "targets": {
+    "de": {
+     "text": "Säule",
+     "forms": [
+      "Säulen",
+      "Transfersäule",
+      "Transfersäulen",
+      "Säulenzone",
+      "Säulenwand",
+      "Handelssäule"
+     ],
+     "status": "fixed",
+     "note": "Entscheidung 5.12.2026: U.M.N.-Relaispunkte im Hyperraum. Nicht Röhre/Kanal"
+    }
+   },
+   "case": false
+  },
+  {
+   "term": "Combat Intelligence Center",
+   "kind": "term",
+   "games": [
+    "ep1"
+   ],
+   "targets": {
+    "de": {
+     "text": "Gefechtszentrale",
+     "status": "proposed",
+     "note": "Agenten-Vorschlag aus den Übersetzungsnotizen, im Text einheitlich verwendet (5.12.2026)"
+    }
+   }
+  },
+  {
+   "term": "Commander",
+   "kind": "title",
+   "games": [],
+   "targets": {
+    "de": {
+     "text": "Fregattenkapitän",
+     "status": "proposed",
+     "note": "Entscheidung 5.12.2026: Dienstgrade deutsch (Marine-Dienstgrade der Bundeswehr), siehe research/dienstgrade.md. Cherenkov ist Erster Offizier der Woglinde, Dienstgrad Fregattenkapitän. Beschreibend „der Erste Offizier“, als Anrede/vor Namen „Fregattenkapitän“. Nicht „Kommandant“ (= der Kapitän). OFFEN: Anrede-Variante.",
+     "evidence": "own",
+     "forms": [
+      "Fregattenkapitäns",
+      "Erster Offizier",
+      "Ersten Offizier"
+     ]
+    }
+   }
+  },
+  {
+   "term": "Commander Cherenkov",
+   "kind": "title",
+   "games": [],
+   "targets": {
+    "de": {
+     "text": "Fregattenkapitän Cherenkov",
+     "status": "proposed",
+     "note": "Bereinigung 5.12.2026: so von den Agenten verwendet",
+     "forms": [
+      "Herr Fregattenkapitän"
+     ]
+    }
+   }
+  },
+  {
+   "term": "Compass of Order",
+   "kind": "term",
+   "games": [
+    "ep1"
+   ],
+   "targets": {
+    "de": {
+     "text": "Kompass der Ordnung",
+     "status": "proposed",
+     "note": "Agenten-Vorschlag aus den Übersetzungsnotizen, im Text einheitlich verwendet (5.12.2026)"
+    }
+   }
+  },
+  {
+   "term": "Compensator program",
+   "kind": "term",
+   "games": [
+    "ep1"
+   ],
+   "targets": {
+    "de": {
+     "text": "Kompensationsprogramm",
+     "status": "proposed",
+     "note": "Agenten-Vorschlag aus den Übersetzungsnotizen, im Text einheitlich verwendet (5.12.2026)"
+    }
+   }
+  },
+  {
+   "term": "Connection Gear",
+   "kind": "term",
+   "games": [],
+   "targets": {
+    "de": {
+     "text": "Connection Gear",
+     "status": "proposed",
+     "note": "Bereinigung 5.12.2026: so von den Agenten verwendet"
+    }
+   }
+  },
+  {
+   "term": "Contact",
+   "kind": "gameplay",
+   "games": [],
+   "targets": {
+    "de": {
+     "text": "Kontakt (U-DO)",
+     "status": "proposed",
+     "note": "Zusammen mit U-DO; Alternative Kontakt.",
+     "evidence": "own"
+    }
+   }
+  },
+  {
+   "term": "Contact Subcommittee",
+   "kind": "term",
+   "games": [
+    "ep1"
+   ],
+   "targets": {
+    "de": {
+     "text": "Unterausschuss für Kontaktfragen",
+     "status": "proposed",
+     "note": "Agenten-Vorschlag aus den Übersetzungsnotizen, im Text einheitlich verwendet (5.12.2026)"
+    }
+   }
+  },
+  {
+   "term": "counselor",
+   "kind": "term",
+   "games": [
+    "ep1"
+   ],
+   "targets": {
+    "de": {
+     "text": "Facharzt für Realianer",
+     "status": "proposed",
+     "note": "Agenten-Vorschlag aus den Übersetzungsnotizen, im Text einheitlich verwendet (5.12.2026)"
+    }
+   }
+  },
+  {
+   "term": "counterterrorism",
+   "kind": "term",
+   "games": [
+    "ep1"
+   ],
+   "targets": {
+    "de": {
+     "text": "Terrorabwehr",
+     "status": "proposed",
+     "note": "Agenten-Vorschlag aus den Übersetzungsnotizen, im Text einheitlich verwendet (5.12.2026)"
+    }
+   }
+  },
+  {
+   "term": "cross-interference",
+   "kind": "term",
+   "games": [
+    "ep1"
+   ],
+   "targets": {
+    "de": {
+     "text": "Kreuzinterferenz",
+     "status": "proposed",
+     "note": "Agenten-Vorschlag aus den Übersetzungsnotizen, im Text einheitlich verwendet (5.12.2026)"
+    }
+   }
+  },
+  {
+   "term": "Cyber-Combat",
+   "kind": "gameplay",
+   "games": [],
+   "targets": {
+    "de": {
+     "text": "Cyberkampf",
+     "status": "proposed",
+     "note": "Übersetzung; Cyber bleibt.",
+     "evidence": "own"
+    }
+   }
+  },
+  {
+   "term": "Cyborg",
+   "kind": "being",
+   "games": [],
+   "targets": {
+    "de": {
+     "text": "Cyborg",
+     "status": "proposed",
+     "note": "Gängiger deutscher Begriff.",
+     "evidence": "own"
+    }
+   }
+  },
+  {
+   "term": "D.S.S.S.",
+   "kind": "term",
+   "games": [
+    "ep1"
+   ],
+   "targets": {
+    "de": {
+     "text": "D.S.S.S",
+     "status": "proposed",
+     "note": "Agenten-Vorschlag aus den Übersetzungsnotizen, im Text einheitlich verwendet (5.12.2026)"
+    }
+   }
+  },
+  {
+   "term": "Danger",
+   "kind": "label",
+   "games": [],
+   "targets": {
+    "de": {
+     "text": "Gefahr",
+     "status": "proposed",
+     "note": "Bereinigung 5.12.2026: Warnüberschrift (Sprecher-Label), kein Name"
+    }
+   },
+   "note": "speaker label, 1 uses"
+  },
+  {
+   "term": "Dark Scepter",
+   "kind": "term",
+   "games": [
+    "ep1"
+   ],
+   "targets": {
+    "de": {
+     "text": "Dunkelzepter",
+     "status": "proposed",
+     "note": "Agenten-Vorschlag aus den Übersetzungsnotizen, im Text einheitlich verwendet (5.12.2026)"
+    }
+   }
+  },
+  {
+   "term": "Database Plug-in",
+   "kind": "term",
+   "games": [
+    "ep1"
+   ],
+   "targets": {
+    "de": {
+     "text": "Datenbank-Plug-in",
+     "status": "proposed",
+     "note": "Agenten-Vorschlag aus den Übersetzungsnotizen, im Text einheitlich verwendet (5.12.2026)"
+    }
+   }
+  },
+  {
+   "term": "Debako",
+   "kind": "name",
+   "games": [],
+   "targets": {
+    "de": {
+     "text": "Debako",
+     "status": "proposed",
+     "note": "Eigenname, Vorschlag: unverändert"
+    }
+   },
+   "note": "speaker label, 1 uses",
+   "seeded": true
+  },
+  {
+   "term": "Debug Chick",
+   "kind": "debug",
+   "games": [],
+   "targets": {
+    "de": {
+     "text": "Debug Chick",
+     "status": "proposed",
+     "note": "Debug-NPC, im fertigen Spiel nicht sichtbar; bleibt"
+    }
+   },
+   "note": "speaker label, 1 uses"
+  },
+  {
+   "term": "Deck",
+   "kind": "term",
+   "games": [
+    "ep1"
+   ],
+   "targets": {
+    "de": {
+     "text": "Deck",
+     "status": "proposed",
+     "note": "Agenten-Vorschlag aus den Übersetzungsnotizen, im Text einheitlich verwendet (5.12.2026)"
+    }
+   }
+  },
+  {
+   "term": "Decoder",
+   "kind": "gameplay",
+   "games": [],
+   "targets": {
+    "de": {
+     "text": "Decoder",
+     "status": "proposed",
+     "note": "Anglizismus, unverändert.",
+     "evidence": "own"
+    }
+   }
+  },
+  {
+   "term": "DEX",
+   "kind": "ui",
+   "games": [],
+   "targets": {
+    "de": {
+     "text": "GES",
+     "status": "fixed",
+     "note": "Geschick. Entscheidung 5.12.2026: deutsche Werte-Kürzel ohne Umlaut (Tag-Font kann kein Ä/Ö/Ü), E steht wie im Original für Äther",
+     "evidence": "own",
+     "forms": [
+      "Ges"
+     ]
+    }
+   }
+  },
+  {
+   "term": "Dexterity",
+   "kind": "term",
+   "games": [
+    "ep1"
+   ],
+   "targets": {
+    "de": {
+     "text": "Geschick",
+     "status": "proposed",
+     "note": "Agenten-Vorschlag aus den Übersetzungsnotizen, im Text einheitlich verwendet (5.12.2026)"
+    }
+   }
+  },
+  {
+   "term": "DG",
+   "kind": "term",
+   "games": [
+    "ep1"
+   ],
+   "targets": {
+    "de": {
+     "text": "BS",
+     "status": "proposed",
+     "note": "Agenten-Vorschlag aus den Übersetzungsnotizen, im Text einheitlich verwendet (5.12.2026)"
+    }
+   }
+  },
+  {
+   "term": "direct approach",
+   "kind": "term",
+   "games": [
+    "ep1"
+   ],
+   "targets": {
+    "de": {
+     "text": "Direkteinstieg",
+     "status": "proposed",
+     "note": "Agenten-Vorschlag aus den Übersetzungsnotizen, im Text einheitlich verwendet (5.12.2026)"
+    }
+   }
+  },
+  {
+   "term": "Director Gaignun",
+   "kind": "title",
+   "games": [],
+   "targets": {
+    "de": {
+     "text": "Direktor Gaignun",
+     "status": "proposed",
+     "note": "Bereinigung 5.12.2026: so von den Agenten verwendet"
+    }
+   }
+  },
+  {
+   "term": "Disarm Key",
+   "kind": "term",
+   "games": [
+    "ep1"
+   ],
+   "targets": {
+    "de": {
+     "text": "Entriegelungsschlüssel",
+     "status": "proposed",
+     "note": "Agenten-Vorschlag aus den Übersetzungsnotizen, im Text einheitlich verwendet (5.12.2026)"
+    }
+   }
+  },
+  {
+   "term": "dive seat",
+   "kind": "term",
+   "games": [
+    "ep1"
+   ],
+   "targets": {
+    "de": {
+     "text": "Tauchsitz",
+     "status": "proposed",
+     "note": "Agenten-Vorschlag aus den Übersetzungsnotizen, im Text einheitlich verwendet (5.12.2026)"
+    }
+   }
+  },
+  {
+   "term": "Dive Unit",
+   "kind": "term",
+   "games": [
+    "ep1"
+   ],
+   "targets": {
+    "de": {
+     "text": "Taucheinheit",
+     "status": "proposed",
+     "note": "Agenten-Vorschlag aus den Übersetzungsnotizen, im Text einheitlich verwendet (5.12.2026)"
+    }
+   }
+  },
+  {
+   "term": "DME",
+   "kind": "term",
+   "games": [],
+   "targets": {
+    "de": {
+     "text": "DME",
+     "status": "proposed",
+     "note": "Bereinigung 5.12.2026: so von den Agenten verwendet"
+    }
+   }
+  },
+  {
+   "term": "DME addiction",
+   "kind": "term",
+   "games": [
+    "ep1"
+   ],
+   "targets": {
+    "de": {
+     "text": "DME-Sucht",
+     "status": "proposed",
+     "note": "Agenten-Vorschlag aus den Übersetzungsnotizen, im Text einheitlich verwendet (5.12.2026)"
+    }
+   }
+  },
+  {
+   "term": "DME toxicosis",
+   "kind": "term",
+   "games": [
+    "ep1"
+   ],
+   "targets": {
+    "de": {
+     "text": "DME-Vergiftung",
+     "status": "proposed",
+     "note": "Agenten-Vorschlag aus den Übersetzungsnotizen, im Text einheitlich verwendet (5.12.2026)"
+    }
+   }
+  },
+  {
+   "term": "Dock Area Station",
+   "kind": "term",
+   "games": [
+    "ep1"
+   ],
+   "targets": {
+    "de": {
+     "text": "Station im Dockbereich",
+     "status": "proposed",
+     "note": "Agenten-Vorschlag aus den Übersetzungsnotizen, im Text einheitlich verwendet (5.12.2026)"
+    }
+   }
+  },
+  {
+   "term": "Dock Clinic",
+   "kind": "term",
+   "games": [
+    "ep1"
+   ],
+   "targets": {
+    "de": {
+     "text": "Dockklinik",
+     "status": "proposed",
+     "note": "Agenten-Vorschlag aus den Übersetzungsnotizen, im Text einheitlich verwendet (5.12.2026)"
+    }
+   }
+  },
+  {
+   "term": "Dock Colony",
+   "kind": "term",
+   "games": [],
+   "targets": {
+    "de": {
+     "text": "Dockkolonie",
+     "status": "proposed",
+     "note": "Bereinigung 5.12.2026: so von den Agenten verwendet",
+     "forms": [
+      "Dockkolonien"
+     ]
+    }
+   }
+  },
+  {
+   "term": "Double Tech",
+   "kind": "gameplay",
+   "games": [],
+   "targets": {
+    "de": {
+     "text": "Doppeltechnik",
+     "status": "approved",
+     "note": "Ep. II PAL schreibt 'Doppel-Technik'; wir schreiben ohne Bindestrich (Entscheidung 5.12.2026)",
+     "forms": [
+      "Doppeltechniken"
+     ]
+    }
+   }
+  },
+  {
+   "term": "Down Status",
+   "kind": "term",
+   "games": [
+    "ep1"
+   ],
+   "targets": {
+    "de": {
+     "text": "inaktiv",
+     "status": "proposed",
+     "note": "Agenten-Vorschlag aus den Übersetzungsnotizen, im Text einheitlich verwendet (5.12.2026)"
+    }
+   }
+  },
+  {
+   "term": "DPOW",
+   "kind": "ui",
+   "games": [],
+   "targets": {
+    "de": {
+     "text": "ANG",
+     "status": "fixed",
+     "note": "Angriff des A.G.W.S.. Entscheidung 5.12.2026: deutsche A.G.W.S.-Werte ohne Umlaut (Tag-Font)",
+     "evidence": "own",
+     "forms": []
+    }
+   }
+  },
+  {
+   "term": "Drill Angel",
+   "kind": "term",
+   "games": [
+    "ep1"
+   ],
+   "targets": {
+    "de": {
+     "text": "Bohrengel",
+     "status": "proposed",
+     "note": "Agenten-Vorschlag aus den Übersetzungsnotizen, im Text einheitlich verwendet (5.12.2026)"
+    }
+   }
+  },
+  {
+   "term": "Drill Council",
+   "kind": "term",
+   "games": [
+    "ep1"
+   ],
+   "targets": {
+    "de": {
+     "text": "Bohrrat",
+     "status": "proposed",
+     "note": "Agenten-Vorschlag aus den Übersetzungsnotizen, im Text einheitlich verwendet (5.12.2026)"
+    }
+   }
+  },
+  {
+   "term": "drill crane",
+   "kind": "term",
+   "games": [
+    "ep1"
+   ],
+   "targets": {
+    "de": {
+     "text": "Bohrkran",
+     "status": "proposed",
+     "note": "Agenten-Vorschlag aus den Übersetzungsnotizen, im Text einheitlich verwendet (5.12.2026)"
+    }
+   }
+  },
+  {
+   "term": "Drill Key",
+   "kind": "term",
+   "games": [],
+   "targets": {
+    "de": {
+     "text": "Bohrschlüssel",
+     "status": "proposed",
+     "note": "Bereinigung 5.12.2026: so von den Agenten verwendet",
+     "forms": [
+      "Bohrschlüssels"
+     ]
+    }
+   }
+  },
+  {
+   "term": "Drill Passport",
+   "kind": "term",
+   "games": [],
+   "targets": {
+    "de": {
+     "text": "Bohrpass",
+     "status": "proposed",
+     "note": "Bereinigung 5.12.2026: so von den Agenten verwendet",
+     "forms": [
+      "Bohrpasses"
+     ]
+    }
+   }
+  },
+  {
+   "term": "drill strut",
+   "kind": "term",
+   "games": [
+    "ep1"
+   ],
+   "targets": {
+    "de": {
+     "text": "Bohrarm",
+     "status": "proposed",
+     "note": "Agenten-Vorschlag aus den Übersetzungsnotizen, im Text einheitlich verwendet (5.12.2026)"
+    }
+   }
+  },
+  {
+   "term": "Driller Fan",
+   "kind": "label",
+   "games": [],
+   "targets": {
+    "de": {
+     "text": "Bohrspielfan",
+     "status": "proposed",
+     "note": "Bereinigung 5.12.2026: passend zu Bohrspiel/Bohrpass"
+    }
+   },
+   "note": "speaker label, 1 uses"
+  },
+  {
+   "term": "Driller Game",
+   "kind": "term",
+   "games": [],
+   "targets": {
+    "de": {
+     "text": "Bohrspiel",
+     "status": "proposed",
+     "note": "Bereinigung 5.12.2026: so von den Agenten verwendet"
+    }
+   }
+  },
+  {
+   "term": "Drilling Championship",
+   "kind": "term",
+   "games": [
+    "ep1"
+   ],
+   "targets": {
+    "de": {
+     "text": "Bohrmeisterschaft",
+     "status": "proposed",
+     "note": "Agenten-Vorschlag aus den Übersetzungsnotizen, im Text einheitlich verwendet (5.12.2026)"
+    }
+   }
+  },
+  {
+   "term": "dummy protocol",
+   "kind": "term",
+   "games": [
+    "ep1"
+   ],
+   "targets": {
+    "de": {
+     "text": "Dummyprotokoll",
+     "status": "proposed",
+     "note": "Agenten-Vorschlag aus den Übersetzungsnotizen, im Text einheitlich verwendet (5.12.2026)"
+    }
+   }
+  },
+  {
+   "term": "Durandal",
+   "kind": "ship",
+   "games": [],
+   "targets": {
+    "de": {
+     "text": "Durandal",
+     "status": "proposed",
+     "note": "Eigenname; unverändert.",
+     "evidence": "own"
+    }
+   }
+  },
+  {
+   "term": "Durandal Crew Member 1",
+   "kind": "label",
+   "games": [],
+   "targets": {
+    "de": {
+     "text": "Durandal-Crewmitglied 1",
+     "status": "proposed",
+     "note": "Bereinigung 5.12.2026: so von den Agenten verwendet"
+    }
+   },
+   "note": "speaker label, 1 uses"
+  },
+  {
+   "term": "Durandal Crew Member 2",
+   "kind": "label",
+   "games": [],
+   "targets": {
+    "de": {
+     "text": "Durandal-Crewmitglied 2",
+     "status": "proposed",
+     "note": "Bereinigung 5.12.2026: so von den Agenten verwendet"
+    }
+   },
+   "note": "speaker label, 1 uses"
+  },
+  {
+   "term": "Dämmerung",
+   "kind": "ship",
+   "games": [],
+   "targets": {
+    "de": {
+     "text": "Dämmerung",
+     "status": "proposed",
+     "note": "Deutsches Wort als Eigenname; unverändert.",
+     "evidence": "own"
+    }
+   }
+  },
+  {
+   "term": "E Mark",
+   "kind": "term",
+   "games": [
+    "ep1"
+   ],
+   "targets": {
+    "de": {
+     "text": "E-Marke",
+     "status": "proposed",
+     "note": "Agenten-Vorschlag aus den Übersetzungsnotizen, im Text einheitlich verwendet (5.12.2026)"
+    }
+   }
+  },
+  {
+   "term": "E.Pts",
+   "kind": "ui",
+   "games": [],
+   "targets": {
+    "de": {
+     "text": "E.Pkt",
+     "status": "fixed",
+     "note": "Ätherpunkte. Entscheidung 5.12.2026: deutsche Werte-Kürzel ohne Umlaut (Tag-Font kann kein Ä/Ö/Ü), E steht wie im Original für Äther",
+     "evidence": "own",
+     "forms": []
+    }
+   }
+  },
+  {
+   "term": "E.S.",
+   "kind": "tech",
+   "games": [],
+   "targets": {
+    "de": {
+     "text": "E.S.",
+     "status": "approved",
+     "note": "offiziell belegt: Episode II PAL (yosikawa/de/MainMenu.txd)",
+     "evidence": "own"
+    }
+   }
+  },
+  {
+   "term": "EARM",
+   "kind": "ui",
+   "games": [],
+   "targets": {
+    "de": {
+     "text": "EABW",
+     "status": "fixed",
+     "note": "Ätherabwehr (Panzerung). Entscheidung 5.12.2026: deutsche A.G.W.S.-Werte ohne Umlaut (Tag-Font)",
+     "evidence": "own",
+     "forms": []
+    }
+   }
+  },
+  {
+   "term": "EATK",
+   "kind": "ui",
+   "games": [],
+   "targets": {
+    "de": {
+     "text": "EANG",
+     "status": "fixed",
+     "note": "Ätherangriff. Entscheidung 5.12.2026: deutsche Werte-Kürzel ohne Umlaut (Tag-Font kann kein Ä/Ö/Ü), E steht wie im Original für Äther",
+     "evidence": "own",
+     "forms": [
+      "Eang"
+     ]
+    }
+   }
+  },
+  {
+   "term": "EDEF",
+   "kind": "ui",
+   "games": [],
+   "targets": {
+    "de": {
+     "text": "EABW",
+     "status": "fixed",
+     "note": "Ätherabwehr. Entscheidung 5.12.2026: deutsche Werte-Kürzel ohne Umlaut (Tag-Font kann kein Ä/Ö/Ü), E steht wie im Original für Äther",
+     "evidence": "own",
+     "forms": [
+      "Eabw"
+     ]
+    }
+   }
+  },
+  {
+   "term": "electromagnetic floor",
+   "kind": "term",
+   "games": [
+    "ep1"
+   ],
+   "targets": {
+    "de": {
+     "text": "Elektromagnetboden",
+     "status": "proposed",
+     "note": "Agenten-Vorschlag aus den Übersetzungsnotizen, im Text einheitlich verwendet (5.12.2026)"
+    }
+   }
+  },
+  {
+   "term": "electromagnetic net",
+   "kind": "term",
+   "games": [
+    "ep1"
+   ],
+   "targets": {
+    "de": {
+     "text": "elektromagnetisches Netz",
+     "status": "proposed",
+     "note": "Agenten-Vorschlag aus den Übersetzungsnotizen, im Text einheitlich verwendet (5.12.2026)"
+    }
+   }
+  },
+  {
+   "term": "Elsa",
+   "kind": "ship",
+   "games": [],
+   "targets": {
+    "de": {
+     "text": "Elsa",
+     "status": "proposed",
+     "note": "Eigenname; unverändert.",
+     "evidence": "own"
+    }
+   }
+  },
+  {
+   "term": "Emergency Federal Charter",
+   "kind": "term",
+   "games": [
+    "ep1"
+   ],
+   "targets": {
+    "de": {
+     "text": "Notstandscharta der Föderation",
+     "status": "proposed",
+     "note": "Agenten-Vorschlag aus den Übersetzungsnotizen, im Text einheitlich verwendet (5.12.2026)"
+    }
+   }
+  },
+  {
+   "term": "Emergency Override Code",
+   "kind": "term",
+   "games": [
+    "ep1"
+   ],
+   "targets": {
+    "de": {
+     "text": "Notfallcode",
+     "status": "proposed",
+     "note": "Agenten-Vorschlag aus den Übersetzungsnotizen, im Text einheitlich verwendet (5.12.2026)"
+    }
+   }
+  },
+  {
+   "term": "emotion module",
+   "kind": "term",
+   "games": [
+    "ep1"
+   ],
+   "targets": {
+    "de": {
+     "text": "Emotionsmodul",
+     "status": "proposed",
+     "note": "Agenten-Vorschlag aus den Übersetzungsnotizen, im Text einheitlich verwendet (5.12.2026)"
+    }
+   }
+  },
+  {
+   "term": "Encephalon",
+   "kind": "tech",
+   "games": [],
+   "targets": {
+    "de": {
+     "text": "Encephalon",
+     "status": "proposed",
+     "note": "Eigenname; unverändert.",
+     "evidence": "own"
+    }
+   }
+  },
+  {
+   "term": "Encephalon Dive",
+   "kind": "gameplay",
+   "games": [],
+   "targets": {
+    "de": {
+     "text": "Encephalon-Tauchgang",
+     "status": "proposed",
+     "note": "offiziell in Ep. II PAL (Stichprobe research/ep2-de-qualitaet.md), konsistent (auch Encephalon-Tauchingenieur).",
+     "evidence": "own"
+    }
+   }
+  },
+  {
+   "term": "Encephareaks Fair",
+   "kind": "term",
+   "games": [
+    "ep1"
+   ],
+   "targets": {
+    "de": {
+     "text": "Encephareaks-Messe",
+     "status": "proposed",
+     "note": "Agenten-Vorschlag aus den Übersetzungsnotizen, im Text einheitlich verwendet (5.12.2026)"
+    }
+   }
+  },
+  {
+   "term": "Engagement Ring",
+   "kind": "term",
+   "games": [
+    "ep1"
+   ],
+   "targets": {
+    "de": {
+     "text": "Verlobungsring",
+     "status": "proposed",
+     "note": "Agenten-Vorschlag aus den Übersetzungsnotizen, im Text einheitlich verwendet (5.12.2026)"
+    }
+   }
+  },
+  {
+   "term": "enhanced A.I.",
+   "kind": "term",
+   "games": [
+    "ep1"
+   ],
+   "targets": {
+    "de": {
+     "text": "weiterentwickelte KI",
+     "status": "proposed",
+     "note": "Agenten-Vorschlag aus den Übersetzungsnotizen, im Text einheitlich verwendet (5.12.2026)"
+    }
+   }
+  },
+  {
+   "term": "Environmental Bug",
+   "kind": "term",
+   "games": [
+    "ep1"
+   ],
+   "targets": {
+    "de": {
+     "text": "Putzkäfer",
+     "status": "proposed",
+     "note": "Agenten-Vorschlag aus den Übersetzungsnotizen, im Text einheitlich verwendet (5.12.2026)"
+    }
+   }
+  },
+  {
+   "term": "environmental bugs",
+   "kind": "term",
+   "games": [
+    "ep1"
+   ],
+   "targets": {
+    "de": {
+     "text": "Putzkäfer",
+     "status": "proposed",
+     "note": "Agenten-Vorschlag aus den Übersetzungsnotizen, im Text einheitlich verwendet (5.12.2026)"
+    }
+   }
+  },
+  {
+   "term": "Environmental Simulator",
+   "kind": "term",
+   "games": [
+    "ep1"
+   ],
+   "targets": {
+    "de": {
+     "text": "Umgebungssimulator",
+     "status": "proposed",
+     "note": "Agenten-Vorschlag aus den Übersetzungsnotizen, im Text einheitlich verwendet (5.12.2026)"
+    }
+   }
+  },
+  {
+   "term": "EPR com",
+   "kind": "term",
+   "games": [
+    "ep1"
+   ],
+   "targets": {
+    "de": {
+     "text": "EPR-Anruf",
+     "status": "proposed",
+     "note": "Agenten-Vorschlag aus den Übersetzungsnotizen, im Text einheitlich verwendet (5.12.2026)"
+    }
+   }
+  },
+  {
+   "term": "Equip Location",
+   "kind": "term",
+   "games": [
+    "ep1"
+   ],
+   "targets": {
+    "de": {
+     "text": "Montagepunkt",
+     "status": "proposed",
+     "note": "Agenten-Vorschlag aus den Übersetzungsnotizen, im Text einheitlich verwendet (5.12.2026)"
+    }
+   }
+  },
+  {
+   "term": "Erde Kaiser",
+   "kind": "term",
+   "games": [
+    "ep1"
+   ],
+   "targets": {
+    "de": {
+     "text": "Erde Kaiser",
+     "status": "proposed",
+     "note": "Agenten-Vorschlag aus den Übersetzungsnotizen, im Text einheitlich verwendet (5.12.2026)"
+    }
+   }
+  },
+  {
+   "term": "Ether",
+   "kind": "gameplay",
+   "games": [],
+   "targets": {
+    "de": {
+     "text": "Äther",
+     "status": "approved",
+     "note": "offiziell belegt: Episode II PAL (yosikawa/de/MainMenu.txd)",
+     "evidence": "own"
+    }
+   }
+  },
+  {
+   "term": "Ether Pack",
+   "kind": "term",
+   "games": [
+    "ep1"
+   ],
+   "targets": {
+    "de": {
+     "text": "Ätherpack",
+     "status": "proposed",
+     "note": "Agenten-Vorschlag aus den Übersetzungsnotizen, im Text einheitlich verwendet (5.12.2026)"
+    }
+   }
+  },
+  {
+   "term": "Ether Pack S",
+   "kind": "term",
+   "games": [
+    "ep1"
+   ],
+   "targets": {
+    "de": {
+     "text": "Ätherpack S",
+     "status": "proposed",
+     "note": "Agenten-Vorschlag aus den Übersetzungsnotizen, im Text einheitlich verwendet (5.12.2026)"
+    }
+   }
+  },
+  {
+   "term": "Ether Skills",
+   "kind": "gameplay",
+   "games": [],
+   "targets": {
+    "de": {
+     "text": "Ätherfähigkeiten",
+     "status": "approved",
+     "note": "offiziell belegt: Episode II PAL (yosikawa/de/MainMenu.txd)",
+     "evidence": "own"
+    }
+   }
+  },
+  {
+   "term": "EVA",
+   "kind": "ui",
+   "games": [],
+   "targets": {
+    "de": {
+     "text": "AUS",
+     "status": "fixed",
+     "note": "Ausweichen. Entscheidung 5.12.2026: deutsche Werte-Kürzel ohne Umlaut (Tag-Font kann kein Ä/Ö/Ü), E steht wie im Original für Äther",
+     "evidence": "own",
+     "forms": [
+      "Aus"
+     ]
+    }
+   }
+  },
+  {
+   "term": "Evelyn",
+   "kind": "name",
+   "games": [],
+   "targets": {
+    "de": {
+     "text": "Evelyn",
+     "status": "proposed",
+     "note": "Eigenname, Vorschlag: unverändert"
+    }
+   },
+   "note": "speaker label, 1 uses",
+   "seeded": true
+  },
+  {
+   "term": "Event Block",
+   "kind": "term",
+   "games": [
+    "ep1"
+   ],
+   "targets": {
+    "de": {
+     "text": "Ereignisblock",
+     "status": "proposed",
+     "note": "Agenten-Vorschlag aus den Übersetzungsnotizen, im Text einheitlich verwendet (5.12.2026)"
+    }
+   }
+  },
+  {
+   "term": "Event Card",
+   "kind": "term",
+   "games": [
+    "ep1"
+   ],
+   "targets": {
+    "de": {
+     "text": "Ereigniskarte",
+     "status": "proposed",
+     "note": "Agenten-Vorschlag aus den Übersetzungsnotizen, im Text einheitlich verwendet (5.12.2026)"
+    }
+   }
+  },
+  {
+   "term": "Event Slot",
+   "kind": "gameplay",
+   "games": [],
+   "targets": {
+    "de": {
+     "text": "Ereignisplatz",
+     "status": "proposed",
+     "note": "Übersetzung von Slot als Platz.",
+     "evidence": "own"
+    }
+   }
+  },
+  {
+   "term": "EVS (Environmental Simulator)",
+   "kind": "term",
+   "games": [
+    "ep1"
+   ],
+   "targets": {
+    "de": {
+     "text": "EVS",
+     "status": "proposed",
+     "note": "Agenten-Vorschlag aus den Übersetzungsnotizen, im Text einheitlich verwendet (5.12.2026)"
+    }
+   }
+  },
+  {
+   "term": "EVS plate",
+   "kind": "term",
+   "games": [
+    "ep1"
+   ],
+   "targets": {
+    "de": {
+     "text": "EVS-Platte",
+     "status": "proposed",
+     "note": "Agenten-Vorschlag aus den Übersetzungsnotizen, im Text einheitlich verwendet (5.12.2026)"
+    }
+   }
+  },
+  {
+   "term": "Executive Committee",
+   "kind": "term",
+   "games": [
+    "ep1"
+   ],
+   "targets": {
+    "de": {
+     "text": "Exekutivausschuss",
+     "status": "proposed",
+     "note": "Agenten-Vorschlag aus den Übersetzungsnotizen, im Text einheitlich verwendet (5.12.2026)"
+    }
+   }
+  },
+  {
+   "term": "Executive Committee Director",
+   "kind": "title",
+   "games": [],
+   "targets": {
+    "de": {
+     "text": "Vorsitzender des Exekutivausschusses",
+     "forms": [
+      "Vorsitzende des Exekutivausschusses",
+      "Vorsitzenden des Exekutivausschusses"
+     ],
+     "status": "fixed",
+     "note": "Entscheidung 5.12.2026"
+    }
+   }
+  },
+  {
+   "term": "Exhibition",
+   "kind": "term",
+   "games": [
+    "ep1"
+   ],
+   "targets": {
+    "de": {
+     "text": "Freispiel",
+     "status": "proposed",
+     "note": "Agenten-Vorschlag aus den Übersetzungsnotizen, im Text einheitlich verwendet (5.12.2026)"
+    }
+   }
+  },
+  {
+   "term": "faster than light (FTL)",
+   "kind": "term",
+   "games": [
+    "ep1"
+   ],
+   "targets": {
+    "de": {
+     "text": "Überlichtgeschwindigkeit",
+     "status": "proposed",
+     "note": "Agenten-Vorschlag aus den Übersetzungsnotizen, im Text einheitlich verwendet (5.12.2026)"
+    }
+   }
+  },
+  {
+   "term": "Febronia",
+   "kind": "name",
+   "games": [],
+   "targets": {
+    "de": {
+     "text": "Febronia",
+     "status": "proposed",
+     "note": "Eigenname, Vorschlag: unverändert"
+    }
+   },
+   "note": "speaker label, 2 uses",
+   "seeded": true
+  },
+  {
+   "term": "Federation",
+   "kind": "org",
+   "games": [],
+   "targets": {
+    "de": {
+     "text": "Föderation",
+     "status": "proposed",
+     "note": "offiziell in Ep. II PAL (Stichprobe research/ep2-de-qualitaet.md), konsistent.",
+     "evidence": "own"
+    }
+   }
+  },
+  {
+   "term": "Federation Emergency Powers Act",
+   "kind": "term",
+   "games": [
+    "ep1"
+   ],
+   "targets": {
+    "de": {
+     "text": "Notstandsgesetz der Föderation",
+     "status": "proposed",
+     "note": "Agenten-Vorschlag aus den Übersetzungsnotizen, im Text einheitlich verwendet (5.12.2026)"
+    }
+   }
+  },
+  {
+   "term": "Federation Marine Corps",
+   "kind": "term",
+   "games": [
+    "ep1"
+   ],
+   "targets": {
+    "de": {
+     "text": "Föderationsmarineinfanterie",
+     "status": "proposed",
+     "note": "Agenten-Vorschlag aus den Übersetzungsnotizen, im Text einheitlich verwendet (5.12.2026)"
+    }
+   }
+  },
+  {
+   "term": "Federation Navy",
+   "kind": "org",
+   "games": [],
+   "targets": {
+    "de": {
+     "text": "Föderationsmarine",
+     "status": "proposed",
+     "note": "Gängiger deutscher Begriff für militärische Marine der Föderation.",
+     "evidence": "own"
+    }
+   }
+  },
+  {
+   "term": "Federation Police",
+   "kind": "term",
+   "games": [
+    "ep1"
+   ],
+   "targets": {
+    "de": {
+     "text": "Föderationspolizei",
+     "status": "proposed",
+     "note": "Agenten-Vorschlag aus den Übersetzungsnotizen, im Text einheitlich verwendet (5.12.2026)"
+    }
+   }
+  },
+  {
+   "term": "Federation Police Bureau",
+   "kind": "term",
+   "games": [
+    "ep1"
+   ],
+   "targets": {
+    "de": {
+     "text": "Föderationspolizei",
+     "status": "proposed",
+     "note": "Agenten-Vorschlag aus den Übersetzungsnotizen, im Text einheitlich verwendet (5.12.2026)"
+    }
+   }
+  },
+  {
+   "term": "FHP",
+   "kind": "term",
+   "games": [],
+   "targets": {
+    "de": {
+     "text": "SHP",
+     "status": "fixed",
+     "note": "Struktur-HP (Frame HP). Entscheidung 5.12.2026: deutsche A.G.W.S.-Werte ohne Umlaut (Tag-Font)",
+     "evidence": "own",
+     "forms": []
+    }
+   }
+  },
+  {
+   "term": "Fifth Jerusalem",
+   "kind": "term",
+   "games": [
+    "ep1"
+   ],
+   "targets": {
+    "de": {
+     "text": "Fünftes Jerusalem",
+     "status": "proposed",
+     "note": "Agenten-Vorschlag aus den Übersetzungsnotizen, im Text einheitlich verwendet (5.12.2026)"
+    }
+   }
+  },
+  {
+   "term": "First Officer",
+   "kind": "title",
+   "games": [],
+   "targets": {
+    "de": {
+     "text": "Erster Offizier",
+     "status": "proposed",
+     "note": "Entscheidung 5.12.2026: Dienstgrade deutsch (Marine-Dienstgrade der Bundeswehr), siehe research/dienstgrade.md. Dienststellung (Stellvertreter des Kommandanten)."
+    }
+   }
+  },
+  {
+   "term": "First R&D Division",
+   "kind": "org",
+   "games": [],
+   "targets": {
+    "de": {
+     "text": "Erste F&E-Abteilung",
+     "status": "proposed",
+     "note": "F&E ist die deutsche Standardabkürzung für Forschung und Entwicklung.",
+     "evidence": "own"
+    }
+   }
+  },
+  {
+   "term": "Fish Detector",
+   "kind": "term",
+   "games": [
+    "ep1"
+   ],
+   "targets": {
+    "de": {
+     "text": "Fischfinder",
+     "status": "proposed",
+     "note": "Agenten-Vorschlag aus den Übersetzungsnotizen, im Text einheitlich verwendet (5.12.2026)"
+    }
+   }
+  },
+  {
+   "term": "Flosshilde",
+   "kind": "name",
+   "games": [],
+   "targets": {
+    "de": {
+     "text": "Floßhilde",
+     "status": "fixed",
+     "note": "Entscheidung 6.12.2026: überall mit ß"
+    }
+   }
+  },
+  {
+   "term": "Flower Seed",
+   "kind": "term",
+   "games": [
+    "ep1"
+   ],
+   "targets": {
+    "de": {
+     "text": "Blumensamen",
+     "status": "proposed",
+     "note": "Agenten-Vorschlag aus den Übersetzungsnotizen, im Text einheitlich verwendet (5.12.2026)"
+    }
+   }
+  },
+  {
+   "term": "For Debugging",
+   "kind": "debug",
+   "games": [],
+   "targets": {
+    "de": {
+     "text": "For Debugging",
+     "status": "proposed",
+     "note": "Debug-NPC, im fertigen Spiel nicht sichtbar; bleibt"
+    }
+   },
+   "note": "speaker label, 1 uses"
+  },
+  {
+   "term": "fork arm",
+   "kind": "term",
+   "games": [
+    "ep1"
+   ],
+   "targets": {
+    "de": {
+     "text": "Greifarm",
+     "status": "proposed",
+     "note": "Agenten-Vorschlag aus den Übersetzungsnotizen, im Text einheitlich verwendet (5.12.2026)"
+    }
+   }
+  },
+  {
+   "term": "Foundation",
+   "kind": "org",
+   "games": [],
+   "targets": {
+    "de": {
+     "text": "Stiftung",
+     "status": "proposed",
+     "note": "offiziell in Ep. II PAL (Stichprobe research/ep2-de-qualitaet.md), konsistent. Auch der Ort 'the Foundation' = die Stiftung."
+    }
+   },
+   "note": "109 occurrences (seeded, check if it is a real term)",
+   "seeded": true
+  },
+  {
+   "term": "Foundation Robot Academy",
+   "kind": "term",
+   "games": [
+    "ep1"
+   ],
+   "targets": {
+    "de": {
+     "text": "Robotikakademie der Stiftung",
+     "status": "proposed",
+     "note": "Agenten-Vorschlag aus den Übersetzungsnotizen, im Text einheitlich verwendet (5.12.2026)"
+    }
+   }
+  },
+  {
+   "term": "Frame HP",
+   "kind": "term",
+   "games": [
+    "ep1"
+   ],
+   "targets": {
+    "de": {
+     "text": "Struktur-HP",
+     "status": "fixed",
+     "note": "Agenten-Vorschlag aus den Übersetzungsnotizen, im Text einheitlich verwendet (5.12.2026)"
+    }
+   }
+  },
+  {
+   "term": "Free Mode",
+   "kind": "term",
+   "games": [],
+   "targets": {
+    "de": {
+     "text": "freier Modus",
+     "status": "proposed",
+     "note": "Bereinigung 5.12.2026: so von den Agenten verwendet",
+     "forms": [
+      "Freien Modus",
+      "Freier Modus",
+      "freien Modus"
+     ]
+    }
+   }
+  },
+  {
+   "term": "Gaignun",
+   "kind": "name",
+   "games": [],
+   "targets": {
+    "de": {
+     "text": "Gaignun",
+     "status": "proposed",
+     "note": "Eigenname, Vorschlag: unverändert"
+    }
+   },
+   "note": "speaker label, 1 uses",
+   "seeded": true
+  },
+  {
+   "term": "Galaxy Federation",
+   "kind": "org",
+   "games": [],
+   "targets": {
+    "de": {
+     "text": "Galaktische Föderation",
+     "status": "proposed",
+     "note": "offiziell in Ep. II PAL (Stichprobe research/ep2-de-qualitaet.md): galaktische Föderation, Föderationsflotte, -regierung.",
+     "evidence": "own"
+    }
+   }
+  },
+  {
+   "term": "Ganymede class",
+   "kind": "term",
+   "games": [
+    "ep1"
+   ],
+   "targets": {
+    "de": {
+     "text": "Ganymed-Klasse",
+     "status": "proposed",
+     "note": "Agenten-Vorschlag aus den Übersetzungsnotizen, im Text einheitlich verwendet (5.12.2026)"
+    }
+   }
+  },
+  {
+   "term": "Gate",
+   "kind": "tech",
+   "games": [],
+   "targets": {
+    "de": {
+     "text": "Tor",
+     "forms": [
+      "Tore",
+      "Tors",
+      "Toren"
+     ],
+     "status": "fixed",
+     "note": "Entscheidung 5.12.2026: Gate wird deutsch 'Tor' (Transfertor, Torsprung, Toraustritt)"
+    }
+   },
+   "case": false
+  },
+  {
+   "term": "gate jump",
+   "kind": "tech",
+   "games": [],
+   "targets": {
+    "de": {
+     "text": "Torsprung",
+     "status": "fixed",
+     "note": "Entscheidung 5.12.2026: Gate wird deutsch 'Tor'",
+     "forms": [
+      "Torsprünge",
+      "Torsprungs",
+      "das Tor"
+     ]
+    }
+   },
+   "case": false
+  },
+  {
+   "term": "gate out",
+   "kind": "tech",
+   "games": [],
+   "targets": {
+    "de": {
+     "text": "Toraustritt",
+     "status": "fixed",
+     "note": "Entscheidung 5.12.2026: Gate wird deutsch 'Tor'",
+     "forms": [
+      "Toraustritte",
+      "das Tor"
+     ]
+    }
+   },
+   "case": false
+  },
+  {
+   "term": "gate-jump",
+   "kind": "tech",
+   "games": [],
+   "targets": {
+    "de": {
+     "text": "Torsprung",
+     "status": "fixed",
+     "note": "Entscheidung 5.12.2026: Gate wird deutsch 'Tor'"
+    }
+   },
+   "case": false
+  },
+  {
+   "term": "gate-out",
+   "kind": "tech",
+   "games": [],
+   "targets": {
+    "de": {
+     "text": "Toraustritt",
+     "status": "fixed",
+     "note": "Entscheidung 5.12.2026: Gate wird deutsch 'Tor'"
+    }
+   },
+   "case": false
+  },
+  {
+   "term": "gate-outs",
+   "kind": "tech",
+   "games": [],
+   "targets": {
+    "de": {
+     "text": "Toraustritte",
+     "status": "fixed",
+     "note": "Entscheidung 5.12.2026: Gate wird deutsch 'Tor'"
+    }
+   },
+   "case": false
+  },
+  {
+   "term": "gatekeeper",
+   "kind": "term",
+   "games": [
+    "ep1"
+   ],
+   "targets": {
+    "de": {
+     "text": "Torwächter",
+     "status": "proposed",
+     "note": "Agenten-Vorschlag aus den Übersetzungsnotizen, im Text einheitlich verwendet (5.12.2026)"
+    }
+   }
+  },
+  {
+   "term": "Gedalian",
+   "kind": "term",
+   "games": [
+    "ep1"
+   ],
+   "targets": {
+    "de": {
+     "text": "gedalisch",
+     "status": "proposed",
+     "note": "Agenten-Vorschlag aus den Übersetzungsnotizen, im Text einheitlich verwendet (5.12.2026)"
+    }
+   }
+  },
+  {
+   "term": "geocrystal",
+   "kind": "term",
+   "games": [
+    "ep1"
+   ],
+   "targets": {
+    "de": {
+     "text": "Geokristall",
+     "status": "proposed",
+     "note": "Agenten-Vorschlag aus den Übersetzungsnotizen, im Text einheitlich verwendet (5.12.2026)"
+    }
+   }
+  },
+  {
+   "term": "Gnosis",
+   "kind": "being",
+   "games": [],
+   "targets": {
+    "de": {
+     "text": "Gnosis",
+     "status": "proposed",
+     "note": "In deutschen Wikipedia- und Presseartikeln unverändert verwendet; keine offizielle Eindeutschung belegt.",
+     "evidence": "fan",
+     "forms": [
+      "die Gnosis"
+     ]
+    }
+   }
+  },
+  {
+   "term": "Great Joe",
+   "kind": "name",
+   "games": [],
+   "targets": {
+    "de": {
+     "text": "Great Joe",
+     "status": "proposed",
+     "note": "Eigenname, Vorschlag: unverändert"
+    }
+   },
+   "note": "speaker label, 4 uses",
+   "seeded": true
+  },
+  {
+   "term": "Hammer",
+   "kind": "name",
+   "games": [],
+   "targets": {
+    "de": {
+     "text": "Hammer",
+     "status": "proposed",
+     "note": "Eigenname, Vorschlag: unverändert"
+    }
+   },
+   "note": "speaker label, 13 uses",
+   "seeded": true
+  },
+  {
+   "term": "Hand / Ballistic / Spread / Homing",
+   "kind": "term",
+   "games": [
+    "ep1"
+   ],
+   "targets": {
+    "de": {
+     "text": "Nahkampf / Fernkampf / Streuangriff / Direktangriff",
+     "status": "proposed",
+     "note": "Agenten-Vorschlag aus den Übersetzungsnotizen, im Text einheitlich verwendet (5.12.2026)"
+    }
+   }
+  },
+  {
+   "term": "Hardcore Driller",
+   "kind": "label",
+   "games": [],
+   "targets": {
+    "de": {
+     "text": "Bohrprofi",
+     "status": "proposed",
+     "note": "Bereinigung 5.12.2026: passend zu Bohrspiel/Bohrpass"
+    }
+   },
+   "note": "speaker label, 1 uses"
+  },
+  {
+   "term": "Hazardous Area Map",
+   "kind": "term",
+   "games": [
+    "ep1"
+   ],
+   "targets": {
+    "de": {
+     "text": "Gefahrenkarte",
+     "status": "proposed",
+     "note": "Agenten-Vorschlag aus den Übersetzungsnotizen, im Text einheitlich verwendet (5.12.2026)"
+    }
+   }
+  },
+  {
+   "term": "HI Slot",
+   "kind": "term",
+   "games": [
+    "ep1"
+   ],
+   "targets": {
+    "de": {
+     "text": "HI-Platz",
+     "status": "proposed",
+     "note": "Agenten-Vorschlag aus den Übersetzungsnotizen, im Text einheitlich verwendet (5.12.2026)"
+    }
+   }
+  },
+  {
+   "term": "Hilbert Effect",
+   "kind": "tech",
+   "games": [],
+   "targets": {
+    "de": {
+     "text": "Hilbert-Effekt",
+     "status": "proposed",
+     "note": "Eigenname mit Bindestrich nach deutscher Schreibung.",
+     "evidence": "own"
+    }
+   }
+  },
+  {
+   "term": "Hilbert wave",
+   "kind": "term",
+   "games": [
+    "ep1"
+   ],
+   "targets": {
+    "de": {
+     "text": "Hilbert-Welle",
+     "status": "proposed",
+     "note": "Agenten-Vorschlag aus den Übersetzungsnotizen, im Text einheitlich verwendet (5.12.2026)"
+    }
+   }
+  },
+  {
+   "term": "Holgar",
+   "kind": "name",
+   "games": [],
+   "targets": {
+    "de": {
+     "text": "Holgar",
+     "status": "proposed",
+     "note": "Eigenname, Vorschlag: unverändert"
+    }
+   },
+   "note": "speaker label, 3 uses",
+   "seeded": true
+  },
+  {
+   "term": "Hollyanna",
+   "kind": "name",
+   "games": [],
+   "targets": {
+    "de": {
+     "text": "Hollyanna",
+     "status": "proposed",
+     "note": "Eigenname, Vorschlag: unverändert"
+    }
+   },
+   "note": "speaker label, 1 uses",
+   "seeded": true
+  },
+  {
+   "term": "Hunter Goggle",
+   "kind": "term",
+   "games": [
+    "ep1"
+   ],
+   "targets": {
+    "de": {
+     "text": "Jagdbrille",
+     "status": "proposed",
+     "note": "Agenten-Vorschlag aus den Übersetzungsnotizen, im Text einheitlich verwendet (5.12.2026)"
+    }
+   }
+  },
+  {
+   "term": "Hyams Group",
+   "kind": "term",
+   "games": [
+    "ep1"
+   ],
+   "targets": {
+    "de": {
+     "text": "Hyams-Gruppe",
+     "status": "proposed",
+     "note": "Agenten-Vorschlag aus den Übersetzungsnotizen, im Text einheitlich verwendet (5.12.2026)"
+    }
+   }
+  },
+  {
+   "term": "hyperspace column",
+   "kind": "term",
+   "games": [
+    "ep1"
+   ],
+   "targets": {
+    "de": {
+     "text": "Hyperraumkanal",
+     "status": "proposed",
+     "note": "Agenten-Vorschlag aus den Übersetzungsnotizen, im Text einheitlich verwendet (5.12.2026)"
+    }
+   }
+  },
+  {
+   "term": "imaginary machine",
+   "kind": "term",
+   "games": [
+    "ep1"
+   ],
+   "targets": {
+    "de": {
+     "text": "Imaginärrechner",
+     "status": "proposed",
+     "note": "Agenten-Vorschlag aus den Übersetzungsnotizen, im Text einheitlich verwendet (5.12.2026)"
+    }
+   }
+  },
+  {
+   "term": "Imaginary machine cluster",
+   "kind": "term",
+   "games": [
+    "ep1"
+   ],
+   "targets": {
+    "de": {
+     "text": "Imaginärcluster",
+     "status": "proposed",
+     "note": "Agenten-Vorschlag aus den Übersetzungsnotizen, im Text einheitlich verwendet (5.12.2026)"
+    }
+   }
+  },
+  {
+   "term": "Imaginary processor",
+   "kind": "term",
+   "games": [
+    "ep1"
+   ],
+   "targets": {
+    "de": {
+     "text": "Imaginärprozessor",
+     "status": "proposed",
+     "note": "Agenten-Vorschlag aus den Übersetzungsnotizen, im Text einheitlich verwendet (5.12.2026)"
+    }
+   }
+  },
+  {
+   "term": "imaginary realm",
+   "kind": "term",
+   "games": [
+    "ep1"
+   ],
+   "targets": {
+    "de": {
+     "text": "imaginärer Raum",
+     "status": "proposed",
+     "note": "Agenten-Vorschlag aus den Übersetzungsnotizen, im Text einheitlich verwendet (5.12.2026)"
+    }
+   }
+  },
+  {
+   "term": "Imaginary Space",
+   "kind": "term",
+   "games": [
+    "ep1"
+   ],
+   "targets": {
+    "de": {
+     "text": "Simulationsraum",
+     "status": "proposed",
+     "note": "Agenten-Vorschlag aus den Übersetzungsnotizen, im Text einheitlich verwendet (5.12.2026)"
+    }
+   }
+  },
+  {
+   "term": "Immigrant Fleet",
+   "kind": "org",
+   "games": [],
+   "targets": {
+    "de": {
+     "text": "Immigrantenflotte",
+     "status": "proposed",
+     "note": "offiziell in Ep. II PAL (Stichprobe research/ep2-de-qualitaet.md), konsistent.",
+     "evidence": "own"
+    }
+   }
+  },
+  {
+   "term": "Inference Machine",
+   "kind": "term",
+   "games": [
+    "ep1"
+   ],
+   "targets": {
+    "de": {
+     "text": "Inferenzmaschine",
+     "status": "proposed",
+     "note": "Agenten-Vorschlag aus den Übersetzungsnotizen, im Text einheitlich verwendet (5.12.2026)"
+    }
+   }
+  },
+  {
+   "term": "Information",
+   "kind": "label",
+   "games": [],
+   "targets": {
+    "de": {
+     "text": "Information",
+     "status": "proposed",
+     "note": "Sprecher-Label (Auskunft). Im Fließtext normal übersetzen (Auskunft, Information)"
+    }
+   },
+   "note": "speaker label, 2 uses"
+  },
+  {
+   "term": "Information Board",
+   "kind": "term",
+   "games": [
+    "ep1"
+   ],
+   "targets": {
+    "de": {
+     "text": "Infotafel",
+     "status": "proposed",
+     "note": "Agenten-Vorschlag aus den Übersetzungsnotizen, im Text einheitlich verwendet (5.12.2026)"
+    }
+   }
+  },
+  {
+   "term": "interlink",
+   "kind": "term",
+   "games": [
+    "ep1"
+   ],
+   "targets": {
+    "de": {
+     "text": "Gedankenvernetzung",
+     "status": "proposed",
+     "note": "Agenten-Vorschlag aus den Übersetzungsnotizen, im Text einheitlich verwendet (5.12.2026)"
+    }
+   }
+  },
+  {
+   "term": "Investigations Unit",
+   "kind": "term",
+   "games": [
+    "ep1"
+   ],
+   "targets": {
+    "de": {
+     "text": "Untersuchungseinheit",
+     "status": "proposed",
+     "note": "Agenten-Vorschlag aus den Übersetzungsnotizen, im Text einheitlich verwendet (5.12.2026)"
+    }
+   }
+  },
+  {
+   "term": "Investment amount",
+   "kind": "term",
+   "games": [
+    "ep1"
+   ],
+   "targets": {
+    "de": {
+     "text": "Anlagebetrag",
+     "status": "proposed",
+     "note": "Agenten-Vorschlag aus den Übersetzungsnotizen, im Text einheitlich verwendet (5.12.2026)"
+    }
+   }
+  },
+  {
+   "term": "Iron 3",
+   "kind": "term",
+   "games": [
+    "ep1"
+   ],
+   "targets": {
+    "de": {
+     "text": "Eiserne Drei",
+     "status": "proposed",
+     "note": "Agenten-Vorschlag aus den Übersetzungsnotizen, im Text einheitlich verwendet (5.12.2026)"
+    }
+   }
+  },
+  {
+   "term": "Iron Fist",
+   "kind": "term",
+   "games": [
+    "ep1"
+   ],
+   "targets": {
+    "de": {
+     "text": "Eiserne Faust",
+     "status": "proposed",
+     "note": "Agenten-Vorschlag aus den Übersetzungsnotizen, im Text einheitlich verwendet (5.12.2026)"
+    }
+   }
+  },
+  {
+   "term": "Iron Man",
+   "kind": "term",
+   "games": [
+    "ep1"
+   ],
+   "targets": {
+    "de": {
+     "text": "Eiserner Mann",
+     "status": "proposed",
+     "note": "Agenten-Vorschlag aus den Übersetzungsnotizen, im Text einheitlich verwendet (5.12.2026)"
+    }
+   }
+  },
+  {
+   "term": "Isolation Area",
+   "kind": "term",
+   "games": [
+    "ep1"
+   ],
+   "targets": {
+    "de": {
+     "text": "Isolierbereich",
+     "status": "proposed",
+     "note": "Agenten-Vorschlag aus den Übersetzungsnotizen, im Text einheitlich verwendet (5.12.2026)"
+    }
+   }
+  },
+  {
+   "term": "Item",
+   "kind": "gameplay",
+   "games": [],
+   "targets": {
+    "de": {
+     "text": "Objekt",
+     "forms": [
+      "Objekte",
+      "Objekts",
+      "Objekten"
+     ],
+     "status": "approved",
+     "note": "offiziell belegt: Episode II PAL (yosikawa/de/MainMenu.txd) (Items -> Objekte)"
+    }
+   }
+  },
+  {
+   "term": "Janice",
+   "kind": "name",
+   "games": [],
+   "targets": {
+    "de": {
+     "text": "Janice",
+     "status": "proposed",
+     "note": "Eigenname, Vorschlag: unverändert"
+    }
+   },
+   "note": "speaker label, 1 uses",
+   "seeded": true
+  },
+  {
+   "term": "Jank",
+   "kind": "name",
+   "games": [],
+   "targets": {
+    "de": {
+     "text": "Jank",
+     "status": "proposed",
+     "note": "Eigenname, Vorschlag: unverändert"
+    }
+   },
+   "note": "speaker label, 1 uses",
+   "seeded": true
+  },
+  {
+   "term": "John Bell",
+   "kind": "name",
+   "games": [],
+   "targets": {
+    "de": {
+     "text": "John Bell",
+     "status": "proposed",
+     "note": "Eigenname, Vorschlag: unverändert"
+    }
+   },
+   "note": "speaker label, 1 uses",
+   "seeded": true
+  },
+  {
+   "term": "Johnny",
+   "kind": "name",
+   "games": [],
+   "targets": {
+    "de": {
+     "text": "Johnny",
+     "status": "proposed",
+     "note": "Eigenname, Vorschlag: unverändert"
+    }
+   },
+   "note": "speaker label, 3 uses",
+   "seeded": true
+  },
+  {
+   "term": "Jr.",
+   "kind": "name",
+   "games": [],
+   "targets": {
+    "de": {
+     "text": "Jr.",
+     "status": "proposed",
+     "note": "Eigenname, Vorschlag: unverändert"
+    }
+   },
+   "note": "speaker label, 25 uses",
+   "seeded": true
+  },
+  {
+   "term": "Junk Pile",
+   "kind": "term",
+   "games": [
+    "ep1"
+   ],
+   "targets": {
+    "de": {
+     "text": "Ablage",
+     "status": "proposed",
+     "note": "Agenten-Vorschlag aus den Übersetzungsnotizen, im Text einheitlich verwendet (5.12.2026)"
+    }
+   }
+  },
+  {
+   "term": "Karol Hadji",
+   "kind": "name",
+   "games": [],
+   "targets": {
+    "de": {
+     "text": "Karol Hadji",
+     "status": "proposed",
+     "note": "Eigenname, Vorschlag: unverändert"
+    }
+   },
+   "note": "speaker label, 1 uses",
+   "seeded": true
+  },
+  {
+   "term": "key card",
+   "kind": "term",
+   "games": [
+    "ep1"
+   ],
+   "targets": {
+    "de": {
+     "text": "Schlüsselkarte",
+     "status": "proposed",
+     "note": "Agenten-Vorschlag aus den Übersetzungsnotizen, im Text einheitlich verwendet (5.12.2026)"
+    }
+   }
+  },
+  {
+   "term": "Key Items",
+   "kind": "gameplay",
+   "games": [],
+   "targets": {
+    "de": {
+     "text": "Schlüsselobjekte",
+     "status": "proposed",
+     "note": "offiziell in Ep. II PAL (Stichprobe research/ep2-de-qualitaet.md) (Menü)."
+    }
+   }
+  },
+  {
+   "term": "Key to Hidden Corridor",
+   "kind": "term",
+   "games": [
+    "ep1"
+   ],
+   "targets": {
+    "de": {
+     "text": "Schlüssel zum Geheimgang",
+     "status": "proposed",
+     "note": "Agenten-Vorschlag aus den Übersetzungsnotizen, im Text einheitlich verwendet (5.12.2026)"
+    }
+   }
+  },
+  {
+   "term": "Keyword",
+   "kind": "term",
+   "games": [
+    "ep1"
+   ],
+   "targets": {
+    "de": {
+     "text": "Stichwörter",
+     "status": "proposed",
+     "note": "Agenten-Vorschlag aus den Übersetzungsnotizen, im Text einheitlich verwendet (5.12.2026)"
+    }
+   }
+  },
+  {
+   "term": "Kindling",
+   "kind": "term",
+   "games": [
+    "ep1"
+   ],
+   "targets": {
+    "de": {
+     "text": "Kindling",
+     "status": "proposed",
+     "note": "Agenten-Vorschlag aus den Übersetzungsnotizen, im Text einheitlich verwendet (5.12.2026)"
+    }
+   }
+  },
+  {
+   "term": "King",
+   "kind": "name",
+   "games": [],
+   "targets": {
+    "de": {
+     "text": "King",
+     "status": "proposed",
+     "note": "Eigenname, Vorschlag: unverändert"
+    }
+   },
+   "note": "speaker label, 4 uses",
+   "seeded": true
+  },
+  {
+   "term": "Kirschwassers",
+   "kind": "term",
+   "games": [
+    "ep1"
+   ],
+   "targets": {
+    "de": {
+     "text": "Kirschwasser",
+     "status": "proposed",
+     "note": "Agenten-Vorschlag aus den Übersetzungsnotizen, im Text einheitlich verwendet (5.12.2026)"
+    }
+   }
+  },
+  {
+   "term": "KOS-MOS",
+   "kind": "name",
+   "games": [],
+   "targets": {
+    "de": {
+     "text": "KOS-MOS",
+     "status": "proposed",
+     "note": "Eigenname, Vorschlag: unverändert"
+    }
+   },
+   "note": "speaker label, 21 uses",
+   "seeded": true
+  },
+  {
+   "term": "KOS-MOS Simulator",
+   "kind": "term",
+   "games": [
+    "ep1"
+   ],
+   "targets": {
+    "de": {
+     "text": "KOS-MOS-Simulator",
+     "status": "proposed",
+     "note": "Agenten-Vorschlag aus den Übersetzungsnotizen, im Text einheitlich verwendet (5.12.2026)"
+    }
+   }
+  },
+  {
+   "term": "Kukai Foundation",
+   "kind": "org",
+   "games": [],
+   "targets": {
+    "de": {
+     "text": "Kukai-Stiftung",
+     "status": "proposed",
+     "note": "Foundation wird als Stiftung übersetzt; deutsche Wikipedia nutzt weiterhin 'Kukai Foundation'.",
+     "evidence": "own"
+    }
+   }
+  },
+  {
+   "term": "Laser Oscillation Device",
+   "kind": "term",
+   "games": [
+    "ep1"
+   ],
+   "targets": {
+    "de": {
+     "text": "Lasersender",
+     "status": "proposed",
+     "note": "Agenten-Vorschlag aus den Übersetzungsnotizen, im Text einheitlich verwendet (5.12.2026)"
+    }
+   }
+  },
+  {
+   "term": "Launch Pad",
+   "kind": "term",
+   "games": [
+    "ep1"
+   ],
+   "targets": {
+    "de": {
+     "text": "Startrampe",
+     "status": "proposed",
+     "note": "Agenten-Vorschlag aus den Übersetzungsnotizen, im Text einheitlich verwendet (5.12.2026)"
+    }
+   }
+  },
+  {
+   "term": "Lieutenant",
+   "kind": "title",
+   "games": [],
+   "targets": {
+    "de": {
+     "text": "Leutnant",
+     "status": "proposed",
+     "note": "Entscheidung 5.12.2026: Dienstgrade deutsch (Marine-Dienstgrade der Bundeswehr), siehe research/dienstgrade.md. Marine-genau wäre Kapitänleutnant (lang); Leutnant ist kurz und allgemein verständlich. OFFEN.",
+     "evidence": "own"
+    }
+   }
+  },
+  {
+   "term": "Lieutenant Commander",
+   "kind": "title",
+   "games": [],
+   "targets": {
+    "de": {
+     "text": "Korvettenkapitän",
+     "status": "proposed",
+     "note": "Entscheidung 5.12.2026: Dienstgrade deutsch (Marine-Dienstgrade der Bundeswehr), siehe research/dienstgrade.md."
+    }
+   },
+   "note": "speaker label, 1 uses",
+   "seeded": true
+  },
+  {
+   "term": "Lieutenant Virgil",
+   "kind": "title",
+   "games": [],
+   "targets": {
+    "de": {
+     "text": "Leutnant Virgil",
+     "status": "proposed",
+     "note": "Bereinigung 5.12.2026: so von den Agenten verwendet"
+    }
+   }
+  },
+  {
+   "term": "life pod / escape pod",
+   "kind": "term",
+   "games": [
+    "ep1"
+   ],
+   "targets": {
+    "de": {
+     "text": "Rettungskapsel",
+     "status": "proposed",
+     "note": "Agenten-Vorschlag aus den Übersetzungsnotizen, im Text einheitlich verwendet (5.12.2026)"
+    }
+   }
+  },
+  {
+   "term": "Life Recycling Variant",
+   "kind": "term",
+   "games": [
+    "ep1"
+   ],
+   "targets": {
+    "de": {
+     "text": "Lebensrecyclingvariante",
+     "status": "proposed",
+     "note": "Agenten-Vorschlag aus den Übersetzungsnotizen, im Text einheitlich verwendet (5.12.2026)"
+    }
+   }
+  },
+  {
+   "term": "link experiment",
+   "kind": "term",
+   "games": [
+    "ep1"
+   ],
+   "targets": {
+    "de": {
+     "text": "Kopplungsexperiment",
+     "status": "proposed",
+     "note": "Agenten-Vorschlag aus den Übersetzungsnotizen, im Text einheitlich verwendet (5.12.2026)"
+    }
+   }
+  },
+  {
+   "term": "Little Captain",
+   "kind": "term",
+   "games": [
+    "ep1"
+   ],
+   "targets": {
+    "de": {
+     "text": "Kleiner Kapitän",
+     "status": "proposed",
+     "note": "Agenten-Vorschlag aus den Übersetzungsnotizen, im Text einheitlich verwendet (5.12.2026)"
+    }
+   }
+  },
+  {
+   "term": "Little Master",
+   "kind": "title",
+   "games": [],
+   "targets": {
+    "de": {
+     "text": "Kleiner Meister",
+     "status": "proposed",
+     "note": "offiziell in Ep. II PAL (Stichprobe research/ep2-de-qualitaet.md), konsistent (großgeschrieben als Anrede). Grundsatzentscheidung 3."
+    }
+   },
+   "note": "91 occurrences (seeded, check if it is a real term)",
+   "seeded": true
+  },
+  {
+   "term": "Logic Drive",
+   "kind": "term",
+   "games": [
+    "ep1"
+   ],
+   "targets": {
+    "de": {
+     "text": "Logikantrieb",
+     "status": "proposed",
+     "note": "Agenten-Vorschlag aus den Übersetzungsnotizen, im Text einheitlich verwendet (5.12.2026)"
+    }
+   }
+  },
+  {
+   "term": "logical drive",
+   "kind": "term",
+   "games": [
+    "ep1"
+   ],
+   "targets": {
+    "de": {
+     "text": "Logikantrieb",
+     "status": "proposed",
+     "note": "Agenten-Vorschlag aus den Übersetzungsnotizen, im Text einheitlich verwendet (5.12.2026)"
+    }
+   }
+  },
+  {
+   "term": "Lost Jerusalem",
+   "kind": "place",
+   "games": [],
+   "targets": {
+    "de": {
+     "text": "Verlorenes Jerusalem",
+     "status": "proposed",
+     "note": "Übersetzung; Eigenname mit biblischem Bezug.",
+     "evidence": "own"
+    }
+   }
+  },
+  {
+   "term": "Lost Pile",
+   "kind": "term",
+   "games": [
+    "ep1"
+   ],
+   "targets": {
+    "de": {
+     "text": "Verluststapel",
+     "status": "proposed",
+     "note": "Agenten-Vorschlag aus den Übersetzungsnotizen, im Text einheitlich verwendet (5.12.2026)"
+    }
+   }
+  },
+  {
+   "term": "Lt. Grable",
+   "kind": "label",
+   "games": [],
+   "targets": {
+    "de": {
+     "text": "Leutnant Grable",
+     "status": "proposed",
+     "note": "Bereinigung 5.12.2026: so von den Agenten verwendet"
+    }
+   },
+   "note": "speaker label, 1 uses"
+  },
+  {
+   "term": "Luty",
+   "kind": "name",
+   "games": [],
+   "targets": {
+    "de": {
+     "text": "Luty",
+     "status": "proposed",
+     "note": "Eigenname, Vorschlag: unverändert"
+    }
+   },
+   "note": "speaker label, 1 uses",
+   "seeded": true
+  },
+  {
+   "term": "LW Slot",
+   "kind": "term",
+   "games": [
+    "ep1"
+   ],
+   "targets": {
+    "de": {
+     "text": "LW-Platz",
+     "status": "proposed",
+     "note": "Agenten-Vorschlag aus den Übersetzungsnotizen, im Text einheitlich verwendet (5.12.2026)"
+    }
+   }
+  },
+  {
+   "term": "M.W.S.",
+   "kind": "term",
+   "games": [],
+   "targets": {
+    "de": {
+     "text": "M.W.S.",
+     "status": "proposed",
+     "note": "Bereinigung 5.12.2026: so von den Agenten verwendet"
+    }
+   }
+  },
+  {
+   "term": "Magic Caster",
+   "kind": "term",
+   "games": [
+    "ep1"
+   ],
+   "targets": {
+    "de": {
+     "text": "Zaubertrick",
+     "status": "proposed",
+     "note": "Agenten-Vorschlag aus den Übersetzungsnotizen, im Text einheitlich verwendet (5.12.2026)"
+    }
+   }
+  },
+  {
+   "term": "Magnum Joe",
+   "kind": "term",
+   "games": [
+    "ep1"
+   ],
+   "targets": {
+    "de": {
+     "text": "Magnum Joe",
+     "status": "proposed",
+     "note": "Agenten-Vorschlag aus den Übersetzungsnotizen, im Text einheitlich verwendet (5.12.2026)"
+    }
+   }
+  },
+  {
+   "term": "Mail Plug-in",
+   "kind": "term",
+   "games": [
+    "ep1"
+   ],
+   "targets": {
+    "de": {
+     "text": "E-Mail-Plug-in",
+     "status": "proposed",
+     "note": "Agenten-Vorschlag aus den Übersetzungsnotizen, im Text einheitlich verwendet (5.12.2026)"
+    }
+   }
+  },
+  {
+   "term": "Mail Porter",
+   "kind": "term",
+   "games": [
+    "ep1"
+   ],
+   "targets": {
+    "de": {
+     "text": "Mailporter",
+     "status": "proposed",
+     "note": "Agenten-Vorschlag aus den Übersetzungsnotizen, im Text einheitlich verwendet (5.12.2026)"
+    }
+   }
+  },
+  {
+   "term": "Main cannon",
+   "kind": "term",
+   "games": [
+    "ep1"
+   ],
+   "targets": {
+    "de": {
+     "text": "Hauptgeschütz",
+     "status": "proposed",
+     "note": "Agenten-Vorschlag aus den Übersetzungsnotizen, im Text einheitlich verwendet (5.12.2026)"
+    }
+   }
+  },
+  {
+   "term": "Mainframe",
+   "kind": "term",
+   "games": [
+    "ep1"
+   ],
+   "targets": {
+    "de": {
+     "text": "Zentralrechner",
+     "status": "proposed",
+     "note": "Agenten-Vorschlag aus den Übersetzungsnotizen, im Text einheitlich verwendet (5.12.2026)"
+    }
+   }
+  },
+  {
+   "term": "Maintenance bed",
+   "kind": "term",
+   "games": [
+    "ep1"
+   ],
+   "targets": {
+    "de": {
+     "text": "Wartungsliege",
+     "status": "proposed",
+     "note": "Agenten-Vorschlag aus den Übersetzungsnotizen, im Text einheitlich verwendet (5.12.2026)"
+    }
+   }
+  },
+  {
+   "term": "maintenance chair",
+   "kind": "term",
+   "games": [
+    "ep1"
+   ],
+   "targets": {
+    "de": {
+     "text": "Wartungsstuhl",
+     "status": "proposed",
+     "note": "Agenten-Vorschlag aus den Übersetzungsnotizen, im Text einheitlich verwendet (5.12.2026)"
+    }
+   }
+  },
+  {
+   "term": "maintenance lab",
+   "kind": "term",
+   "games": [
+    "ep1"
+   ],
+   "targets": {
+    "de": {
+     "text": "Wartungslabor",
+     "status": "proposed",
+     "note": "Agenten-Vorschlag aus den Übersetzungsnotizen, im Text einheitlich verwendet (5.12.2026)"
+    }
+   }
+  },
+  {
+   "term": "maintenance unit",
+   "kind": "term",
+   "games": [
+    "ep1"
+   ],
+   "targets": {
+    "de": {
+     "text": "Wartungseinheit",
+     "status": "proposed",
+     "note": "Agenten-Vorschlag aus den Übersetzungsnotizen, im Text einheitlich verwendet (5.12.2026)"
+    }
+   }
+  },
+  {
+   "term": "Marines",
+   "kind": "term",
+   "games": [
+    "ep1"
+   ],
+   "targets": {
+    "de": {
+     "text": "Marineinfanteristen",
+     "status": "proposed",
+     "note": "Agenten-Vorschlag aus den Übersetzungsnotizen, im Text einheitlich verwendet (5.12.2026)"
+    }
+   }
+  },
+  {
+   "term": "Mary",
+   "kind": "name",
+   "games": [],
+   "targets": {
+    "de": {
+     "text": "Mary",
+     "status": "proposed",
+     "note": "Eigenname, Vorschlag: unverändert"
+    }
+   },
+   "note": "speaker label, 4 uses",
+   "seeded": true
+  },
+  {
+   "term": "Mass Driver",
+   "kind": "term",
+   "games": [
+    "ep1"
+   ],
+   "targets": {
+    "de": {
+     "text": "Massenbeschleuniger",
+     "status": "proposed",
+     "note": "Agenten-Vorschlag aus den Übersetzungsnotizen, im Text einheitlich verwendet (5.12.2026)"
+    }
+   }
+  },
+  {
+   "term": "Master Gaignun",
+   "kind": "term",
+   "games": [
+    "ep1"
+   ],
+   "targets": {
+    "de": {
+     "text": "Herr Gaignun",
+     "status": "proposed",
+     "note": "Agenten-Vorschlag aus den Übersetzungsnotizen, im Text einheitlich verwendet (5.12.2026)"
+    }
+   }
+  },
+  {
+   "term": "Master Key",
+   "kind": "term",
+   "games": [
+    "ep1"
+   ],
+   "targets": {
+    "de": {
+     "text": "Generalschlüssel",
+     "status": "proposed",
+     "note": "Agenten-Vorschlag aus den Übersetzungsnotizen, im Text einheitlich verwendet (5.12.2026)"
+    }
+   }
+  },
+  {
+   "term": "Master King",
+   "kind": "term",
+   "games": [
+    "ep1"
+   ],
+   "targets": {
+    "de": {
+     "text": "Meister King",
+     "status": "proposed",
+     "note": "Agenten-Vorschlag aus den Übersetzungsnotizen, im Text einheitlich verwendet (5.12.2026)"
+    }
+   }
+  },
+  {
+   "term": "Master Wilhelm",
+   "kind": "term",
+   "games": [
+    "ep1"
+   ],
+   "targets": {
+    "de": {
+     "text": "Herr Wilhelm",
+     "status": "proposed",
+     "note": "Agenten-Vorschlag aus den Übersetzungsnotizen, im Text einheitlich verwendet (5.12.2026)"
+    }
+   }
+  },
+  {
+   "term": "Matthews",
+   "kind": "name",
+   "games": [],
+   "targets": {
+    "de": {
+     "text": "Matthews",
+     "status": "proposed",
+     "note": "Eigenname, Vorschlag: unverändert"
+    }
+   },
+   "note": "speaker label, 9 uses",
+   "seeded": true
+  },
+  {
+   "term": "Mayor",
+   "kind": "label",
+   "games": [],
+   "targets": {
+    "de": {
+     "text": "Bürgermeister",
+     "status": "proposed",
+     "note": "Bereinigung 5.12.2026: so von den Agenten verwendet"
+    }
+   },
+   "note": "speaker label, 1 uses"
+  },
+  {
+   "term": "Mayumi",
+   "kind": "name",
+   "games": [],
+   "targets": {
+    "de": {
+     "text": "Mayumi",
+     "status": "proposed",
+     "note": "Eigenname, Vorschlag: unverändert"
+    }
+   },
+   "note": "speaker label, 2 uses",
+   "seeded": true
+  },
+  {
+   "term": "McLane",
+   "kind": "name",
+   "games": [],
+   "targets": {
+    "de": {
+     "text": "McLane",
+     "status": "proposed",
+     "note": "Eigenname, Vorschlag: unverändert"
+    }
+   },
+   "note": "speaker label, 2 uses",
+   "seeded": true
+  },
+  {
+   "term": "Med Kit",
+   "kind": "term",
+   "games": [
+    "ep1"
+   ],
+   "targets": {
+    "de": {
+     "text": "Medikit",
+     "status": "proposed",
+     "note": "Agenten-Vorschlag aus den Übersetzungsnotizen, im Text einheitlich verwendet (5.12.2026)"
+    }
+   }
+  },
+  {
+   "term": "Med Kit MAX",
+   "kind": "term",
+   "games": [
+    "ep1"
+   ],
+   "targets": {
+    "de": {
+     "text": "Medikit MAX",
+     "status": "proposed",
+     "note": "Agenten-Vorschlag aus den Übersetzungsnotizen, im Text einheitlich verwendet (5.12.2026)"
+    }
+   }
+  },
+  {
+   "term": "Med Kit S",
+   "kind": "term",
+   "games": [
+    "ep1"
+   ],
+   "targets": {
+    "de": {
+     "text": "Medikit S",
+     "status": "proposed",
+     "note": "Agenten-Vorschlag aus den Übersetzungsnotizen, im Text einheitlich verwendet (5.12.2026)"
+    }
+   }
+  },
+  {
+   "term": "Memory Card (PS2)",
+   "kind": "term",
+   "games": [
+    "ep1"
+   ],
+   "targets": {
+    "de": {
+     "text": "PS2-Speicherkarte",
+     "status": "proposed",
+     "note": "Agenten-Vorschlag aus den Übersetzungsnotizen, im Text einheitlich verwendet (5.12.2026)"
+    }
+   }
+  },
+  {
+   "term": "Miltia",
+   "kind": "place",
+   "games": [],
+   "targets": {
+    "de": {
+     "text": "Miltia",
+     "status": "proposed",
+     "note": "Eigenname; deutsche Wikipedia nutzt 'Alt-Miltia'.",
+     "evidence": "fan"
+    }
+   }
+  },
+  {
+   "term": "Miltia Charter",
+   "kind": "term",
+   "games": [
+    "ep1"
+   ],
+   "targets": {
+    "de": {
+     "text": "Miltia-Charta",
+     "status": "proposed",
+     "note": "Agenten-Vorschlag aus den Übersetzungsnotizen, im Text einheitlich verwendet (5.12.2026)"
+    }
+   }
+  },
+  {
+   "term": "Miltia Park",
+   "kind": "term",
+   "games": [
+    "ep1"
+   ],
+   "targets": {
+    "de": {
+     "text": "Miltia-Park",
+     "status": "proposed",
+     "note": "Agenten-Vorschlag aus den Übersetzungsnotizen, im Text einheitlich verwendet (5.12.2026)"
+    }
+   }
+  },
+  {
+   "term": "Miltian Charter",
+   "kind": "term",
+   "games": [
+    "ep1"
+   ],
+   "targets": {
+    "de": {
+     "text": "Miltia-Charta",
+     "status": "proposed",
+     "note": "Agenten-Vorschlag aus den Übersetzungsnotizen, im Text einheitlich verwendet (5.12.2026)"
+    }
+   }
+  },
+  {
+   "term": "Miltian Charter / Miltia Charter",
+   "kind": "term",
+   "games": [
+    "ep1"
+   ],
+   "targets": {
+    "de": {
+     "text": "Miltia-Charta",
+     "status": "proposed",
+     "note": "Agenten-Vorschlag aus den Übersetzungsnotizen, im Text einheitlich verwendet (5.12.2026)"
+    }
+   }
+  },
+  {
+   "term": "Miltian Conflict",
+   "kind": "term",
+   "games": [],
+   "targets": {
+    "de": {
+     "text": "Miltianischer Konflikt",
+     "status": "proposed",
+     "note": "Adjektiv-Form konsistent mit Miltia; deutsche Wikipedia lässt den Begriff englisch.",
+     "evidence": "own"
+    }
+   }
+  },
+  {
+   "term": "Mina",
+   "kind": "name",
+   "games": [],
+   "targets": {
+    "de": {
+     "text": "Mina",
+     "status": "proposed",
+     "note": "Eigenname, Vorschlag: unverändert"
+    }
+   },
+   "note": "speaker label, 3 uses",
+   "seeded": true
+  },
+  {
+   "term": "Mintia",
+   "kind": "name",
+   "games": [],
+   "targets": {
+    "de": {
+     "text": "Mintia",
+     "status": "proposed",
+     "note": "Eigenname, Vorschlag: unverändert"
+    }
+   },
+   "note": "speaker label, 2 uses",
+   "seeded": true
+  },
+  {
+   "term": "Miss Uzuki",
+   "kind": "title",
+   "games": [],
+   "targets": {
+    "de": {
+     "text": "Frau Uzuki",
+     "status": "proposed",
+     "note": "Bereinigung 5.12.2026: so von den Agenten verwendet"
+    }
+   }
+  },
+  {
+   "term": "MISSION",
+   "kind": "term",
+   "games": [],
+   "targets": {
+    "de": {
+     "text": "MISSION",
+     "status": "proposed",
+     "note": "Bereinigung 5.12.2026: so von den Agenten verwendet"
+    }
+   }
+  },
+  {
+   "term": "Mission Key",
+   "kind": "term",
+   "games": [],
+   "targets": {
+    "de": {
+     "text": "Missionsschlüssel",
+     "status": "proposed",
+     "note": "Bereinigung 5.12.2026: so von den Agenten verwendet"
+    }
+   }
+  },
+  {
+   "term": "Mission Mode",
+   "kind": "term",
+   "games": [
+    "ep1"
+   ],
+   "targets": {
+    "de": {
+     "text": "Missionsmodus",
+     "status": "proposed",
+     "note": "Agenten-Vorschlag aus den Übersetzungsnotizen, im Text einheitlich verwendet (5.12.2026)"
+    }
+   }
+  },
+  {
+   "term": "Miyuki",
+   "kind": "term",
+   "games": [],
+   "targets": {
+    "de": {
+     "text": "Miyuki",
+     "status": "proposed",
+     "note": "Bereinigung 5.12.2026: so von den Agenten verwendet"
+    }
+   }
+  },
+  {
+   "term": "Mizrahi",
+   "kind": "term",
+   "games": [],
+   "targets": {
+    "de": {
+     "text": "Mizrahi",
+     "status": "proposed",
+     "note": "Bereinigung 5.12.2026: so von den Agenten verwendet"
+    }
+   }
+  },
+  {
+   "term": "Mizrahi Cerebral Sciences Research Center",
+   "kind": "term",
+   "games": [
+    "ep1"
+   ],
+   "targets": {
+    "de": {
+     "text": "Mizrahi-Zentrum für Hirnforschung",
+     "status": "proposed",
+     "note": "Agenten-Vorschlag aus den Übersetzungsnotizen, im Text einheitlich verwendet (5.12.2026)"
+    }
+   }
+  },
+  {
+   "term": "Mizrahi Lab",
+   "kind": "term",
+   "games": [
+    "ep1"
+   ],
+   "targets": {
+    "de": {
+     "text": "Mizrahi-Labor",
+     "status": "proposed",
+     "note": "Agenten-Vorschlag aus den Übersetzungsnotizen, im Text einheitlich verwendet (5.12.2026)"
+    }
+   }
+  },
+  {
+   "term": "MOMO",
+   "kind": "name",
+   "games": [],
+   "targets": {
+    "de": {
+     "text": "MOMO",
+     "status": "proposed",
+     "note": "Eigenname, Vorschlag: unverändert"
+    }
+   },
+   "note": "speaker label, 48 uses",
+   "seeded": true
+  },
+  {
+   "term": "MOMO's Kiss",
+   "kind": "term",
+   "games": [
+    "ep1"
+   ],
+   "targets": {
+    "de": {
+     "text": "MOMOs Kuss",
+     "status": "proposed",
+     "note": "Agenten-Vorschlag aus den Übersetzungsnotizen, im Text einheitlich verwendet (5.12.2026)"
+    }
+   }
+  },
+  {
+   "term": "Monitoring Room",
+   "kind": "term",
+   "games": [
+    "ep1"
+   ],
+   "targets": {
+    "de": {
+     "text": "Überwachungsraum",
+     "status": "proposed",
+     "note": "Agenten-Vorschlag aus den Übersetzungsnotizen, im Text einheitlich verwendet (5.12.2026)"
+    }
+   }
+  },
+  {
+   "term": "Moriyama",
+   "kind": "name",
+   "games": [],
+   "targets": {
+    "de": {
+     "text": "Moriyama",
+     "status": "proposed",
+     "note": "Eigenname, Vorschlag: unverändert"
+    }
+   },
+   "note": "speaker label, 1 uses",
+   "seeded": true
+  },
+  {
+   "term": "motherframe",
+   "kind": "term",
+   "games": [
+    "ep1"
+   ],
+   "targets": {
+    "de": {
+     "text": "Zentralrechner",
+     "status": "proposed",
+     "note": "Agenten-Vorschlag aus den Übersetzungsnotizen, im Text einheitlich verwendet (5.12.2026)"
+    }
+   }
+  },
+  {
+   "term": "motion blindness",
+   "kind": "term",
+   "games": [
+    "ep1"
+   ],
+   "targets": {
+    "de": {
+     "text": "Bewegungsblindheit",
+     "status": "proposed",
+     "note": "Agenten-Vorschlag aus den Übersetzungsnotizen, im Text einheitlich verwendet (5.12.2026)"
+    }
+   }
+  },
+  {
+   "term": "Mr. Driller",
+   "kind": "term",
+   "games": [
+    "ep1"
+   ],
+   "targets": {
+    "de": {
+     "text": "Mr. Driller",
+     "status": "proposed",
+     "note": "Agenten-Vorschlag aus den Übersetzungsnotizen, im Text einheitlich verwendet (5.12.2026)"
+    }
+   }
+  },
+  {
+   "term": "Mr. Holgar",
+   "kind": "label",
+   "games": [],
+   "targets": {
+    "de": {
+     "text": "Herr Holgar",
+     "status": "proposed",
+     "note": "Bereinigung 5.12.2026: so von den Agenten verwendet"
+    }
+   },
+   "note": "speaker label, 1 uses"
+  },
+  {
+   "term": "Mr. King",
+   "kind": "term",
+   "games": [
+    "ep1"
+   ],
+   "targets": {
+    "de": {
+     "text": "Herr King",
+     "status": "proposed",
+     "note": "Agenten-Vorschlag aus den Übersetzungsnotizen, im Text einheitlich verwendet (5.12.2026)"
+    }
+   }
+  },
+  {
+   "term": "Ms. Vector",
+   "kind": "term",
+   "games": [
+    "ep1"
+   ],
+   "targets": {
+    "de": {
+     "text": "Miss Vector",
+     "status": "proposed",
+     "note": "Agenten-Vorschlag aus den Übersetzungsnotizen, im Text einheitlich verwendet (5.12.2026)"
+    }
+   }
+  },
+  {
+   "term": "MT field",
+   "kind": "term",
+   "games": [
+    "ep1"
+   ],
+   "targets": {
+    "de": {
+     "text": "MT-Areal",
+     "status": "proposed",
+     "note": "Agenten-Vorschlag aus den Übersetzungsnotizen, im Text einheitlich verwendet (5.12.2026)"
+    }
+   }
+  },
+  {
+   "term": "multi-array computing",
+   "kind": "term",
+   "games": [
+    "ep1"
+   ],
+   "targets": {
+    "de": {
+     "text": "Berechnungen auf mehreren Arrays",
+     "status": "proposed",
+     "note": "Agenten-Vorschlag aus den Übersetzungsnotizen, im Text einheitlich verwendet (5.12.2026)"
+    }
+   }
+  },
+  {
+   "term": "Multi-Transfer Cannon",
+   "kind": "term",
+   "games": [
+    "ep1"
+   ],
+   "targets": {
+    "de": {
+     "text": "Multitransferkanone",
+     "status": "proposed",
+     "note": "Agenten-Vorschlag aus den Übersetzungsnotizen, im Text einheitlich verwendet (5.12.2026)"
+    }
+   }
+  },
+  {
+   "term": "Mysterious Old Man",
+   "kind": "label",
+   "games": [],
+   "targets": {
+    "de": {
+     "text": "Mysteriöser alter Mann",
+     "status": "proposed",
+     "note": "Bereinigung 5.12.2026: so von den Agenten verwendet"
+    }
+   },
+   "note": "speaker label, 1 uses"
+  },
+  {
+   "term": "nanomachine",
+   "kind": "term",
+   "games": [
+    "ep1"
+   ],
+   "targets": {
+    "de": {
+     "text": "Nanomaschine",
+     "status": "proposed",
+     "note": "Agenten-Vorschlag aus den Übersetzungsnotizen, im Text einheitlich verwendet (5.12.2026)"
+    }
+   }
+  },
+  {
+   "term": "nanotreatment",
+   "kind": "term",
+   "games": [
+    "ep1"
+   ],
+   "targets": {
+    "de": {
+     "text": "Nanobehandlung",
+     "status": "proposed",
+     "note": "Agenten-Vorschlag aus den Übersetzungsnotizen, im Text einheitlich verwendet (5.12.2026)"
+    }
+   }
+  },
+  {
+   "term": "Nephilim",
+   "kind": "name",
+   "games": [],
+   "targets": {
+    "de": {
+     "text": "Nephilim",
+     "status": "proposed",
+     "note": "Eigenname, Vorschlag: unverändert"
+    }
+   },
+   "note": "speaker label, 2 uses",
+   "seeded": true
+  },
+  {
+   "term": "Nobutake",
+   "kind": "name",
+   "games": [],
+   "targets": {
+    "de": {
+     "text": "Nobutake",
+     "status": "proposed",
+     "note": "Eigenname, Vorschlag: unverändert"
+    }
+   },
+   "note": "speaker label, 1 uses",
+   "seeded": true
+  },
+  {
+   "term": "North City Line",
+   "kind": "term",
+   "games": [
+    "ep1"
+   ],
+   "targets": {
+    "de": {
+     "text": "U-Bahn-Linie Nordstadt",
+     "status": "proposed",
+     "note": "Agenten-Vorschlag aus den Übersetzungsnotizen, im Text einheitlich verwendet (5.12.2026)"
+    }
+   }
+  },
+  {
+   "term": "Objective Mode",
+   "kind": "term",
+   "games": [
+    "ep1"
+   ],
+   "targets": {
+    "de": {
+     "text": "Objektivmodus",
+     "status": "proposed",
+     "note": "Agenten-Vorschlag aus den Übersetzungsnotizen, im Text einheitlich verwendet (5.12.2026)"
+    }
+   }
+  },
+  {
+   "term": "observation room",
+   "kind": "term",
+   "games": [
+    "ep1"
+   ],
+   "targets": {
+    "de": {
+     "text": "Aussichtsraum",
+     "status": "proposed",
+     "note": "Agenten-Vorschlag aus den Übersetzungsnotizen, im Text einheitlich verwendet (5.12.2026)"
+    }
+   }
+  },
+  {
+   "term": "Observational Realian",
+   "kind": "being",
+   "games": [],
+   "targets": {
+    "de": {
+     "text": "Beobachtungsrealianer",
+     "status": "proposed",
+     "note": "Bereinigung 5.12.2026: an 'Realianer' angeglichen",
+     "evidence": "own",
+     "forms": [
+      "Beobachtungsrealianerin",
+      "Beobachtungsrealianern",
+      "Beobachtungsrealianerinnen"
+     ]
+    }
+   }
+  },
+  {
+   "term": "Observational Unit(s)",
+   "kind": "term",
+   "games": [
+    "ep1"
+   ],
+   "targets": {
+    "de": {
+     "text": "Beobachtungseinheit",
+     "status": "proposed",
+     "note": "Agenten-Vorschlag aus den Übersetzungsnotizen, im Text einheitlich verwendet (5.12.2026)"
+    }
+   }
+  },
+  {
+   "term": "Observational Units",
+   "kind": "being",
+   "games": [],
+   "targets": {
+    "de": {
+     "text": "Beobachtungseinheiten",
+     "status": "proposed",
+     "note": "Bereinigung 5.12.2026: so von den Agenten verwendet"
+    }
+   }
+  },
+  {
+   "term": "Old Miltia",
+   "kind": "place",
+   "games": [],
+   "targets": {
+    "de": {
+     "text": "Alt-Miltia",
+     "status": "approved",
+     "note": "offiziell belegt: Episode II PAL (yosikawa/de/MainMenu.txd)"
+    }
+   }
+  },
+  {
+   "term": "Open Card",
+   "kind": "term",
+   "games": [
+    "ep1"
+   ],
+   "targets": {
+    "de": {
+     "text": "Entpacken",
+     "status": "proposed",
+     "note": "Agenten-Vorschlag aus den Übersetzungsnotizen, im Text einheitlich verwendet (5.12.2026)"
+    }
+   }
+  },
+  {
+   "term": "Original Zohar",
+   "kind": "term",
+   "games": [
+    "ep1"
+   ],
+   "targets": {
+    "de": {
+     "text": "Original-Zohar",
+     "status": "proposed",
+     "note": "Agenten-Vorschlag aus den Übersetzungsnotizen, im Text einheitlich verwendet (5.12.2026)"
+    }
+   }
+  },
+  {
+   "term": "Ormus",
+   "kind": "org",
+   "games": [],
+   "targets": {
+    "de": {
+     "text": "Ormus",
+     "status": "proposed",
+     "note": "Deutsche Wikipedia nutzt 'Ormus' und 'Ormus-Gesellschaft'; Name bleibt.",
+     "evidence": "fan",
+     "forms": [
+      "Ormus-Gesellschaft"
+     ]
+    }
+   }
+  },
+  {
+   "term": "PARM",
+   "kind": "ui",
+   "games": [],
+   "targets": {
+    "de": {
+     "text": "PABW",
+     "status": "fixed",
+     "note": "physische Abwehr (Panzerung). Entscheidung 5.12.2026: deutsche A.G.W.S.-Werte ohne Umlaut (Tag-Font)",
+     "evidence": "own",
+     "forms": []
+    }
+   }
+  },
+  {
+   "term": "partition switch",
+   "kind": "term",
+   "games": [
+    "ep1"
+   ],
+   "targets": {
+    "de": {
+     "text": "Schottschalter",
+     "status": "proposed",
+     "note": "Agenten-Vorschlag aus den Übersetzungsnotizen, im Text einheitlich verwendet (5.12.2026)"
+    }
+   }
+  },
+  {
+   "term": "passion for drilling",
+   "kind": "term",
+   "games": [
+    "ep1"
+   ],
+   "targets": {
+    "de": {
+     "text": "Bohrleidenschaft",
+     "status": "proposed",
+     "note": "Agenten-Vorschlag aus den Übersetzungsnotizen, im Text einheitlich verwendet (5.12.2026)"
+    }
+   }
+  },
+  {
+   "term": "Passport for the Card Game",
+   "kind": "term",
+   "games": [
+    "ep1"
+   ],
+   "targets": {
+    "de": {
+     "text": "Pass fürs Kartenspiel",
+     "status": "proposed",
+     "note": "Agenten-Vorschlag aus den Übersetzungsnotizen, im Text einheitlich verwendet (5.12.2026)"
+    }
+   }
+  },
+  {
+   "term": "Penetrate",
+   "kind": "term",
+   "games": [
+    "ep1"
+   ],
+   "targets": {
+    "de": {
+     "text": "Durchschlag",
+     "status": "proposed",
+     "note": "Agenten-Vorschlag aus den Übersetzungsnotizen, im Text einheitlich verwendet (5.12.2026)"
+    }
+   }
+  },
+  {
+   "term": "Penfield mapping",
+   "kind": "term",
+   "games": [
+    "ep1"
+   ],
+   "targets": {
+    "de": {
+     "text": "Penfield-Kartierung",
+     "status": "proposed",
+     "note": "Agenten-Vorschlag aus den Übersetzungsnotizen, im Text einheitlich verwendet (5.12.2026)"
+    }
+   }
+  },
+  {
+   "term": "personality corrective procedure",
+   "kind": "term",
+   "games": [
+    "ep1"
+   ],
+   "targets": {
+    "de": {
+     "text": "Persönlichkeitskorrektur",
+     "status": "proposed",
+     "note": "Agenten-Vorschlag aus den Übersetzungsnotizen, im Text einheitlich verwendet (5.12.2026)"
+    }
+   }
+  },
+  {
+   "term": "Petty Officer",
+   "kind": "title",
+   "games": [],
+   "targets": {
+    "de": {
+     "text": "Maat",
+     "status": "proposed",
+     "note": "Entscheidung 5.12.2026: Dienstgrade deutsch (Marine-Dienstgrade der Bundeswehr), siehe research/dienstgrade.md."
+    }
+   }
+  },
+  {
+   "term": "phase transfer cannon",
+   "kind": "term",
+   "games": [
+    "ep1"
+   ],
+   "targets": {
+    "de": {
+     "text": "Phasentransferkanone",
+     "status": "proposed",
+     "note": "Agenten-Vorschlag aus den Übersetzungsnotizen, im Text einheitlich verwendet (5.12.2026)"
+    }
+   }
+  },
+  {
+   "term": "photon torpedo",
+   "kind": "term",
+   "games": [
+    "ep1"
+   ],
+   "targets": {
+    "de": {
+     "text": "Photonentorpedo",
+     "status": "proposed",
+     "note": "Agenten-Vorschlag aus den Übersetzungsnotizen, im Text einheitlich verwendet (5.12.2026)"
+    }
+   }
+  },
+  {
+   "term": "Pile Bunker",
+   "kind": "term",
+   "games": [
+    "ep1"
+   ],
+   "targets": {
+    "de": {
+     "text": "Rammspieß",
+     "status": "proposed",
+     "note": "Agenten-Vorschlag aus den Übersetzungsnotizen, im Text einheitlich verwendet (5.12.2026)"
+    }
+   }
+  },
+  {
+   "term": "Pink Bug",
+   "kind": "name",
+   "games": [],
+   "targets": {
+    "de": {
+     "text": "Pink Bug",
+     "status": "proposed",
+     "note": "Eigenname, Vorschlag: unverändert"
+    }
+   },
+   "note": "speaker label, 3 uses",
+   "seeded": true
+  },
+  {
+   "term": "Player Battle",
+   "kind": "term",
+   "games": [
+    "ep1"
+   ],
+   "targets": {
+    "de": {
+     "text": "2P-Duell",
+     "status": "proposed",
+     "note": "Agenten-Vorschlag aus den Übersetzungsnotizen, im Text einheitlich verwendet (5.12.2026)"
+    }
+   }
+  },
+  {
+   "term": "Plug-in",
+   "kind": "term",
+   "games": [
+    "ep1"
+   ],
+   "targets": {
+    "de": {
+     "text": "Plug-in",
+     "status": "proposed",
+     "note": "Agenten-Vorschlag aus den Übersetzungsnotizen, im Text einheitlich verwendet (5.12.2026)"
+    }
+   }
+  },
+  {
+   "term": "PM Card",
+   "kind": "term",
+   "games": [
+    "ep1"
+   ],
+   "targets": {
+    "de": {
+     "text": "PM-Karte",
+     "status": "proposed",
+     "note": "Agenten-Vorschlag aus den Übersetzungsnotizen, im Text einheitlich verwendet (5.12.2026)"
+    }
+   }
+  },
+  {
+   "term": "PM Card A",
+   "kind": "term",
+   "games": [
+    "ep1"
+   ],
+   "targets": {
+    "de": {
+     "text": "PM-Karte A",
+     "status": "proposed",
+     "note": "Agenten-Vorschlag aus den Übersetzungsnotizen, im Text einheitlich verwendet (5.12.2026)"
+    }
+   }
+  },
+  {
+   "term": "Porter",
+   "kind": "term",
+   "games": [
+    "ep1"
+   ],
+   "targets": {
+    "de": {
+     "text": "Porter",
+     "status": "proposed",
+     "note": "Agenten-Vorschlag aus den Übersetzungsnotizen, im Text einheitlich verwendet (5.12.2026)"
+    }
+   }
+  },
+  {
+   "term": "potential phenomena",
+   "kind": "term",
+   "games": [
+    "ep1"
+   ],
+   "targets": {
+    "de": {
+     "text": "mögliche Verläufe",
+     "status": "proposed",
+     "note": "Agenten-Vorschlag aus den Übersetzungsnotizen, im Text einheitlich verwendet (5.12.2026)"
+    }
+   }
+  },
+  {
+   "term": "Power Generating Satellite LS13",
+   "kind": "term",
+   "games": [
+    "ep1"
+   ],
+   "targets": {
+    "de": {
+     "text": "Kraftwerkssatellit LS13",
+     "status": "proposed",
+     "note": "Agenten-Vorschlag aus den Übersetzungsnotizen, im Text einheitlich verwendet (5.12.2026)"
+    }
+   }
+  },
+  {
+   "term": "power loader",
+   "kind": "term",
+   "games": [
+    "ep1"
+   ],
+   "targets": {
+    "de": {
+     "text": "Lastenlader",
+     "status": "proposed",
+     "note": "Agenten-Vorschlag aus den Übersetzungsnotizen, im Text einheitlich verwendet (5.12.2026)"
+    }
+   }
+  },
+  {
+   "term": "Power Loss",
+   "kind": "term",
+   "games": [
+    "ep1"
+   ],
+   "targets": {
+    "de": {
+     "text": "Energieausfall",
+     "status": "proposed",
+     "note": "Agenten-Vorschlag aus den Übersetzungsnotizen, im Text einheitlich verwendet (5.12.2026)"
+    }
+   }
+  },
+  {
+   "term": "prime directive",
+   "kind": "term",
+   "games": [
+    "ep1"
+   ],
+   "targets": {
+    "de": {
+     "text": "oberste Direktive",
+     "status": "proposed",
+     "note": "Agenten-Vorschlag aus den Übersetzungsnotizen, im Text einheitlich verwendet (5.12.2026)"
+    }
+   }
+  },
+  {
+   "term": "primer",
+   "kind": "term",
+   "games": [
+    "ep1"
+   ],
+   "targets": {
+    "de": {
+     "text": "Zünder",
+     "status": "proposed",
+     "note": "Agenten-Vorschlag aus den Übersetzungsnotizen, im Text einheitlich verwendet (5.12.2026)"
+    }
+   }
+  },
+  {
+   "term": "Procurator",
+   "kind": "term",
+   "games": [
+    "ep1"
+   ],
+   "targets": {
+    "de": {
+     "text": "Prokurator",
+     "status": "proposed",
+     "note": "Agenten-Vorschlag aus den Übersetzungsnotizen, im Text einheitlich verwendet (5.12.2026)"
+    }
+   }
+  },
+  {
+   "term": "Profe / Pro",
+   "kind": "term",
+   "games": [
+    "ep1"
+   ],
+   "targets": {
+    "de": {
+     "text": "Prof / Profi",
+     "status": "proposed",
+     "note": "Agenten-Vorschlag aus den Übersetzungsnotizen, im Text einheitlich verwendet (5.12.2026)"
+    }
+   }
+  },
+  {
+   "term": "Professor",
+   "kind": "title",
+   "games": [],
+   "targets": {
+    "de": {
+     "text": "Professor",
+     "forms": [
+      "Herr Professor",
+      "Professors"
+     ],
+     "status": "proposed",
+     "note": "MOMO: 'Herr Professor'; Jr. duzt ihn"
+    }
+   },
+   "note": "speaker label, 1 uses"
+  },
+  {
+   "term": "Professor's Voice",
+   "kind": "label",
+   "games": [],
+   "targets": {
+    "de": {
+     "text": "Stimme des Professors",
+     "status": "proposed",
+     "note": "Bereinigung 5.12.2026: so von den Agenten verwendet"
+    }
+   },
+   "note": "speaker label, 1 uses"
+  },
+  {
+   "term": "Promotional Card",
+   "kind": "term",
+   "games": [
+    "ep1"
+   ],
+   "targets": {
+    "de": {
+     "text": "Promokarte",
+     "status": "proposed",
+     "note": "Agenten-Vorschlag aus den Übersetzungsnotizen, im Text einheitlich verwendet (5.12.2026)"
+    }
+   }
+  },
+  {
+   "term": "Proto Merkabah",
+   "kind": "tech",
+   "games": [],
+   "targets": {
+    "de": {
+     "text": "Proto-Merkabah",
+     "status": "proposed",
+     "note": "Eigenname; Bindestrich für Lesbarkeit.",
+     "evidence": "own"
+    }
+   }
+  },
+  {
+   "term": "PT cartridge",
+   "kind": "term",
+   "games": [
+    "ep1"
+   ],
+   "targets": {
+    "de": {
+     "text": "PT-Patrone",
+     "status": "proposed",
+     "note": "Agenten-Vorschlag aus den Übersetzungsnotizen, im Text einheitlich verwendet (5.12.2026)"
+    }
+   }
+  },
+  {
+   "term": "R&D",
+   "kind": "term",
+   "games": [],
+   "targets": {
+    "de": {
+     "text": "F&E",
+     "status": "proposed",
+     "note": "Bereinigung 5.12.2026: so von den Agenten verwendet"
+    }
+   }
+  },
+  {
+   "term": "rabbit necklace",
+   "kind": "term",
+   "games": [
+    "ep1"
+   ],
+   "targets": {
+    "de": {
+     "text": "Hasenkette",
+     "status": "proposed",
+     "note": "Agenten-Vorschlag aus den Übersetzungsnotizen, im Text einheitlich verwendet (5.12.2026)"
+    }
+   }
+  },
+  {
+   "term": "Rare Item",
+   "kind": "term",
+   "games": [
+    "ep1"
+   ],
+   "targets": {
+    "de": {
+     "text": "Seltenes Objekt",
+     "status": "proposed",
+     "note": "Agenten-Vorschlag aus den Übersetzungsnotizen, im Text einheitlich verwendet (5.12.2026)"
+    }
+   }
+  },
+  {
+   "term": "Real Mode",
+   "kind": "term",
+   "games": [
+    "ep1"
+   ],
+   "targets": {
+    "de": {
+     "text": "Realmodus",
+     "status": "proposed",
+     "note": "Agenten-Vorschlag aus den Übersetzungsnotizen, im Text einheitlich verwendet (5.12.2026)"
+    }
+   }
+  },
+  {
+   "term": "Realian",
+   "kind": "being",
+   "games": [],
+   "targets": {
+    "de": {
+     "text": "Realianer",
+     "status": "proposed",
+     "note": "offiziell in Ep. II PAL (Stichprobe research/ep2-de-qualitaet.md): Realianer/Realianerin, konsistent. Grundsatzentscheidung 7 im Styleguide.",
+     "evidence": "fan",
+     "forms": [
+      "Realianerin",
+      "Realianerinnen",
+      "Realianern",
+      "realianisch",
+      "realianische",
+      "realianischen"
+     ]
+    }
+   }
+  },
+  {
+   "term": "Realian Infirmary",
+   "kind": "term",
+   "games": [
+    "ep1"
+   ],
+   "targets": {
+    "de": {
+     "text": "Realianerkrankenstation",
+     "status": "proposed",
+     "note": "Agenten-Vorschlag aus den Übersetzungsnotizen, im Text einheitlich verwendet (5.12.2026)"
+    }
+   }
+  },
+  {
+   "term": "Realian nursery",
+   "kind": "term",
+   "games": [
+    "ep1"
+   ],
+   "targets": {
+    "de": {
+     "text": "Aufzuchtstation für Realianer",
+     "status": "proposed",
+     "note": "Agenten-Vorschlag aus den Übersetzungsnotizen, im Text einheitlich verwendet (5.12.2026)"
+    }
+   }
+  },
+  {
+   "term": "Realians",
+   "kind": "being",
+   "games": [],
+   "targets": {
+    "de": {
+     "text": "Realianer",
+     "forms": [
+      "Realianern",
+      "Realianerinnen"
+     ],
+     "status": "proposed",
+     "note": "Plural, siehe Realian"
+    }
+   }
+  },
+  {
+   "term": "Rear Admiral",
+   "kind": "title",
+   "games": [],
+   "targets": {
+    "de": {
+     "text": "Konteradmiral",
+     "status": "proposed",
+     "note": "Entscheidung 5.12.2026: Dienstgrade deutsch (Marine-Dienstgrade der Bundeswehr), siehe research/dienstgrade.md."
+    }
+   }
+  },
+  {
+   "term": "recycler",
+   "kind": "term",
+   "games": [
+    "ep1"
+   ],
+   "targets": {
+    "de": {
+     "text": "Schrottverwerter",
+     "status": "proposed",
+     "note": "Agenten-Vorschlag aus den Übersetzungsnotizen, im Text einheitlich verwendet (5.12.2026)"
+    }
+   }
+  },
+  {
+   "term": "red Vector box",
+   "kind": "term",
+   "games": [
+    "ep1"
+   ],
+   "targets": {
+    "de": {
+     "text": "rote Vector-Kiste",
+     "status": "proposed",
+     "note": "Agenten-Vorschlag aus den Übersetzungsnotizen, im Text einheitlich verwendet (5.12.2026)"
+    }
+   }
+  },
+  {
+   "term": "Remote Activation Unit",
+   "kind": "label",
+   "games": [],
+   "targets": {
+    "de": {
+     "text": "Fernaktivierungseinheit",
+     "status": "proposed",
+     "note": "Bereinigung 5.12.2026: so von den Agenten verwendet"
+    }
+   },
+   "note": "speaker label, 1 uses"
+  },
+  {
+   "term": "Researcher",
+   "kind": "label",
+   "games": [],
+   "targets": {
+    "de": {
+     "text": "Forscher",
+     "status": "proposed",
+     "note": "Bereinigung 5.12.2026: so von den Agenten verwendet"
+    }
+   },
+   "note": "speaker label, 1 uses"
+  },
+  {
+   "term": "Residential Area",
+   "kind": "term",
+   "games": [],
+   "targets": {
+    "de": {
+     "text": "Wohnbereich",
+     "status": "proposed",
+     "note": "Bereinigung 5.12.2026: so von den Agenten verwendet",
+     "forms": [
+      "Wohnbereiche",
+      "Wohnbereichen",
+      "Wohnbereichs"
+     ]
+    }
+   }
+  },
+  {
+   "term": "Restricted Area",
+   "kind": "place",
+   "games": [],
+   "targets": {
+    "de": {
+     "text": "Sperrgebiet",
+     "status": "proposed",
+     "note": "offiziell in Ep. II PAL (Stichprobe research/ep2-de-qualitaet.md) (Menü und Dialog)."
+    }
+   }
+  },
+  {
+   "term": "Retired Old Man",
+   "kind": "label",
+   "games": [],
+   "targets": {
+    "de": {
+     "text": "Rentner",
+     "status": "proposed",
+     "note": "Bereinigung 5.12.2026: so von den Agenten verwendet"
+    }
+   },
+   "note": "speaker label, 1 uses"
+  },
+  {
+   "term": "Rhine Maiden",
+   "kind": "term",
+   "games": [
+    "ep1"
+   ],
+   "targets": {
+    "de": {
+     "text": "Rheintochter",
+     "status": "proposed",
+     "note": "Agenten-Vorschlag aus den Übersetzungsnotizen, im Text einheitlich verwendet (5.12.2026)"
+    }
+   }
+  },
+  {
+   "term": "Rigel particle accelerator",
+   "kind": "term",
+   "games": [
+    "ep1"
+   ],
+   "targets": {
+    "de": {
+     "text": "Rigel-Teilchenbeschleuniger",
+     "status": "proposed",
+     "note": "Agenten-Vorschlag aus den Übersetzungsnotizen, im Text einheitlich verwendet (5.12.2026)"
+    }
+   }
+  },
+  {
+   "term": "Riggs",
+   "kind": "name",
+   "games": [],
+   "targets": {
+    "de": {
+     "text": "Riggs",
+     "status": "proposed",
+     "note": "Eigenname, Vorschlag: unverändert"
+    }
+   },
+   "note": "speaker label, 2 uses",
+   "seeded": true
+  },
+  {
+   "term": "robot parts",
+   "kind": "term",
+   "games": [
+    "ep1"
+   ],
+   "targets": {
+    "de": {
+     "text": "Roboterteile",
+     "status": "proposed",
+     "note": "Agenten-Vorschlag aus den Übersetzungsnotizen, im Text einheitlich verwendet (5.12.2026)"
+    }
+   }
+  },
+  {
+   "term": "R・DRILL",
+   "kind": "term",
+   "games": [
+    "ep1"
+   ],
+   "targets": {
+    "de": {
+     "text": "R-BOHRER",
+     "status": "proposed",
+     "note": "Agenten-Vorschlag aus den Übersetzungsnotizen, im Text einheitlich verwendet (5.12.2026)"
+    }
+   }
+  },
+  {
+   "term": "S. Carrot Juice",
+   "kind": "term",
+   "games": [
+    "ep1"
+   ],
+   "targets": {
+    "de": {
+     "text": "S. Karottensaft",
+     "status": "proposed",
+     "note": "Agenten-Vorschlag aus den Übersetzungsnotizen, im Text einheitlich verwendet (5.12.2026)"
+    }
+   }
+  },
+  {
+   "term": "S.M.S. tracking signal",
+   "kind": "term",
+   "games": [
+    "ep1"
+   ],
+   "targets": {
+    "de": {
+     "text": "S.M.S.-Ortungssignal",
+     "status": "proposed",
+     "note": "Agenten-Vorschlag aus den Übersetzungsnotizen, im Text einheitlich verwendet (5.12.2026)"
+    }
+   }
+  },
+  {
+   "term": "S.Pts",
+   "kind": "ui",
+   "games": [],
+   "targets": {
+    "de": {
+     "text": "S.Pkt",
+     "status": "fixed",
+     "note": "Skillpunkte. Entscheidung 5.12.2026: deutsche Werte-Kürzel ohne Umlaut (Tag-Font kann kein Ä/Ö/Ü), E steht wie im Original für Äther",
+     "evidence": "own",
+     "forms": []
+    }
+   }
+  },
+  {
+   "term": "Save Point",
+   "kind": "term",
+   "games": [
+    "ep1"
+   ],
+   "targets": {
+    "de": {
+     "text": "Speicherpunkt",
+     "status": "proposed",
+     "note": "Agenten-Vorschlag aus den Übersetzungsnotizen, im Text einheitlich verwendet (5.12.2026)"
+    }
+   }
+  },
+  {
+   "term": "Second Miltia",
+   "kind": "place",
+   "games": [],
+   "targets": {
+    "de": {
+     "text": "Zweit-Miltia",
+     "status": "proposed",
+     "note": "offiziell in Ep. II PAL (Stichprobe research/ep2-de-qualitaet.md), durchgehend; passt zu Alt-Miltia.",
+     "evidence": "own"
+    }
+   }
+  },
+  {
+   "term": "Second R&D Division",
+   "kind": "term",
+   "games": [
+    "ep1"
+   ],
+   "targets": {
+    "de": {
+     "text": "Zweite F&E-Abteilung",
+     "status": "proposed",
+     "note": "Agenten-Vorschlag aus den Übersetzungsnotizen, im Text einheitlich verwendet (5.12.2026)"
+    }
+   }
+  },
+  {
+   "term": "Security Alert Level",
+   "kind": "term",
+   "games": [
+    "ep1"
+   ],
+   "targets": {
+    "de": {
+     "text": "Alarmstufe",
+     "status": "proposed",
+     "note": "Agenten-Vorschlag aus den Übersetzungsnotizen, im Text einheitlich verwendet (5.12.2026)"
+    }
+   }
+  },
+  {
+   "term": "security staff / security team / security unit",
+   "kind": "term",
+   "games": [
+    "ep1"
+   ],
+   "targets": {
+    "de": {
+     "text": "Sicherheitsdienst",
+     "status": "proposed",
+     "note": "Agenten-Vorschlag aus den Übersetzungsnotizen, im Text einheitlich verwendet (5.12.2026)"
+    }
+   }
+  },
+  {
+   "term": "Segment Address",
+   "kind": "gameplay",
+   "games": [],
+   "targets": {
+    "de": {
+     "text": "Segmentadresse",
+     "status": "approved",
+     "note": "offiziell belegt: Episode II PAL (yosikawa/de/MainMenu.txd); 'No. 5' -> 'Nr. 5'",
+     "evidence": "own"
+    }
+   }
+  },
+  {
+   "term": "Segment File",
+   "kind": "term",
+   "games": [
+    "ep1"
+   ],
+   "targets": {
+    "de": {
+     "text": "Segmentakte",
+     "status": "proposed",
+     "note": "Agenten-Vorschlag aus den Übersetzungsnotizen, im Text einheitlich verwendet (5.12.2026)"
+    }
+   }
+  },
+  {
+   "term": "Segment Key",
+   "kind": "gameplay",
+   "games": [],
+   "targets": {
+    "de": {
+     "text": "Segmentschlüssel",
+     "status": "proposed",
+     "note": "Übersetzung von Key als Schlüssel.",
+     "evidence": "own"
+    }
+   }
+  },
+  {
+   "term": "Sensor Ray",
+   "kind": "term",
+   "games": [
+    "ep1"
+   ],
+   "targets": {
+    "de": {
+     "text": "Sensorstrahl",
+     "status": "proposed",
+     "note": "Agenten-Vorschlag aus den Übersetzungsnotizen, im Text einheitlich verwendet (5.12.2026)"
+    }
+   }
+  },
+  {
+   "term": "Seraphim Sisters",
+   "kind": "term",
+   "games": [
+    "ep1"
+   ],
+   "targets": {
+    "de": {
+     "text": "Seraphim Sisters",
+     "status": "proposed",
+     "note": "Agenten-Vorschlag aus den Übersetzungsnotizen, im Text einheitlich verwendet (5.12.2026)"
+    }
+   }
+  },
+  {
+   "term": "Sergeant",
+   "kind": "title",
+   "games": [],
+   "targets": {
+    "de": {
+     "text": "Feldwebel",
+     "status": "proposed",
+     "note": "Entscheidung 5.12.2026: Dienstgrade deutsch (Marine-Dienstgrade der Bundeswehr), siehe research/dienstgrade.md. Marineinfanterie/Soldaten an Bord.",
+     "evidence": "own"
+    }
+   }
+  },
+  {
+   "term": "Series Observational Units",
+   "kind": "term",
+   "games": [
+    "ep1"
+   ],
+   "targets": {
+    "de": {
+     "text": "Beobachtungseinheiten der 100er-Serie",
+     "status": "proposed",
+     "note": "Agenten-Vorschlag aus den Übersetzungsnotizen, im Text einheitlich verwendet (5.12.2026)"
+    }
+   }
+  },
+  {
+   "term": "service module",
+   "kind": "term",
+   "games": [
+    "ep1"
+   ],
+   "targets": {
+    "de": {
+     "text": "Wartungsmodul",
+     "status": "proposed",
+     "note": "Agenten-Vorschlag aus den Übersetzungsnotizen, im Text einheitlich verwendet (5.12.2026)"
+    }
+   }
+  },
+  {
+   "term": "Set Phase",
+   "kind": "term",
+   "games": [
+    "ep1"
+   ],
+   "targets": {
+    "de": {
+     "text": "Ausspielphase",
+     "status": "proposed",
+     "note": "Agenten-Vorschlag aus den Übersetzungsnotizen, im Text einheitlich verwendet (5.12.2026)"
+    }
+   }
+  },
+  {
+   "term": "Sgt. Swaine",
+   "kind": "label",
+   "games": [],
+   "targets": {
+    "de": {
+     "text": "Feldwebel Swaine",
+     "status": "proposed",
+     "note": "Bereinigung 5.12.2026: so von den Agenten verwendet"
+    }
+   },
+   "note": "speaker label, 3 uses"
+  },
+  {
+   "term": "Shelley",
+   "kind": "name",
+   "games": [],
+   "targets": {
+    "de": {
+     "text": "Shelley",
+     "status": "proposed",
+     "note": "Eigenname, Vorschlag: unverändert"
+    }
+   },
+   "note": "speaker label, 3 uses",
+   "seeded": true
+  },
+  {
+   "term": "Shelley & Mary Fan Club",
+   "kind": "term",
+   "games": [
+    "ep1"
+   ],
+   "targets": {
+    "de": {
+     "text": "Shelley-und-Mary-Fanclub",
+     "status": "proposed",
+     "note": "Agenten-Vorschlag aus den Übersetzungsnotizen, im Text einheitlich verwendet (5.12.2026)"
+    }
+   }
+  },
+  {
+   "term": "Shion",
+   "kind": "name",
+   "games": [],
+   "targets": {
+    "de": {
+     "text": "Shion",
+     "status": "proposed",
+     "note": "Eigenname, Vorschlag: unverändert"
+    }
+   },
+   "note": "speaker label, 97 uses",
+   "seeded": true
+  },
+  {
+   "term": "SHION",
+   "kind": "name",
+   "games": [],
+   "targets": {
+    "de": {
+     "text": "SHION",
+     "status": "proposed",
+     "note": "Eigenname, Vorschlag: unverändert"
+    }
+   },
+   "note": "speaker label, 2 uses",
+   "seeded": true
+  },
+  {
+   "term": "Ship Broadcast",
+   "kind": "label",
+   "games": [],
+   "targets": {
+    "de": {
+     "text": "Borddurchsage",
+     "status": "proposed",
+     "note": "Bereinigung 5.12.2026: so von den Agenten verwendet"
+    }
+   },
+   "note": "speaker label, 1 uses"
+  },
+  {
+   "term": "Ship Intercom",
+   "kind": "label",
+   "games": [],
+   "targets": {
+    "de": {
+     "text": "Bordfunk",
+     "status": "proposed",
+     "note": "Bereinigung 5.12.2026: so von den Agenten verwendet"
+    }
+   },
+   "note": "speaker label, 2 uses"
+  },
+  {
+   "term": "Shopkeeper",
+   "kind": "label",
+   "games": [],
+   "targets": {
+    "de": {
+     "text": "Ladenbesitzer",
+     "status": "proposed",
+     "note": "Bereinigung 5.12.2026: so von den Agenten verwendet"
+    }
+   },
+   "note": "speaker label, 1 uses"
+  },
+  {
+   "term": "short-jump",
+   "kind": "term",
+   "games": [
+    "ep1"
+   ],
+   "targets": {
+    "de": {
+     "text": "Kurzsprung",
+     "status": "proposed",
+     "note": "Agenten-Vorschlag aus den Übersetzungsnotizen, im Text einheitlich verwendet (5.12.2026)"
+    }
+   }
+  },
+  {
+   "term": "Shuttle Area",
+   "kind": "term",
+   "games": [
+    "ep1"
+   ],
+   "targets": {
+    "de": {
+     "text": "Shuttlebereich",
+     "status": "proposed",
+     "note": "Agenten-Vorschlag aus den Übersetzungsnotizen, im Text einheitlich verwendet (5.12.2026)"
+    }
+   }
+  },
+  {
+   "term": "Simple Dive Unit",
+   "kind": "term",
+   "games": [
+    "ep1"
+   ],
+   "targets": {
+    "de": {
+     "text": "einfache Taucheinheit",
+     "status": "proposed",
+     "note": "Agenten-Vorschlag aus den Übersetzungsnotizen, im Text einheitlich verwendet (5.12.2026)"
+    }
+   }
+  },
+  {
+   "term": "Situation Card",
+   "kind": "term",
+   "games": [
+    "ep1"
+   ],
+   "targets": {
+    "de": {
+     "text": "Situationskarte",
+     "status": "proposed",
+     "note": "Agenten-Vorschlag aus den Übersetzungsnotizen, im Text einheitlich verwendet (5.12.2026)"
+    }
+   }
+  },
+  {
+   "term": "Skill",
+   "kind": "gameplay",
+   "games": [],
+   "targets": {
+    "de": {
+     "text": "Fähigkeit",
+     "forms": [
+      "Fähigkeiten"
+     ],
+     "status": "approved",
+     "note": "offiziell belegt: Episode II PAL (yosikawa/de/MainMenu.txd)"
+    }
+   }
+  },
+  {
+   "term": "slide deck",
+   "kind": "term",
+   "games": [
+    "ep1"
+   ],
+   "targets": {
+    "de": {
+     "text": "Hubplattform",
+     "status": "proposed",
+     "note": "Agenten-Vorschlag aus den Übersetzungsnotizen, im Text einheitlich verwendet (5.12.2026)"
+    }
+   }
+  },
+  {
+   "term": "Slow",
+   "kind": "term",
+   "games": [
+    "ep1"
+   ],
+   "targets": {
+    "de": {
+     "text": "Bremse",
+     "status": "proposed",
+     "note": "Agenten-Vorschlag aus den Übersetzungsnotizen, im Text einheitlich verwendet (5.12.2026)"
+    }
+   }
+  },
+  {
+   "term": "Snake Charmer",
+   "kind": "term",
+   "games": [
+    "ep1"
+   ],
+   "targets": {
+    "de": {
+     "text": "Schlangenbeschwörer",
+     "status": "proposed",
+     "note": "Agenten-Vorschlag aus den Übersetzungsnotizen, im Text einheitlich verwendet (5.12.2026)"
+    }
+   }
+  },
+  {
+   "term": "Soldier",
+   "kind": "label",
+   "games": [],
+   "targets": {
+    "de": {
+     "text": "Soldat",
+     "status": "proposed",
+     "note": "Bereinigung 5.12.2026: so von den Agenten verwendet",
+     "forms": [
+      "Soldaten",
+      "Soldatin"
+     ]
+    }
+   },
+   "note": "speaker label, 5 uses"
+  },
+  {
+   "term": "Soldier A",
+   "kind": "label",
+   "games": [],
+   "targets": {
+    "de": {
+     "text": "Soldat A",
+     "status": "proposed",
+     "note": "Bereinigung 5.12.2026: so von den Agenten verwendet"
+    }
+   },
+   "note": "speaker label, 2 uses"
+  },
+  {
+   "term": "Soldier A / Soldier B / Soldier C / Soldier D",
+   "kind": "term",
+   "games": [
+    "ep1"
+   ],
+   "targets": {
+    "de": {
+     "text": "Soldat A / Soldat B / Soldat C / Soldat D",
+     "status": "proposed",
+     "note": "Agenten-Vorschlag aus den Übersetzungsnotizen, im Text einheitlich verwendet (5.12.2026)"
+    }
+   }
+  },
+  {
+   "term": "Soldier B",
+   "kind": "label",
+   "games": [],
+   "targets": {
+    "de": {
+     "text": "Soldat B",
+     "status": "proposed",
+     "note": "Bereinigung 5.12.2026: so von den Agenten verwendet"
+    }
+   },
+   "note": "speaker label, 2 uses"
+  },
+  {
+   "term": "Soldier C",
+   "kind": "label",
+   "games": [],
+   "targets": {
+    "de": {
+     "text": "Soldat C",
+     "status": "proposed",
+     "note": "Bereinigung 5.12.2026: so von den Agenten verwendet"
+    }
+   },
+   "note": "speaker label, 2 uses"
+  },
+  {
+   "term": "Soldier D",
+   "kind": "label",
+   "games": [],
+   "targets": {
+    "de": {
+     "text": "Soldat D",
+     "status": "proposed",
+     "note": "Bereinigung 5.12.2026: so von den Agenten verwendet"
+    }
+   },
+   "note": "speaker label, 2 uses"
+  },
+  {
+   "term": "Song of Nephilim",
+   "kind": "title",
+   "games": [],
+   "targets": {
+    "de": {
+     "text": "Lied der Nephilim",
+     "status": "proposed",
+     "note": "Übersetzung; Nephilim ist deutsches Wort.",
+     "evidence": "own"
+    }
+   }
+  },
+  {
+   "term": "Song of Nephilim System",
+   "kind": "term",
+   "games": [
+    "ep1"
+   ],
+   "targets": {
+    "de": {
+     "text": "System: Lied der Nephilim",
+     "status": "proposed",
+     "note": "Agenten-Vorschlag aus den Übersetzungsnotizen, im Text einheitlich verwendet (5.12.2026)"
+    }
+   }
+  },
+  {
+   "term": "SOS",
+   "kind": "term",
+   "games": [],
+   "targets": {
+    "de": {
+     "text": "SOS",
+     "status": "proposed",
+     "note": "Bereinigung 5.12.2026: so von den Agenten verwendet"
+    }
+   }
+  },
+  {
+   "term": "Soul Rhapsody",
+   "kind": "term",
+   "games": [
+    "ep1"
+   ],
+   "targets": {
+    "de": {
+     "text": "Seelenrhapsodie",
+     "status": "proposed",
+     "note": "Agenten-Vorschlag aus den Übersetzungsnotizen, im Text einheitlich verwendet (5.12.2026)"
+    }
+   }
+  },
+  {
+   "term": "Special Operations Fleet",
+   "kind": "org",
+   "games": [],
+   "targets": {
+    "de": {
+     "text": "Spezialoperationsflotte",
+     "status": "fixed",
+     "note": "Entscheidung 5.12.2026"
+    }
+   }
+  },
+  {
+   "term": "Species Preservation Act",
+   "kind": "term",
+   "games": [
+    "ep1"
+   ],
+   "targets": {
+    "de": {
+     "text": "Artenschutzgesetz",
+     "status": "proposed",
+     "note": "Agenten-Vorschlag aus den Übersetzungsnotizen, im Text einheitlich verwendet (5.12.2026)"
+    }
+   }
+  },
+  {
+   "term": "SPEED",
+   "kind": "ui",
+   "games": [],
+   "targets": {
+    "de": {
+     "text": "TEMPO",
+     "status": "fixed",
+     "note": "Tempo eines Technikangriffs. Entscheidung 5.12.2026: deutsche Werte-Kürzel ohne Umlaut (Tag-Font kann kein Ä/Ö/Ü), E steht wie im Original für Äther",
+     "evidence": "own",
+     "forms": [
+      "Tempo"
+     ]
+    }
+   }
+  },
+  {
+   "term": "Speed Stim",
+   "kind": "term",
+   "games": [
+    "ep1"
+   ],
+   "targets": {
+    "de": {
+     "text": "Tempo-Stim",
+     "status": "proposed",
+     "note": "Agenten-Vorschlag aus den Übersetzungsnotizen, im Text einheitlich verwendet (5.12.2026)"
+    }
+   }
+  },
+  {
+   "term": "Speed Stim DX",
+   "kind": "term",
+   "games": [
+    "ep1"
+   ],
+   "targets": {
+    "de": {
+     "text": "Tempo-Stim DX",
+     "status": "proposed",
+     "note": "Agenten-Vorschlag aus den Übersetzungsnotizen, im Text einheitlich verwendet (5.12.2026)"
+    }
+   }
+  },
+  {
+   "term": "spiritual link",
+   "kind": "term",
+   "games": [
+    "ep1"
+   ],
+   "targets": {
+    "de": {
+     "text": "geistige Verbindung",
+     "status": "proposed",
+     "note": "Agenten-Vorschlag aus den Übersetzungsnotizen, im Text einheitlich verwendet (5.12.2026)"
+    }
+   }
+  },
+  {
+   "term": "Sprinkle",
+   "kind": "term",
+   "games": [
+    "ep1"
+   ],
+   "targets": {
+    "de": {
+     "text": "Sprinkle",
+     "status": "proposed",
+     "note": "Agenten-Vorschlag aus den Übersetzungsnotizen, im Text einheitlich verwendet (5.12.2026)"
+    }
+   }
+  },
+  {
+   "term": "Standby Area",
+   "kind": "term",
+   "games": [
+    "ep1"
+   ],
+   "targets": {
+    "de": {
+     "text": "Bereitschaft",
+     "status": "proposed",
+     "note": "Agenten-Vorschlag aus den Übersetzungsnotizen, im Text einheitlich verwendet (5.12.2026)"
+    }
+   }
+  },
+  {
+   "term": "Star Wind",
+   "kind": "term",
+   "games": [
+    "ep1"
+   ],
+   "targets": {
+    "de": {
+     "text": "Sternwind",
+     "status": "proposed",
+     "note": "Agenten-Vorschlag aus den Übersetzungsnotizen, im Text einheitlich verwendet (5.12.2026)"
+    }
+   }
+  },
+  {
+   "term": "Starlight",
+   "kind": "term",
+   "games": [
+    "ep1"
+   ],
+   "targets": {
+    "de": {
+     "text": "Sternlicht",
+     "status": "proposed",
+     "note": "Agenten-Vorschlag aus den Übersetzungsnotizen, im Text einheitlich verwendet (5.12.2026)"
+    }
+   }
+  },
+  {
+   "term": "Starter Set",
+   "kind": "term",
+   "games": [
+    "ep1"
+   ],
+   "targets": {
+    "de": {
+     "text": "Starterset",
+     "status": "proposed",
+     "note": "Agenten-Vorschlag aus den Übersetzungsnotizen, im Text einheitlich verwendet (5.12.2026)"
+    }
+   }
+  },
+  {
+   "term": "Status abnormality",
+   "kind": "term",
+   "games": [
+    "ep1"
+   ],
+   "targets": {
+    "de": {
+     "text": "Statusveränderung",
+     "status": "proposed",
+     "note": "Agenten-Vorschlag aus den Übersetzungsnotizen, im Text einheitlich verwendet (5.12.2026)"
+    }
+   }
+  },
+  {
+   "term": "STR",
+   "kind": "ui",
+   "games": [],
+   "targets": {
+    "de": {
+     "text": "KRA",
+     "status": "fixed",
+     "note": "Kraft. Entscheidung 5.12.2026: deutsche Werte-Kürzel ohne Umlaut (Tag-Font kann kein Ä/Ö/Ü), E steht wie im Original für Äther",
+     "evidence": "own",
+     "forms": [
+      "Kra"
+     ]
+    }
+   }
+  },
+  {
+   "term": "sub-weapon",
+   "kind": "term",
+   "games": [
+    "ep1"
+   ],
+   "targets": {
+    "de": {
+     "text": "Zusatzwaffe",
+     "status": "proposed",
+     "note": "Agenten-Vorschlag aus den Übersetzungsnotizen, im Text einheitlich verwendet (5.12.2026)"
+    }
+   }
+  },
+  {
+   "term": "Subcommittee on Close Encounters / Contact Subcommittee",
+   "kind": "term",
+   "games": [
+    "ep1"
+   ],
+   "targets": {
+    "de": {
+     "text": "Unterausschuss für Kontaktfragen",
+     "status": "proposed",
+     "note": "Agenten-Vorschlag aus den Übersetzungsnotizen, im Text einheitlich verwendet (5.12.2026)"
+    }
+   }
+  },
+  {
+   "term": "Swimsuit",
+   "kind": "term",
+   "games": [
+    "ep1"
+   ],
+   "targets": {
+    "de": {
+     "text": "Badeanzug",
+     "status": "proposed",
+     "note": "Agenten-Vorschlag aus den Übersetzungsnotizen, im Text einheitlich verwendet (5.12.2026)"
+    }
+   }
+  },
+  {
+   "term": "T.Pts",
+   "kind": "ui",
+   "games": [],
+   "targets": {
+    "de": {
+     "text": "T.Pkt",
+     "status": "fixed",
+     "note": "Technikpunkte. Entscheidung 5.12.2026: deutsche Werte-Kürzel ohne Umlaut (Tag-Font kann kein Ä/Ö/Ü), E steht wie im Original für Äther",
+     "evidence": "own",
+     "forms": []
+    }
+   }
+  },
+  {
+   "term": "Tactical Sim Lab",
+   "kind": "term",
+   "games": [
+    "ep1"
+   ],
+   "targets": {
+    "de": {
+     "text": "Taktiksimulationslabor",
+     "status": "proposed",
+     "note": "Agenten-Vorschlag aus den Übersetzungsnotizen, im Text einheitlich verwendet (5.12.2026)"
+    }
+   }
+  },
+  {
+   "term": "Tam",
+   "kind": "name",
+   "games": [],
+   "targets": {
+    "de": {
+     "text": "Tam",
+     "status": "proposed",
+     "note": "Eigenname, Vorschlag: unverändert"
+    }
+   },
+   "note": "speaker label, 1 uses",
+   "seeded": true
+  },
+  {
+   "term": "target drone",
+   "kind": "term",
+   "games": [
+    "ep1"
+   ],
+   "targets": {
+    "de": {
+     "text": "Zieldrohne",
+     "status": "proposed",
+     "note": "Agenten-Vorschlag aus den Übersetzungsnotizen, im Text einheitlich verwendet (5.12.2026)"
+    }
+   }
+  },
+  {
+   "term": "Tech Attack",
+   "kind": "gameplay",
+   "games": [],
+   "targets": {
+    "de": {
+     "text": "Technikangriff",
+     "status": "proposed",
+     "note": "Ep. II nennt Tech 'Technik'. Ohne Bindestrich (Entscheidung 5.12.2026)",
+     "evidence": "own",
+     "forms": [
+      "Technikangriffe",
+      "Technikangriffen",
+      "Technikangriffs"
+     ]
+    }
+   }
+  },
+  {
+   "term": "Temp Person",
+   "kind": "label",
+   "games": [],
+   "targets": {
+    "de": {
+     "text": "Unbekannt",
+     "status": "proposed",
+     "note": "Bereinigung 5.12.2026: so von den Agenten verwendet"
+    }
+   },
+   "note": "speaker label, 15 uses"
+  },
+  {
+   "term": "Testament",
+   "kind": "tech",
+   "games": [],
+   "targets": {
+    "de": {
+     "text": "Testament",
+     "status": "proposed",
+     "note": "Deutsches Wort; unverändert.",
+     "evidence": "own"
+    }
+   }
+  },
+  {
+   "term": "Text Effect",
+   "kind": "term",
+   "games": [
+    "ep1"
+   ],
+   "targets": {
+    "de": {
+     "text": "Texteffekt",
+     "status": "proposed",
+     "note": "Agenten-Vorschlag aus den Übersetzungsnotizen, im Text einheitlich verwendet (5.12.2026)"
+    }
+   }
+  },
+  {
+   "term": "th Marine Division",
+   "kind": "term",
+   "games": [
+    "ep1"
+   ],
+   "targets": {
+    "de": {
+     "text": "117. Marineinfanteriedivision",
+     "status": "proposed",
+     "note": "Agenten-Vorschlag aus den Übersetzungsnotizen, im Text einheitlich verwendet (5.12.2026)"
+    }
+   }
+  },
+  {
+   "term": "Third Division",
+   "kind": "term",
+   "games": [
+    "ep1"
+   ],
+   "targets": {
+    "de": {
+     "text": "Dritte Abteilung",
+     "status": "proposed",
+     "note": "Agenten-Vorschlag aus den Übersetzungsnotizen, im Text einheitlich verwendet (5.12.2026)"
+    }
+   }
+  },
+  {
+   "term": "Togashi",
+   "kind": "name",
+   "games": [],
+   "targets": {
+    "de": {
+     "text": "Togashi",
+     "status": "proposed",
+     "note": "Eigenname, Vorschlag: unverändert"
+    }
+   },
+   "note": "speaker label, 1 uses",
+   "seeded": true
+  },
+  {
+   "term": "Tom",
+   "kind": "name",
+   "games": [],
+   "targets": {
+    "de": {
+     "text": "Tom",
+     "status": "proposed",
+     "note": "Eigenname, Vorschlag: unverändert"
+    }
+   },
+   "note": "speaker label, 1 uses",
+   "seeded": true
+  },
+  {
+   "term": "Tony",
+   "kind": "name",
+   "games": [],
+   "targets": {
+    "de": {
+     "text": "Tony",
+     "status": "proposed",
+     "note": "Eigenname, Vorschlag: unverändert"
+    }
+   },
+   "note": "speaker label, 10 uses",
+   "seeded": true
+  },
+  {
+   "term": "trade column",
+   "kind": "term",
+   "games": [
+    "ep1"
+   ],
+   "targets": {
+    "de": {
+     "text": "Handelssäule",
+     "status": "proposed",
+     "note": "Agenten-Vorschlag aus den Übersetzungsnotizen, im Text einheitlich verwendet (5.12.2026)"
+    }
+   }
+  },
+  {
+   "term": "Transfer Gate",
+   "kind": "tech",
+   "games": [],
+   "targets": {
+    "de": {
+     "text": "Transfertor",
+     "status": "fixed",
+     "note": "Entscheidung 5.12.2026: Gate wird deutsch 'Tor'"
+    }
+   },
+   "case": false
+  },
+  {
+   "term": "transfer system",
+   "kind": "term",
+   "games": [
+    "ep1"
+   ],
+   "targets": {
+    "de": {
+     "text": "Transfersystem",
+     "status": "proposed",
+     "note": "Agenten-Vorschlag aus den Übersetzungsnotizen, im Text einheitlich verwendet (5.12.2026)"
+    }
+   }
+  },
+  {
+   "term": "transfer system / transport system",
+   "kind": "term",
+   "games": [
+    "ep1"
+   ],
+   "targets": {
+    "de": {
+     "text": "Transfersystem",
+     "status": "proposed",
+     "note": "Agenten-Vorschlag aus den Übersetzungsnotizen, im Text einheitlich verwendet (5.12.2026)"
+    }
+   }
+  },
+  {
+   "term": "transfer wave",
+   "kind": "term",
+   "games": [
+    "ep1"
+   ],
+   "targets": {
+    "de": {
+     "text": "Transferwelle",
+     "status": "proposed",
+     "note": "Agenten-Vorschlag aus den Übersetzungsnotizen, im Text einheitlich verwendet (5.12.2026)"
+    }
+   }
+  },
+  {
+   "term": "Transmit Generator",
+   "kind": "term",
+   "games": [
+    "ep1"
+   ],
+   "targets": {
+    "de": {
+     "text": "Transfergenerator",
+     "status": "proposed",
+     "note": "Agenten-Vorschlag aus den Übersetzungsnotizen, im Text einheitlich verwendet (5.12.2026)"
+    }
+   }
+  },
+  {
+   "term": "Transport Gate",
+   "kind": "tech",
+   "games": [],
+   "targets": {
+    "de": {
+     "text": "Transporttor",
+     "status": "fixed",
+     "note": "Entscheidung 5.12.2026: Gate wird deutsch 'Tor'"
+    }
+   },
+   "case": false
+  },
+  {
+   "term": "Tuned Circuit",
+   "kind": "term",
+   "games": [
+    "ep1"
+   ],
+   "targets": {
+    "de": {
+     "text": "Schwingkreis",
+     "status": "proposed",
+     "note": "Agenten-Vorschlag aus den Übersetzungsnotizen, im Text einheitlich verwendet (5.12.2026)"
+    }
+   }
+  },
+  {
+   "term": "Tuning",
+   "kind": "term",
+   "games": [
+    "ep1"
+   ],
+   "targets": {
+    "de": {
+     "text": "Justierung",
+     "status": "proposed",
+     "note": "Agenten-Vorschlag aus den Übersetzungsnotizen, im Text einheitlich verwendet (5.12.2026)"
+    }
+   }
+  },
+  {
+   "term": "Tuxedo",
+   "kind": "term",
+   "games": [
+    "ep1"
+   ],
+   "targets": {
+    "de": {
+     "text": "Smoking",
+     "status": "proposed",
+     "note": "Agenten-Vorschlag aus den Übersetzungsnotizen, im Text einheitlich verwendet (5.12.2026)"
+    }
+   }
+  },
+  {
+   "term": "Type-G Drones",
+   "kind": "term",
+   "games": [
+    "ep1"
+   ],
+   "targets": {
+    "de": {
+     "text": "Typ-G-Drohnen",
+     "status": "proposed",
+     "note": "Agenten-Vorschlag aus den Übersetzungsnotizen, im Text einheitlich verwendet (5.12.2026)"
+    }
+   }
+  },
+  {
+   "term": "U-TIC",
+   "kind": "term",
+   "games": [],
+   "targets": {
+    "de": {
+     "text": "U-TIC",
+     "status": "proposed",
+     "note": "Bereinigung 5.12.2026: so von den Agenten verwendet"
+    }
+   }
+  },
+  {
+   "term": "U-TIC Battleship",
+   "kind": "term",
+   "games": [
+    "ep1"
+   ],
+   "targets": {
+    "de": {
+     "text": "U-TIC-Schlachtschiff",
+     "status": "proposed",
+     "note": "Agenten-Vorschlag aus den Übersetzungsnotizen, im Text einheitlich verwendet (5.12.2026)"
+    }
+   }
+  },
+  {
+   "term": "U-TIC Card",
+   "kind": "term",
+   "games": [
+    "ep1"
+   ],
+   "targets": {
+    "de": {
+     "text": "U-TIC-Karte",
+     "status": "proposed",
+     "note": "Agenten-Vorschlag aus den Übersetzungsnotizen, im Text einheitlich verwendet (5.12.2026)"
+    }
+   }
+  },
+  {
+   "term": "U-TIC Organization",
+   "kind": "org",
+   "games": [],
+   "targets": {
+    "de": {
+     "text": "U-TIC-Organisation",
+     "status": "proposed",
+     "note": "Akronym bleibt; Organization wird eingedeutscht.",
+     "evidence": "own"
+    }
+   }
+  },
+  {
+   "term": "U.M.N.",
+   "kind": "tech",
+   "games": [],
+   "targets": {
+    "de": {
+     "text": "U.M.N.",
+     "status": "approved",
+     "note": "offiziell belegt: Episode II PAL (yosikawa/de/MainMenu.txd)",
+     "evidence": "own"
+    }
+   }
+  },
+  {
+   "term": "U.M.N. Administration",
+   "kind": "term",
+   "games": [
+    "ep1"
+   ],
+   "targets": {
+    "de": {
+     "text": "Verwaltung des U.M.N",
+     "status": "proposed",
+     "note": "Agenten-Vorschlag aus den Übersetzungsnotizen, im Text einheitlich verwendet (5.12.2026)"
+    }
+   }
+  },
+  {
+   "term": "U.M.N. Control Center",
+   "kind": "org",
+   "games": [],
+   "targets": {
+    "de": {
+     "text": "U.M.N.-Kontrollzentrum",
+     "status": "fixed",
+     "note": "Entscheidung 5.12.2026"
+    }
+   }
+  },
+  {
+   "term": "U.M.N. Management Agency",
+   "kind": "term",
+   "games": [
+    "ep1"
+   ],
+   "targets": {
+    "de": {
+     "text": "U.M.N.-Verwaltungsbehörde",
+     "status": "proposed",
+     "note": "Agenten-Vorschlag aus den Übersetzungsnotizen, im Text einheitlich verwendet (5.12.2026)"
+    }
+   }
+  },
+  {
+   "term": "U.M.N. Open Alliance",
+   "kind": "term",
+   "games": [
+    "ep1"
+   ],
+   "targets": {
+    "de": {
+     "text": "Allianz für ein offenes U.M.N",
+     "status": "proposed",
+     "note": "Agenten-Vorschlag aus den Übersetzungsnotizen, im Text einheitlich verwendet (5.12.2026)"
+    }
+   }
+  },
+  {
+   "term": "U.M.N. Transfer Gate",
+   "kind": "term",
+   "games": [
+    "ep1"
+   ],
+   "targets": {
+    "de": {
+     "text": "Transfertor des U.M.N",
+     "status": "proposed",
+     "note": "Agenten-Vorschlag aus den Übersetzungsnotizen, im Text einheitlich verwendet (5.12.2026)"
+    }
+   }
+  },
+  {
+   "term": "Uberhumans",
+   "kind": "term",
+   "games": [
+    "ep1"
+   ],
+   "targets": {
+    "de": {
+     "text": "Übermenschen",
+     "status": "proposed",
+     "note": "Agenten-Vorschlag aus den Übersetzungsnotizen, im Text einheitlich verwendet (5.12.2026)"
+    }
+   }
+  },
+  {
+   "term": "Ultra Wide-Range Hilbert",
+   "kind": "term",
+   "games": [
+    "ep1"
+   ],
+   "targets": {
+    "de": {
+     "text": "Hilbert-Effekt mit extremer Reichweite",
+     "status": "proposed",
+     "note": "Agenten-Vorschlag aus den Übersetzungsnotizen, im Text einheitlich verwendet (5.12.2026)"
+    }
+   }
+  },
+  {
+   "term": "UM Fund",
+   "kind": "term",
+   "games": [
+    "ep1"
+   ],
+   "targets": {
+    "de": {
+     "text": "UM-Fonds",
+     "status": "proposed",
+     "note": "Agenten-Vorschlag aus den Übersetzungsnotizen, im Text einheitlich verwendet (5.12.2026)"
+    }
+   }
+  },
+  {
+   "term": "Unlucky Man",
+   "kind": "label",
+   "games": [],
+   "targets": {
+    "de": {
+     "text": "Pechvogel",
+     "status": "proposed",
+     "note": "Bereinigung 5.12.2026: so von den Agenten verwendet"
+    }
+   },
+   "note": "speaker label, 1 uses"
+  },
+  {
+   "term": "V.I.P.",
+   "kind": "term",
+   "games": [],
+   "targets": {
+    "de": {
+     "text": "VIP",
+     "status": "proposed",
+     "note": "Bereinigung 5.12.2026: so von den Agenten verwendet"
+    }
+   }
+  },
+  {
+   "term": "Vaporizer Plug-in",
+   "kind": "term",
+   "games": [
+    "ep1"
+   ],
+   "targets": {
+    "de": {
+     "text": "Verdampfer-Plug-in",
+     "status": "proposed",
+     "note": "Agenten-Vorschlag aus den Übersetzungsnotizen, im Text einheitlich verwendet (5.12.2026)"
+    }
+   }
+  },
+  {
+   "term": "Variant",
+   "kind": "being",
+   "games": [],
+   "targets": {
+    "de": {
+     "text": "Variante",
+     "status": "proposed",
+     "note": "Standard-Übersetzung; Albedo bleibt Eigenname.",
+     "evidence": "own"
+    }
+   }
+  },
+  {
+   "term": "Vector",
+   "kind": "term",
+   "games": [],
+   "targets": {
+    "de": {
+     "text": "Vector",
+     "status": "proposed",
+     "note": "Bereinigung 5.12.2026: so von den Agenten verwendet"
+    }
+   }
+  },
+  {
+   "term": "Vector Industries",
+   "kind": "org",
+   "games": [],
+   "targets": {
+    "de": {
+     "text": "Vector Industries",
+     "status": "proposed",
+     "note": "In deutscher Wikipedia unverändert.",
+     "evidence": "fan"
+    }
+   }
+  },
+  {
+   "term": "Virgil",
+   "kind": "name",
+   "games": [],
+   "targets": {
+    "de": {
+     "text": "Virgil",
+     "status": "proposed",
+     "note": "Eigenname, Vorschlag: unverändert"
+    }
+   },
+   "note": "speaker label, 2 uses",
+   "seeded": true
+  },
+  {
+   "term": "VIT",
+   "kind": "ui",
+   "games": [],
+   "targets": {
+    "de": {
+     "text": "VIT",
+     "status": "fixed",
+     "note": "Vitalität. Entscheidung 5.12.2026: deutsche Werte-Kürzel ohne Umlaut (Tag-Font kann kein Ä/Ö/Ü), E steht wie im Original für Äther",
+     "evidence": "own",
+     "forms": [
+      "Vit"
+     ]
+    }
+   }
+  },
+  {
+   "term": "WAGL",
+   "kind": "ui",
+   "games": [],
+   "targets": {
+    "de": {
+     "text": "WAGI",
+     "status": "fixed",
+     "note": "Waffen-Agilität. Entscheidung 5.12.2026: deutsche A.G.W.S.-Werte ohne Umlaut (Tag-Font)",
+     "evidence": "own",
+     "forms": []
+    }
+   }
+  },
+  {
+   "term": "WAIT",
+   "kind": "ui",
+   "games": [],
+   "targets": {
+    "de": {
+     "text": "WARTEN",
+     "status": "fixed",
+     "note": "Wartezeit nach einem Technikangriff. Entscheidung 5.12.2026: deutsche Werte-Kürzel ohne Umlaut (Tag-Font kann kein Ä/Ö/Ü), E steht wie im Original für Äther",
+     "evidence": "own",
+     "forms": [
+      "Warten"
+     ]
+    }
+   }
+  },
+  {
+   "term": "Warning",
+   "kind": "label",
+   "games": [],
+   "targets": {
+    "de": {
+     "text": "Warnung",
+     "status": "proposed",
+     "note": "Bereinigung 5.12.2026: so von den Agenten verwendet"
+    }
+   },
+   "note": "speaker label, 14 uses"
+  },
+  {
+   "term": "wave ride",
+   "kind": "term",
+   "games": [
+    "ep1"
+   ],
+   "targets": {
+    "de": {
+     "text": "Wellenritt",
+     "status": "proposed",
+     "note": "Agenten-Vorschlag aus den Übersetzungsnotizen, im Text einheitlich verwendet (5.12.2026)"
+    }
+   }
+  },
+  {
+   "term": "Weapon Card",
+   "kind": "term",
+   "games": [
+    "ep1"
+   ],
+   "targets": {
+    "de": {
+     "text": "Waffenkarte",
+     "status": "proposed",
+     "note": "Agenten-Vorschlag aus den Übersetzungsnotizen, im Text einheitlich verwendet (5.12.2026)"
+    }
+   }
+  },
+  {
+   "term": "Weapon Equip Slot",
+   "kind": "term",
+   "games": [
+    "ep1"
+   ],
+   "targets": {
+    "de": {
+     "text": "Waffenfeld",
+     "status": "proposed",
+     "note": "Agenten-Vorschlag aus den Übersetzungsnotizen, im Text einheitlich verwendet (5.12.2026)"
+    }
+   }
+  },
+  {
+   "term": "Weapons-Grade Realian",
+   "kind": "term",
+   "games": [
+    "ep1"
+   ],
+   "targets": {
+    "de": {
+     "text": "Kampfrealianer",
+     "status": "proposed",
+     "note": "Agenten-Vorschlag aus den Übersetzungsnotizen, im Text einheitlich verwendet (5.12.2026)"
+    }
+   }
+  },
+  {
+   "term": "Weapons-Grade Realians",
+   "kind": "term",
+   "games": [
+    "ep1"
+   ],
+   "targets": {
+    "de": {
+     "text": "Kampfrealianer",
+     "status": "proposed",
+     "note": "Agenten-Vorschlag aus den Übersetzungsnotizen, im Text einheitlich verwendet (5.12.2026)"
+    }
+   }
+  },
+  {
+   "term": "Wells' Aliens",
+   "kind": "term",
+   "games": [
+    "ep1"
+   ],
+   "targets": {
+    "de": {
+     "text": "Wells’ Marsianer",
+     "status": "proposed",
+     "note": "Agenten-Vorschlag aus den Übersetzungsnotizen, im Text einheitlich verwendet (5.12.2026)"
+    }
+   }
+  },
+  {
+   "term": "whitening",
+   "kind": "term",
+   "games": [
+    "ep1"
+   ],
+   "targets": {
+    "de": {
+     "text": "Weißung",
+     "status": "proposed",
+     "note": "Agenten-Vorschlag aus den Übersetzungsnotizen, im Text einheitlich verwendet (5.12.2026)"
+    }
+   }
+  },
+  {
+   "term": "Woglinde",
+   "kind": "ship",
+   "games": [],
+   "targets": {
+    "de": {
+     "text": "Woglinde",
+     "status": "proposed",
+     "note": "Eigenname (Wagner-Bezug); unverändert.",
+     "evidence": "own"
+    }
+   }
+  },
+  {
+   "term": "Womanly Voice of Professor For Some Reason",
+   "kind": "label",
+   "games": [],
+   "targets": {
+    "de": {
+     "text": "Professor – wieso eine Frauenstimme?",
+     "status": "proposed",
+     "note": "Bereinigung 5.12.2026: so von den Agenten verwendet"
+    }
+   },
+   "note": "speaker label, 1 uses"
+  },
+  {
+   "term": "Y-Data",
+   "kind": "tech",
+   "games": [],
+   "targets": {
+    "de": {
+     "text": "Y-Daten",
+     "status": "proposed",
+     "note": "offiziell in Ep. II PAL (Stichprobe research/ep2-de-qualitaet.md), konsistent.",
+     "evidence": "own"
+    }
+   }
+  },
+  {
+   "term": "Yamato Belt",
+   "kind": "term",
+   "games": [
+    "ep1"
+   ],
+   "targets": {
+    "de": {
+     "text": "Yamato-Gürtel",
+     "status": "proposed",
+     "note": "Agenten-Vorschlag aus den Übersetzungsnotizen, im Text einheitlich verwendet (5.12.2026)"
+    }
+   }
+  },
+  {
+   "term": "Yuriev Institute",
+   "kind": "term",
+   "games": [
+    "ep1"
+   ],
+   "targets": {
+    "de": {
+     "text": "Yuriev-Institut",
+     "status": "proposed",
+     "note": "Agenten-Vorschlag aus den Übersetzungsnotizen, im Text einheitlich verwendet (5.12.2026)"
+    }
+   }
+  },
+  {
+   "term": "Ziggurat 8",
+   "kind": "org",
+   "games": [],
+   "targets": {
+    "de": {
+     "text": "Ziggurat 8",
+     "status": "proposed",
+     "note": "Eigenname; unverändert.",
+     "evidence": "own"
+    }
+   }
+  },
+  {
+   "term": "Ziggy",
+   "kind": "name",
+   "games": [],
+   "targets": {
+    "de": {
+     "text": "Ziggy",
+     "status": "proposed",
+     "note": "Eigenname, Vorschlag: unverändert"
+    }
+   },
+   "note": "speaker label, 30 uses",
+   "seeded": true
+  },
+  {
+   "term": "Zohar",
+   "kind": "tech",
+   "games": [],
+   "targets": {
+    "de": {
+     "text": "Zohar",
+     "status": "proposed",
+     "note": "Eigenname; in Presse und Wikipedia unverändert.",
+     "evidence": "fan"
+    }
+   }
+  },
+  {
+   "term": "Zohar Emulator",
+   "kind": "tech",
+   "games": [],
+   "targets": {
+    "de": {
+     "text": "Zohar-Emulator",
+     "status": "proposed",
+     "note": "Deutsche Wikipedia nutzt 'Zohar Emulators'; Bindestrich-Schreibung als Vorschlag.",
+     "evidence": "fan",
+     "forms": [
+      "Zohar-Emulatoren"
+     ]
+    }
+   }
+  },
+  {
+   "term": "Zohar Project",
+   "kind": "term",
+   "games": [
+    "ep1"
+   ],
+   "targets": {
+    "de": {
+     "text": "Zohar-Projekt",
+     "status": "proposed",
+     "note": "Agenten-Vorschlag aus den Übersetzungsnotizen, im Text einheitlich verwendet (5.12.2026)"
+    }
+   }
+  }
+ ],
+ "forbidden": {}
+}

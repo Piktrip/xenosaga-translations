@@ -1,0 +1,45 @@
+{
+ "ep1-u2f9e145e8e": {
+  "text": " Schiffslänge: 1.000 m",
+  "status": "draft",
+  "src": "028096ef",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-u64ceeaff49": {
+  "text": " Für den Testflug baute Vector eilig eine Brücke und\n ein einfaches Antriebssystem ein. So war das Schiff\n flugfähig, blieb aber zu 80 % unfertig.",
+  "status": "draft",
+  "src": "430b67ea",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-u7610075221": {
+  "text": " Da es sich um einen Prototyp für Testflüge handelt,\n trägt es das Vector-Logo statt des üblichen Wappens\n der Marineinfanterie der Föderation.",
+  "status": "draft",
+  "src": "568a97ec",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-u8cab54b0a8": {
+  "text": " Vector Industries baute das Schiff und lieh es der\n Marineinfanterie der Föderation. Es war das erste eigens\n für den Kampf gegen Gnosis gebaute Schlachtschiff.",
+  "status": "draft",
+  "src": "ef79147c",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-uc2719629f9": {
+  "text": "Woglinde",
+  "status": "draft",
+  "src": "c2719629",
+  "note": "Schiffsname gemäß Glossar unverändert.",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-ue10c6e374b": {
+  "text": " Seine ungewöhnliche Bauweise erlaubt es, das Schiff in\n eine obere und eine untere Sektion zu teilen. Oben liegt\n die Brücke. Die untere Sektion gehört nicht zum Rumpf.\n Sie wurde aus wiederverwertetem Material gebaut und\n nimmt den neuen Logikantrieb vorübergehend für seinen\n Testflug auf.",
+  "status": "draft",
+  "src": "8b4f0ef8",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ }
+}

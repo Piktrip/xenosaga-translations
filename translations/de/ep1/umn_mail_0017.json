@@ -1,0 +1,114 @@
+{
+ "ep1-u0016b8939e": {
+  "text": "  Vector Industries, Inc.\n  Erste F&E-Abteilung / Kontakt: Ross",
+  "status": "draft",
+  "src": "37121636",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-u0400ded588": {
+  "text": "  ┃  Hauptmenü   ┃",
+  "status": "draft",
+  "src": "31ad1ccc",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-u101caa2d91": {
+  "text": "  {0C782A2A}@*◆ Das soeben eingerichtete EVS\n     (Umgebungssimulator) finden Sie\n     an der unten gezeigten Stelle.{0C545448}",
+  "status": "draft",
+  "src": "49bf9a9a",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-u3ea8eb9b7a": {
+  "text": " ┃ {0C308080}Diese Karten sind schon verfügbar.       {0C808080}┃",
+  "status": "draft",
+  "src": "5314da1c",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-u4be8543d67": {
+  "text": "{0D02}EVS-Plug-in",
+  "status": "draft",
+  "src": "4b401d70",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-u60148b2260": {
+  "text": "            ┗┫{0C782A2A}   ★{0C808080} EVS     ┃",
+  "status": "draft",
+  "src": "98d408ec",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-u804cc462c4": {
+  "text": "  Das EVS (Umgebungssimulator) wird\n  {0C782A2A}gespeichert{0C808080}, sobald die Mail abgeht{0C808080}.{0C5D5D57}",
+  "status": "draft",
+  "src": "f8a3d551",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-ua0c86f09c4": {
+  "text": "  Drücken Sie unter den oben gezeigten\n  Bedingungen die Dreieck-Taste.\n  Das Hauptmenü öffnet sich. Jetzt können\n  Sie das EVS (Umgebungssimulator) im\n  U.M.N. nutzen.",
+  "status": "draft",
+  "src": "2e3771a6",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-ua3326715da": {
+  "text": " ┃ ● KOS-MOS-Simulator                     ┃\n ┃ ● Woglinde                              ┃\n ┃ ● Asteroid Pleroma                      ┃",
+  "status": "draft",
+  "src": "232a0817",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-ub2e0a24a3a": {
+  "text": "            ┗┫ {0C782A2A}★{0C808080} Plug-in   ┃",
+  "status": "draft",
+  "src": "dc6952ae",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-ubd86e2b4a4": {
+  "text": "Vector, Erste F&E-Abteilung",
+  "status": "draft",
+  "src": "bd86e2b4",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-uc9fbf2e4a2": {
+  "text": "  {0C782A2A}◆ Danach können Sie das EVS\n     (Umgebungssimulator) nutzen.",
+  "status": "draft",
+  "src": "b447b7a3",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-uccb7934263": {
+  "text": "  {15020407} Hier ist die neue Version des {0C782A2A}EVS\n  (Umgebungssimulator){0C545448}.",
+  "status": "draft",
+  "src": "1d5aabf9",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-ud9cbfeb66f": {
+  "text": "  Das EVS erfasst die Umgebung als\n  Zahlenwerte und erstellt daraus\n  virtuelle Karten.",
+  "status": "draft",
+  "src": "d7622615",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-ue5dad54b8c": {
+  "text": "  @*Verbinden Sie dazu das Connection Gear\n  mit der Platte. {0C808080}Bitte koppeln Sie Ihre\n  Spielfigur an die EVS-Platte.{0C545448}",
+  "status": "draft",
+  "src": "f2ea05fe",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-ueedbeab8ee": {
+  "text": "  Sobald weitere Karten verfügbar sind,\n  werden Sie per E-Mail informiert.{0C808080}",
+  "status": "draft",
+  "src": "40b36fd1",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ }
+}

@@ -1,0 +1,73 @@
+{
+ "ep1-t089c0cbf10": {
+  "text": "Gigareinigung　　S\n　　Entfernt alle Statusveränderungen",
+  "status": "draft",
+  "src": "3212c500",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-t0c78f67461": {
+  "text": "　Schutz vor Eisangriffen",
+  "status": "draft",
+  "src": "1f4eeb58",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-t198587ff22": {
+  "text": "　Krafthand　　S\n　　Drängt in die hintere Reihe",
+  "status": "draft",
+  "src": "36a3d8d2",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-t53e7a2c6cb": {
+  "text": "　Seelenfresser　　S\n　　HP-Entzug",
+  "status": "draft",
+  "src": "1ac920a9",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-t679afba347": {
+  "text": "　Schutz vor Feuerangriffen",
+  "status": "draft",
+  "src": "86b8c677",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-tb69c58c427": {
+  "text": "　Wandelabwehr!",
+  "status": "draft",
+  "src": "5dc47224",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-td5ff64b736": {
+  "text": "　Schutz vor Strahlangriffen",
+  "status": "draft",
+  "src": "225a1f05",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-td93087577d": {
+  "text": "　Schutz vor Angriffen vom Typ Sp",
+  "status": "draft",
+  "src": "0ba46fad",
+  "note": "Sp bleibt als Typkürzel erhalten, da die Langform in diesem Kontext nicht eindeutig belegt ist.",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-tf0a783d928": {
+  "text": "　Fesselketten　　S\n　　Boost gesperrt",
+  "status": "draft",
+  "src": "869879b9",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-tff67cfde3a": {
+  "text": "　Schutz vor Blitzangriffen",
+  "status": "draft",
+  "src": "e86de798",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ }
+}

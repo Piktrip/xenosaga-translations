@@ -1,0 +1,39 @@
+{
+ "ep1-u0357fe1c3d": {
+  "text": "@*{0C545448}{15020401}  Der Nachrichtendienst hat bestätigt, dass\n  mit kampfstärkeren Gnosis zu rechnen ist.\n  Zur Abwehr dürfen Sie die Sperre des\n  Kampftechnikprogramms von KOS-MOS\n  aufheben.",
+  "status": "draft",
+  "src": "92f55e1e",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-u3a491095a4": {
+  "text": " ┃Technik     │{0C308080}R-BOHRER{0C808080}            ┃",
+  "status": "draft",
+  "src": "1ecbe110",
+  "note": "„Technik“ als Kurzform für „Technik-Angriff“, damit die Trennspalte unverändert bleibt. R-BOHRER wie in event08.",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-ua477acded0": {
+  "text": "{0D02}Technikangriff freigegeben (1)",
+  "status": "draft",
+  "src": "92b22d9b",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-uccdfead852": {
+  "text": "  {0C782A2A}・KOS-MOS kann nun einen neuen\n    Technikangriff einsetzen.{0C808080}",
+  "status": "draft",
+  "src": "f0c66d03",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-uda9a5dcb28": {
+  "text": " Vector Industries, Inc.\n  Erste F&E-Abteilung / Kontakt: Lane",
+  "status": "draft",
+  "src": "1480c944",
+  "note": "Der Glossarvorschlag „Kontakt (U-DO)“ gilt nicht für die Angabe einer Ansprechperson.",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ }
+}

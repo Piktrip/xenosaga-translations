@@ -1,0 +1,44 @@
+{
+ "ep1-u3b077d75b9": {
+  "text": "{0D02}Dann muss ich wohl Raz’ Rätsel lösen,\num herauszufinden, wo er steckt!{0D00}{1F}",
+  "status": "draft",
+  "src": "fd0e0fe8",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-u3d14c72b0d": {
+  "text": "{0D02}Ich hätte nie gedacht, dass der Klon eine\nkleine Schwester hat.{0D00}{1F}",
+  "status": "draft",
+  "src": "521857a7",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-u7b1e7e720f": {
+  "text": "{0D02}Sieht ganz danach aus. Vector N.S.S. ist ja auch\nnicht zu erreichen …{0D00}{1F}",
+  "status": "draft",
+  "src": "ae8566d5",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-u94b65c0953": {
+  "text": "{0D02}Nein, das scheint zu stimmen.{1F}Alle Nachrichtenporter meldeten, dass sich\nder Schlangenbeschwörer umgebracht hat.{0D00}{1F}",
+  "status": "draft",
+  "src": "b869f014",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-ub660e36cee": {
+  "text": "{0D02}Seit der Festnahme ihres Bruders ist sie\nnoch skrupelloser geworden.{1F}Dass sie diese tödliche Nanomaschine gegen\nuns einsetzt, hätte ich nie gedacht!{1F}Und hat sich Lev Vandevorst wirklich umgebracht?{1F}Kann es sein, dass Raz sich irrt?{0D00}{1F}",
+  "status": "draft",
+  "src": "1d64f664",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-ue8546007d3": {
+  "text": "{0D02}… Was soll das denn?{0D00}{1F}",
+  "status": "draft",
+  "src": "e656d49f",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ }
+}

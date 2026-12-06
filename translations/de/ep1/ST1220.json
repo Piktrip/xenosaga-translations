@@ -1,0 +1,828 @@
+{
+ "ep1-004dc89d02": {
+  "text": "Oh, geht es Ihnen gut?",
+  "status": "draft",
+  "src": "004dc89d",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-01b6aa8d43": {
+  "text": "Oh nein, ich hab wohl etwas zugenommen …",
+  "status": "draft",
+  "src": "01b6aa8d",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-029603084a": {
+  "text": "Nicht traurig sein. Das wird wieder. Lass mich nur machen! Ich such einen guten Dünger. Pass bis dahin gut auf sie auf!",
+  "status": "draft",
+  "src": "02960308",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-07826b6fc2": {
+  "text": "…! *nick*",
+  "status": "draft",
+  "src": "07826b6f",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-0ab8318aca": {
+  "text": "!",
+  "status": "reviewed",
+  "src": "0ab8318a",
+  "by": "autofill",
+  "date": "2026-12-05"
+ },
+ "ep1-0f6a42fcb5": {
+  "text": "Ihr müsst sie erst dazu bringen, sich zu öffnen.",
+  "status": "draft",
+  "src": "0f6a42fc",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-1059b97f5c": {
+  "text": "Ihre Eltern sind mit dem Planeten verschwunden.\nJetzt wohnt sie beim Arzt.",
+  "status": "draft",
+  "src": "1059b97f",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-15f2f034bb": {
+  "text": "… *Kopf schüttel*",
+  "status": "draft",
+  "src": "15f2f034",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-15f68b98f6": {
+  "text": "Ich hab hier einen Notfall! Wenn ihr plaudern wollt, geht woandershin.",
+  "status": "draft",
+  "src": "15f68b98",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-16bb37ead1": {
+  "text": "Auch die Ariadne-Blume gibt es nicht mehr. Da können wir nichts machen.",
+  "status": "draft",
+  "src": "16bb37ea",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-181751c672": {
+  "text": "He, kommt hier bitte nicht einfach rein.",
+  "status": "draft",
+  "src": "181751c6",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-19be35e756": {
+  "text": "Ja! Diese schöne Blume wächst wohl nur auf Ariadne! Bringen wir die /[color(0x329bbe)]Ariadne-Blume/[color(0x808080)] zum Blühen, schöpft sie vielleicht Hoffnung.",
+  "status": "draft",
+  "src": "19be35e7",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-1a5e2cecc0": {
+  "text": "Wow, das ist also die Ariadne-Blume …",
+  "status": "draft",
+  "src": "1a5e2cec",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-1ad74117ca": {
+  "text": "Die Arme. Ihr seht ja, sie hat sich ganz zurückgezogen.",
+  "status": "draft",
+  "src": "1ad74117",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-1ef122e5dd": {
+  "text": "Shion … ist ein … Tollpatsch …",
+  "status": "draft",
+  "src": "1ef122e5",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-2035a1483c": {
+  "text": "Gewicht:       53 kg\n",
+  "status": "draft",
+  "src": "2035a148",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-23abf95957": {
+  "text": "Aber die Pflanze sieht nicht gut aus. Fehlen ihr vielleicht Nährstoffe?",
+  "status": "draft",
+  "src": "23abf959",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-26bd53696f": {
+  "text": "… Ich … hasse … diese … Blu…me …",
+  "status": "draft",
+  "src": "26bd5369",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-2967ca293a": {
+  "text": "Kann’s sein, dass sie mich nicht leiden kann? Sag mal, was meinst du?",
+  "status": "draft",
+  "src": "2967ca29",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-2ba65cc889": {
+  "text": "Gewicht:      Fehler\n",
+  "status": "draft",
+  "src": "2ba65cc8",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-3155dfe537": {
+  "text": "...?!",
+  "status": "reviewed",
+  "src": "3155dfe5",
+  "by": "autofill",
+  "date": "2026-12-05"
+ },
+ "ep1-3533592ed0": {
+  "text": "So ein liebes Mädchen … Sie hat so Schlimmes erlebt und kann jetzt nicht mehr sprechen. Der Arzt hier ist ein Quacksalber, der kann ihr nicht helfen.",
+  "status": "draft",
+  "src": "3533592e",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-3646cc0314": {
+  "text": "//\tKeine Änderungen.",
+  "status": "draft",
+  "src": "3646cc03",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-375ed46b5e": {
+  "text": "Los, aus dem Weg! Ihr behindert die Ärzte! ",
+  "status": "draft",
+  "src": "375ed46b",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-39e3aecba0": {
+  "text": "Hier, ein Geschenk für dich. Kümmerst du dich darum? Daraus soll eine hübsche Blume werden.",
+  "status": "draft",
+  "src": "39e3aecb",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-3b2a1484f4": {
+  "text": "Leider gibt es Ariadne nicht mehr.",
+  "status": "draft",
+  "src": "3b2a1484",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-3bfa33ff1c": {
+  "text": "Die Realianer waren schließlich auch Opfer des Kriegs auf Miltia.",
+  "status": "draft",
+  "src": "3bfa33ff",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-403877c840": {
+  "text": "Jetzt, wo ich drüber nachdenke: Sie kümmert sich rührend um die Topfpflanze im Wartezimmer.",
+  "status": "draft",
+  "src": "403877c8",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-40be0f1afe": {
+  "text": "Wer zum Teufel seid ihr? Wenn ihr behandelt werden wollt, setzt euch und wartet, bis ihr dran seid.",
+  "status": "draft",
+  "src": "40be0f1a",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-40f2e10065": {
+  "text": "Was ist das für ein Arzt, der nicht mal ein kleines Mädchen heilen kann?!",
+  "status": "draft",
+  "src": "40f2e100",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-417663b7c7": {
+  "text": "… *nick*",
+  "status": "draft",
+  "src": "417663b7",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-4212cf4c91": {
+  "text": "Du hast was gesagt! Du kannst sprechen!",
+  "status": "draft",
+  "src": "4212cf4c",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-45fa4a5aab": {
+  "text": "Was wollt ihr? Wenn ihr Luty ärgert, kommt ihr mir nicht davon!",
+  "status": "draft",
+  "src": "45fa4a5a",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-476ab172b5": {
+  "text": "Ja, das arme Kind. Sie kann aus seelischen Gründen nicht sprechen. Da kann ich nichts machen.",
+  "status": "draft",
+  "src": "476ab172",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-47aeaed532": {
+  "text": "Aber zu Realianern sind hier alle freundlich. Wir kennen sie schon lange.\nKeiner in der Föderation versteht sie so gut wie wir.",
+  "status": "draft",
+  "src": "47aeaed5",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-4968c63746": {
+  "text": "Ho ho ho, macht nichts. Ich hab noch genug.",
+  "status": "draft",
+  "src": "4968c637",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-4bf772c2ce": {
+  "text": "Größe:        167 cm\n",
+  "status": "draft",
+  "src": "4bf772c2",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-5180f45eb3": {
+  "text": "Ho ho ho. Luty ist so fleißig. Ganz anders als mein Enkelkind.",
+  "status": "draft",
+  "src": "5180f45e",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-528dfdcf14": {
+  "text": "Wohl doch nicht. Na klar! Der Dünger war vielleicht keine gute Idee …",
+  "status": "draft",
+  "src": "528dfdcf",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-55bdfc61ae": {
+  "text": "Sie sehen müde aus. Soll ich Sie behandeln?\nKeine Sorge, Sie sind hier in einer Klinik.",
+  "status": "draft",
+  "src": "55bdfc61",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-5a76000a5a": {
+  "text": "Gut, warten Sie kurz. Gleich geht es Ihnen wieder besser.",
+  "status": "draft",
+  "src": "5a76000a",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-5ce86d9447": {
+  "text": "Was? Nein? Kamm unterm Sitz? Hab ich meinen Kamm etwa fallen lassen?",
+  "status": "draft",
+  "src": "5ce86d94",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-60343a93e2": {
+  "text": "He, kommt hier bitte nicht einfach rein. Wartet, bis ihr dran seid, und lauft nicht herum!",
+  "status": "draft",
+  "src": "60343a93",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-647319a246": {
+  "text": "Du kannst … du kannst ja sprechen!",
+  "status": "draft",
+  "src": "647319a2",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-667877a27f": {
+  "text": "… j… *nick*",
+  "status": "draft",
+  "src": "667877a2",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-6bd831d9cf": {
+  "text": "/[label(Luty)]",
+  "status": "draft",
+  "src": "6bd831d9",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-70376458c7": {
+  "text": "Viel Glück!",
+  "status": "draft",
+  "src": "70376458",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-70f5331274": {
+  "text": "Oh, die Blume ist verwelkt …",
+  "status": "draft",
+  "src": "70f53312",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-71b35ebfc4": {
+  "text": "Zustand: Übergewicht",
+  "status": "draft",
+  "src": "71b35ebf",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-72fd641a3a": {
+  "text": "Sie hat bei dem Vorfall auf Ariadne ihre Eltern verloren. Kein Wunder, dass ihr das so zusetzt.",
+  "status": "draft",
+  "src": "72fd641a",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-79c41e8c2e": {
+  "text": "Ihr einen /[color(0x329bbe)]Blumensamen/[color(0x808080)] gegeben.",
+  "status": "draft",
+  "src": "79c41e8c",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-7e576d15ba": {
+  "text": "Hm … Soll ich mich freuen? Immerhin kannst du jetzt sprechen!",
+  "status": "draft",
+  "src": "7e576d15",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-8218617636": {
+  "text": "//Mädchen.",
+  "status": "draft",
+  "src": "82186176",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-8558910774": {
+  "text": "Gewicht:       92 kg\n",
+  "status": "draft",
+  "src": "85589107",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-866cc790de": {
+  "text": "… *nick nick*",
+  "status": "draft",
+  "src": "866cc790",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-871aaaf9ea": {
+  "text": "… Hmpf!",
+  "status": "draft",
+  "src": "871aaaf9",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-8ddde08c81": {
+  "text": "Ein Soldat war wohl schuld an dem Aufruhr. Wisst ihr was darüber?",
+  "status": "draft",
+  "src": "8ddde08c",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-8fa42bbb7d": {
+  "text": "//\tZeilen aus 1 verwenden.",
+  "status": "draft",
+  "src": "8fa42bbb",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-91440f628e": {
+  "text": "Wenn sie etwas hat, das sie an ihr Zuhause erinnert, an ihre Familie oder so, kommen wir vielleicht an sie ran.",
+  "status": "draft",
+  "src": "91440f62",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-936a2123c8": {
+  "text": "Oh, ich bin gesund! Das freut mich so!",
+  "status": "draft",
+  "src": "936a2123",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-9371a43496": {
+  "text": "Meine Güte, ist jemand verletzt? Akut krank? Hier sind nur Kranke erwünscht. Also raus mit euch!",
+  "status": "draft",
+  "src": "9371a434",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-940c8b10a0": {
+  "text": "Okay. Lass uns … mal wieder zusammen spielen!",
+  "status": "draft",
+  "src": "940c8b10",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-98e9c4d7b3": {
+  "text": "Nicht überraschend.",
+  "status": "draft",
+  "src": "98e9c4d7",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-9abbee2199": {
+  "text": "Was?!",
+  "status": "draft",
+  "src": "9abbee21",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-9b56d519cc": {
+  "text": "Hallo.",
+  "status": "draft",
+  "src": "9b56d519",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-9b5fcf1fa5": {
+  "text": "Ja, das dürfte hinkommen.",
+  "status": "draft",
+  "src": "9b5fcf1f",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-9c2c4d6b13": {
+  "text": "Weiter so! Fast geschafft. Viel Glück!",
+  "status": "draft",
+  "src": "9c2c4d6b",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-9d3efcc531": {
+  "text": "Meint ihr Luty?",
+  "status": "draft",
+  "src": "9d3efcc5",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-a162a32f04": {
+  "text": "Was? Für mich? Danke, ich halt’s in Ehren!",
+  "status": "draft",
+  "src": "a162a32f",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-a2a4930678": {
+  "text": "Luty hat bis vor Kurzem noch auf Ariadne gelebt.\nAls der Planet verschwand, zog sie in die Kolonie.",
+  "status": "draft",
+  "src": "a2a49306",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-a2a4a171bf": {
+  "text": "Wenn ihr länger bleibt, heult mir nicht die Ohren voll, wenn euch was passiert.",
+  "status": "draft",
+  "src": "a2a4a171",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-a6ebcee165": {
+  "text": "Setzen und husten?!",
+  "status": "draft",
+  "src": "a6ebcee1",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-a77cfe5ac7": {
+  "text": "Behandeln lassen\nNicht behandeln lassen",
+  "status": "draft",
+  "src": "a77cfe5a",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-a858fcc050": {
+  "text": "Größe:        169 cm\n",
+  "status": "draft",
+  "src": "a858fcc0",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-a950d99dbf": {
+  "text": "Größe:        197 cm\n",
+  "status": "draft",
+  "src": "a950d99d",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-a9937f5163": {
+  "text": "Die arme Kleine …",
+  "status": "draft",
+  "src": "a9937f51",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-a9f82c0716": {
+  "text": "Neulich hat hier so ein Schläger mehrere Leute verletzt. Viel zu sehen gibt’s in der Kolonie nicht, aber langweilig wird’s nie!",
+  "status": "draft",
+  "src": "a9f82c07",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-ab5214549b": {
+  "text": "… ja.",
+  "status": "draft",
+  "src": "ab521454",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-abb4040b1c": {
+  "text": "Größe:        140 cm\n",
+  "status": "draft",
+  "src": "abb4040b",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-abc848b8ba": {
+  "text": "Was? Ach, gar nicht? Tut mir leid.",
+  "status": "draft",
+  "src": "abc848b8",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-abf8a69908": {
+  "text": "Wir können unmöglich eine /[color(0x329bbe)]Ariadne-Blume/[color(0x808080)] auftreiben und zum Blühen bringen.",
+  "status": "draft",
+  "src": "abf8a699",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-ac0ae9f5b3": {
+  "text": "Ach, hallo. Wie gefällt euch die Kolonie? Habt ihr was Interessantes entdeckt?",
+  "status": "draft",
+  "src": "ac0ae9f5",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-adb696d235": {
+  "text": "Wie? Sind Sie sicher? Überanstrengen Sie sich nicht. Das tut Ihnen nicht gut.",
+  "status": "draft",
+  "src": "adb696d2",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-ae7fd6f4e7": {
+  "text": "Größe:        163 cm\n",
+  "status": "draft",
+  "src": "ae7fd6f4",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-af45a0eb2b": {
+  "text": "Shion, komm … wieder spielen, ja?",
+  "status": "draft",
+  "src": "af45a0eb",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-b05c09c988": {
+  "text": "Als hier noch die Aufzuchtstation für Realianer war, hat das Militär alle mies behandelt. Deshalb reagieren die Leute so empfindlich auf Militär und\nRegierung.",
+  "status": "draft",
+  "src": "b05c09c9",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-b0a06c8edd": {
+  "text": "Bring sie schön zum Blühen, ja?",
+  "status": "draft",
+  "src": "b0a06c8e",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-bb8bd4d3f0": {
+  "text": "Wenn ihr da irgendwie mit drinsteckt, verlasst lieber schnell die Kolonie.",
+  "status": "draft",
+  "src": "bb8bd4d3",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-bc1475a365": {
+  "text": "Ach, schon gehört? In der Gasse hier soll es einen Überfall gegeben haben. Mehrere Männer wurden angegriffen und in die Klinik gebracht.",
+  "status": "draft",
+  "src": "bc1475a3",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-bcb10e6fc2": {
+  "text": "Äh … tut mir leid …",
+  "status": "draft",
+  "src": "bcb10e6f",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-c2315b95a8": {
+  "text": "Mann, warum passiert so was ständig?!",
+  "status": "draft",
+  "src": "c2315b95",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-c23ea4a3b6": {
+  "text": "Größe:        141 cm\n",
+  "status": "draft",
+  "src": "c23ea4a3",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-c28100648b": {
+  "text": "Warum zum Teufel soll ich denn so was machen? Ihr seid vielleicht albern!",
+  "status": "draft",
+  "src": "c2810064",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-c45908cfe6": {
+  "text": "Cherenkov?",
+  "status": "draft",
+  "src": "c45908cf",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-c48d042cae": {
+  "text": "Oh, ich freu mich so …! Jetzt wird alles gut!",
+  "status": "draft",
+  "src": "c48d042c",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-c73da19126": {
+  "text": "… Ich … hab … Angst … davor …",
+  "status": "draft",
+  "src": "c73da191",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-ca918aaf1b": {
+  "text": "Auch nicht? Unterm Stuhl husten?",
+  "status": "draft",
+  "src": "ca918aaf",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-cb09280a0c": {
+  "text": "Hier, Blumendünger. Damit wächst da bestimmt eine schöne, kräftige Blume.",
+  "status": "draft",
+  "src": "cb09280a",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-cc6d119660": {
+  "text": "Mann, ist das bescheuert.",
+  "status": "draft",
+  "src": "cc6d1196",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-ccd27c0ec9": {
+  "text": "Gewicht:       36 kg\n",
+  "status": "draft",
+  "src": "ccd27c0e",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-cdddf78f47": {
+  "text": "Oh, sie hat Knospen!",
+  "status": "draft",
+  "src": "cdddf78f",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-d005cd4735": {
+  "text": "Der Blume geht’s noch gut!",
+  "status": "draft",
+  "src": "d005cd47",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-d01c5bf184": {
+  "text": "He, du bist ja gar nicht der Arzt. Einen alten Mann so auf den Arm zu nehmen ist nicht nett.",
+  "status": "draft",
+  "src": "d01c5bf1",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-d10be5d35d": {
+  "text": "Tut mir leid. Wir hätten wohl öfter nach ihr sehen sollen.",
+  "status": "draft",
+  "src": "d10be5d3",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-d157bea25d": {
+  "text": "Oh, sie blüht! So eine süße, hübsche Blume. Genau wie du, Luty.",
+  "status": "draft",
+  "src": "d157bea2",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-d16f825281": {
+  "text": "Ihr sucht einen Soldaten? Dann lasst es lieber sein und verlasst sofort die Kolonie. Sonst kommt ihr auch nicht heil davon.",
+  "status": "draft",
+  "src": "d16f8252",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-e173fd58d2": {
+  "text": "Ich schau wieder vorbei. Viel Glück bei der Pflege!",
+  "status": "draft",
+  "src": "e173fd58",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-e2fe2de3cc": {
+  "text": "Bleiben Sie bitte sitzen, bis Sie aufgerufen werden.",
+  "status": "draft",
+  "src": "e2fe2de3",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-e4319a2d4a": {
+  "text": "Sie ist noch so klein und gibt sich solche Mühe. Wenn wir doch was für sie tun könnten.",
+  "status": "draft",
+  "src": "e4319a2d",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-e629a7a238": {
+  "text": "Zustand:          Gut",
+  "status": "draft",
+  "src": "e629a7a2",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-e6731dc66f": {
+  "text": "Mann, bei dem, was da draußen los ist, gibt’s so viele Verletzte. Keine Zeit für eine Pause.",
+  "status": "draft",
+  "src": "e6731dc6",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-e9645b7188": {
+  "text": "Aber mit mir altem Mann will sie einfach nicht reden. Warum nur? Hab ich ihr was getan?",
+  "status": "draft",
+  "src": "e9645b71",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-eb08104762": {
+  "text": "Zustand:    Unbekannt",
+  "status": "draft",
+  "src": "eb081047",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-ec867e0cd6": {
+  "text": "Gewicht:       38 kg\n",
+  "status": "draft",
+  "src": "ec867e0c",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-ecc29a6260": {
+  "text": "Ja. Dan…ke … Shion. Hier …",
+  "status": "draft",
+  "src": "ecc29a62",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-f06834ec16": {
+  "text": "Was das wohl für eine Blume wird? Spannend, oder?",
+  "status": "draft",
+  "src": "f06834ec",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-fbf0c817b6": {
+  "text": "Gewicht:       48 kg\n",
+  "status": "draft",
+  "src": "fbf0c817",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-fc4770c1b7": {
+  "text": "Oh je … Jetzt mag sie mich wohl nicht mehr.",
+  "status": "draft",
+  "src": "fc4770c1",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ }
+}

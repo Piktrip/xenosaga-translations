@@ -1,0 +1,241 @@
+{
+ "ep1-u05cfa71d23": {
+  "text": "  Bei all den Waffen fühlt man sich sicher.\n  {0C808080}Von hier zu fliehen ist allerdings schwer{0C545448}.\n  {0C808080}Wer per Raumschiff flüchten müsste, würde\n  den Massenbeschleunigern zum Opfer fallen.{0C545448}",
+  "status": "draft",
+  "src": "ae7cfa74",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-u082bbf4906": {
+  "text": "┃・Netzanbindung:                        ┃\n┃ {0C545448} Lasersender{0C808080}                           ┃",
+  "status": "draft",
+  "src": "c476ab4d",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-u0f3c384bf5": {
+  "text": "  {0C808080}Dieser Standort überzeugt mich kaum.{0C545448}",
+  "status": "draft",
+  "src": "4fd5db40",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-u107fa0d793": {
+  "text": "  Unser Eindringling ist allerdings gut\n  vorbereitet und könnte {0C808080}die Verteidigung\n  vor Ort überlisten{0C545448}.",
+  "status": "draft",
+  "src": "8698961b",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-u1cbebde3ab": {
+  "text": "┃・Netzanbindung:                      ┃\n┃ {0C545448} Lasersender{0C808080}                         ┃",
+  "status": "draft",
+  "src": "b0045282",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-u2cc122c728": {
+  "text": "  In diesem Sektor kommen zwei Orte infrage:\n  {0C782A2A}Asteroid Lutz{0C808080}, auf dem Hamilton Erz abbaut{0C808080},\n  und der{0C782A2A} Kraftwerkssatellit LS13{0C808080} von\n  Light Spindle.{0C545448}",
+  "status": "draft",
+  "src": "f6f78450",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-u3c13800061": {
+  "text": "┃・Zweck:                              ┃\n┃ {0C545448} Rohstoffgewinnung auf dem{0C808080}           ┃\n┃ {0C545448} Gasplaneten Zol (Helium-3,{0C808080}          ┃\n┃ {0C545448} Wasserstoff, Methan usw.){0C808080}           ┃",
+  "status": "draft",
+  "src": "c755ceae",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-u3e0aaf87ec": {
+  "text": "┃・Sicherheitsvorkehrungen:              ┃\n┃ {0C545448} Ein Sicherheitsdienst {0C808080}                ┃\n┃  wacht{0C545448} rund um die Uhr.{0C808080}                ┃",
+  "status": "draft",
+  "src": "d1d6b513",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-u3f1f4c68e3": {
+  "text": "  So eine Anlage braucht viel Strom.\n  {0C808080}Genug Strom dafür liefern allenfalls ein\n  Planet, ein Asteroid oder ein Satellit\n  zur Stromerzeugung.{0C545448}",
+  "status": "draft",
+  "src": "b4afd012",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-u3f8572c062": {
+  "text": "  {0C808080}Für Raumschiffe ist es schwer, außerhalb\n  des Flugplans nahe am Satelliten\n  vorbeizufliegen{0C545448}.",
+  "status": "draft",
+  "src": "a32741fe",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-u420b3b7745": {
+  "text": "┃・Sicherheitsvorkehrungen:            ┃\n┃ {0C545448} Je nach Ausstattung des Schiffs{0C808080}     ┃",
+  "status": "draft",
+  "src": "4610f530",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-u44e65e60e2": {
+  "text": "┃Ort 2 ┃{0C308080}Kraftwerkssatellit LS13{0C808080}         ┃",
+  "status": "draft",
+  "src": "7936e530",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-u5bb65b7448": {
+  "text": "┃・Zweck:                              ┃\n┃ {0C545448} Abtransport der Rohstoffe{0C808080}           ┃",
+  "status": "draft",
+  "src": "6e913691",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-u5bcd12f4f4": {
+  "text": "┃・Sicherheitsvorkehrungen:            ┃\n┃ {0C545448}  2 torunabhängige Kampfschiffe{0C808080}      ┃\n┃ {0C545448}  6 Weltraumschlachtschiffe{0C808080}          ┃\n┃ {0C545448} 12 Auto-Techs{0C808080}                       ┃\n┃ {0C545448}  2 Massenbeschleuniger{0C808080}              ┃",
+  "status": "draft",
+  "src": "9782d288",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-u606f53c0b2": {
+  "text": "  {0C808080}KI steuert die Anlagen automatisch.\n  {0C545448}Die Menschen hier beaufsichtigen vor allem\n  die KI.",
+  "status": "draft",
+  "src": "05622114",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-u669e1197cc": {
+  "text": "┃・Eigentümer:                         ┃\n┃ {0C545448} Je nach Frachtschiff {0C808080}               ┃",
+  "status": "draft",
+  "src": "b3dd84b7",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-u67653f0b96": {
+  "text": "{15020407}  {0C545448}Der Eindringling nutzte nicht die Geräte\n  der Netzverwaltung. Vermutlich stellte er\n  selbst eine Direktverbindung zum U.M.N. her,\n  {0C808080}und zwar von einem Ort mit einer großen\n  Laserkommunikationsanlage.{0C545448}",
+  "status": "draft",
+  "src": "8b6e7395",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-u78a468dfd1": {
+  "text": "  KI verwaltet und betreibt den Satelliten.\n  Ein Team von Light Spindle kommt einmal\n  pro Woche zur Wartung. Die Unterkünfte sind\n  nur fürs Wartungspersonal und eher schlicht.\n  Problemloser Anschluss ans {0C808080}U.M.N. Auch wenn\n  eine KI ins System eindränge, würde das\n  keinen Unterschied machen{0C545448}.",
+  "status": "draft",
+  "src": "b0bfcd2c",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-u8bcc25ac4f": {
+  "text": "  In den engen Quartieren kann niemand lange\n  leben oder sich verstecken. {0C808080}Eher würde der\n  Eindringling mit einem Raumschiff nahe an\n  den Satelliten heranfliegen, um sich zu\n  verbinden{0C545448}. Das würde allerdings viel\n  Treibstoff kosten.",
+  "status": "draft",
+  "src": "139a7a5d",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-u8c8ca1c326": {
+  "text": "  Denkbar wäre auch eines der {0C782A2A}Frachtschiffe{0C808080},\n  die auf Lutz stationiert sind{0C545448}. (Über den\n  Netzknoten im Dock lässt sich der\n  Lasersender fernsteuern.){0C808080}",
+  "status": "draft",
+  "src": "d766b915",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-u96cb5c7110": {
+  "text": "┃Ort 1       ┃ {0C308080}Asteroid Lutz{0C808080}          ┃",
+  "status": "draft",
+  "src": "12f7324a",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-ua34ee8fa8c": {
+  "text": "{0D02}Liste möglicher Standorte",
+  "status": "draft",
+  "src": "00059256",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-ua89a0f8aaf": {
+  "text": "┃・Zweck:                                ┃\n┃ {0C545448} Stromerzeugung{0C808080}                        ┃",
+  "status": "draft",
+  "src": "bc01ebaa",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-ub29c8eede4": {
+  "text": "┃・Beschäftigte:                         ┃\n┃ {0C545448} 0 {0C808080}                                    ┃",
+  "status": "draft",
+  "src": "f0e95317",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-ub50bee35a9": {
+  "text": "Ausnahme-KI",
+  "status": "draft",
+  "src": "b50bee35",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-uc18f7d5d24": {
+  "text": "  @*{0C808080}Ich würde sagen, {0C808080}Asteroid Lutz ist\n  der wahrscheinlichste Standort{0C545448}.",
+  "status": "draft",
+  "src": "359f76b7",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-uce23e8e912": {
+  "text": "┃Ort 3 ┃{0C308080}Frachtschiff auf Lutz{0C808080}         ┃",
+  "status": "draft",
+  "src": "3bb2a569",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-ud43ae84d26": {
+  "text": "┃・Netzanbindung:                      ┃\n┃ {0C545448}{0C545448} Funkanlage zur EC-Platte{0C808080}            ┃",
+  "status": "draft",
+  "src": "e412747f",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-ud540450336": {
+  "text": "  Die Verbindung ist fast dieselbe wie auf\n  Lutz. Der Frachter kann den Lasersender\n  über das Netz des Asteroiden steuern.\n  {0C808080}Die Alternativen zu Lutz sind etwas\n  wahrscheinlicher, weil keine Zeit bliebe,\n  einen Fluchtweg zu suchen.{0C545448}",
+  "status": "draft",
+  "src": "3cea23b1",
+  "note": "Der Bericht stuft hier Alternativen zu Lutz als etwas wahrscheinlicher ein, nennt aber im Fazit Lutz. Widerspruch des Originals bewusst beibehalten.",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-ue18b83d1aa": {
+  "text": "┃・Eigentümer:                         ┃\n┃ {0C545448} Hamilton Heavy Industries{0C808080}           ┃",
+  "status": "draft",
+  "src": "c403357e",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-ue48f81ef68": {
+  "text": "┃・Beschäftigte:                       ┃\n┃ {0C545448} 337 {0C808080}                                ┃",
+  "status": "draft",
+  "src": "6b47504f",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-ue9422a3540": {
+  "text": "  {0C808080}Das U.M.N.-Terminal ist topmodern.{0C545448}",
+  "status": "draft",
+  "src": "62948fe4",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-uf276cbc27f": {
+  "text": "  {0C808080}Hier gibt es die besten Unterkünfte und\n  Freizeitangebote. {0C545448}Am meisten überrascht\n  mich aber die starke Verteidigung. Selbst\n  wenn die Charta der Galaktischen Föderation\n  Unternehmen bei der Aufrüstung kaum Grenzen\n  setzt, wirkt das etwas übertrieben. Dabei\n  ist es durchaus klug, in die Verteidigung\n  zu investieren. Bergbauplaneten geraten\n  schließlich leicht ins Visier der Yakuza.",
+  "status": "draft",
+  "src": "69eb9a18",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-uf7cd17b032": {
+  "text": "┃・Eigentümer:                           ┃\n┃ {0C545448} Light Spindle{0C808080}                         ┃",
+  "status": "draft",
+  "src": "eeb34c45",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ }
+}

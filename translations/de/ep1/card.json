@@ -1,0 +1,1920 @@
+{
+ "ep1-d0329baab22": {
+  "text": "Realianerin",
+  "status": "draft",
+  "src": "243bb21f",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-d03f548a003": {
+  "text": "Greift auch in der gegnerischen Kampfphase an, solange\nkeine Waffe angelegt ist.",
+  "status": "draft",
+  "src": "1bb1677e",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-d04d405e5c5": {
+  "text": "Dritte Waffe",
+  "status": "draft",
+  "src": "7baba6a5",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-d0564ef5958": {
+  "text": "Nur einmal auf dem Feld erlaubt. Kann keine Waffen tragen.\nIn der Ereignis- oder Blockphase vom Kampffeld ablegen,\ndamit alle eigenen G in diesem Zug ATK+2 erhalten.",
+  "status": "draft",
+  "src": "c362a488",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-d06c610740e": {
+  "text": "Allheilung",
+  "status": "draft",
+  "src": "1f0aaa34",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-d07d4b284c8": {
+  "text": "Wird diese Karte in der Ereignis- oder Blockphase abgelegt,\nerleidet das gegnerische Deck 4 Schaden.",
+  "status": "draft",
+  "src": "9893a270",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-d084036de89": {
+  "text": "G auf dem Kampffeld können sich nicht bewegen und\nverlieren 1 ATK. Hält zwei Züge lang, dann ablegen. (Beide\nSpieler)",
+  "status": "draft",
+  "src": "658bd358",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-d08a2532f51": {
+  "text": "Setzen Sie alle einsatzbereiten R ein. Nach einem Zug in\nIhrer Ziehphase ablegen.",
+  "status": "draft",
+  "src": "a4108ee1",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-d0a4b1b48d1": {
+  "text": "Soldat",
+  "status": "draft",
+  "src": "e443046c",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-d0b51117c27": {
+  "text": "Legt eine Kampfkarte still.",
+  "status": "draft",
+  "src": "751e5e60",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-d0b6a5179a1": {
+  "text": "Nur einmal auf dem Feld erlaubt.\nLegt jede getroffene Kampfkarte still.",
+  "status": "draft",
+  "src": "ce1f20b5",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-d0c01624d42": {
+  "text": "Bis zu fünf Karten vom Verluststapel ins eigene Deck\nzurückholen.",
+  "status": "draft",
+  "src": "daa422f5",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-d0f090b91d0": {
+  "text": "VX-7000",
+  "status": "draft",
+  "src": "486be2ec",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-d0f19a1d7e2": {
+  "text": "Mit St. 1 Ziggy auf Ihrem Kampffeld entfallen die übrigen\nAusspielbedingungen. Legt jede angegriffene Kampfkarte\nstill. Kann keine Waffen tragen.",
+  "status": "draft",
+  "src": "e00bc83b",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-d0f4991b421": {
+  "text": "St. 1 Ziggy",
+  "status": "draft",
+  "src": "564c00d6",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-d1314bf8d70": {
+  "text": "Verliert diese Karte ihre E-Marke, kehren alle R auf dem\nKampffeld auf die Hand ihrer Besitzer zurück.\n(Beide Spieler)",
+  "status": "draft",
+  "src": "dd94939a",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-d148fc33dba": {
+  "text": "Zivilistin",
+  "status": "draft",
+  "src": "88103f8c",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-d149a334f68": {
+  "text": "Woglinde",
+  "status": "draft",
+  "src": "c2719629",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-d15eb48c0b4": {
+  "text": "Tauscht auf dem gegnerischen Kampffeld die vordere mit\nder hinteren Reihe.",
+  "status": "draft",
+  "src": "b61aea97",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-d190665d889": {
+  "text": "Curry",
+  "status": "draft",
+  "src": "257fc0a4",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-d19340bcc1c": {
+  "text": "Badeanzug-MOMO",
+  "status": "draft",
+  "src": "006fde8c",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-d1d7dad7e0d": {
+  "text": "Cerberus",
+  "status": "draft",
+  "src": "4f5aae5c",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-d1e2996d586": {
+  "text": "Analyse",
+  "status": "draft",
+  "src": "0e524de0",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-d1ee4e16b3c": {
+  "text": "Greift eine G-Kampfkarte ein Deck an, muss dessen\nBesitzer eine Handkarte ablegen. (Beide Spieler) Nicht\nstapelbar.",
+  "status": "draft",
+  "src": "420ebae8",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-d1f1adfaacb": {
+  "text": "In der Ereignis- oder Blockphase vom Kampffeld ablegen,\ndamit alle eigenen M in diesem Zug ATK+1 erhalten.",
+  "status": "draft",
+  "src": "47081c62",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-d1fb43ad853": {
+  "text": "Kampfrealianer",
+  "status": "draft",
+  "src": "9fe79d2d",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-d2072193672": {
+  "text": "Allein auf Ihrem Kampffeld erhält diese Karte +1 ATK pro\nKarte in Ihrer Ablage. Entfernen Sie danach alle Karten in\nder Ablage aus dem Spiel.\nKann keine Waffen tragen.",
+  "status": "draft",
+  "src": "734de4c2",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-d20a6e9330b": {
+  "text": "Zwei H ablegen und diese Karte an ihrer Stelle ausspielen.\nBei ihrem Angriff erleidet jede gegnerische Kampfkarte auf\ndem Feld 1 Schaden. Nur einmal auf dem Feld erlaubt.",
+  "status": "draft",
+  "src": "f662d8c7",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-d20c1193223": {
+  "text": "Aktiviert eine stillgelegte Karte.",
+  "status": "draft",
+  "src": "985e51ae",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-d215e5077bd": {
+  "text": "Rakete",
+  "status": "draft",
+  "src": "186cd740",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-d22b112e424": {
+  "text": "Hydra",
+  "status": "draft",
+  "src": "f291f638",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-d22b6872f13": {
+  "text": "Gnosis-Phänomen",
+  "status": "draft",
+  "src": "72690343",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-d24e45e907b": {
+  "text": "Kampfrealianerin",
+  "status": "draft",
+  "src": "7e688ae7",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-d284013bb47": {
+  "text": "Solange diese Karte auf dem Feld liegt, können sich\nKampfkarten nicht vom Feld zurückziehen. Nach zwei Zügen\nin Ihrer Ziehphase ablegen. (Beide Spieler)",
+  "status": "draft",
+  "src": "a817d5c9",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-d284a08fd98": {
+  "text": "Gargoyle",
+  "status": "draft",
+  "src": "96e0accc",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-d2a29ce1f03": {
+  "text": "Zählt nicht zum Limit von einer Karte pro Zug. Spielen Sie\ndiese Karte aus, wählen Sie in Ihrer Abwurfphase eine Karte\naus dem Deck.",
+  "status": "draft",
+  "src": "122aa521",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-d2d8a4c6d7c": {
+  "text": "Fügt einer Kampfkarte 1 Schaden zu.",
+  "status": "draft",
+  "src": "690270ae",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-d2d9eb2847c": {
+  "text": "Kollektiv",
+  "status": "draft",
+  "src": "d8e97c28",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-d2e6e806ea2": {
+  "text": "Zählt nicht zum Limit von einer Karte pro Zug. ATK+1 gegen\nG.",
+  "status": "draft",
+  "src": "f3528df2",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-d2f2b6e11eb": {
+  "text": "Legen Sie in der Ereignis- oder Blockphase zwei Handkarten\nab. Ziehen Sie dann eine Karte vom Verluststapel.",
+  "status": "draft",
+  "src": "d6a9c878",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-d32657a6417": {
+  "text": "Neustart",
+  "status": "draft",
+  "src": "7800342c",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-d32aceb1731": {
+  "text": "St. 1 KOS-MOS",
+  "status": "draft",
+  "src": "559db476",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-d32cdadd66a": {
+  "text": "Minotaurus",
+  "status": "draft",
+  "src": "25ea2b23",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-d350bf5e5ed": {
+  "text": "Gremlin",
+  "status": "draft",
+  "src": "a4ffb667",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-d36dde8ee4f": {
+  "text": "St. 1 chaos",
+  "status": "draft",
+  "src": "3e00a290",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-d36e60dbf4c": {
+  "text": "Greift in jeder zweiten Kampfphase an.\nAngriffe haben Durchschlag.",
+  "status": "draft",
+  "src": "3f142312",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-d370698b46e": {
+  "text": "Milt. Konflikt",
+  "status": "draft",
+  "src": "2f1d943d",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-d378a8834e3": {
+  "text": "Notfallcode",
+  "status": "draft",
+  "src": "8a48d479",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-d37c5a8b1e6": {
+  "text": "Mitteilung",
+  "status": "draft",
+  "src": "5256ffff",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-d384912674a": {
+  "text": "Nachschubflotte",
+  "status": "draft",
+  "src": "684ef576",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-d38a9cc5591": {
+  "text": "H auf Ihrem Kampffeld weichen in der Kampfphase\nallen normalen Angriffen aus.\nHält drei Züge lang, dann ablegen.",
+  "status": "draft",
+  "src": "2b74be7b",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-d395912c64b": {
+  "text": "Rätselmädchen",
+  "status": "draft",
+  "src": "0f35b1f5",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-d3990e882fa": {
+  "text": "Vorahnung",
+  "status": "draft",
+  "src": "f42babf1",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-d39c516a0ae": {
+  "text": "Nur einmal auf dem Feld erlaubt.",
+  "status": "draft",
+  "src": "315ced48",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-d3a6ce6a693": {
+  "text": "Simulationsraum",
+  "status": "draft",
+  "src": "25dff6c9",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-d3aa51e79d2": {
+  "text": "Zählt nicht zum Limit von einer Karte pro Zug. Nur für M.\nGreift in jeder zweiten Kampfphase an. Angriffe haben\nDurchschlag.",
+  "status": "draft",
+  "src": "4df39df5",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-d3bfe295822": {
+  "text": "Justierung",
+  "status": "draft",
+  "src": "3351e1b5",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-d40021e2063": {
+  "text": "Mit St. 1 KOS-MOS auf dem Kampffeld ausspielbar, wenn alle\nBedingungen erfüllt sind. Trägt nur KOS-MOS-Waffen. Greift\njeden zweiten Zug an.",
+  "status": "draft",
+  "src": "1f25c5cc",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-d41b78dc149": {
+  "text": "Ein H ablegen und diese Karte an seiner Stelle ausspielen.\nZählt nicht zum Limit von einer Karte pro Zug.",
+  "status": "draft",
+  "src": "0c2f14e3",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-d41f3f2baf7": {
+  "text": "Zählt nicht zum Limit von einer Karte pro Zug. Nur für M.\nGreift in jeder zweiten Kampfphase direkt das Deck an.",
+  "status": "draft",
+  "src": "be169a0d",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-d4223f7bf9e": {
+  "text": "Aktiviert eine stillgelegte Karte.",
+  "status": "draft",
+  "src": "a37d5637",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-d42bab61bad": {
+  "text": "Liegt diese Karte in der Kampfphase mit MOMO auf dem\nKampffeld, können MOMOs HP nicht unter 1 fallen.",
+  "status": "draft",
+  "src": "769082ed",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-d436e1a67be": {
+  "text": "Liegt diese Karte mit Albedo oder MOMO auf dem Kampffeld,\nerhalten diese in der Kampfphase ATK+1.",
+  "status": "draft",
+  "src": "9df2b92d",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-d43d6cd37be": {
+  "text": "Blockt den Effekt einer gegnerischen Ereigniskarte. Die\ngeblockte Karte kommt auf die Ablage.",
+  "status": "draft",
+  "src": "c720b546",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-d44db77ce83": {
+  "text": "Beide Spieler dürfen in ihrer Ziehphase eine Karte mehr\nziehen. Stapelbar.",
+  "status": "draft",
+  "src": "85451e83",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-d45857e135d": {
+  "text": "Gebietswechsel",
+  "status": "draft",
+  "src": "4c4cad6d",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-d45dfbf0329": {
+  "text": "Sehen Sie die obersten fünf Karten des Decks an. Wählen Sie\neine, legen Sie den Rest zurück und mischen Sie das Deck.",
+  "status": "draft",
+  "src": "723a0de6",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-d45f813c4bf": {
+  "text": "Pilgerflotte",
+  "status": "draft",
+  "src": "68042109",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-d46e7ffc0df": {
+  "text": "Fügt einer Kampfkarte in Bereitschaft 2 Schaden zu.",
+  "status": "draft",
+  "src": "e35bd434",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-d472f7fb02e": {
+  "text": "Sanktuarschiff",
+  "status": "draft",
+  "src": "381440fe",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-d47c839e321": {
+  "text": "Kirschwasser",
+  "status": "draft",
+  "src": "7524151d",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-d4811491181": {
+  "text": "Zerstört alle G- und M-Kampfkarten auf dem Kampffeld.\n(Beide Spieler)",
+  "status": "draft",
+  "src": "58afe83f",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-d4980049d08": {
+  "text": "Recycler",
+  "status": "draft",
+  "src": "dd55b408",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-d4b2d7feb62": {
+  "text": "Regeneriert pro Zug 2 HP in Ihrer Abwurfphase.",
+  "status": "draft",
+  "src": "1b942ca9",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-d4c1fcec4f4": {
+  "text": "ATK+1 gegen G.",
+  "status": "draft",
+  "src": "d1696b30",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-d500acfdee1": {
+  "text": "Phasenkanone",
+  "status": "draft",
+  "src": "212750d6",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-d503764df1a": {
+  "text": "Gewehr",
+  "status": "draft",
+  "src": "3e222e78",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-d514d8aa3e1": {
+  "text": "Nur in Ihrer Ereignisphase spielbar. Alle R auf Ihrem\nKampffeld erhalten ATK=0 und HP=1. Jedes R, das nach der\ngegnerischen Abwurfphase noch liegt, fügt dem\ngegnerischen Deck 6 Schaden zu. (Nicht stapelbar)",
+  "status": "draft",
+  "src": "83c4979a",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-d51597b3c74": {
+  "text": "Zerstört alle Waffen, die Kampfkarten auf dem Feld tragen.\n(Beide Spieler)",
+  "status": "draft",
+  "src": "a8044642",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-d52559f5720": {
+  "text": "VX-4000",
+  "status": "draft",
+  "src": "2582d6a0",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-d52db70275e": {
+  "text": "AG-02-M",
+  "status": "draft",
+  "src": "f48fde91",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-d5319bc33a2": {
+  "text": "Solange diese Karte auf dem Feld liegt, fällt vor der\nZiehphase 1 Kostenpunkt an. Auf dem Kampffeld kostet sie\n1 weiteren Punkt. (Beide Spieler)",
+  "status": "draft",
+  "src": "933eb1d2",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-d53c7984116": {
+  "text": "Verliert diese Karte ihre E-Marke, können Sie eine\nSituationskarte wählen und zerstören.",
+  "status": "draft",
+  "src": "9d05c29c",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-d54c326d9e6": {
+  "text": "Pro eigener Kampfkarte auf dem Feld eine Karte vom\nVerluststapel ins Deck zurückholen, solange der Stapel\nreicht.",
+  "status": "draft",
+  "src": "b316354b",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-d5575f93568": {
+  "text": "Liegt diese Karte auf dem Kampffeld, legen Sie alle R auf\nIhrem Kampffeld ab.\nDas gegnerische Deck erleidet pro R 4 Schaden.",
+  "status": "draft",
+  "src": "7cd90bdb",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-d56396a3c28": {
+  "text": "Nur für H und R. Macht den Angriff zum Streuangriff. Nach\neinmaligem Einsatz ablegen.",
+  "status": "draft",
+  "src": "1874d7f9",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-d566fa05ebb": {
+  "text": "Nur in Ihrer Ereignisphase spielbar. Verdoppelt den ATK-Wert\neiner gewählten Karte für Ihren Zug. Gilt nicht für\nDirektangriffe oder Angriffe mit Durchschlag.",
+  "status": "draft",
+  "src": "1aeaba49",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-d58014b4476": {
+  "text": "Kanone",
+  "status": "draft",
+  "src": "8a417f5c",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-d5825da70cf": {
+  "text": "Rückzug",
+  "status": "draft",
+  "src": "81d8d99e",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-d58d53ff05f": {
+  "text": "Beschluss",
+  "status": "draft",
+  "src": "516aae52",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-d591852725d": {
+  "text": "Echsenmensch",
+  "status": "draft",
+  "src": "4c024abf",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-d59cffa4415": {
+  "text": "Strahler",
+  "status": "draft",
+  "src": "683b44f9",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-d5c943e9572": {
+  "text": "Mit St. 1 chaos auf Ihrem Kampffeld ausspielbar, wenn alle\nBedingungen erfüllt sind. Regeneriert pro Zug 3 HP in Ihrer\nAbwurfphase.",
+  "status": "draft",
+  "src": "b4369c6f",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-d606e01565b": {
+  "text": "Nachschuborder",
+  "status": "draft",
+  "src": "0d259676",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-d60eb0d718d": {
+  "text": "Einladung",
+  "status": "draft",
+  "src": "6306ef74",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-d6128a5d7b6": {
+  "text": "Nur einmal auf dem Feld erlaubt. Angriffe haben\nDurchschlag. Mit Jr. auf dem Kampffeld kostet das\nAusspielen nichts.",
+  "status": "draft",
+  "src": "a997155a",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-d617c15ac4d": {
+  "text": "Zählt nicht zum Limit von einer Karte pro Zug.",
+  "status": "draft",
+  "src": "3d75c2cf",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-d620f38a295": {
+  "text": "Legen Sie in der Ereignis- oder Blockphase eine G-Handkarte\nab. Suchen Sie dann eine G-Karte aus dem Deck und mischen\nSie es neu.",
+  "status": "draft",
+  "src": "afce8443",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-d63a8497687": {
+  "text": "Biosphäre",
+  "status": "draft",
+  "src": "e1ddce93",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-d6496b5af20": {
+  "text": "Wird eine Ihrer Karten zerstört, kommt sie auf den\nVerluststapel statt auf die Ablage.",
+  "status": "draft",
+  "src": "0f29b27d",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-d651bd44c21": {
+  "text": "Ziehen Sie zwei Karten vom Deck auf die Hand.",
+  "status": "draft",
+  "src": "e72e2e89",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-d671f88693c": {
+  "text": "Raketenpod",
+  "status": "draft",
+  "src": "6dddb0f9",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-d680c6bb70c": {
+  "text": "Ansturm",
+  "status": "draft",
+  "src": "d4e1aee4",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-d68e6ed85a4": {
+  "text": "Verliert diese Karte ihre E-Marke, schicken Sie eine Karte\nvom Kampffeld zurück in die Bereitschaft. Geht nur, wenn\ndort Platz ist.",
+  "status": "draft",
+  "src": "0417abb1",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-d69a48ef97c": {
+  "text": "Nur einmal auf dem Feld erlaubt. Greift in jeder zweiten\nKampfphase an. Angriffe haben Durchschlag.",
+  "status": "draft",
+  "src": "ebfe32a3",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-d6aace80016": {
+  "text": "Bollwerk",
+  "status": "draft",
+  "src": "0d855e68",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-d6b8976506b": {
+  "text": "St. 1 Shion",
+  "status": "draft",
+  "src": "452178d9",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-d6eaaab343c": {
+  "text": "Matthews",
+  "status": "draft",
+  "src": "42a1c634",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-d6ebd637c0b": {
+  "text": "AG-04",
+  "status": "draft",
+  "src": "88f2e83f",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-d71138aac50": {
+  "text": "Waffenruhe",
+  "status": "draft",
+  "src": "4be62d8a",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-d7283936622": {
+  "text": "Zerstört alle Kampf- und Situationskarten. Nur in Ihrer\nEreignisphase spielbar.",
+  "status": "draft",
+  "src": "8e1134fd",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-d745a615d52": {
+  "text": "Zwei H ablegen und diese Karte an ihrer Stelle ausspielen.\nZählt nicht zum Limit von einer Karte pro Zug.",
+  "status": "draft",
+  "src": "fe64372f",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-d75a51d476e": {
+  "text": "Geld verpulvern",
+  "status": "draft",
+  "src": "83040333",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-d75a57c85c1": {
+  "text": "G in Bereitschaft erhalten in der Abwurfphase ihres\nBesitzers 1 HP zurück. (Beide Spieler)\nNicht stapelbar.",
+  "status": "draft",
+  "src": "d06fcefd",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-d76602ccff7": {
+  "text": "Brille",
+  "status": "draft",
+  "src": "794b03ba",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-d76a949bd3a": {
+  "text": "VX-10000",
+  "status": "draft",
+  "src": "e48c0e90",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-d775ca03fd1": {
+  "text": "Hammer",
+  "status": "draft",
+  "src": "ab7b8ea4",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-d77c31eaf7c": {
+  "text": "In der Falle",
+  "status": "draft",
+  "src": "7f2d1532",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-d79eefa25c2": {
+  "text": "Ihre M erleiden in der Kampfphase 1 Schaden weniger. Der\nEffekt ist stapelbar. Hält drei Züge lang, dann ablegen.",
+  "status": "draft",
+  "src": "f3cc9ad8",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-d79fc7cdf2a": {
+  "text": "Überfall",
+  "status": "draft",
+  "src": "23470925",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-d7a8c098bd9": {
+  "text": "Pistole",
+  "status": "draft",
+  "src": "1fb51c96",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-d7b4af9c242": {
+  "text": "Legt Kampfkarten still, die der Gegner in seiner hinteren\nReihe ausspielt.",
+  "status": "draft",
+  "src": "d0fac7d6",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-d7b60fef667": {
+  "text": "Schild",
+  "status": "draft",
+  "src": "08271419",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-d7b69ef94a5": {
+  "text": "Juli Mizrahi",
+  "status": "draft",
+  "src": "ac2c40d2",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-d7c26b07bb1": {
+  "text": "Miyukis E-Mail",
+  "status": "draft",
+  "src": "c6dbdfa4",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-d7d06806a1a": {
+  "text": "100er-Serie",
+  "status": "draft",
+  "src": "b0ed23fc",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-d7d88b58ae4": {
+  "text": "Dämmerung",
+  "status": "draft",
+  "src": "f2a6212c",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-d7dcf4c5f1c": {
+  "text": "Oger",
+  "status": "draft",
+  "src": "105bd2ca",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-d7e4bcbb09f": {
+  "text": "Wachmann",
+  "status": "draft",
+  "src": "fbc6177c",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-d7e907fbcf4": {
+  "text": "Schickt eine gegnerische Kampfkarte in Bereitschaft.\nGeht nur, wenn dort Platz ist.",
+  "status": "draft",
+  "src": "62c8769e",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-d80df477344": {
+  "text": "U-TIC-Soldat",
+  "status": "draft",
+  "src": "205c055a",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-d8125fc9b80": {
+  "text": "Kampfanzug",
+  "status": "draft",
+  "src": "d921db50",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-d815d9bbbd9": {
+  "text": "Zerstört eine gegnerische H-Kampfkarte mit E-Marke.",
+  "status": "draft",
+  "src": "20d68f4b",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-d820f820632": {
+  "text": "Beide Spieler spielen mit offenen Handkarten.",
+  "status": "draft",
+  "src": "01c295cb",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-d8257e63979": {
+  "text": "Goblin",
+  "status": "draft",
+  "src": "42a2711c",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-d8274b37f93": {
+  "text": "Phänomenwechsel",
+  "status": "draft",
+  "src": "d2d4663c",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-d828946f619": {
+  "text": "Nur einmal auf dem Feld erlaubt. Kann keine Waffen tragen.",
+  "status": "draft",
+  "src": "16090cfd",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-d83d7c1a7ce": {
+  "text": "Stim DX",
+  "status": "draft",
+  "src": "a8aad02c",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-d85f98d3c97": {
+  "text": "Gaignun",
+  "status": "draft",
+  "src": "d34bd6cc",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-d8697f55a83": {
+  "text": "Legen Sie beliebig viele Kampfkarten ab. Holen Sie pro\nabgelegter Karte vier Karten vom Verluststapel ins Deck\nzurück, solange der Stapel reicht.",
+  "status": "draft",
+  "src": "81fc8a93",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-d884daa879b": {
+  "text": "Zählt nicht zum Limit von einer Karte pro Zug. Nur für H und\nR. Die damit ausgerüstete Karte erleidet in der Kampfphase\n1 Schaden weniger durch normale Angriffe.",
+  "status": "draft",
+  "src": "f81c1a05",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-d8941afe7f1": {
+  "text": "Ein H ablegen und diese Karte an seiner Stelle ausspielen.\nZählt nicht zum Limit von einer Karte pro Zug. Legt\nangegriffene Karten still.",
+  "status": "draft",
+  "src": "aa3f8dcd",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-d8b997cf1b3": {
+  "text": "Ziviljunge",
+  "status": "draft",
+  "src": "0f3b97ee",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-d8c3fc9f10f": {
+  "text": "Kriegsopfer",
+  "status": "draft",
+  "src": "6b7a8e22",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-d8cb0630b47": {
+  "text": "Wird diese Karte in der Ereignis- oder Blockphase abgelegt,\nerleidet eine Kampfkarte auf dem Kampffeld 3 Schaden.",
+  "status": "draft",
+  "src": "28c4e7ee",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-d8ea9780d2f": {
+  "text": "Nehmen Sie zwei H-Kampfkarten von der Ablage auf die\nHand. Nur spielbar, wenn dort mindestens zwei H liegen.",
+  "status": "draft",
+  "src": "d34840be",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-d90506d67f1": {
+  "text": "Zivilist",
+  "status": "draft",
+  "src": "98d90f7b",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-d90afa9c421": {
+  "text": "In der Kampfphase erhalten alle Kampfkarten außer G\nATK+1. Stapelbar. (Beide Spieler) Nach einem Zug ablegen.",
+  "status": "draft",
+  "src": "b16669fa",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-d918f1d1f81": {
+  "text": "Wird eine eigene Kampfkarte im Kampf zerstört, holen Sie so\nviele Karten vom Verluststapel ins Deck zurück, wie die\nKampfkarte gekostet hat. Nicht stapelbar.",
+  "status": "draft",
+  "src": "6fea9e29",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-d92304a2c6f": {
+  "text": "Verliert diese Karte ihre E-Marke, werden alle Karten auf\ndem Feld stillgelegt.",
+  "status": "draft",
+  "src": "e64137cd",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-d929d21ddde": {
+  "text": "Badeanzug-Shion",
+  "status": "draft",
+  "src": "ca98d145",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-d95883e543f": {
+  "text": "AG-05",
+  "status": "draft",
+  "src": "859f3971",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-d9614d579fa": {
+  "text": "Realianer",
+  "status": "draft",
+  "src": "078edc94",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-d96b4bcd6e8": {
+  "text": "Unbekannte Waffe",
+  "status": "draft",
+  "src": "16743b58",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-d99b6a22402": {
+  "text": "Kein Sondereffekt.",
+  "status": "draft",
+  "src": "7f639366",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-d9bf328373a": {
+  "text": "In der Kampfphase ATK+1 pro M auf Ihrem Kampffeld.\nEreigniskarten ändern diesen Effekt nicht.",
+  "status": "draft",
+  "src": "ed8dcc3e",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-d9bfd2d22ce": {
+  "text": "Glück",
+  "status": "draft",
+  "src": "33cd1e6b",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-d9e85b61c84": {
+  "text": "Hilbert-Effekt",
+  "status": "draft",
+  "src": "7a5ec834",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-d9eabc5eedc": {
+  "text": "St. 10 Jr.",
+  "status": "draft",
+  "src": "99102984",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-d9fd95fcf80": {
+  "text": "Zerstört die Waffe der gewählten Kampfkarte.",
+  "status": "draft",
+  "src": "735d903d",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-da08b45e27d": {
+  "text": "Mit Shion auf Ihrem Kampffeld kostet das Ausspielen nichts.\nKann keine Waffen tragen.",
+  "status": "draft",
+  "src": "d8a43239",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-da0e97385c5": {
+  "text": "Tony",
+  "status": "draft",
+  "src": "c8fa8cb4",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-da2e8a3f730": {
+  "text": "Föd.-Kreuzer",
+  "status": "draft",
+  "src": "ed21079f",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-da370e3e345": {
+  "text": "Virgil",
+  "status": "draft",
+  "src": "fefa4146",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-da4baf6aa68": {
+  "text": "Wird diese Karte durch einen normalen Angriff zerstört,\nzerstört sie die angreifende Karte.\nDanach erleidet das gegnerische Deck 4 Schaden.",
+  "status": "draft",
+  "src": "4d9ca95b",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-da5038a9dc6": {
+  "text": "Zivilkind",
+  "status": "draft",
+  "src": "4c8d79a9",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-da50e957198": {
+  "text": "U.M.N.-Einbruch",
+  "status": "draft",
+  "src": "3c06d057",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-da564ea462a": {
+  "text": "Dragon Skull",
+  "status": "draft",
+  "src": "6b9e7c70",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-da585d86e82": {
+  "text": "Mit St. 1 Shion auf Ihrem Kampffeld entfallen die übrigen\nAusspielbedingungen. Erleidet 1 Schaden weniger durch R.",
+  "status": "draft",
+  "src": "08431a7b",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-da5ea9f926e": {
+  "text": "Fee",
+  "status": "draft",
+  "src": "05474df2",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-da780f04a84": {
+  "text": "Golem",
+  "status": "draft",
+  "src": "413d831e",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-da79d8ed78d": {
+  "text": "St. 1 MOMO",
+  "status": "draft",
+  "src": "32af0206",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-da7cdd75d24": {
+  "text": "X・BUSTER",
+  "status": "draft",
+  "src": "374eecb2",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-da89e1b052f": {
+  "text": "Säbel",
+  "status": "draft",
+  "src": "22721acd",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-dab3d526478": {
+  "text": "Verliert diese Karte ihre E-Marke, legen Sie eine\ngegnerische Karte in Bereitschaft still.",
+  "status": "draft",
+  "src": "47966dff",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-dabf6fa81c4": {
+  "text": "St. 10 Ziggy",
+  "status": "draft",
+  "src": "646d7c0f",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-dac73005258": {
+  "text": "Zählt nicht zum Limit von einer Karte pro Zug. Nur für M.\nGreift in jeder zweiten Kampfphase an. Nach einmaligem\nEinsatz ablegen.",
+  "status": "draft",
+  "src": "0b74b7a1",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-dacbf27fcaa": {
+  "text": "Nur einmal auf dem Feld erlaubt. Wird diese Karte in der\nKampfphase zerstört, wählen und zerstören Sie eine\ngegnerische Kampfkarte in Bereitschaft.",
+  "status": "draft",
+  "src": "06ef6e2d",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-dadc306e441": {
+  "text": "Wird diese Karte zerstört, muss ihr Besitzer 1 Kostenpunkt\nzahlen.",
+  "status": "draft",
+  "src": "eca4978c",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-dae96291b52": {
+  "text": "Sehen Sie in Ihrer Ziehphase die oberste Karte des Decks an.\nBehalten Sie sie oder legen Sie sie unter das Deck. Nicht\nstapelbar. Nach drei Zügen ablegen, falls Sie kein G auf\nIhrem Feld haben.",
+  "status": "draft",
+  "src": "7c65eb4f",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-daf9ed2f1b5": {
+  "text": "Nur einmal auf dem Feld erlaubt. Greift in jeder zweiten\nKampfphase an. Fügt gegnerischen Kampfkarten pro Zug 1\nSchaden zu.",
+  "status": "draft",
+  "src": "a15d8f0c",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-dafcf7edf07": {
+  "text": "Drohne",
+  "status": "draft",
+  "src": "7816c4fc",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-db030b0629e": {
+  "text": "Kobold",
+  "status": "draft",
+  "src": "30a85f33",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-db038a444d6": {
+  "text": "Landung",
+  "status": "draft",
+  "src": "f0c61592",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-db1cea76e18": {
+  "text": "Zerstört eine stillgelegte G-Karte.",
+  "status": "draft",
+  "src": "d927da39",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-db54219ab1d": {
+  "text": "Simulation",
+  "status": "draft",
+  "src": "8e34943c",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-db588b7ad64": {
+  "text": "Verliert diese Karte ihre E-Marke, legen Sie eine\ngegnerische Karte auf dem Kampffeld still.",
+  "status": "draft",
+  "src": "0d32473b",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-db5a3532ac9": {
+  "text": "Stim",
+  "status": "draft",
+  "src": "3dad1c6d",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-db5e362dfd7": {
+  "text": "Präzisionsschuss",
+  "status": "draft",
+  "src": "12be362e",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-db6ceac91e5": {
+  "text": "Pellegri",
+  "status": "draft",
+  "src": "d11b8259",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-db98f051f97": {
+  "text": "Platzverweis",
+  "status": "draft",
+  "src": "173c68d5",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-db99d684fdf": {
+  "text": "Mary & Shelley",
+  "status": "draft",
+  "src": "2efe845c",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-dbb967abbbf": {
+  "text": "Artikel 4-13",
+  "status": "draft",
+  "src": "0de95e56",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-dbbcff7902e": {
+  "text": "Nachschubschiff",
+  "status": "draft",
+  "src": "a7c05969",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-dbcad785cea": {
+  "text": "Nur einmal auf dem Feld erlaubt. Greift in jeder zweiten\nKampfphase an.",
+  "status": "draft",
+  "src": "02d6eac7",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-dbdf4a10df8": {
+  "text": "D.S.S.S",
+  "status": "draft",
+  "src": "6f1b2b6f",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-dbf76f97880": {
+  "text": "St. 10 Shion",
+  "status": "draft",
+  "src": "ef802707",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-dbfa5dc7ab2": {
+  "text": "Nehmen Sie eine W- oder M-Kampfkarte von der Ablage auf\ndie Hand.",
+  "status": "draft",
+  "src": "df13d8a3",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-dc08e3b3fb0": {
+  "text": "Nur für St. 10 KOS-MOS.\nNur ausspielbar, wenn KOS-MOS und Shion auf dem\nKampffeld stehen. Greift in jeder zweiten Kampfphase an.",
+  "status": "draft",
+  "src": "4b030187",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-dc09cfbca4f": {
+  "text": "VX-20000",
+  "status": "draft",
+  "src": "ec0fb3e9",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-dc0e459d214": {
+  "text": "Albedo",
+  "status": "draft",
+  "src": "4a7c76e2",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-dc14bed9efa": {
+  "text": "Testament",
+  "status": "draft",
+  "src": "6ec0a93b",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-dc1a6d52378": {
+  "text": "Wird diese Karte zerstört und ist die oberste Karte Ihrer\nAblage H, R oder M, tauschen beide in der Abwurfphase den\nPlatz. Die eingewechselte Karte hat 1 HP.",
+  "status": "draft",
+  "src": "7da86125",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-dc228a27a4f": {
+  "text": "Allen",
+  "status": "draft",
+  "src": "cef92e8d",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-dc3d36aaac2": {
+  "text": "Zohar-Emulator",
+  "status": "draft",
+  "src": "d0c30387",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-dc5cb9b55e1": {
+  "text": "Revive DX",
+  "status": "draft",
+  "src": "8779ddf0",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-dc798b87840": {
+  "text": "Setzen Sie alle einsatzbereiten G ein. Nach drei Zügen in\nIhrer Ziehphase ablegen.",
+  "status": "draft",
+  "src": "5e6c83a3",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-dc814492139": {
+  "text": "Beschwörung",
+  "status": "draft",
+  "src": "c65605ad",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-dc9a3539220": {
+  "text": "Nur in Ihrer Ereignisphase spielbar. Pro ATK-Punkt Ihrer\nNahkampfkarten auf dem Kampffeld eine Karte vom\nVerluststapel ins Deck zurückholen, solange der Stapel\nreicht.",
+  "status": "draft",
+  "src": "a2253f69",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-dca063cf33e": {
+  "text": "In Ihrer Kampfphase erhalten H auf Ihrem Kampffeld ATK+1.\nDer Effekt ist stapelbar. Hält drei Züge lang, dann ablegen.",
+  "status": "draft",
+  "src": "ff8e08bf",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-dce0a6d9511": {
+  "text": "Ein H ablegen und diese Karte an seiner Stelle ausspielen.\nAuf dem Kampffeld regeneriert sie in der Abwurfphase 3 HP.",
+  "status": "draft",
+  "src": "9fc20ee4",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-dce13515f6a": {
+  "text": "St. 10 chaos",
+  "status": "draft",
+  "src": "cf28a0c3",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-dce396544e6": {
+  "text": "Wird diese Karte in der Ereignis- oder Blockphase abgelegt,\nwird eine gegnerische Situationskarte auf dem Feld\nzerstört.",
+  "status": "draft",
+  "src": "bcae011b",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-dcf729c397c": {
+  "text": "Zählt nicht zum Limit von einer Karte pro Zug. Nur für M.\nATK+3 gegen G.",
+  "status": "draft",
+  "src": "3bed4394",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-dd0153cfc0e": {
+  "text": "Durandal",
+  "status": "draft",
+  "src": "41e4324f",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-dd09057197b": {
+  "text": "Mit St. 1 Jr. auf Ihrem Kampffeld ausspielbar, wenn alle\nBedingungen erfüllt sind. Greift in der gegnerischen\nKampfphase an, solange keine Waffe angelegt ist.",
+  "status": "draft",
+  "src": "1af62d45",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-dd19813c441": {
+  "text": "Zwangseinsatz",
+  "status": "draft",
+  "src": "2af22461",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-dd266cb8d4f": {
+  "text": "Nur für H und R. Nach einmaligem Einsatz ablegen.",
+  "status": "draft",
+  "src": "7a8b8c37",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-dd29d7f91c7": {
+  "text": "Füllt die HP aller eigenen Kampfkarten außer G ganz auf.",
+  "status": "draft",
+  "src": "df76ed7b",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-dd2e7ce5392": {
+  "text": "Wird eine R-Karte zerstört, zieht ihr Besitzer eine Karte\nvom Deck.",
+  "status": "draft",
+  "src": "5208a09f",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-dd34b687d5c": {
+  "text": "Wie schwach!",
+  "status": "draft",
+  "src": "0d359d89",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-dd3631be2fd": {
+  "text": "Zohar",
+  "status": "draft",
+  "src": "f9af0cff",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-dd3c06ec049": {
+  "text": "In Ihrer Abwurfphase erhalten alle Kampfkarten in\nBereitschaft außer G 1 HP zurück. Nicht stapelbar.",
+  "status": "draft",
+  "src": "35f76bd7",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-dd401ddd33f": {
+  "text": "Pro Runde kehrt eine Karte vom Verluststapel ins Deck\nzurück, solange der Stapel nicht leer ist.",
+  "status": "draft",
+  "src": "0770210a",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-dd4f77573a2": {
+  "text": "Ein H ablegen und diese Karte an seiner Stelle ausspielen.",
+  "status": "draft",
+  "src": "12fe2f6c",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-dd50d822ad2": {
+  "text": "Bunnie",
+  "status": "draft",
+  "src": "a61b25f3",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-dd64b0c0721": {
+  "text": "Alle Kampfkarten auf dem Feld zerstören und diese Karte an\nihrer Stelle ausspielen. Liegt sie in der Ziehphase auf dem\nKampffeld, zieht ihr Spieler zwei Karten vom Verluststapel\nstatt vom Deck.",
+  "status": "draft",
+  "src": "61cee8b6",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-dd67e3ac2fc": {
+  "text": "Zwei H ablegen und diese Karte an ihrer Stelle ausspielen.\nLegt angegriffene Karten still.",
+  "status": "draft",
+  "src": "eaad3416",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-dd7a8d4952e": {
+  "text": "AG-01",
+  "status": "draft",
+  "src": "f87fdb01",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-dd8ddcc2405": {
+  "text": "Zählt nicht zum Limit von einer Karte pro Zug. Nur für M. Die\ndamit ausgerüstete Karte erleidet in der Kampfphase 1\nSchaden weniger durch normale Angriffe.",
+  "status": "draft",
+  "src": "a5cf5ab5",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-ddafb8cbb33": {
+  "text": "Aird",
+  "status": "draft",
+  "src": "ff49b7f8",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-ddb678b3a49": {
+  "text": "Wird diese Karte in der Ereignis- oder Blockphase abgelegt,\nerleiden alle Kampfkarten auf dem Feld 2 Schaden. (Beide\nSpieler)",
+  "status": "draft",
+  "src": "978d7b8d",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-ddb916ce796": {
+  "text": "In der Ereignis- oder Blockphase vom Kampffeld ablegen,\ndamit alle eigenen H in diesem Zug ATK+1 erhalten.",
+  "status": "draft",
+  "src": "e69728d2",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-ddc2acb5ef2": {
+  "text": "Kukai-Stiftung",
+  "status": "draft",
+  "src": "03c82f55",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-ddc3983225b": {
+  "text": "Fügt allen Kampfkarten auf dem Feld 1 Schaden zu. (Beide\nSpieler)",
+  "status": "draft",
+  "src": "d6817ab7",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-ddcf745dd97": {
+  "text": "Fügt einer gegnerischen Kampfkarte auf dem Kampffeld 2\nSchaden zu.",
+  "status": "draft",
+  "src": "ba9a0457",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-ddcfa70ff52": {
+  "text": "Liegt oben auf Ihrer Ablage eine Situationskarte, ziehen Sie\nsie aufs Situationsfeld.",
+  "status": "draft",
+  "src": "74b0e82b",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-dde72e0e35e": {
+  "text": "Cherenkov",
+  "status": "draft",
+  "src": "e4651ed7",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-dde91af0d6a": {
+  "text": "Rheintochter",
+  "status": "draft",
+  "src": "c8b39445",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-ddec0740430": {
+  "text": "Zerstört eine Situationskarte.",
+  "status": "draft",
+  "src": "ffefdf11",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-ddfd2d04508": {
+  "text": "Margulis",
+  "status": "draft",
+  "src": "c80aa8ae",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-de303370c1c": {
+  "text": "Durchbruch",
+  "status": "draft",
+  "src": "4d6838b7",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-de437594816": {
+  "text": "Zerstört eine Karte mit E-Marke.",
+  "status": "draft",
+  "src": "cba55186",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-de4eadc458c": {
+  "text": "Proto Dora",
+  "status": "draft",
+  "src": "7ab72ab9",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-de50653e1e8": {
+  "text": "Verwandlung",
+  "status": "draft",
+  "src": "99a054ea",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-deaca6b30ac": {
+  "text": "Zerstört diese Karte eine Gegnerkarte, nehmen Sie St. 10\nShion aus dem Deck auf die Hand. Mischen Sie dann Ihr Deck.",
+  "status": "draft",
+  "src": "75a01f03",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-deaf7dd72b3": {
+  "text": "Schicksal",
+  "status": "draft",
+  "src": "249a579e",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-deafb31c329": {
+  "text": "VX-9000",
+  "status": "draft",
+  "src": "b2047d8f",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-deb8d95ac86": {
+  "text": "Gnosis-Wandlung",
+  "status": "draft",
+  "src": "b9b7ce05",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-ded5d4429b0": {
+  "text": "Reg.-Realianer",
+  "status": "draft",
+  "src": "c536fa5b",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-deda45d9854": {
+  "text": "St. 10 MOMO",
+  "status": "draft",
+  "src": "a960b8d5",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-def749fa3da": {
+  "text": "Lied",
+  "status": "draft",
+  "src": "bd1189c3",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-defbc7acc4c": {
+  "text": "Setzen Sie alle einsatzbereiten Kampfkarten ein. Nach\neinem Zug in Ihrer Ziehphase ablegen.",
+  "status": "draft",
+  "src": "7238be8f",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-df0981438af": {
+  "text": "Mit St. 1 MOMO auf Ihrem Kampffeld ausspielbar, wenn alle\nBedingungen erfüllt sind. Solange diese Karte auf dem\nKampffeld liegt, kann G sich dort nicht bewegen. ATK+1\ngegen G.",
+  "status": "draft",
+  "src": "3c9dc153",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-df0a7e61bdf": {
+  "text": "Einhorn",
+  "status": "draft",
+  "src": "c04888dc",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-df1c5636d0f": {
+  "text": "Legt jede angegriffene Kampfkarte still. Kann keine Waffen\ntragen.",
+  "status": "draft",
+  "src": "12e530f6",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-df1cbc974af": {
+  "text": "Verwirrung",
+  "status": "draft",
+  "src": "68b8d436",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-df29dc40e7b": {
+  "text": "St. 1 Jr.",
+  "status": "draft",
+  "src": "216e7307",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-df32f5f15fe": {
+  "text": "Simeon",
+  "status": "draft",
+  "src": "1ef38f2e",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-df34ef97546": {
+  "text": "Ihr Deck erleidet in der Kampfphase keinen Schaden. Hält\neinen Zug lang.",
+  "status": "draft",
+  "src": "0acf64a8",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-df3bfc344c9": {
+  "text": "Ziehen Sie in Ihrer Ziehphase vom Verluststapel statt vom\nDeck. Ist der Stapel leer, ziehen Sie keine Karte.",
+  "status": "draft",
+  "src": "9ff0b224",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-df6cc7d1d05": {
+  "text": "St. 10 KOS-MOS",
+  "status": "draft",
+  "src": "fa4b0650",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-df710855866": {
+  "text": "Tauschen Sie eine H-Kampfkarte auf dem Kampffeld gegen\neine H-Kampfkarte aus der Ablage. Karten, die nur einmal\nauf dem Feld erlaubt sind, sind vom Tausch ausgenommen.\nSchaden bleibt bestehen. Angelegte Waffen kommen auf die\nAblage.",
+  "status": "draft",
+  "src": "03a18712",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-df7428346df": {
+  "text": "Nur einmal auf dem Feld erlaubt. Solange diese Karte auf\ndem Kampffeld liegt, gehen alle Direktangriffe ins Leere.\nMit Shion auf dem Kampffeld kostet das Ausspielen nichts.",
+  "status": "draft",
+  "src": "108f5385",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-df8a0ef54f0": {
+  "text": "Menschenopfer",
+  "status": "draft",
+  "src": "56cade52",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-df8da819b58": {
+  "text": "In der Kampfphase erhalten alle Kampfkarten ATK+1. (Beide\nSpieler) Stapelbar.",
+  "status": "draft",
+  "src": "f3df10ec",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-df902fe5690": {
+  "text": "Legt jede getroffene Kampfkarte still.",
+  "status": "draft",
+  "src": "60312306",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-df97b8ad39f": {
+  "text": "Joachim Mizrahi",
+  "status": "draft",
+  "src": "48c4e908",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-dfb15c5c6ea": {
+  "text": "Solange diese Karte auf dem Feld liegt, überspringen beide\nSpieler ihre Kampfphase.\nHält einen Zug lang, dann ablegen.",
+  "status": "draft",
+  "src": "9961ed6d",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-dfd4687947b": {
+  "text": "Nehmen Sie zwei Karten vom Verluststapel auf die Hand.",
+  "status": "draft",
+  "src": "2e4a96bc",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-dfe393db8f1": {
+  "text": "Zählt nicht zum Limit von einer Karte pro Zug. Nur für H und\nR.",
+  "status": "draft",
+  "src": "61013082",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-dfe7fd0f5d3": {
+  "text": "Alle eigenen Kampfkarten auf dem Kampffeld außer G\nerhalten 3 HP zurück.",
+  "status": "draft",
+  "src": "018ab717",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-dff8823e023": {
+  "text": "Ermittlung",
+  "status": "draft",
+  "src": "7ee02ad1",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-dffe71ea0c6": {
+  "text": "Wilhelm",
+  "status": "draft",
+  "src": "63023b36",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ }
+}

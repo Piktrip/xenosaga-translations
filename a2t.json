@@ -1,0 +1,57 @@
+{
+  "name": "Xenosaga Trilogy",
+  "source_lang": "en",
+  "default_lang": "de",
+  "games": {
+    "ep1": {
+      "plugin": "xenosaga",
+      "title": "Xenosaga Episode I: Der Wille zur Macht",
+      "disc": "SLUS-20469",
+      "font_patches": [
+        {
+          "char": "ß",
+          "escape": "1f",
+          "glyphs": {
+            "font0": "glyphs/sz-font0.txt",
+            "font1": "glyphs/sz-font1.txt"
+          },
+          "note": "ß selbst gezeichnet (glyphs/), in die freie Zelle #1F; darf ins Sprachpaket. Alternative ohne eigene Pixel: \"donor\": \"ep2_iso\", \"glyph\": 351 (aus der Disc von Episode II, nur lokal)"
+        }
+      ],
+      "sources": [
+        "evt",
+        "cstr",
+        "umn",
+        "think",
+        "dat",
+        "movie"
+      ],
+      "cstr": {
+        "exclude_files": [],
+        "exclude_symbols": [],
+        "include_symbols": []
+      }
+    },
+    "ep2": {
+      "plugin": "xenosaga",
+      "title": "Xenosaga Episode II: Jenseits von Gut und Böse",
+      "disc": "SLUS-20892",
+      "enabled": false
+    },
+    "ep3": {
+      "plugin": "xenosaga",
+      "title": "Xenosaga Episode III: Also sprach Zarathustra",
+      "disc": "SLUS-21389",
+      "enabled": false
+    }
+  },
+  "languages": {
+    "de": {
+      "name": "Deutsch",
+      "style": "style/de.md",
+      "substitutions": {
+        "ß": "ss"
+      }
+    }
+  }
+}

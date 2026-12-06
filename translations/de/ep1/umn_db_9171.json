@@ -1,0 +1,58 @@
+{
+ "ep1-u1c98a68582": {
+  "text": "Prokurator",
+  "status": "draft",
+  "src": "1c98a685",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-u4dd5b69ee4": {
+  "text": " Der Prokurator vermittelt zwischen dem Nutzer und\n dem Mailporter. Um Nachrichten zu senden oder\n zu empfangen, genügt ein Auftrag an den Prokurator.\n Der Nutzer muss den Mailporter nicht selbst bedienen.",
+  "status": "draft",
+  "src": "53a71aef",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-u6001d85c7d": {
+  "text": " Auch Umgebungssimulator und Datenbank lassen sich \n per Prokurator nutzen, mit einem passenden Plug-in.",
+  "status": "draft",
+  "src": "dd738e30",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-u75c046ffe2": {
+  "text": " Ein KI-Agent, der im Auftrag des Nutzers Dienste\n aus dem U.M.N. abruft.",
+  "status": "draft",
+  "src": "6a220dae",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-ua036f89930": {
+  "text": " Shion hat ihn übrigens durch einen Prokurator\n ersetzt, den sie selbst entwickelt hat: Bunnie.",
+  "status": "draft",
+  "src": "9bfaa4b8",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-ua38f49a947": {
+  "text": " Ein kleinerer Prokurator steckt in Mobilgeräten\n wie dem Connection Gear. In Vectors RIOS-Serie\n heißt der eingebaute Prokurator ANGE.",
+  "status": "draft",
+  "src": "058f3f2b",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-ud2cf66fa6e": {
+  "text": " Meist erhält der Prokurator seine Aufträge mündlich.\n Für manche komplexen Vorgänge braucht es eine Tastatur.",
+  "status": "draft",
+  "src": "bce54fba",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-ue4fa728f85": {
+  "text": " Ohne Prokurator findet man sich im gewaltigen\n Informationsnetz des U.M.N. kaum zurecht. Er nimmt\n dem Nutzer dort die meisten Routineaufgaben ab.\n So überwacht etwa eine KI namens „Mailporter“\n den Versand und Empfang von Nachrichten.",
+  "status": "draft",
+  "src": "313ebc45",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ }
+}

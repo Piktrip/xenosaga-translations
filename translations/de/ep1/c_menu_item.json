@@ -1,0 +1,65 @@
+{
+ "ep1-c073ba9c1af": {
+  "text": "Kategorie\nNummer\nAlphabet\nZurück",
+  "status": "draft",
+  "src": "073ba9c1",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-c19d81c3ffa": {
+  "text": "{0C808080}{1E02}: Sort.",
+  "status": "draft",
+  "src": "01d951f1",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-c7b2619f97b": {
+  "text": "Objekt nur an Speicherpunkten nutzbar.",
+  "status": "draft",
+  "src": "7b2619f9",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-cadc4e96a47": {
+  "text": "Ordnen",
+  "status": "draft",
+  "src": "adc4e96a",
+  "by": "claude",
+  "date": "2026-12-05"
+ },
+ "ep1-cb4556645bf": {
+  "text": "Objekt hier nicht nutzbar.",
+  "status": "draft",
+  "src": "b4556645",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-cc8eb23ee7d": {
+  "text": "Name{038D}Anz",
+  "status": "draft",
+  "src": "b909d672",
+  "by": "claude",
+  "date": "2026-12-05"
+ },
+ "ep1-cd219c68101": {
+  "text": "Fundort",
+  "status": "draft",
+  "src": "d219c681",
+  "by": "claude",
+  "date": "2026-12-05"
+ },
+ "ep1-ce6ebecb00d": {
+  "text": "Name{0399}Anz{0399}{0333}Anz",
+  "status": "draft",
+  "src": "d5268006",
+  "by": "claude",
+  "date": "2026-12-05"
+ },
+ "ep1-cf0045217c1": {
+  "text": "Rar. Objekt",
+  "status": "draft",
+  "src": "f0045217",
+  "by": "claude",
+  "date": "2026-12-05"
+ }
+}

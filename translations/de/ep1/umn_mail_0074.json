@@ -1,0 +1,31 @@
+{
+ "ep1-u015cabb4cf": {
+  "text": "  @*{0C782A2A}・KOS-MOS kann nun einen neuen\n    Technikangriff einsetzen.{0C808080}",
+  "status": "draft",
+  "src": "0b3f58b7",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-u30ea04ba3e": {
+  "text": " ┃Technik     │{0C308080}R・DRAGON{0C808080}           ┃",
+  "status": "draft",
+  "src": "b986deaa",
+  "note": "„Technik“ als Spaltenkürzel wie in 0041, 0066 und 0070.",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-u510e459039": {
+  "text": "{0D02}Technikangriff freigegeben (4)",
+  "status": "draft",
+  "src": "cf49765d",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-uc62a7c76cc": {
+  "text": "@*{0C545448}{15020401}  Der Nachrichtendienst hat bestätigt, dass\n  mit kampfstärkeren Gnosis zu rechnen ist.\n  Zur Abwehr dürfen Sie die Sperre des\n  Kampftechnikprogramms von KOS-MOS\n  aufheben.",
+  "status": "draft",
+  "src": "6fefaf97",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ }
+}

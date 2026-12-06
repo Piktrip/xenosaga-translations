@@ -1,0 +1,8 @@
+{
+  "games": {
+    "ep1": {
+      "iso": "/path/to/Xenosaga Episode I (USA).iso",
+      "decomp": "/path/to/xsg-i-decomp"
+    }
+  }
+}

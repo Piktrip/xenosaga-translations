@@ -1,0 +1,858 @@
+{
+ "ep1-c022c45948d": {
+  "text": "\\13{1903}{0D00}Bedingungen fürs Feld nicht erfüllt.",
+  "status": "draft",
+  "src": "7b033217",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-c087fa8b99d": {
+  "text": "{0B}{1903}{0D00}Ihr Preis: 1 Kartenpack 821.",
+  "status": "draft",
+  "src": "428d1b6e",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-c0d2f67f92c": {
+  "text": "{0B}{1903}{0D00}1P Ziehphase",
+  "status": "draft",
+  "src": "5a0269f5",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-c1c3a01329b": {
+  "text": "Kartenspiel für eine Person.",
+  "status": "draft",
+  "src": "1c3a0132",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-c1e3b357307": {
+  "text": "Deck 2P",
+  "status": "draft",
+  "src": "1e3b3573",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-c1efeb3421c": {
+  "text": "Beendet die Phase. Das geht auch mit der □-Taste.",
+  "status": "draft",
+  "src": "bdb460d9",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-c20b1ca8100": {
+  "text": "game\\BG5",
+  "status": "draft",
+  "src": "20b1ca81",
+  "note": "Interner Ressourcenpfad, unverändert.",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-c20c139edc1": {
+  "text": " Ende",
+  "status": "draft",
+  "src": "20c139ed",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-c20d8ff0716": {
+  "text": "2P: Auto",
+  "status": "draft",
+  "src": "20d8ff07",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-c2529bc309d": {
+  "text": "U.M.N.",
+  "status": "draft",
+  "src": "2529bc30",
+  "note": "Modus entfällt im 7-Byte-Feld. Das Kürzel folgt der offiziellen Schreibweise.",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-c2701a94c0e": {
+  "text": "Tutorial",
+  "status": "draft",
+  "src": "2701a94c",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-c28ab76f517": {
+  "text": "game\\BG2",
+  "status": "draft",
+  "src": "28ab76f5",
+  "note": "Interner Ressourcenpfad, unverändert.",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-c2a4396a5e0": {
+  "text": "{0B}{1903}{0D00}Kartenpack 822",
+  "status": "draft",
+  "src": "80a3faeb",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-c2bf6892674": {
+  "text": "2P-Duell",
+  "status": "draft",
+  "src": "2bf68926",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-c2edf152691": {
+  "text": "{1903}Nicht genug Karten.",
+  "status": "draft",
+  "src": "bf255160",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-c309c1fcf70": {
+  "text": "{0B}{1903}{0D00}2P Ereignisphase",
+  "status": "draft",
+  "src": "de03a3dc",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-c339482c2f2": {
+  "text": "{0B}{1903}{0D00}Keine Karte spielbar.",
+  "status": "draft",
+  "src": "adef0fc9",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-c370dd03e1b": {
+  "text": "{0B}{1903}{0D00}Leider verloren. Ihr Preis: ",
+  "status": "draft",
+  "src": "e5af4cf4",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-c38bad88bdf": {
+  "text": "{0B}{1903}{0D00}Karte in dieser Phase nicht spielbar.",
+  "status": "draft",
+  "src": "81d3b615",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-c3f2faca32d": {
+  "text": "Autodrehung an",
+  "status": "draft",
+  "src": "3f2faca3",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-c3fd273b309": {
+  "text": "Bei Abbruch: 4 Kartenpacks als Preis.",
+  "status": "draft",
+  "src": "3fd273b3",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-c3ff8f5748a": {
+  "text": "2P: Manuell",
+  "status": "draft",
+  "src": "3ff8f574",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-c42b48c5936": {
+  "text": "Spielmatte wechseln.",
+  "status": "draft",
+  "src": "42b48c59",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-c44b8f647c3": {
+  "text": "{0B}{1903}{0D00}2P Ausspielphase",
+  "status": "draft",
+  "src": "84c5de2f",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-c49d406ac79": {
+  "text": "{0B}{1903}{0D00}1P Blockphase",
+  "status": "draft",
+  "src": "5470f2ba",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-c4c67fe746a": {
+  "text": " Hilfe",
+  "status": "draft",
+  "src": "4c67fe74",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-c4de6c25fdc": {
+  "text": "Xeno Card: Ende",
+  "status": "draft",
+  "src": "4de6c25f",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-c4f41a9b61e": {
+  "text": "Bei Abbruch: 1 Kartenpack als Preis.",
+  "status": "draft",
+  "src": "4f41a9b6",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-c5135520a77": {
+  "text": "{0B}{1903}{0D00}Kein Platz für weitere Karten.",
+  "status": "draft",
+  "src": "678e6823",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-c51b8e0ddd7": {
+  "text": " Spiel",
+  "status": "draft",
+  "src": "51b8e0dd",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-c5228061594": {
+  "text": "{0B}{1903}{0D00}2P Ziehphase",
+  "status": "draft",
+  "src": "f035241e",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-c5854a24ed2": {
+  "text": "{0B}{1903}{0D00}Bedingungen fürs Kampffeld nicht erfüllt.",
+  "status": "draft",
+  "src": "a09b0af1",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-c5abb37452b": {
+  "text": "{1903}Diese Karte kann erst ins Deck, wenn Sie sie besitzen.",
+  "status": "draft",
+  "src": "90ac159c",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-c5c98157929": {
+  "text": "{1903}{0D00}{0C804040}Zu viele Handkarten.",
+  "status": "draft",
+  "src": "97a7a9b0",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-c5df0ba8e53": {
+  "text": "Phasenablauf\nManuell: Zeigt alle Schritte.\nAuto: Überspringt Phasen ohne Aktion.",
+  "status": "draft",
+  "src": "5df0ba8e",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-c5f272c9b01": {
+  "text": "{1903}Nicht genug Karten für ein Deck.",
+  "status": "draft",
+  "src": "4e65f417",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-c60098b5bbd": {
+  "text": "Freispiel",
+  "status": "draft",
+  "src": "60098b5b",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-c653a812bff": {
+  "text": "{0B}{1903}{0D00}Karte ziehen …",
+  "status": "draft",
+  "src": "8ee39e87",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-c6623846fd6": {
+  "text": "Entpacken",
+  "status": "draft",
+  "src": "6623846f",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-c67ce9f7bc0": {
+  "text": "{0B}{1903}{0D00}1P Kampfphase",
+  "status": "draft",
+  "src": "023449e6",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-c6aed6b84dd": {
+  "text": "Im 2P-Duell dreht sich die Spielmatte zum Spieler, der gerade am Zug ist.",
+  "status": "draft",
+  "src": "6aed6b84",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-c6b83f51317": {
+  "text": "Textfehler",
+  "status": "draft",
+  "src": "6b83f513",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-c6ecd49dcc7": {
+  "text": "{0B}{1903}{0D00}Diese Karte liegt schon auf dem Feld und kann nicht erneut gelegt werden.",
+  "status": "draft",
+  "src": "15ce804c",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-c6fbfe0504b": {
+  "text": "{0B}{1903}{0D00}2P Blockphase",
+  "status": "draft",
+  "src": "69048e34",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-c7185ce526e": {
+  "text": "Bei Abbruch: 2 Kartenpacks als Preis.",
+  "status": "draft",
+  "src": "7185ce52",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-c791a5ef5f6": {
+  "text": "{0B}{1903}{0D00}Das Finale beginnt.",
+  "status": "draft",
+  "src": "3215c7e2",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-c7c4b2a8cb6": {
+  "text": "{0B}{1903}{0D00}Nichts.",
+  "status": "draft",
+  "src": "f0911d53",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-c7ec6a29a01": {
+  "text": "{0B}{1903}{0D00}Spieler 1 gewinnt",
+  "status": "draft",
+  "src": "fca3d1b4",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-c7ed5408d64": {
+  "text": "{0B}{1903}{0D00}Schwingkreis",
+  "status": "draft",
+  "src": "ff6e0d76",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-c80b9bc3259": {
+  "text": "{0B}{1903}{0D00}Die dritte Runde beginnt.",
+  "status": "draft",
+  "src": "7e7e6f61",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-c8259049603": {
+  "text": "Dies sind die Spielregeln. Beim Spielen rufen Sie die Hilfe mit der SELECT-Taste auf.",
+  "status": "draft",
+  "src": "82590496",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-c825ca6b479": {
+  "text": "1P: Auto",
+  "status": "draft",
+  "src": "825ca6b4",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-c82dbe29bd8": {
+  "text": "{0B}{1903}{0D00}Die zweite Runde beginnt.",
+  "status": "draft",
+  "src": "53dc8aea",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-c85fec470c2": {
+  "text": "Deck 1P",
+  "status": "draft",
+  "src": "85fec470",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-c876980cd47": {
+  "text": "Phasenablauf für 1P\nManuell: Zeigt alle Schritte.\nAuto: Überspringt Phasen ohne Aktion.",
+  "status": "draft",
+  "src": "876980cd",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-c895173bf07": {
+  "text": "{0B}{1903}{0D00}2P Bewegungsphase",
+  "status": "draft",
+  "src": "ece27dd8",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-c898145d28a": {
+  "text": "game\\BG4",
+  "status": "draft",
+  "src": "898145d2",
+  "note": "Interner Ressourcenpfad, unverändert.",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-c8b095a55e2": {
+  "text": "{0B}{1903}{0D00}1 Promokarte",
+  "status": "draft",
+  "src": "8704de5a",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-c8cc8ae8fde": {
+  "text": "{0B}{1903}{0D00}Speichern",
+  "status": "draft",
+  "src": "22f2f0f6",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-c8d8f4d3b83": {
+  "text": "HG wechseln",
+  "status": "draft",
+  "src": "8d8f4d3b",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-c8f888d704a": {
+  "text": "1P: Manuell",
+  "status": "draft",
+  "src": "8f888d70",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-c92eac4f562": {
+  "text": " Spielende",
+  "status": "draft",
+  "src": "92eac4f5",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-c94394c6c97": {
+  "text": "{0B}{1903}{0D00}1P Ausspielphase",
+  "status": "draft",
+  "src": "f1f7769e",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-c985f6ea1b1": {
+  "text": "{0B}{1903}{0D00}2P Kampfphase",
+  "status": "draft",
+  "src": "679b74e7",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-c996de43350": {
+  "text": "{0B}{1903}{0D00}Fertig?",
+  "status": "draft",
+  "src": "ee8fba45",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-c99ed055bf7": {
+  "text": "{0B}{1903}{0D00}Bedingung zur abgelegten Karte nicht erfüllt.",
+  "status": "draft",
+  "src": "2434b2db",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-c9a09eeefa1": {
+  "text": "game\\BG3",
+  "status": "draft",
+  "src": "9a09eeef",
+  "note": "Interner Ressourcenpfad, unverändert.",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-c9c5223357f": {
+  "text": "40 Karten fürs Deck aussuchen.",
+  "status": "draft",
+  "src": "9c522335",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-c9d7becc091": {
+  "text": "{1903}Es passen keine weiteren Karten ins Deck.",
+  "status": "draft",
+  "src": "a297886c",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-ca2c1d828e2": {
+  "text": "Turnier",
+  "status": "draft",
+  "src": "a2c1d828",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-ca3220e8df8": {
+  "text": "Kartenspiel für zwei Personen.",
+  "status": "draft",
+  "src": "a3220e8d",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-ca437a995ca": {
+  "text": "{0D04}{0C804040}○ {0B}{1903}{0D00}Ende　{0D04}{0C404080}× {0B}{1903}{0D00}Weiter",
+  "status": "draft",
+  "src": "fcd1b4b9",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-ca5ef68272e": {
+  "text": "Karten ansehen.",
+  "status": "draft",
+  "src": "a5ef6827",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-ca7ae9ee7b9": {
+  "text": "{0D04}{0C804040}○ {0B}{1903}{0D00}Annehmen　{0D04}{0C404080}× {0B}{1903}{0D00}Ändern",
+  "status": "draft",
+  "src": "58e778c0",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-cab3b60dabc": {
+  "text": "{0B}{1903}{0D00}Deckbau beenden?",
+  "status": "draft",
+  "src": "9f314b6b",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-cafc78d36e8": {
+  "text": "{0B}{1903}{0D00}Hier kein Ausspielen möglich.",
+  "status": "draft",
+  "src": "c232c456",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-cb2abbaa974": {
+  "text": "Spielen",
+  "status": "draft",
+  "src": "b2abbaa9",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-cb7412afbd2": {
+  "text": "Kartenliste",
+  "status": "draft",
+  "src": "b7412afb",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-cbad8470e5a": {
+  "text": "{0B}{1903}{0D00}Glückwunsch! Ihr Preis: ",
+  "status": "draft",
+  "src": "57c328fe",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-cbb6a4f9928": {
+  "text": " Optionen",
+  "status": "draft",
+  "src": "bb6a4f99",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-cbbb89d4aa0": {
+  "text": "{1903}Diese Karte liegt bereits dreimal im Deck. Mehr sind nicht erlaubt.",
+  "status": "draft",
+  "src": "f538ec12",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-cbbecb923f9": {
+  "text": "game\\BG6",
+  "status": "draft",
+  "src": "bbecb923",
+  "note": "Interner Ressourcenpfad, unverändert.",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-cbeb44cbae0": {
+  "text": "{0B}{1903}{0D00}Glückwunsch!",
+  "status": "draft",
+  "src": "1b8eb145",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-cc14b5a1a61": {
+  "text": "Hintergrund wechseln.",
+  "status": "draft",
+  "src": "c14b5a1a",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-cc1f36772df": {
+  "text": "{0B}{1903}{0D00}1P Bewegungsphase",
+  "status": "draft",
+  "src": "e6716009",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-cc40d4851aa": {
+  "text": "Spiel beenden.",
+  "status": "draft",
+  "src": "c40d4851",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-cc44f7c20d8": {
+  "text": "{0D04}{0C804040}○ {0B}{1903}{0D00}Weiter　{0D04}{0C404080}× {0B}{1903}{0D00}Ende",
+  "status": "draft",
+  "src": "a720926b",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-cc47ae15370": {
+  "text": "Hilfe",
+  "status": "draft",
+  "src": "c47ae153",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-ccb9ec8bfc4": {
+  "text": "{0B}{1903}{0D00}2P Abwurfphase",
+  "status": "draft",
+  "src": "a31cd7d0",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-ccce41a0d79": {
+  "text": "Kartenbox oder -pack öffnen.",
+  "status": "draft",
+  "src": "cce41a0d",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-ccf5a978b48": {
+  "text": "Phasenablauf für 2P\nManuell: Zeigt alle Schritte.\nAuto: Überspringt Phasen ohne Aktion.",
+  "status": "draft",
+  "src": "cf5a978b",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-cd08e29250f": {
+  "text": "CardData1.10",
+  "status": "draft",
+  "src": "d08e2925",
+  "note": "Interne Kennung für Kartendaten, unverändert.",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-cd47124075e": {
+  "text": "{0D00}Beenden?",
+  "status": "draft",
+  "src": "316ffed2",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-cd50ccbbc8f": {
+  "text": "{0B}{1903}{0D00}Deck für 1P laden",
+  "status": "draft",
+  "src": "da910e76",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-cd5392d2175": {
+  "text": "game\\BG1",
+  "status": "draft",
+  "src": "d5392d21",
+  "note": "Interner Ressourcenpfad, unverändert.",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-cd7294d800a": {
+  "text": "{0B}{1903}{0D00}1P Abwurfphase",
+  "status": "draft",
+  "src": "372f10d1",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-cd739bba4cc": {
+  "text": "{0B}{1903}{0D00}Gegner aussuchen.",
+  "status": "draft",
+  "src": "071559bf",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-cd75652837d": {
+  "text": "Hier finden Sie Tutorial und Spielregeln. Mit der SELECT-Taste rufen Sie beim Spielen jederzeit die Hilfe auf.",
+  "status": "draft",
+  "src": "d7565283",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-cd7da9ddde2": {
+  "text": " Zuganzeige aus",
+  "status": "draft",
+  "src": "d7da9ddd",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-cd918f77d1e": {
+  "text": "{0B}{1903}{0D00}Kartenpack 821",
+  "status": "draft",
+  "src": "7f26c804",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-cd9249d733c": {
+  "text": "{0B}{1903}{0D00}Die vierte Runde beginnt.",
+  "status": "draft",
+  "src": "921c03d5",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-cd98fe063ae": {
+  "text": " Karte",
+  "status": "draft",
+  "src": "d98fe063",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-cd9f91f9d02": {
+  "text": "Tutorial zum Kartenspiel.",
+  "status": "draft",
+  "src": "d9f91f9d",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-cdb3def299a": {
+  "text": "Öffnet die Hilfe. Die aktuelle Phase wird mit der\nSELECT-Taste erklärt.",
+  "status": "draft",
+  "src": "db3def29",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-cdd9905fe3d": {
+  "text": "{0B}{1903}{0D00}1P Ereignisphase",
+  "status": "draft",
+  "src": "cb2ca955",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-ce0db82320a": {
+  "text": "{0B}{1903}{0D00}Ihr Preis: 1 Kartenpack 822.",
+  "status": "draft",
+  "src": "58f2f158",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-ce13b87b68c": {
+  "text": "{0B}{1903}{0D00}Deck für 2P laden",
+  "status": "draft",
+  "src": "895ea3fe",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-ce1f7c697da": {
+  "text": "Je nach Spielmodus treten Sie im Freispiel, im 2P-Duell oder im Turnier an. Mit der SELECT-Taste rufen Sie jederzeit die Hilfe auf.",
+  "status": "draft",
+  "src": "e1f7c697",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-ce3be67be21": {
+  "text": "Autodrehung aus",
+  "status": "draft",
+  "src": "e3be67be",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-ce56edafe99": {
+  "text": "Bei Abbruch: 3 Kartenpacks als Preis.",
+  "status": "draft",
+  "src": "e56edafe",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-ce6071a8808": {
+  "text": "K.-o.-Turnier gegen fünf Gegner.",
+  "status": "draft",
+  "src": "e6071a88",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-ce609a239f3": {
+  "text": "Deck bauen",
+  "status": "draft",
+  "src": "e609a239",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-ce7e8cc02e1": {
+  "text": "{0B}{1903}{0D00}So richtig?",
+  "status": "draft",
+  "src": "e779ab83",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-cecdf059e0e": {
+  "text": " Zuganzeige an",
+  "status": "draft",
+  "src": "ecdf059e",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-ced7467cec3": {
+  "text": "   Phasenende",
+  "status": "draft",
+  "src": "ed7467ce",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-cf1b0173307": {
+  "text": "{0B}{1903}{0D00}Deck laden",
+  "status": "draft",
+  "src": "9b636602",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-cf858b6c09c": {
+  "text": "Decks bauen, Karten entpacken und ansehen.",
+  "status": "draft",
+  "src": "f858b6c0",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-cf9950415cd": {
+  "text": "{0D02}{0C804040}○ {0B}{1903}{0D00}Ja {0D02}{0C404080}× {0B}{1903}{0D00}Nein",
+  "status": "draft",
+  "src": "c0b80fcb",
+  "note": "Das 35-Byte-Feld passt nur mit einem normalen Leerzeichen zwischen den Optionen.",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-cfa10baddba": {
+  "text": "Zuganzeige\nAn: Hilfreich, wenn das Spiel neu für Sie ist.\nAus: Blendet die Zuganzeige aus.",
+  "status": "draft",
+  "src": "fa10badd",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-cfa370c3648": {
+  "text": "{0B}{1903}{0D00}Möchten Sie das Spiel beenden?",
+  "status": "draft",
+  "src": "3ac7e3a3",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-cffc3017c98": {
+  "text": "{0B}{1903}{0D00}Spieler 2 gewinnt",
+  "status": "draft",
+  "src": "4b21bc15",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ }
+}

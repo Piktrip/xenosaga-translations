@@ -1,0 +1,23 @@
+{
+ "ep1-u16ee3d80d2": {
+  "text": "@*{15020407}{0C545448}  Das Anlageangebot in Ihrer Werbemail\n  klang vielversprechend. Also habe ich\n  noch einmal darüber nachgedacht.",
+  "status": "draft",
+  "src": "fffae76e",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-u8d21d10cb1": {
+  "text": "  {0C808080}Ich investiere in {0C308080}Dawson Pharmaceuticals{0C808080}{0C545448}.\n  Das Mittel gegen Statusveränderungen,\n  auf das die Firma spezialisiert ist,\n  werde ich bestimmt noch brauchen.{0D00}{15020400}",
+  "status": "draft",
+  "src": "8b681e45",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-ub65f1718ac": {
+  "text": "{0D02}Ich investiere in Dawson",
+  "status": "draft",
+  "src": "e74144a6",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ }
+}

@@ -1,0 +1,30 @@
+{
+ "ep1-u65ca992b48": {
+  "text": "  Die F・BSHOT ist eine kompakte, leichte\n  Strahlenwaffe für KOS-MOS. Sie nutzt den\n  Rigel-Teilchenbeschleuniger von Venture Link\n  und den Sensorstrahl von Alkimia Industries.",
+  "status": "draft",
+  "src": "65a7b020",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-u742f005705": {
+  "text": "@*{0C545448}{15020401}  Vectors Erste F&E-Abteilung liefert nun\n  {0C782A2A}F・BSHOT {0C545448}als neue Zusatzwaffe für KOS-MOS.",
+  "status": "draft",
+  "src": "167bb300",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-u9c83be2de6": {
+  "text": "  @*{0C782A2A}◆ Speichern Sie den Anhang dieser Mail.\n     Rüsten Sie KOS-MOS damit aus wie in\n     den folgenden Menüs beschrieben.",
+  "status": "draft",
+  "src": "d72f1dd4",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-ud664afeadc": {
+  "text": "  Bitte {0C808080}speichern Sie den Anhang {0C545448}dieser Mail.",
+  "status": "draft",
+  "src": "2d17c81d",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ }
+}

@@ -1,0 +1,23 @@
+{
+ "ep1-u14dcfeaf55": {
+  "text": "@*{15020407}{0C545448}  Es tut mir wirklich leid, doch ich bin\n  auf der Woglinde unabkömmlich. Ich weiß\n  auch nicht, ob ich viel helfen könnte.",
+  "status": "draft",
+  "src": "b6593fc0",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-u1ac1130a32": {
+  "text": "{0D02}Es tut mir leid",
+  "status": "draft",
+  "src": "9120c8ef",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-ue8db6dc556": {
+  "text": "  Verzeihen Sie, aber {0C808080}ich kann den Auftrag\n  nicht annehmen.{0C545448}{0D00}{15020400}",
+  "status": "draft",
+  "src": "91841de7",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ }
+}

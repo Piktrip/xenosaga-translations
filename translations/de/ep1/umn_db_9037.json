@@ -1,0 +1,38 @@
+{
+ "ep1-u1c8f951669": {
+  "text": " Die Anforderungen an die Qualifikation sind höher\n als in anderen medizinischen Berufen. Die Tätigkeit\n zählt daher zu den anspruchsvolleren.",
+  "status": "draft",
+  "src": "4741895d",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-u485c185cfb": {
+  "text": " Die meisten Betreuer arbeiten bei Unternehmen,\n die Realianer herstellen.",
+  "status": "draft",
+  "src": "8435894e",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-u6086e7f1ef": {
+  "text": " Der Bedarf an Betreuern ist anhaltend hoch.\n Deshalb wurden vielerorts provisorische\n Wartungsstationen für Realianer eingerichtet.",
+  "status": "draft",
+  "src": "8387d3f4",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-ue8b84350e7": {
+  "text": "Psychologischer Betreuer",
+  "status": "draft",
+  "src": "e8b84350",
+  "note": "Wie in ST0060. Der Eintrag beschreibt jedoch ausdrücklich einen ärztlichen Beruf mit Zuständigkeit auch für die körperliche Gesundheit der Realianer.",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-uf6010af38b": {
+  "text": " Facharzt für die körperliche und seelische\n Gesundheit von Realianern.",
+  "status": "draft",
+  "src": "aee002dc",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ }
+}

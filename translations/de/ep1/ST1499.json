@@ -1,0 +1,9 @@
+{
+ "ep1-d513138fc3": {
+  "text": "Wenn Sie den Aufzug wieder in Betrieb nehmen wollen, prüfen Sie, ob der Bereich sicher ist, und deaktivieren Sie die sechs Sicherungen auf jeder Etage./[waitkey(64)]/[close()]",
+  "status": "draft",
+  "src": "d513138f",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ }
+}

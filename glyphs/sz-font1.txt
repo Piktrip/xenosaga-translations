@@ -1,0 +1,29 @@
+# ß for font1.tex (thin, upright), own drawing (a2t project, 2026-12-05).
+# 24 rows of 20 pixels: ' ' 0, '.' 1, ':' 2, '#' 3 (grey levels of the game font).
+# Proportional metrics (left, right) like the game's own b.
+# Ascender row 4, baseline row 19 like the game's own b (fixed 2026-12-05).
+metrics 7 14
+|                    |
+|                    |
+|                    |
+|                    |
+|        ....        |
+|       .####.       |
+|      .#.   #.      |
+|      .#.   .#      |
+|      .#.   .#      |
+|      .#.   .#      |
+|      .#.  .#.      |
+|      .#. .#.       |
+|      .#.  .##.     |
+|      .#.    .#.    |
+|      .#.     #.    |
+|      .#.     #.    |
+|      .#.     #.    |
+|      .#.    .#.    |
+|      .#. ...#.     |
+|      .#. ###.      |
+|                    |
+|                    |
+|                    |
+|                    |

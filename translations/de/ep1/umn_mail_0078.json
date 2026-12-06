@@ -1,0 +1,326 @@
+{
+ "ep1-u004e36799f": {
+  "text": "  {0C782A2A}◆{0C545448} Allerdings lässt sich {0C808080}die Munition\n     nicht einfach entnehmen{0C545448}. Sie kann aber\n     durch andere Munition ersetzt werden.",
+  "status": "draft",
+  "src": "9b6b6725",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-u00579d31f8": {
+  "text": "  {0C782A2A}◆ {0C545448}Genau wie für Waffen gibt es bei\n     {0C545448}A.G.W.S. auch für Zubehör drei Felder.",
+  "status": "draft",
+  "src": "77a0fe62",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-u122aa4a88c": {
+  "text": "  {0C782A2A}◆{0C545448} Zubehör können Sie in den drei Feldern\n     darunter ausrüsten.",
+  "status": "draft",
+  "src": "b08d5f09",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-u170efacbb9": {
+  "text": "{0D02}A.G.W.S. ausrüsten",
+  "status": "draft",
+  "src": "7c01119a",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-u18ac3eb0fc": {
+  "text": "  {0C782A2A}◆{0C545448} Wählen Sie eines der drei Felder und\n     drücken Sie die ○-Taste. Es erscheint\n     eine Liste der freien Montagepunkte.",
+  "status": "draft",
+  "src": "4c262c66",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-u1dd4f95069": {
+  "text": "┃  Anleitung: A.G.W.S. ausrüsten       ┃",
+  "status": "draft",
+  "src": "94eee7bf",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-u21c1a81b8a": {
+  "text": "  {0C782A2A}◆ {0C808080}Damit ein A.G.W.S. im Kampf übertragen\n     werden kann, muss der Pilot vorab\n     registriert werden. Nutzen Sie dafür\n     den Befehl „Pilot“.{0C808080}",
+  "status": "draft",
+  "src": "c4b7a3a9",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-u251654746a": {
+  "text": "  {0C782A2A}◆{0C808080} Die Munition lässt sich nicht einzeln\n     aus einer geladenen Waffe entnehmen.",
+  "status": "draft",
+  "src": "74c3733d",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-u25cb3b05c0": {
+  "text": "             {0C782A2A}▼ {0C808080}Montagepunkte {0C782A2A}▼{0C545448}",
+  "status": "draft",
+  "src": "72c50bc8",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-u29a4d4536a": {
+  "text": "                          {0C808080}←Waffen\n                            in Ihrem\n                            Inventar{0C545448}",
+  "status": "draft",
+  "src": "f635096a",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-u2c33f3b0ab": {
+  "text": "  {0C782A2A}◆{0C545448} Um eine montierte Waffe zu wechseln,\n     wählen Sie unter „Ausrüsten“ den\n     entsprechenden Montagepunkt.",
+  "status": "draft",
+  "src": "9fb57a95",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-u2c7aca85d9": {
+  "text": "  {0C782A2A}◆{0C808080} Die Montagepunkte bereits ausgerüsteter\n     Waffen fehlen bei der Ausrüstung\n     weiterer Waffen in der Auswahlliste.",
+  "status": "draft",
+  "src": "d180ed75",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-u314caa287a": {
+  "text": "  {0C782A2A}◆{0C545448} Rechts neben dem aktuellen Wert für\n     „ANG“ steht eine blaue Zahl. Sie\n     zeigt den Wert an, der nach dem\n     Ausrüsten der gewählten Waffe gilt.",
+  "status": "draft",
+  "src": "9e465731",
+  "by": "claude",
+  "date": "2026-12-05"
+ },
+ "ep1-u3bbf6b919b": {
+  "text": "  {0C782A2A}◆{0C545448} So {0C808080}verschwinden belegte Montagepunkte\n     aus der Auswahlliste.{0C545448}",
+  "status": "draft",
+  "src": "5bd16271",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-u3bf743d8b7": {
+  "text": "  {0C782A2A}◆{0C545448}{0C545448} A.G.W.S. haben insgesamt fünf\n     Montagepunkte.",
+  "status": "draft",
+  "src": "e28ca2b2",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-u3d530383a0": {
+  "text": "  {0C782A2A}◆{0C545448} Die drei Felder für Waffen finden Sie\n     oben links auf dem Bildschirm.{0C808080}",
+  "status": "draft",
+  "src": "cdc0c268",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-u3f154fc097": {
+  "text": "  {0C782A2A}◆{0C545448} Am rechten Arm ist jetzt die\n     Maschinenpistole „SMG99AG“ montiert.",
+  "status": "draft",
+  "src": "e771a8cc",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-u420f11724f": {
+  "text": "  {0C782A2A}◆{0C545448} Maschinenpistolen und Pistolen müssen\n     mit Munition geladen werden. Waffen\n     mit dem Attribut B (für „Beam“, also\n     Strahl) brauchen keine Munition.\n     Stattdessen verbrauchen sie EP der\n     Spielfigur.",
+  "status": "draft",
+  "src": "27b3dc9a",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-u471637681e": {
+  "text": "            {0C782A2A}▼ {0C808080}Waffen ausrüsten {0C782A2A}▼{0C545448}",
+  "status": "draft",
+  "src": "001abd6c",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-u6fa050d7ac": {
+  "text": "  {0C782A2A}◆{0C545448} Die montierte Maschinenpistole\n     benötigt grundsätzlich Munition.",
+  "status": "draft",
+  "src": "9f8109ff",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-u7156e27f5c": {
+  "text": "  {0C782A2A}◆{0C808080} Es gibt zwei Arten von Waffen:\n     „Waffen, die Munition brauchen“ und\n     „Waffen, die keine Munition brauchen“.",
+  "status": "draft",
+  "src": "95409bc3",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-u74c284ecff": {
+  "text": "  {0C782A2A}◆{0C545448} Beispiel: Rüsten Sie eine Waffe aus,\n     die zwei Felder belegt, bleibt nur noch\n     ein Feld frei. Dann können Sie nur\n     noch „eine Waffe ausrüsten, die ein\n     einziges Feld belegt“.",
+  "status": "draft",
+  "src": "f6ae2a4c",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-u76a3796209": {
+  "text": "  {0C782A2A}◆{0C808080} „R. Arm“ steht nicht mehr in der Liste\n     der verfügbaren Montagepunkte.{0C545448}",
+  "status": "draft",
+  "src": "30dc0357",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-u773d9a1a3f": {
+  "text": "                 {0C782A2A}▼ {0C808080}Zusammenfassung {0C782A2A}▼{0C545448}",
+  "status": "draft",
+  "src": "f0cec7a7",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-u78d5c60129": {
+  "text": "  {0C782A2A}◆{0C545448} Manche Waffen belegen beim Ausrüsten\n     mehr als ein Feld.",
+  "status": "draft",
+  "src": "935964bb",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-u800e05ebe7": {
+  "text": "                    ┓ Felder für\n                    ┛　Zubehör{0C545448}",
+  "status": "draft",
+  "src": "b3f4a1ef",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-u82db9423aa": {
+  "text": "        {0C782A2A}▼ {0C808080}Grenzen beim Ausrüsten {0C782A2A}▼{0C545448}",
+  "status": "draft",
+  "src": "393b593b",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-u8721b3eabe": {
+  "text": "  {0C782A2A}◆{0C808080} A.G.W.S. haben fünf Montagepunkte für\n     Waffen. Sie können bis zu drei Waffen\n     gleichzeitig ausrüsten.",
+  "status": "draft",
+  "src": "5c4aad20",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-u89798b2019": {
+  "text": "  Vector Industries, Inc.\n    Erste F&E-Abteilung / Kontakt: Ross",
+  "status": "draft",
+  "src": "a6aaa9ae",
+  "note": "„Contact“ bedeutet in der Signatur Kontaktperson, nicht das Konzept „Kontakt (U-DO)“. „Kontakt: Ross“ entspricht den übrigen Vector-Mails.",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-u8fc9379e9e": {
+  "text": "                    ┃ Waffenfelder",
+  "status": "draft",
+  "src": "a0acadb1",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-u8ffb2d4f3e": {
+  "text": "  {0C782A2A}◆ {0C545448}Bei manchen A.G.W.S. lassen sich nur\n     zwei Felder belegen.",
+  "status": "draft",
+  "src": "0f0f56f4",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-u903a348a20": {
+  "text": "  {0C782A2A}◆{0C545448} Wählen Sie ein weiteres freies Feld.",
+  "status": "draft",
+  "src": "59a480db",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-u9e771bf5a5": {
+  "text": "                          {0C808080}←Freie\n                            Montagepunkte\n                            zur Auswahl{0C545448}",
+  "status": "draft",
+  "src": "61d5f33b",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-u9fa07b6cbf": {
+  "text": "  {0C782A2A}◆{0C545448} Wählen Sie den rechten Arm und drücken\n     Sie die ○-Taste. Es erscheint eine\n     Liste der Waffen in Ihrem Inventar.",
+  "status": "draft",
+  "src": "646b7828",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-ub1bdeb2cb5": {
+  "text": "  {0C782A2A}◆{0C545448} Schwerter, Schilde und Rammspieße\n     benötigen keine Munition.",
+  "status": "draft",
+  "src": "2a5f2884",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-ub4f0bca6c3": {
+  "text": "        (1) R. Arm:          Rechter Arm\n        (2) L. Arm:          Linker Arm\n        (3) R. Schulter:     Rechte Schulter\n        (4) L. Schulter:     Linke Schulter\n        (5) R. Alt:          Alternativ am Heck",
+  "status": "draft",
+  "src": "e15eacc9",
+  "note": "Die Mail nennt fünf Montagepunkte und löst R. Alt als „Rear Alternate“ auf. Das Programmmenü führt außerdem L. Alt. Aufzählung gemäß Original, Kürzel an der Menüschreibweise orientiert.",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-ub8873f84f9": {
+  "text": "  {0C782A2A}◆ {0C545448}Ist am A.G.W.S. nichts montiert, zeigt\n     die Liste wie im Beispiel oben\n     alle verfügbaren Montagepunkte an.",
+  "status": "draft",
+  "src": "a5b7b939",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-ubcb138533c": {
+  "text": "  {0C782A2A}◆{0C545448} Es gibt zwei Arten von Waffen:\n     {0C808080}„Waffen, die mit Munition geladen\n     (ausgerüstet) werden müssen“ {0C545448}und\n     {0C808080}„Waffen, die keine Munition brauchen“.{0C545448}",
+  "status": "draft",
+  "src": "17d037bc",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-uc0d6b5e907": {
+  "text": "               {0C782A2A}▼ {0C808080}Zubehör {0C782A2A}▼{0C545448}",
+  "status": "draft",
+  "src": "f8893f96",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-uc33949aca9": {
+  "text": "  {0C782A2A}◆{0C808080} Normalerweise können Sie drei Waffen\n     zugleich ausrüsten. Manche belegen aber\n     zwei Montagepunkte. Dann können Sie\n     nur eine weitere Waffe ausrüsten.",
+  "status": "draft",
+  "src": "961340da",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-ud0ebb64b62": {
+  "text": "  {0C782A2A}◆{0C545448} Sie können aber {0C808080}höchstens drei Waffen\n     gleichzeitig ausrüsten{0C545448}.",
+  "status": "draft",
+  "src": "006a1187",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-udc94c0d71a": {
+  "text": "                   {0C782A2A}▼ {0C808080}Munition {0C782A2A}▼{0C545448}",
+  "status": "draft",
+  "src": "c2b7c0ab",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-udf031dc89d": {
+  "text": "  {0C782A2A}◆{0C545448} Pro Feld lässt sich ein Zubehörteil\n     ausrüsten, also insgesamt höchstens\n     drei.",
+  "status": "draft",
+  "src": "af275ea0",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-uf09d747259": {
+  "text": "  {0C782A2A}◆{0C545448} Anders als bei Waffen wählen Sie beim\n     Zubehör keinen Montagepunkt. Zubehör\n     rüsten Sie direkt in den drei\n     Feldern aus.",
+  "status": "draft",
+  "src": "6774e11d",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-uf3f2ae84da": {
+  "text": "  {0C782A2A}◆{0C545448} Sie können dort nichts mehr montieren,\n     da Sie am „R. Arm“ gerade eine\n     Maschinenpistole montiert haben.",
+  "status": "draft",
+  "src": "39e15763",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-uf4849f60be": {
+  "text": "  {0C782A2A}◆{0C545448} Ein Feld ist belegt. Zwei weitere\n     Felder sind noch frei.",
+  "status": "draft",
+  "src": "ae979292",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ }
+}

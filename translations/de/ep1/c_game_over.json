@@ -1,0 +1,16 @@
+{
+ "ep1-c20a42f7fe3": {
+  "text": "{0B}{1903}{0D00}Wirklich ohne Speichern beenden?\n\n{0C802020}○{0B}{1903}{0D00} Ja\n\n{0C202080}×{0B}{1903}{0D00} Nein",
+  "status": "draft",
+  "src": "84187cb0",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-c2935042f4a": {
+  "text": "{0B}{1903}{0D00}Abschluss speichern?\n\n{0C802020}○{0B}{1903}{0D00} Ja\n\n{0C202080}×{0B}{1903}{0D00} Nein",
+  "status": "draft",
+  "src": "920c5e46",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ }
+}

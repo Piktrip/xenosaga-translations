@@ -1,0 +1,79 @@
+{
+ "ep1-t2da988b013": {
+  "text": "　Auch das Untermenü ändert sich etwas.",
+  "status": "draft",
+  "src": "a380be2e",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-t373f9f9354": {
+  "text": "　[A.G.W.S.]\n　Damit steigen Sie aus dem A.G.W.S. aus.\n　Danach endet Ihr Zug.",
+  "status": "draft",
+  "src": "e66e8b34",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-t38edf1cb9c": {
+  "text": "　[ABWEHR]\n　Verringert den erlittenen Schaden.\n　So können Sie gut AP\nansparen.",
+  "status": "draft",
+  "src": "1410ef1e",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-t422053b81a": {
+  "text": "　Bei 0 Struktur-HP lässt sich das A.G.W.S.\n　im laufenden Kampf nicht wiederherstellen!\n　　　　　　　　　　",
+  "status": "draft",
+  "src": "d4e4d8c9",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-t4b7866fd36": {
+  "text": "　Greifen Sie im A.G.W.S. mit {1E1C} und {1E1D} an.\n　Die AP-Kosten hängen von der Waffe ab.\n",
+  "status": "draft",
+  "src": "c3af9a15",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-t56ec803435": {
+  "text": "　[POSITION]\n　Damit wechseln Sie Ihre Position.\n　Das beeinflusst den erlittenen Schaden und\nkann Ihre Angriffe einschränken.",
+  "status": "draft",
+  "src": "3b56b4e4",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-t7f884440f2": {
+  "text": "　[OBJEKT]\n　Im A.G.W.S. ist dieser Befehl\nnicht verfügbar.\n　　　　　　　　　　",
+  "status": "draft",
+  "src": "210f89df",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-t96ba3117b6": {
+  "text": "　Wählen Sie dann mit Rechts/Links seine Position.\n　Rufen Sie das A.G.W.S.\n　mit {1E1B}.",
+  "status": "draft",
+  "src": "64b2aaf2",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-t9a519c3d09": {
+  "text": "\n　　　　　　　<A.G.W.S. steuern>",
+  "status": "draft",
+  "src": "a2a78e72",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-tb63e3ec1ee": {
+  "text": "　Shion und MOMO können ein A.G.W.S. steuern.",
+  "status": "draft",
+  "src": "6c7658b6",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-tcbbdd4e5a9": {
+  "text": "　[W-ACT]\n　Nur mit der gleichen Waffe an beiden Armen.\n　Der Angriff kostet 6 AP.\n　(Äther ist nicht verfügbar.)",
+  "status": "draft",
+  "src": "ec0defdb",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ }
+}

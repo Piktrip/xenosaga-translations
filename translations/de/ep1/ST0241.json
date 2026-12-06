@@ -1,0 +1,37 @@
+{
+ "ep1-4dd5968f67": {
+  "text": "/[color(0x329bbe)]Missionsschlüssel/[color(0x808080)] eingesetzt!\n",
+  "status": "draft",
+  "src": "4dd5968f",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-710a4be071": {
+  "text": "/[color(0x329bbe)]Missionsschlüssel/[color(0x808080)] erhalten!/[waitkey(64)]/[close()]",
+  "status": "draft",
+  "src": "710a4be0",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-ae9ededaee": {
+  "text": "Von hier geht sie nicht auf. Wohl verriegelt.\n",
+  "status": "draft",
+  "src": "ae9ededa",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-df145354fb": {
+  "text": "Bitte steck den /[color(0x329bbe)]Missionsschlüssel/[color(0x808080)] in den Kartenschlitz!",
+  "status": "draft",
+  "src": "df145354",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-e6d5d0c60d": {
+  "text": "Dafür brauche ich wohl den /[color(0x329bbe)]Missionsschlüssel/[color(0x808080)].\n",
+  "status": "draft",
+  "src": "e6d5d0c6",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ }
+}

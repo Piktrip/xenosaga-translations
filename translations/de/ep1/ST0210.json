@@ -1,0 +1,114 @@
+{
+ "ep1-1d88a865fe": {
+  "text": "Du willst zum Ernstkampf übergehen? Gut. Nach dem Kampf bringe ich dich an deinen Ausgangspunkt zurück. Bist du bereit?",
+  "status": "draft",
+  "src": "1d88a865",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-1ef515b2ce": {
+  "text": "Chefin, welches Programm soll ich starten?",
+  "status": "draft",
+  "src": "1ef515b2",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-3aebdbc5b5": {
+  "text": "Wechsel zum Ernstkampf.",
+  "status": "draft",
+  "src": "3aebdbc5",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-65be1a0408": {
+  "text": "      „Virtuelles Tutorial“\n",
+  "status": "draft",
+  "src": "65be1a04",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-9358747d63": {
+  "text": "Kampfprogramm eingestellt. Kampfmodus wird aktiviert. Bitte nähern Sie sich dem Ziel.",
+  "status": "draft",
+  "src": "9358747d",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-a851888642": {
+  "text": "/[label(For Debugging)]",
+  "status": "draft",
+  "src": "a8518886",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-abed1c650b": {
+  "text": "/[label(KOS-MOS)]",
+  "status": "draft",
+  "src": "abed1c65",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-ae1d66f750": {
+  "text": "Zielwechsel eingeleitet.",
+  "status": "draft",
+  "src": "ae1d66f7",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-bbbdc26ee0": {
+  "text": "Bei einem Auftrag beginnt ein Kampf, sobald du einen Gegner berührst. Sprich hier erst mit KOS-MOS, wähle einen Menüpunkt und geh dann auf den Soldaten zu.",
+  "status": "draft",
+  "src": "bbbdc26e",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-c99056379e": {
+  "text": "Kampfprogramm eingestellt.",
+  "status": "draft",
+  "src": "c9905637",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-df588c66c2": {
+  "text": "Normale Angriffe\nTechnikangriffe\nUntermenüs\nZum Ernstkampf wechseln",
+  "status": "draft",
+  "src": "df588c66",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-e2fe728eef": {
+  "text": "Kampf überspringen und Szene 1-02 starten.",
+  "status": "draft",
+  "src": "e2fe728e",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-ea3857f0b9": {
+  "text": "Ach ja, Chefin, ich hätte fast vergessen, dir das mit dem Blinken zu erklären.",
+  "status": "draft",
+  "src": "ea3857f0",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-f06844d16c": {
+  "text": "Zieleingabe abgeschlossen.",
+  "status": "draft",
+  "src": "f06844d1",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-f9cee1b5b4": {
+  "text": "Nach einem Kampf blinkst du kurz. Solange du blinkst, löst du auch bei Feindkontakt keinen neuen Kampf aus. Merk dir das, ja?",
+  "status": "draft",
+  "src": "f9cee1b5",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-fd9e46df71": {
+  "text": "Shion, wählen Sie bitte „Zum Ernstkampf wechseln“, wenn Sie bereit sind.",
+  "status": "draft",
+  "src": "fd9e46df",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ }
+}

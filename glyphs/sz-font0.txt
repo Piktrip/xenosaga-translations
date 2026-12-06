@@ -1,0 +1,29 @@
+# ß for font0.tex (bold, upright), own drawing (a2t project, 2026-12-05).
+# 24 rows of 20 pixels: ' ' 0, '.' 1, ':' 2, '#' 3 (grey levels of the game font).
+# Drawn on the game's own b: 3-pixel stem in columns 7-9, ascender row 7,
+# baseline row 19, light shadow row 20. Metrics = first and last inked column.
+metrics 7 18
+|                    |
+|                    |
+|                    |
+|                    |
+|                    |
+|                    |
+|                    |
+|        .:#####:.   |
+|       :########:.  |
+|       ###:.  .###  |
+|       ###.   .###  |
+|       ###.  .###:  |
+|       ###. :###.   |
+|       ###. :####:. |
+|       ###.  ..:###.|
+|       ###.     ###.|
+|       ###.     ###.|
+|       ###. ...:###.|
+|       ###. ######: |
+|       ###. ####:.  |
+|       ...  ....    |
+|                    |
+|                    |
+|                    |

@@ -1,0 +1,87 @@
+{
+ "ep1-u2886c48cbb": {
+  "text": "Client für den Umgebungssimulator.\nHersteller: Vector Industries, Inc.",
+  "status": "draft",
+  "src": "2886c48c",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-u41326d1d25": {
+  "text": "Client für Berechnungen auf mehreren Arrays.\nHersteller: Magnelli Systems, Inc.",
+  "status": "draft",
+  "src": "41326d1d",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-u434360f588": {
+  "text": "Sprinkle",
+  "status": "draft",
+  "src": "434360f5",
+  "note": "Produktname von Magnelli Systems, bereits in U.M.N.-Mail 0011 unverändert verwendet. Identisch-Warnung ist beabsichtigt.",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-u5a1e1149b4": {
+  "text": "Datenbank-Plug-in",
+  "status": "draft",
+  "src": "5a1e1149",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-u5ef64740f5": {
+  "text": "Client für E-Mail-Funktionen.\nHersteller: Vector Com., Inc.",
+  "status": "draft",
+  "src": "5ef64740",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-u69ada87830": {
+  "text": "Entschlüsselungserweiterung",
+  "status": "draft",
+  "src": "69ada878",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-u6ef0c4327e": {
+  "text": "Zum Entschlüsseln codierter Nachrichten.\nHersteller: Vector Com., Inc.",
+  "status": "draft",
+  "src": "6ef0c432",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-u7f59a38e32": {
+  "text": "E-Mail-Plug-in",
+  "status": "draft",
+  "src": "7f59a38e",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-u81134e6861": {
+  "text": "Client für Datenbankdienste.\nHersteller: Omega Byte Store, Inc.",
+  "status": "draft",
+  "src": "81134e68",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-u9e5eb08a8a": {
+  "text": "EVS (Umgebungssimulator)",
+  "status": "draft",
+  "src": "9e5eb08a",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-ubb5bbf2dff": {
+  "text": "Entschlüsselungs-Plug-in",
+  "status": "draft",
+  "src": "bb5bbf2d",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-uf9938d47ab": {
+  "text": "Erweiterungsmodul zum Entschlüsselungs-Plug-in.\nHersteller: Vector N.S.S., Inc.",
+  "status": "draft",
+  "src": "f9938d47",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ }
+}

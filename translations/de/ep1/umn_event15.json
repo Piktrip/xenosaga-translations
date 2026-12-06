@@ -1,0 +1,30 @@
+{
+ "ep1-u56b51bf532": {
+  "text": "{0D02}Ich frage mich, wie Vector reagiert …{0D00}{1F}",
+  "status": "draft",
+  "src": "801882aa",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-u9e8bf44a56": {
+  "text": "{0D02}Ja. Uns bleibt wohl nichts anderes übrig,\nals abzuwarten, was passiert.{0D00}{1F}",
+  "status": "draft",
+  "src": "009da638",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-ub2acb266ce": {
+  "text": "{0D02}Die tödliche Nanomaschine ist gestoppt.\nMehr können wir nicht tun, oder?{0D00}{1F}",
+  "status": "draft",
+  "src": "4b3c56f5",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-uf3d892ae46": {
+  "text": "{0D02}Ich glaube nicht, dass die Firma in unserer\nLage etwas ausrichten kann.{1F}Sorgen helfen uns auch nicht weiter.{0D00}{1F}",
+  "status": "draft",
+  "src": "e476984f",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ }
+}

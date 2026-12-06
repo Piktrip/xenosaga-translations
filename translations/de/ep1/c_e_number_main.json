@@ -1,0 +1,114 @@
+{
+ "ep1-c176096f535": {
+  "text": "Objekte nutzen. Spezialobjekte, Waffen und Zubehör ansehen.",
+  "status": "draft",
+  "src": "176096f5",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-c1e180a86eb": {
+  "text": "Fähigkeiten zuweisen und aus Zubehör lernen.",
+  "status": "draft",
+  "src": "1e180a86",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-c234f81be88": {
+  "text": "Äther nutzen, zuweisen, entwickeln und weitergeben.",
+  "status": "draft",
+  "src": "234f81be",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-c259a257e6f": {
+  "text": "Waffen und Zubehör anlegen. Spielfigur wechseln.",
+  "status": "draft",
+  "src": "259a257e",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-c4b7f4412f6": {
+  "text": "Techniken",
+  "status": "draft",
+  "src": "4b7f4412",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-c6d1e4a2e12": {
+  "text": "Speich./Laden",
+  "status": "draft",
+  "src": "6d1e4a2e",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-c6e2734757e": {
+  "text": "Kampfteam und Formation festlegen.",
+  "status": "draft",
+  "src": "6e273475",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-c72d7c5beac": {
+  "text": "Objekte\nÄther\nTechnikangriff\nFähigkeiten\nGruppe\nA.G.W.S.\nFormation\nU.M.N.\nOptionen",
+  "status": "draft",
+  "src": "72d7c5be",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-c781df9d93f": {
+  "text": "Spieleinstellungen anpassen.",
+  "status": "draft",
+  "src": "781df9d9",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-c7ce298bd6c": {
+  "text": "Spieloptionen",
+  "status": "draft",
+  "src": "7ce298bd",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-ca9e362b250": {
+  "text": "{01}Reserve",
+  "status": "draft",
+  "src": "0b758f83",
+  "by": "claude",
+  "date": "2026-12-05"
+ },
+ "ep1-cb6f59f08fd": {
+  "text": "Figuren",
+  "status": "draft",
+  "src": "b6f59f08",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-cc3d4fb312d": {
+  "text": "U.M.N. (Unus Mundus Network) aufrufen.",
+  "status": "draft",
+  "src": "c3d4fb31",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-ce2d218d82f": {
+  "text": "Kampfformation",
+  "status": "draft",
+  "src": "e2d218d8",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-ce42e036fed": {
+  "text": "A.G.W.S.: Waffen/Zubeh. anlegen, Piloten zuweisen.",
+  "status": "draft",
+  "src": "e42e036f",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-cfc97fd380a": {
+  "text": "Techniken setzen und steigern.",
+  "status": "draft",
+  "src": "fc97fd38",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ }
+}

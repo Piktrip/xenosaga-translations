@@ -1,0 +1,44 @@
+{
+ "ep1-t16cb614550": {
+  "text": "　Rammstoß　　P/S\n　Panzerung zerstört",
+  "status": "draft",
+  "src": "cbd26327",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-t2366bafda3": {
+  "text": "　Höllenkanone　　E/F\n",
+  "status": "draft",
+  "src": "b89625c3",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-t3307c31a76": {
+  "text": "　Flammenbrecher　　P/F\n",
+  "status": "draft",
+  "src": "d1ad813c",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-t88f6d1ebbd": {
+  "text": "　  Krafthieb　　P/S\n　Phys.-ABW-Malus",
+  "status": "draft",
+  "src": "285926f0",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-t92c45d8d92": {
+  "text": "　Kraft sammeln\n　Phys.-ANG steigt",
+  "status": "draft",
+  "src": "959e77a6",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ },
+ "ep1-t96892af4df": {
+  "text": "　Hitzewelle　　E/F\n",
+  "status": "draft",
+  "src": "8508be33",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-06"
+ }
+}

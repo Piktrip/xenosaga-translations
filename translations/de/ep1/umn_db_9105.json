@@ -1,0 +1,38 @@
+{
+ "ep1-u052b371022": {
+  "text": " GEBOREN: 4739 T.C.\n ALTER:   26 Jahre",
+  "status": "draft",
+  "src": "10dff414",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-u4ab4d9bf10": {
+  "text": " Er war Shions direkter Vorgesetzter und mit ihr liiert.\n Vor zwei Jahren kam er bei einem Zwischenfall ums\n Leben, als KOS-MOS außer Kontrolle geriet.",
+  "status": "draft",
+  "src": "876af1cd",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-ua73a0b7698": {
+  "text": " Ehemaliger Chefingenieur des Projekts KOS-MOS,\n Erste F&E-Abteilung von Vector Industries.",
+  "status": "draft",
+  "src": "18e33050",
+  "note": "„Chefingenieur“ ist die männliche Form des für Shion hinterlegten Vorschlags „Chefingenieurin“.",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-ue043899daa": {
+  "text": "Kevin",
+  "status": "draft",
+  "src": "e043899d",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-uef3aee8afd": {
+  "text": " Er war nicht nur für die Software von KOS-MOS\n zuständig, sondern auch für Entwurf und Entwicklung\n ihrer Hardware. Die Hardware der aktuellen KOS-MOS\n entwickelte die Zweite Abteilung erst später.",
+  "status": "draft",
+  "src": "51c56982",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ }
+}

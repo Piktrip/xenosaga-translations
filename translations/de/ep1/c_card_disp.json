@@ -1,0 +1,811 @@
+{
+ "ep1-c0080f97af6": {
+  "text": "EREIGNISBLOCK",
+  "status": "draft",
+  "src": "0080f97a",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-c029ddaf45f": {
+  "text": "E-MARKE",
+  "status": "draft",
+  "src": "029ddaf4",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-c02bc001d6b": {
+  "text": "Kampfkarten treten in\nden Kämpfen an.\n\nWie viele Kampfkarten auf\ndem Feld liegen, bestimmt,\nwas Sie ausspielen können.\n\n{0CFF4040}(Siehe Karten: Bedingungen)\n\n{0B}{1903}{0D00}Kampfkarten lassen sich\nzwischen Bereitschaft und\nKampffeld bewegen.\n\nOhne Kampfkarten geht bei\nXeno Card nichts.",
+  "status": "draft",
+  "src": "0dea7c92",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-c03391f226c": {
+  "text": "Auf HAND liegen Handkarten.\nZu Beginn sind es sechs.\nVon hier werden Karten\nausgespielt. Pro Zug kommt\nmeist eine Karte vom Deck\nauf die Hand. Mit diesen\nKarten wird gespielt.\n\nAm Ende eines Zugs sind\nmaximal sechs Handkarten\nerlaubt.\n\nWer mehr als sechs Karten\nhat, muss die restlichen\nablegen.",
+  "status": "draft",
+  "src": "03391f22",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-c069592c28f": {
+  "text": "SPIELREGELN",
+  "status": "draft",
+  "src": "069592c2",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-c07e4f9c278": {
+  "text": "Themen",
+  "status": "draft",
+  "src": "07e4f9c2",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-c0cd1ba6000": {
+  "text": "KAMPFPHASE",
+  "status": "draft",
+  "src": "0cd1ba60",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-c105d0af144": {
+  "text": "BEREITSCHAFT",
+  "status": "draft",
+  "src": "105d0af1",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-c164b9a396b": {
+  "text": "ZÜGE P1/P2",
+  "status": "draft",
+  "src": "164b9a39",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-c174b8b7c3d": {
+  "text": "KAMPFKARTE",
+  "status": "draft",
+  "src": "174b8b7c",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-c1b91869472": {
+  "text": "In dieser Phase lassen sich\nKampfkarten verschieben.\n\nEine Karte aufs Kampffeld\nzu schicken heißt Einsatz,\nzurück in Bereitschaft\nheißt Rückzug.\n\nWählen Sie eine Karte per\nRichtungstasten und\nbestätigen Sie mit\n{0CC80808}○ {0B}{1903}{0D00}.\n\nDann bewegen Sie die Karte\nper Richtungstasten ans\nZiel und bestätigen erneut\nmit {0CC80808}○ {0B}{1903}{0D00}.",
+  "status": "draft",
+  "src": "aedf512c",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-c1fa86c7dc3": {
+  "text": "ATK",
+  "status": "draft",
+  "src": "1fa86c7d",
+  "note": "Absichtlich unverändert: ATK ist der Kartenwert, Text ist auch Deutsch.",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-c23f06ccf1e": {
+  "text": "Wählen Sie vor dem Spiel\nein Deck aus.\n\nMit den Richtungstasten\nwählen Sie eines der\nfünf hinterlegten Decks.\n\n{0CFF4040}(Siehe Sonstiges: Deck bauen)",
+  "status": "draft",
+  "src": "6fd63fcc",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-c2435a5ed1b": {
+  "text": "Ein Zug umfasst alle Phasen.\n\nIhr Zug und der Zug des\nGegners bilden eine Runde.\n\n\n\n\n\n\n\n\n\n\n\n\n\n                                   3/3",
+  "status": "draft",
+  "src": "2435a5ed",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-c2cb47ee37c": {
+  "text": "KARTEN",
+  "status": "draft",
+  "src": "2cb47ee3",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-c3095ee3c5c": {
+  "text": "Im 2P-Duell nutzt\nSpieler 2 den zweiten\nController.\n\nSchaut ein Spieler seine\nKarten an, sollte der\nandere wegsehen.",
+  "status": "draft",
+  "src": "3095ee3c",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-c30e504c829": {
+  "text": "INAKTIV",
+  "status": "draft",
+  "src": "30e504c8",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-c3406e917d4": {
+  "text": "LOST ist der Verluststapel.\nAngriffe und Kosten von\nAktionen nehmen Karten\naus dem Deck. Sie kommen\nverdeckt auf diesen Stapel.\n\nFüllt ein Karteneffekt das\nDeck auf, kommen Karten vom\nVerluststapel ins Deck.",
+  "status": "draft",
+  "src": "3406e917",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-c35b0961807": {
+  "text": "ANGRIFFSART",
+  "status": "draft",
+  "src": "35b09618",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-c3658f88412": {
+  "text": "Karten lassen sich nur unter\nbestimmten Bedingungen\nausspielen.\n\nDie Symbole zeigen, welche\nAttribute Ihre Karten auf\ndem Kampffeld oder in\nBereitschaft haben müssen.\n\nFür Shion auf Stufe 10\nmüssen etwa drei Karten\nmit „H“ auf dem Kampffeld\noder in Bereitschaft liegen.\n\n\n\n\n                                   1/2",
+  "status": "draft",
+  "src": "3658f884",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-c3a5b2b8d7a": {
+  "text": "SPEZIALKARTE",
+  "status": "draft",
+  "src": "3a5b2b8d",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-c3bfd871546": {
+  "text": "Ereigniskarten können\nvieles bewirken, etwa HP\nIhrer Karten auffüllen\noder den Gegner stören.\n\nSie lassen sich vielseitig\neinsetzen und kommen nach\nGebrauch auf die Ablage.",
+  "status": "draft",
+  "src": "3bfd8715",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-c3fd45abdb2": {
+  "text": "Wählen Sie die Waffenkarte\nauf der Hand mit den\nRichtungstasten und mit\n{0CC80808}○ {0B}{1903}{0D00}. Wählen Sie dann\neine Kampfkarte auf dem\nKampffeld oder in\nBereitschaft und drücken\nSie erneut {0CC80808}○ {0B}{1903}{0D00}.\n\nIst eine Kampfkarte mit\neiner Waffe ausgerüstet,\nzählt nur die Angriffskraft\nder Waffe. Die eigene\nAngriffskraft entfällt.\n\n\n\n                                   2/2",
+  "status": "draft",
+  "src": "0243891a",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-c40ea904128": {
+  "text": "TYPEN",
+  "status": "draft",
+  "src": "40ea9041",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-c4116a035b2": {
+  "text": "Kampfkarten mit Attribut G   \n(Gnosis) können auch\naußerhalb der Bereitschaft\nausgespielt werden.\n\nDafür müssen Sie\nKampfkarten ablegen.\n\nWie viele, steht im\nKartentext. Folgen Sie\nden Hinweisen auf dem\nBildschirm und wählen Sie\ndie Karten zum Ablegen.\nWählen Sie dann den Platz\nfür die Gnosis-Karte.",
+  "status": "draft",
+  "src": "4116a035",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-c44150574b6": {
+  "text": "Das Spiel läuft in Zügen\nund Phasen ab.\n\nDer Kartentyp legt fest,\nwo die Karte einsetzbar ist.\nWer zuerst keine Karten\nmehr im Deck hat, verliert.\n\n\n\n\n\n\n\n\n\n\n                                   1/3",
+  "status": "draft",
+  "src": "44150574",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-c45f07e81ed": {
+  "text": "Sie können bis zu fünf\nDecks hinterlegen. Im\nKartenspiel werden sie\nnicht auf der Memory Card\n(PS2) gespeichert.\nBeim Ausschalten oder bei\nRESET gehen sie verloren.\n\nUm die Decks auf der\nMemory Card (PS2) zu\nspeichern, sichern Sie\ndas Spiel am Speicherpunkt.",
+  "status": "draft",
+  "src": "45f07e81",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-c4683f5b376": {
+  "text": "EREIGNISKARTE",
+  "status": "draft",
+  "src": "4683f5b3",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-c469d3a0bd1": {
+  "text": "Auf Kampfkarten steht\netwa „Karte stilllegen“\noder „Gegnerkarte\nstilllegen“.\n\nEine so markierte Karte\nist inaktiv. Sie kann weder\nangreifen noch ihren\nKarteneffekt nutzen.\n\nAm Ende Ihrer Kampfphase\nist sie wieder aktiv.",
+  "status": "draft",
+  "src": "469d3a0b",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-c46cad36d11": {
+  "text": "Hier steht der Kartentyp.\nEs gibt Kampf-, Ereignis-\nund Situationskarten.\n\n{0CFF4040}(Siehe Karten: Kampfkarte)\n(Siehe Karten: Ereigniskarte)\n(Siehe Karten: Situationskarte)",
+  "status": "draft",
+  "src": "d892742a",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-c4a8aad0931": {
+  "text": "Ein Sammelkartenspiel in\nder Welt von Xenosaga.\n\nStellen Sie aus mehr als\n140 Karten ein eigenes Deck\naus 40 Karten zusammen.\nDamit treten Sie gegen das\nDeck Ihres Gegners an.\n\nEntdecken Sie im Kartenspiel\nnoch mehr von Xenosaga!",
+  "status": "draft",
+  "src": "4a8aad09",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-c4baf6f46b3": {
+  "text": "BEGRIFFE",
+  "status": "draft",
+  "src": "4baf6f46",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-c4cadca9fda": {
+  "text": "SITUATIONSKARTE",
+  "status": "draft",
+  "src": "4cadca9f",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-c4f7849eca7": {
+  "text": "Kampfkarten kämpfen\nautomatisch.\n\nDie Angriffsart legt die\nReihenfolge fest.\n\nErst Nahkampf, dann\nFernkampf, Streuangriff\nund Direktangriff. Bei\ngleicher Art gilt die\nReihenfolge auf dem\nKampffeld von 1 bis 4.\n\n{0CFF4040}(Siehe Karten: Angriffsart)\n\n\n\n                                   {0B}{1903}{0D00} 1/2",
+  "status": "draft",
+  "src": "7492cad6",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-c4fb35c7230": {
+  "text": "ATTRIBUTE",
+  "status": "draft",
+  "src": "4fb35c72",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-c53ab15e830": {
+  "text": "Das Spiel läuft in Zügen\nund Phasen ab.\n\nZu Beginn werden beide\nDecks gemischt und verdeckt\nauf DECK gelegt.\n\nWer allein spielt, ist\nSpieler 1. Zu zweit beginnt\n{0C5858C0}Spieler 1{0B}{1903}{0D00}. Danach folgt\n{0C5858C0}Spieler 2{0B}{1903}{0D00}.",
+  "status": "draft",
+  "src": "5612cb04",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-c53b5773ede": {
+  "text": "Die Ziehphase läuft\nautomatisch ab. Sie ziehen\neine Karte vom Deck.\nIst das Deck dann leer,\nverlieren Sie.\n\nMan unterscheidet „meine\nZiehphase“ und „Ziehphase\ndes Gegners“.\n\nOhne Zusatz sind beide\nZiehphasen gemeint. Das\ngilt auch für alle\nanderen Phasen.",
+  "status": "draft",
+  "src": "53b5773e",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-c56cbb7bd63": {
+  "text": "Ein gutes Deck ist\nentscheidend für den Sieg.\nLinks sehen Sie Ihre\nKarten, rechts das Deck\nim Aufbau.\n\nWählen Sie Karten mit den\nRichtungstasten aus.\nMit {0CC80808}○ {0B}{1903}{0D00}fügen Sie eine\nKarte hinzu, mit\n{0C2808FF}× {0B}{1903}{0D00}nehmen Sie sie heraus.",
+  "status": "draft",
+  "src": "65189860",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-c594dbf356a": {
+  "text": "WAS IST XENO CARD?",
+  "status": "draft",
+  "src": "594dbf35",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-c5beaf47f28": {
+  "text": "In dieser Phase können Sie\nbeliebig viele Ereigniskarten\nvon der Hand ausspielen,\nauch gar keine.\n\nWählen Sie die Karte mit\nden Richtungstasten und\nbestätigen Sie mit\n{0CC80808}○ {0B}{1903}{0D00}.\n\nBeachten Sie dabei die\nBedingungen der Karten.\n\n{0CFF4040}(Siehe Karten: Bedingungen)\n\n\n\n                                   {0B}{1903}{0D00} 1/3",
+  "status": "draft",
+  "src": "867fe4fb",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-c5e3909d12f": {
+  "text": "NAMEN",
+  "status": "draft",
+  "src": "5e3909d1",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-c5e610de684": {
+  "text": "„Kartenliste“ zeigt alle\nIhre Karten.\n\nEs gibt 148 Karten.\nSammeln Sie alle!",
+  "status": "draft",
+  "src": "5e610de6",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-c5e738914f9": {
+  "text": "Haben Sie mehr als sechs\nHandkarten, legen Sie\ndie übrigen ab.\n\nDürfen Sie am Zugende\neine Karte ziehen, legen\nSie erst danach ab.\n\nDamit endet Ihr Zug.\nDer Gegner ist nach\ndenselben Regeln am Zug.",
+  "status": "draft",
+  "src": "5e738914",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-c5f121318ef": {
+  "text": "BEDINGUNGEN",
+  "status": "draft",
+  "src": "5f121318",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-c5f8b87240c": {
+  "text": "Was steht auf den Karten?\n\nAuf allen Karten stehen:\n{0C5858C0}Typ\nName\nBedingung\nKosten\nText\n\n{0B}{1903}{0D00}Auf Kampfkarten auch:\n\n{0C5858C0}Attribut\nHP\nATK\nAngriffsart",
+  "status": "draft",
+  "src": "acc9854f",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-c62d02c304a": {
+  "text": "EREIGNISPHASE",
+  "status": "draft",
+  "src": "62d02c30",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-c6312cf0556": {
+  "text": "KAMPFKARTE: WAFFEN",
+  "status": "draft",
+  "src": "6312cf05",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-c6b8f6af71f": {
+  "text": "KARTE",
+  "status": "draft",
+  "src": "6b8f6af7",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-c6ec2a9a091": {
+  "text": "AUSSPIELEN",
+  "status": "draft",
+  "src": "6ec2a9a0",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-c70fb890afd": {
+  "text": "BEWEGUNG",
+  "status": "draft",
+  "src": "70fb890a",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-c72872ae831": {
+  "text": "Auf dem Kampffeld treten\nKampfkarten automatisch an,\nsobald sie hier stehen.\n\nHier sehen Sie Werte wie HP\nund ATK. Bei Karten, die nur\njeden zweiten Zug angreifen,\nsehen Sie auch den Zähler.",
+  "status": "draft",
+  "src": "72872ae8",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-c74579f47cd": {
+  "text": "Wie rechts zu sehen, hat\njeder Zug sieben Phasen.\n\nBei Spieler 1 erscheint\n{0C5858C0}１P TURN{0B}{1903}{0D00}, bei Spieler 2\nsteht {0C5858C0}２P TURN{0B}{1903}{0D00}.\n\nDie Züge beider Spieler\nbilden zusammen eine Runde.\n\nDie Spieler sind abwechselnd\nam Zug.\n\nIn jeder Phase können beide\nSpieler dieselben Aktionen\nausführen.\n\n                                   1/2",
+  "status": "draft",
+  "src": "e801d8f6",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-c75fde9afb2": {
+  "text": "KOSTEN",
+  "status": "draft",
+  "src": "75fde9af",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-c7605393029": {
+  "text": "Es gibt drei Haupttypen\nvon Karten.\n\n{0C5858C0}Kampfkarte{0B}{1903}{0D00}: Kämpft auf\n                  dem Kampffeld.\n{0C5858C0}Ereigniskarte{0B}{1903}{0D00}: Heilt Karten\n                  oder stört\n                  den Gegner.\n{0C5858C0}Situationskarte{0B}{1903}{0D00}: Wie eine\n                  Ereigniskarte,\n                  aber der Effekt\n                  bleibt auf dem Feld.",
+  "status": "draft",
+  "src": "780a19b2",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-c76d3e6850f": {
+  "text": "Hier können Sie im Zug des\nGegners eine Ereigniskarte\nspielen. Hat der Gegner\neine passende Karte und\nerfüllt deren Bedingungen,\nkann er das Ereignis\nblocken.\n\n{0CFF4040}(Siehe Karten: Bedingungen) {0B}{1903}{0D}",
+  "status": "draft",
+  "src": "d1aee70f",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-c7d4e42ef9d": {
+  "text": "TEXT",
+  "status": "draft",
+  "src": "7d4e42ef",
+  "note": "Absichtlich unverändert: ATK ist der Kartenwert, Text ist auch Deutsch.",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-c7ddd98ca68": {
+  "text": "Kampfkarten kommen von der\nHand erst in Bereitschaft.\n\nNormale Kampfkarten lassen\nsich nur dort ausspielen.\n\nHier ist Platz für vier\nKarten. Wählen Sie deren\nPosition mit Bedacht.",
+  "status": "draft",
+  "src": "7ddd98ca",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-c8015bd17ae": {
+  "text": "VERLUST",
+  "status": "draft",
+  "src": "8015bd17",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-c80a07084db": {
+  "text": "Kampfkarten haben\nverschiedene Angriffsarten.\n\nEs gibt vier Arten:\n\n{0C5858C0}Nahkampf\n{0B}{1903}{0D00}Trifft den Gegner gegenüber.\n{0C5858C0}Fernkampf\n{0B}{1903}{0D00}Trifft Gegner in Schusslinie.\nSteht dort kein Gegner,\ntrifft der Angriff das Deck.\n\n{0C5858C0}Streuangriff\n{0B}{1903}{0D00}Trifft das ganze Kampffeld\ndes Gegners.\n{0C5858C0}Direktangriff\n{0B}{1903}{0D00}Trifft direkt das Deck.",
+  "status": "draft",
+  "src": "408a6051",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-c82387807f4": {
+  "text": "Auf der Spielmatte gibt es\nviele Plätze. Jede Karte\ngehört aber in einen\nbestimmten Bereich.\n\nBeide Seiten der Spielmatte\nsind gleich aufgebaut.\n\nDie Hilfe zeigt die Seite\nvon Spieler 1 (P1).\nJe nach Phase kommen Karten\nin andere Teile des Felds.",
+  "status": "draft",
+  "src": "82387807",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-c82c9a3f717": {
+  "text": "ENTPACKEN",
+  "status": "draft",
+  "src": "82c9a3f7",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-c84447a09f1": {
+  "text": "Situationskarten kommen\naufs Situationsfeld.\n\nHier ist Platz für vier Karten.\nPlanen Sie gut, wo sie liegen.",
+  "status": "draft",
+  "src": "84447a09",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-c89d449bce1": {
+  "text": "ATK steht für Angriffskraft.\n\nDer ATK-Wert gibt den\nSchaden der Karte an.\n\nSchaden senkt die HP\ngegnerischer Kampfkarten\noder kostet den Gegner\nKarten im Deck.",
+  "status": "draft",
+  "src": "89d449bc",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-c9120423983": {
+  "text": "DETAILS",
+  "status": "draft",
+  "src": "91204239",
+  "note": "Gängiges deutsches Kartenwort bzw. Menüwort, absichtlich unverändert.",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-c95738a3d54": {
+  "text": "ZIEHPHASE",
+  "status": "draft",
+  "src": "95738a3d",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-c96b1ea9627": {
+  "text": "Wählen Sie eine Handkarte\nmit den Richtungstasten\nund bestätigen Sie mit\n{0CC80808}○ {0B}{1903}{0D00}.\n\nKampfkarten gehen\nautomatisch in Bereitschaft,\nSituationskarten aufs\nSituationsfeld.\n\nAusnahmen sind Karten\nmit Attribut G oder W.\nBei ihnen können Sie\nden Platz selbst wählen.\n\n\n\n                                   2/2",
+  "status": "draft",
+  "src": "0c5d7156",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-c987f4e96ca": {
+  "text": "FELD",
+  "status": "draft",
+  "src": "987f4e96",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-c989352a736": {
+  "text": "DECK",
+  "status": "draft",
+  "src": "989352a7",
+  "note": "Gängiges deutsches Kartenwort bzw. Menüwort, absichtlich unverändert.",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-c9e4f2177c8": {
+  "text": "BLOCKPHASE",
+  "status": "draft",
+  "src": "9e4f2177",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-c9fb25cb77e": {
+  "text": "2P-DUELL",
+  "status": "draft",
+  "src": "9fb25cb7",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-ca04359dc8f": {
+  "text": "Ereignisblock nennt man\ndas Blocken einer\nEreigniskarte.\n\nDas können „Miyukis E-Mail“\nund „Lied des geheimnisvollen\nMädchens“.\n\nWird ein Ereignisblock\ngeblockt, wirkt das zuerst\ngeblockte Ereignis wieder.\nDas geht so lange, wie\npassende Karten da sind.",
+  "status": "draft",
+  "src": "a04359dc",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-ca4c2070294": {
+  "text": "Das Deck wird gemischt und\nverdeckt auf DECK gelegt.\n\nPro Zug ziehen Sie meist\neine Karte vom Deck. Bei\neinem direkten Treffer\nwandert pro Schadenspunkt\neine Karte vom Deck auf\nden Verluststapel.\n\nZiel ist es, das gegnerische\nDeck aufzubrauchen.",
+  "status": "draft",
+  "src": "a4c20702",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-ca6399d6da0": {
+  "text": "KAMPFFELD",
+  "status": "draft",
+  "src": "a6399d6d",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-ca6ae53b81e": {
+  "text": "KARTENLISTE",
+  "status": "draft",
+  "src": "a6ae53b8",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-cad5ac05588": {
+  "text": "Es gibt drei Kartentypen\nmit verschiedenen Aufgaben.\n\nHier sind die Details.",
+  "status": "draft",
+  "src": "ad5ac055",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-caea536178d": {
+  "text": "Ausspielen kostet Karten.\n\nDie Zahl bei „Kosten“\nzeigt, wie viele Karten\nvom Deck auf den\nVerluststapel kommen.\nAchtung: Ist Ihr Deck\nleer, verlieren Sie.",
+  "status": "draft",
+  "src": "aea53617",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-cb1cea02b4e": {
+  "text": "KARTENPOSITIONEN",
+  "status": "draft",
+  "src": "b1cea02b",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-cb20dce6b8e": {
+  "text": "DECK BAUEN",
+  "status": "draft",
+  "src": "b20dce6b",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-cb241ac9c16": {
+  "text": "SPEZIALKARTEN",
+  "status": "draft",
+  "src": "b241ac9c",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-cb3bce4a7f8": {
+  "text": "In der Ereignisphase lassen\nsich auch Spezialkarten auf\ndem Feld nutzen. Auf ihnen\nsteht etwa: „Lege diese\nKarte in der Ereignisphase\nab, um …“\n\nWählen Sie so eine Karte\nmit den Richtungstasten\nund nutzen Sie ihren Effekt\nmit {0CC80808}○ {0B}{1903}{0D00}. Folgen Sie dann\nden Hinweisen auf dem\nBildschirm.\n\n\n\n\n                                   3/3",
+  "status": "draft",
+  "src": "353b174c",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-cb411e692d8": {
+  "text": "Hier steht der Kartenname.\nIns Deck kommen maximal\ndrei Karten gleichen Namens.\n\nBei Kampfkarten mit Namen\nwie Ziggy und Shion darf\npro Name nur je eine Karte\nzugleich im Feld liegen.\n\nWird die Karte zerstört\noder vom Feld entfernt,\nkann eine weitere Karte\ndieses Namens ins Feld.",
+  "status": "draft",
+  "src": "b411e692",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-cb43963bb7c": {
+  "text": "Xeno Card läuft in Phasen ab.\n\nEine Phase ist ein Schritt\nim Spiel, etwa eine Karte\nziehen, bewegen, ausspielen\noder kämpfen.\n\nDie Anzeige zeigt die\naktuelle Phase. Blaue Phasen\ngehören Spieler 1 (P1),\nrote Phasen Spieler 2 (P2).\n\n\n\n\n\n\n                                   2/3",
+  "status": "draft",
+  "src": "b43963bb",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-cb513540476": {
+  "text": "Der eigene Zug heißt\n„mein Zug“, der andere\n„Zug des Gegners“.\n\nEntsprechend heißen die\nPhasen „meine Phase“\nund „Phase des Gegners“.\n\n\n\n\n\n\n\n\n\n\n                                   2/2",
+  "status": "draft",
+  "src": "b5135404",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-cb5e59a1e60": {
+  "text": "XENO CARD: ÜBERBLICK",
+  "status": "draft",
+  "src": "b5e59a1e",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-cbadf1110a3": {
+  "text": "SITUATIONSFELD",
+  "status": "draft",
+  "src": "badf1110",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-cbc92eeac17": {
+  "text": "In dieser Phase spielen Sie\nKampf- und Situationskarten\naus, sofern die jeweilige\nBedingung erfüllt ist.\n\n{0CFF4040}(Siehe Karten: Bedingungen)\n\n{0B}{1903}{0D00}Pro Zug dürfen Sie je eine\nKampf- und Situationskarte\nausspielen.\n\n\n\n\n\n\n\n                                   1/2",
+  "status": "draft",
+  "src": "0f80599e",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-cbcc9ffe42d": {
+  "text": "Beide Spieler können ein\ngegnerisches Ereignis mit\neiner Ereigniskarte stoppen.\n\nDas nennt sich Ereignisblock.\nAuch eine Karte, die ein\nEreignis blockt, lässt sich\nwieder blocken.\n\nDas geht so lange, wie\npassende Karten da sind.\n\n\n\n\n\n\n                                   2/3",
+  "status": "draft",
+  "src": "bcc9ffe4",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-cbf11fcdc48": {
+  "text": "Neu aufs Kampffeld gelegte\nKampf- oder Situationskarten\ntragen eine E-Marke.\n\nSie verschwindet direkt\nvor Ihrer Kampfphase.\nManche Angriffe zielen\nspeziell auf Karten mit\ndieser Marke.\n\nKarten mit E-Marke lassen\nsich nicht bewegen.\nIhr Kartentext ist unwirksam.",
+  "status": "draft",
+  "src": "bf11fcdc",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-cc008f2c019": {
+  "text": "STEUERUNG",
+  "status": "draft",
+  "src": "c008f2c0",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-cc01037f755": {
+  "text": "DECK SPEICHERN",
+  "status": "draft",
+  "src": "c01037f7",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-cc2c9d7937f": {
+  "text": "Manche Karten haben\nbesondere Bedingungen.\nRechts etwa sehen Sie bei\nBunnie dieses Symbol:\n\nHier zählt jedes Attribut.\nEs müssen also zwei\nKampfkarten auf dem Feld\nliegen, egal mit welchem\nAttribut. Bei manchen\nKarten stehen Bedingungen\nim Text. Lesen Sie genau!\n\n\n\n\n                                   2/2",
+  "status": "draft",
+  "src": "c2c9d793",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-cc473abf895": {
+  "text": "SPIELABLAUF",
+  "status": "draft",
+  "src": "c473abf8",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-cc4f052aa19": {
+  "text": "{0CC80808}○ {0B}{1903}{0D00}Auswahl, Karte nehmen,\n     ablegen und Effekt\n     nutzen.\n{0C2808FF}× {0B}{1903}{0D00}Abbrechen.\n{0C40FF40}△ {0B}{1903}{0D00}Details zur gewählten\n     Karte anzeigen.\n{0CC02868}□ {0B}{1903}{0D00}Phase beenden.\n\n{0C5858C0}START {0B}{1903}{0D00}Menü öffnen.\n{0C5858C0}SELECT {0B}{1903}{0D00}Hilfe anzeigen.",
+  "status": "draft",
+  "src": "ed4b002c",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-cc6df596b0e": {
+  "text": "DECK WÄHLEN",
+  "status": "draft",
+  "src": "c6df596b",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-cc79a22dc83": {
+  "text": "Die meisten Karten kennen\nSie nun.\n\n{0CFF4040}(Siehe Karten, Spielablauf)\n\n{0B}{1903}{0D00}Nun zu den besonderen\nKampfkarten mit W und G.",
+  "status": "draft",
+  "src": "cf9e7530",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-ccba458c29c": {
+  "text": "Hilfeindex",
+  "status": "draft",
+  "src": "cba458c2",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-ccc6d030da0": {
+  "text": "Wie Ereigniskarten können\nSituationskarten etwa HP\nauffüllen oder den Gegner\nstören. Sie werden aufs\nSituationsfeld gelegt.\nEreigniskarten kommen nach\nGebrauch sofort zur Ablage.\nSituationskarten bleiben\ndagegen auf dem Feld.",
+  "status": "draft",
+  "src": "cc6d030d",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-ccef2db9a90": {
+  "text": "SPIELABLAUF: PHASE",
+  "status": "draft",
+  "src": "cef2db9a",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-cd462f98160": {
+  "text": "Waffenkarten lassen sich\nanders als andere\nKampfkarten nicht allein\neinsetzen.\n\nSie können eine passende\nKampfkarte auf dem Feld\ndamit ausrüsten, ob auf\ndem Kampffeld oder in\nBereitschaft.\n\nEine ausgerüstete Waffe\nlässt sich nicht ablegen,\nnur gegen eine andere\naustauschen.\n\n\n                                   1/2",
+  "status": "draft",
+  "src": "d462f981",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-cd889b71042": {
+  "text": "Die HP zeigen, wie viel eine\nKampfkarte aushält.\n\nTreffer senken die HP.\nBei 0 HP ist die Karte\nzerstört und kommt auf\ndie Ablage.\n\nNutzen Sie Karten, die\nHP auffüllen. Der auf der\nKarte angegebene HP-Wert\nist das Maximum.",
+  "status": "draft",
+  "src": "d889b710",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-cd8929f616f": {
+  "text": "Besondere Begriffe:\n\nDurchschlag\n\nInaktiv\n\nE-Marke\n\nEreignisblock",
+  "status": "draft",
+  "src": "d8929f61",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-cd9c06424c0": {
+  "text": "Im Text von Kampfkarten\nkann „Durchschlag“ stehen.\n\nSonst endet ein Angriff\nimmer beim getroffenen\nGegner. Mit Durchschlag\ntrifft der restliche\nSchaden die Karten oder\ndas Deck dahinter.",
+  "status": "draft",
+  "src": "d9c06424",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-cda74d8a547": {
+  "text": "KAMPFKARTE: GNOSIS",
+  "status": "draft",
+  "src": "da74d8a5",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-cddf9330a45": {
+  "text": "Das Feld ist die Spielmatte\nohne Hand, Ablage, Deck\nund Verluststapel.\nEine Karte von der Hand\naufs Feld zu legen nennt\nman Ausspielen.",
+  "status": "draft",
+  "src": "ddf9330a",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-cdee9889ad6": {
+  "text": "SONST.",
+  "status": "draft",
+  "src": "dee9889a",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-ce89420bd3f": {
+  "text": "Jede Karte hat einen Text.\nSie können ihn im Spiel\njederzeit mit der Taste\n{0C084008}△ {0B}{1903}{0D00}anzeigen.\n\nDer Text beschreibt\nbesondere Karteneffekte.\n\nDer Kartentext hat Vorrang\nvor den Spielregeln.",
+  "status": "draft",
+  "src": "4019376e",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-cee47449309": {
+  "text": "Hat eine Kampfkarte nach\neinem Kampf 0 HP, gilt\nsie als zerstört und kommt\nauf die Ablage.\n\nNimmt das Deck Schaden,\ngeht pro Schadenspunkt\neine Karte vom Deck ab.\nIst das Deck leer,\nverlieren Sie.\n\nDer Schlüssel zum Sieg:\nSchützen Sie Ihr Deck\nvor Angriffen und Ihre\nKampfkarten vor dem Aus.\n\n\n                                   2/2",
+  "status": "draft",
+  "src": "ee474493",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-cf04caf3110": {
+  "text": "ABWURFPHASE",
+  "status": "draft",
+  "src": "f04caf31",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-cf107b24477": {
+  "text": "Karten gibt es in\nbestimmten Läden.\n\nNeue Kartenpacks müssen\nSie erst öffnen. Wählen\nSie im Kartenmenü\n„Entpacken“.\n\nSie können jede Karte\nhöchstens dreimal haben.\nWeitere Exemplare werden\nautomatisch verkauft.",
+  "status": "draft",
+  "src": "f107b244",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-cf41d254686": {
+  "text": "JUNK ist die Ablage.\n\nZerstörte Karten,\ngenutzte Ereigniskarten\nund übrige Handkarten\nkommen offen hierhin.",
+  "status": "draft",
+  "src": "f41d2546",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-cf67c3e6109": {
+  "text": "KARTENTYPEN",
+  "status": "draft",
+  "src": "f67c3e61",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-cf6b74fd1e7": {
+  "text": "Jede Kampfkarte hat ein\nAttribut mit Symbol:\n   ＝{0C5858C0}„H“ {0B}{1903}{0D00}Mensch\n    Shion und andere.\n   ＝{0C5858C0}„M“ {0B}{1903}{0D00}Mech\n    A.G.W.S. und Kriegsschiffe.\n   ＝{0C5858C0}„G“ {0B}{1903}{0D00}Gnosis\n    Die Gnosis.\n   ＝{0C5858C0}„R“ {0B}{1903}{0D00}Realianer\n    MOMO und andere Realianer.\n   ＝{0C5858C0}„W“ {0B}{1903}{0D00}Waffe\n    Mit anderen Karten\n    kombinierbar.\n   ＝{0C5858C0}„U“ {0B}{1903}{0D00}Unbekannt\n    Alles Unbekannte.",
+  "status": "draft",
+  "src": "7ebde896",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-cfb0d305c08": {
+  "text": "ABLAGE",
+  "status": "draft",
+  "src": "fb0d305c",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-cfb4009a54a": {
+  "text": "DURCHSCHLAG",
+  "status": "draft",
+  "src": "fb4009a5",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-cfe4048a3e9": {
+  "text": "SPIELABLAUF: ZUG",
+  "status": "draft",
+  "src": "fe4048a3",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ }
+}

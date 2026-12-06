@@ -1,0 +1,6 @@
+# per machine: disc image paths
+a2t.local.json
+# generated from your own disc: game text and files, never commit or share
+work/
+*.iso
+*.tmp

@@ -1,0 +1,178 @@
+{
+ "ep1-u005f9147cf": {
+  "text": "  {0C782A2A}◆{0C545448} Bei KOS-MOS sind {0C808080}alle Waffen, die sie\n     ausrüsten kann, Zusatzwaffen{0C545448}.",
+  "status": "draft",
+  "src": "62fbe4b4",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-u158685c13e": {
+  "text": "  {0C782A2A}◆{0C545448} Diese Technik ist Figuren vorbehalten,\n     {0C808080}die kein A.G.W.S. besteigen können{0C545448}.",
+  "status": "draft",
+  "src": "82617783",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-u37e99dbf9d": {
+  "text": "     {0C782A2A}※Hinweis: {0C545448}Später im Spiel können Sie\n                   Shions Waffe\n                  （das M.W.S.）mit\n                   Munition nachladen.",
+  "status": "draft",
+  "src": "1390e5c4",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-u516b175e17": {
+  "text": "  {0C782A2A}◆{0C545448} Bis zu drei Zubehörteile sind möglich.",
+  "status": "draft",
+  "src": "ab23813a",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-u54142d1f5d": {
+  "text": "  {0C782A2A}◆{0C808080} Jede Figur hat ihre eigenen Waffen.",
+  "status": "draft",
+  "src": "7d3fd598",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-u5e29638f2a": {
+  "text": "               {0C782A2A}▼ {0C808080}Zusatzwaffen {0C782A2A}▼{0C545448}",
+  "status": "draft",
+  "src": "83900c67",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-u5ef469fd1a": {
+  "text": "  {0C782A2A}◆{0C545448} Der Einsatz einer Zusatzwaffe kostet im\n     Kampf {0C808080}6 AP{0C545448}.\n     AP (Aktionspunkte) brauchen Figuren\n     fürs Angreifen, Bewegen und\n     Verteidigen.",
+  "status": "draft",
+  "src": "7cba54cd",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-u6eb0b85058": {
+  "text": "{0D02}Figuren ausrüsten",
+  "status": "draft",
+  "src": "91b7084a",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-u8be60f3409": {
+  "text": "  {0C782A2A}◆{0C545448} Manche Waffen nutzen {0C808080}mehrere\n     Munitionsarten{0C545448}. {0C545448}So auch {0C808080}Shions Waffe{0C545448}.",
+  "status": "draft",
+  "src": "9d9e2f5c",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-u938ca7457a": {
+  "text": "┃   Anleitung: Figuren ausrüsten       ┃",
+  "status": "draft",
+  "src": "94255b78",
+  "note": "„Information“ ist hier kein Sprecherlabel, sondern Teil des Anleitungs-Titels.",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-u96271d9448": {
+  "text": "                      ┓ Waffenfeld",
+  "status": "draft",
+  "src": "2efb2653",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-u9d94f2052a": {
+  "text": "  {0C782A2A}◆{0C545448} Es gibt drei Kategorien:\n     {0C808080}Rüstung   Kopfausrüstung   Extras{0C545448}",
+  "status": "draft",
+  "src": "31d0e17d",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-ua1553d7355": {
+  "text": "  {0C782A2A}◆{0C808080} Beim Zubehör gibt es drei Kategorien:\n     Kopfausrüstung, Rüstung und Extras.{0C808080}",
+  "status": "draft",
+  "src": "45a9af4c",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-ua447226898": {
+  "text": "  {0C782A2A}◆{0C808080} Manche Waffen müssen mit Munition\n     geladen werden.",
+  "status": "draft",
+  "src": "3f0f361c",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-uaa7ae7599f": {
+  "text": "                        {0C808080}←KOS-MOS’ Zusatzwaffe\n                          (F・GSHOT){0C545448}",
+  "status": "draft",
+  "src": "c87d5376",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-uac93587dc4": {
+  "text": "  {0C782A2A}◆{0C808080} Zusatzwaffen {0C808080}gibt es nur für Figuren,\n     die nicht in ein\n     {0C545448}{0C808080}A.G.W.S. einsteigen können.",
+  "status": "draft",
+  "src": "27fdeff5",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-ubba169d1f6": {
+  "text": "                      ┓ Felder für\n                      ┛ Zubehör{0C545448}",
+  "status": "draft",
+  "src": "c1351f8d",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-uc0b836e0f1": {
+  "text": "               {0C782A2A}▼ {0C808080}Zusammenfassung {0C782A2A}▼{0C545448}",
+  "status": "draft",
+  "src": "ec12e426",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-ud2a4182999": {
+  "text": "  {0C782A2A}◆ {0C808080}Munition lässt sich nicht einzeln\n     entnehmen{0C545448}. Sie kann aber durch eine\n     andere Munitionsart ersetzt werden.",
+  "status": "draft",
+  "src": "4583d0ab",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-udba7eaa034": {
+  "text": "    {0C808080}・{0C545448}Je eine Rüstung und ein Stück\n      Kopfausrüstung sind zugleich möglich.",
+  "status": "draft",
+  "src": "054bc02c",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-udc6b4387c5": {
+  "text": "  {0C782A2A}◆{0C545448} Jede Figur hat ein Waffenfeld.{0C808080}",
+  "status": "draft",
+  "src": "d1df131a",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-ue5d62e82b0": {
+  "text": "  {0C782A2A}◆{0C808080} Jede Figur kann eine Waffe und bis zu\n     drei Zubehörteile ausrüsten.",
+  "status": "draft",
+  "src": "fdf0b57b",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-ue6f2620993": {
+  "text": "  {0C782A2A}◆{0C545448} Wählen Sie eine Waffe aus Ihrem Inventar\n     und rüsten Sie sie aus.",
+  "status": "draft",
+  "src": "cd88ee05",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-uf3ab0420ab": {
+  "text": "    {0C808080}・{0C545448}Pro Figur sind bis zu drei Extras\n      gleichzeitig erlaubt. Dasselbe Objekt\n      darf aber höchstens zweimal zugleich\n      ausgerüstet sein.",
+  "status": "draft",
+  "src": "12f66216",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-uf661c78fb0": {
+  "text": "  {0C782A2A}◆{0C545448} Zubehör können Sie in den drei Feldern\n     unter dem Waffenfeld ausrüsten.",
+  "status": "draft",
+  "src": "c9f32bce",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ }
+}

@@ -1,0 +1,23 @@
+{
+ "ep1-u417db9f1d9": {
+  "text": " Ein Navigationssignal, das die U.M.N.-Transfersäule\n ständig aussendet.",
+  "status": "draft",
+  "src": "47912da9",
+  "by": "claude",
+  "date": "2026-12-05"
+ },
+ "ep1-u699934b5d6": {
+  "text": "U.M.N.-Impuls",
+  "status": "draft",
+  "src": "699934b5",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-u97c0f98dfa": {
+  "text": " Jede Säule sendet einen eigenen Impuls. Bei einem\n Torsprung muss man den Impuls der Säule am Ziel\n oder die Impulse der Säulen entlang der Sprungroute\n empfangen.",
+  "status": "draft",
+  "src": "8fd50dd0",
+  "by": "claude",
+  "date": "2026-12-05"
+ }
+}

@@ -1,0 +1,191 @@
+{
+ "ep1-c04ef8e0360": {
+  "text": "/Ordner",
+  "status": "draft",
+  "src": "04ef8e03",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-c07eeac2e6d": {
+  "text": "Mit Anhang.",
+  "status": "draft",
+  "src": "07eeac2e",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-c11165e6d07": {
+  "text": "{01}Nr.",
+  "status": "draft",
+  "src": "fa006b97",
+  "by": "claude",
+  "date": "2026-12-05"
+ },
+ "ep1-c14b7919d41": {
+  "text": "Antwort auswählen für ",
+  "status": "draft",
+  "src": "14b7919d",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-c1b2f5c39c5": {
+  "text": "/Verlauf",
+  "status": "draft",
+  "src": "1b2f5c39",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-c3a906411cf": {
+  "text": "Anhang gespeichert. {1F}",
+  "status": "draft",
+  "src": "118d1684",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-c44d2c7b87c": {
+  "text": "Antwort an ",
+  "status": "draft",
+  "src": "44d2c7b8",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-c58c204341b": {
+  "text": "{0C404040}{1E01}:Antw.  {0C808080}{1E03}:Zurück",
+  "status": "draft",
+  "src": "a20c1be5",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-c597a436113": {
+  "text": "Anhang laden.",
+  "status": "draft",
+  "src": "597a4361",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-c6d3ab74094": {
+  "text": "{1E02}:Verlauf",
+  "status": "draft",
+  "src": "f7e594ea",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-c6ffb185874": {
+  "text": "Gewählte Antwort wird gesendet.",
+  "status": "draft",
+  "src": "6ffb1858",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-c852b438f91": {
+  "text": "Lesen",
+  "status": "draft",
+  "src": "852b438f",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-c8d259617bd": {
+  "text": "Kein Anhang.",
+  "status": "draft",
+  "src": "8d259617",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-c90ccd64974": {
+  "text": "Verlauf",
+  "status": "draft",
+  "src": "90ccd649",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-ca38237896c": {
+  "text": "Verlauf der Mail ansehen.",
+  "status": "draft",
+  "src": "a3823789",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-ca479c9c34e": {
+  "text": "Laden",
+  "status": "draft",
+  "src": "a479c9c3",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-ca825c46790": {
+  "text": "Mail von ",
+  "status": "draft",
+  "src": "a825c467",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-cc9b9d8dcc6": {
+  "text": "Alt/",
+  "status": "draft",
+  "src": "c9b9d8dc",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-ccd15366241": {
+  "text": "{1E00}: Betreff",
+  "status": "draft",
+  "src": "049a33ef",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-cd232e12901": {
+  "text": "Gesendet. {1F}",
+  "status": "draft",
+  "src": "67d3a2b1",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-cd40cb888c1": {
+  "text": "/Lesen",
+  "status": "draft",
+  "src": "d40cb888",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-cdf5e4a260a": {
+  "text": "Neu/",
+  "status": "draft",
+  "src": "df5e4a26",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-ce64f18209b": {
+  "text": "{0C404040}{1E01}:OK    {0C808080}{1E03}:Abbruch",
+  "status": "draft",
+  "src": "7ddf66f4",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-ce88f5a436f": {
+  "text": "/Antw.",
+  "status": "draft",
+  "src": "e88f5a43",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-ce9dbebde4d": {
+  "text": "Anlagebetrag: ",
+  "status": "draft",
+  "src": "e9dbebde",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-ceb93e36dcf": {
+  "text": "Es fehlen: ",
+  "status": "draft",
+  "src": "eb93e36d",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-cef13fe531a": {
+  "text": "Gewählte Mail lesen.",
+  "status": "draft",
+  "src": "ef13fe53",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ }
+}

@@ -1,0 +1,32 @@
+{
+ "ep1-u0256c6b851": {
+  "text": "Leutnant Virgil",
+  "status": "draft",
+  "src": "57ce1749",
+  "note": "Glossarform für den Titel. Die Rangstufe „first lieutenant“ ist im Fließtext als Oberleutnant wiedergegeben.",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-u8c154f2bc7": {
+  "text": " Oberleutnant der Marineinfanterie der Galaktischen\n Föderation und brillanter A.G.W.S.-Pilot.",
+  "status": "draft",
+  "src": "766b3bae",
+  "note": "„First lieutenant“ bezeichnet die Rangstufe, nicht die Anrede „Lieutenant Virgil“.",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-u9f542d3a59": {
+  "text": " Er ist DME-süchtig. Die Sucht entsteht durch den Verzehr\n von Körpergewebe von Realianern. Bei ihm ist sie am\n Zustand der Gesichtshaut erkennbar.",
+  "status": "draft",
+  "src": "e6fead22",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ },
+ "ep1-ucb09a8c51c": {
+  "text": " GEBOREN: T.C. 4735\n ALTER:   32 Jahre",
+  "status": "draft",
+  "src": "54b8db47",
+  "by": "codex-gpt-6.2-sol",
+  "date": "2026-12-05"
+ }
+}
