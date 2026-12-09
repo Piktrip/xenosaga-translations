@@ -48,12 +48,23 @@
   "languages": {
     "de": {
       "name": "Deutsch",
-      "authors": ["Piktrip"],
+      "authors": [
+        "Piktrip"
+      ],
       "license": "CC-BY-SA-4.0",
       "style": "style/de.md",
       "substitutions": {
         "ß": "ss"
-      }
+      },
+      "readme": [
+        "KEINE SPIELDATEN",
+        "Dieses Paket enthält keine Daten aus dem Spiel: keinen Originaltext, keine",
+        "Grafiken, keinen Ton, keine Programmdateien und keine Bytes von der Disc. Es",
+        "enthält nur die Übersetzung und Anweisungen (BPS-Patches), wie die Original-",
+        "dateien geändert werden. Jedes Byte des Spiels kommt beim Anwenden aus deiner",
+        "eigenen, legal erworbenen Disc. Teile das Paket, nie die daraus gebauten",
+        "Dateien: die enthalten Spieldaten."
+      ]
     }
   }
 }
