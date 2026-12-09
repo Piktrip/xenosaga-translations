@@ -12,7 +12,7 @@
 > machine. Contributions that contain game data are not accepted.
 
 Fan-Übersetzungen der Xenosaga-Trilogie, erstes Projekt: **Episode I → Deutsch**.
-Gebaut und geprüft wird mit [agent2translate](../agent2translate) (`a2t`), gespielt mit
+Gebaut und geprüft wird mit [agent2translate](https://github.com/Piktrip/agent2translate) (`a2t`), gespielt mit
 den PC-Ports (xenosaga-trilogy-port).
 
 Wie das ohne Spieldaten geht: Jede Übersetzungszeile hat nur ID, Übersetzung, Status und einen kurzen Hash des

@@ -12,8 +12,14 @@ What it checks, for every file git tracks (or would commit):
   the original (src), author, date and an optional note: no original text
 - glossary terms are terms (a few words), not lines from the game
 
-It cannot judge free text: research notes and translator notes must not quote
-lines from the game either (see CONTRIBUTING.md).
+- free text (Markdown, translator notes, glossary notes) holds no quoted
+  English sentences: a quote of three or more words that reads as English is
+  taken for a line from the game. Describe how a character talks instead,
+  or give our own German line.
+
+The quote check is a heuristic: it catches quoted lines, not paraphrased or
+unquoted ones. Research and notes must not quote the game at all
+(see CONTRIBUTING.md).
 """
 from __future__ import annotations
 
@@ -32,6 +38,12 @@ UNIT_ID = re.compile(r"^[a-z0-9]+-[0-9a-z]+$")
 SRC_HASH = re.compile(r"^[0-9a-f]{8}$")
 TERM_MAX_WORDS = 8
 TERM_MAX_CHARS = 80
+QUOTE = re.compile(r'["\u201c\u201e]([^"\u201c\u201d\u201e\n]{3,})["\u201c\u201d]')
+ENGLISH = re.compile(r"\b(the|you|you're|is|are|was|that|what|i|i'm|i'll|i'd|don't|it's|of|to|your|"
+                     r"we|this|my|me|be|it|not|have|can|will|shall|for|with|on|just|all|"
+                     r"please|thank|let's|there|here|did|gonna|wanna)\b", re.I)
+GERMAN = re.compile(r"[äöüÄÖÜß]|\b(der|die|das|und|ich|du|nicht|ist|sie|wir|ein|eine|zu|mit)\b")
+QUOTE_MIN_WORDS = 3
 
 
 def tracked_files() -> list[str]:
@@ -63,12 +75,15 @@ def check_file(rel: str, errors: list[str]) -> None:
     except UnicodeDecodeError:
         errors.append(f"{rel}: not UTF-8 text")
         return
+    if p.suffix == ".md":
+        check_quotes(rel, data.decode("utf-8"), errors)
     if p.suffix == ".json":
         try:
             doc = json.loads(data)
         except json.JSONDecodeError as e:
             errors.append(f"{rel}: invalid JSON ({e})")
             return
+        check_quotes(rel, "\n".join(free_text(doc)), errors)
         if parts[0] == "translations":
             check_translations(rel, doc, errors)
         elif rel == "glossary.json":
@@ -90,6 +105,43 @@ def check_translations(rel: str, doc, errors: list[str]) -> None:
             errors.append(f"{rel}: {uid}: fields not allowed (could carry original text): {', '.join(sorted(extra))}")
         if "src" in u and not SRC_HASH.match(str(u["src"])):
             errors.append(f"{rel}: {uid}: src must be the 8-digit hash of the original, not the original")
+
+
+def english_quotes(text: str) -> list[str]:
+    """Quoted passages that read as English sentences (lines from the game)."""
+    found = []
+    for line in text.splitlines():
+        if "http" in line:
+            continue
+        for m in QUOTE.finditer(line):
+            q = m.group(1)
+            if (len(q.split()) >= QUOTE_MIN_WORDS and len(ENGLISH.findall(q)) >= 2
+                    and not GERMAN.search(q)):
+                found.append(q)
+    return found
+
+
+# JSON fields that hold a translation or a term, not free text about the game
+NOT_FREE_TEXT = {"text", "term", "de", "en", "src", "by", "date", "status", "kind"}
+
+
+def free_text(doc, key: str = "") -> list[str]:
+    """String values of a JSON document that are notes (free text)."""
+    if isinstance(doc, dict):
+        return [s for k, v in doc.items() for s in free_text(v, k)]
+    if isinstance(doc, list):
+        return [s for v in doc for s in free_text(v, key)]
+    if isinstance(doc, str) and key not in NOT_FREE_TEXT:
+        return [doc]
+    return []
+
+
+def check_quotes(rel: str, text: str, errors: list[str]) -> None:
+    if rel.startswith("scripts/") or rel.startswith(".github/"):
+        return
+    for q in english_quotes(text):
+        errors.append(f"{rel}: quotes {q[:50]!r}: looks like a line from the game; "
+                      f"describe it or give our German line instead")
 
 
 def check_glossary(rel: str, doc, errors: list[str]) -> None:
