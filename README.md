@@ -13,7 +13,17 @@
 
 Fan-Übersetzungen der Xenosaga-Trilogie, erstes Projekt: **Episode I → Deutsch**.
 Gebaut und geprüft wird mit [agent2translate](https://github.com/Piktrip/agent2translate) (`a2t`), gespielt mit
-den PC-Ports (xenosaga-trilogy-port).
+den PC-Ports ([xenosaga-trilogy-port](https://github.com/xenosagaport/xenosaga-trilogy-port)).
+
+## Spielen
+
+Das aktuelle Sprachpaket liegt unter [Releases](https://github.com/Piktrip/xenosaga-translations/releases).
+ZIP entpacken, den Ordner `ep1-de` nach `~/.local/share/xenosaga-pc/lang/` legen (oder in
+einen Ordner `lang/` neben dem AppImage) und im Launcher bei Episode I „Deutsch“ wählen.
+Der Launcher baut die deutschen Dateien einmal aus deiner Disc. Dafür braucht es Launcher
+und Port mit Sprachpaket-Unterstützung (noch nicht gemerged:
+[trilogy-port#9](https://github.com/xenosagaport/xenosaga-trilogy-port/pull/9),
+[ep1-port#1](https://github.com/xenosagaport/xenosaga-ep1-port/pull/1)).
 
 Wie das ohne Spieldaten geht: Jede Übersetzungszeile hat nur ID, Übersetzung, Status und einen kurzen Hash des
 Originals (damit `a2t` merkt, wenn sich die Quelle ändert). Den Originaltext liest `a2t`
@@ -37,7 +47,7 @@ work/                 aus deiner Disc erzeugt (gitignored, nie teilen): Katalog,
 agent2translate liegt neben diesem Repo:
 
 ```bash
-git clone <agent2translate> ../agent2translate
+git clone https://github.com/Piktrip/agent2translate ../agent2translate
 cp a2t.local.example.json a2t.local.json   # Pfade zu deinem Disc-Image eintragen
 ../agent2translate/bin/a2t extract ep1
 ../agent2translate/bin/a2t status
